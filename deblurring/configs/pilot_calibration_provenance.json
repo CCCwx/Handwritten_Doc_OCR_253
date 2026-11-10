@@ -1,0 +1,28 @@
+{
+  "parameters_sha256": "edeec9d72c604bf835feafab2e13f65d9e5a2ba2575821dc6fbc3dfd30613822",
+  "selection": {
+    "selection_split": "tuning",
+    "tuning_real_cer": {
+      "none": 0.4658333333333333,
+      "rl_fixed": 0.4395833333333333,
+      "wiener_fixed": 0.43,
+      "rl_tv_fixed": 0.43645833333333334,
+      "adaptive_fixed_psf": 0.44166666666666665,
+      "adaptive_no_tv": 0.386875,
+      "adaptive_no_stop": 0.39520833333333333,
+      "adaptive_tv": 0.39520833333333333,
+      "adaptive_tiled": 0.355625,
+      "docres_tiled": 0.228125
+    },
+    "parameters_sha256": "edeec9d72c604bf835feafab2e13f65d9e5a2ba2575821dc6fbc3dfd30613822",
+    "tuning_metrics_sha256": "b455e2a21ba7c2b5b24bf55133c732701cb7d0622797bcaa4b3b68ef27f39451",
+    "selected_classical": "adaptive_tiled",
+    "selected_overall": "docres_tiled",
+    "note": "Selection fixed before held-out metrics; all methods remain visible, including negative results"
+  },
+  "tuning_pages": [
+    "writer1-p01",
+    "writer1-p02"
+  ],
+  "scope": "Same prepared resolution/author pilot only; not universal camera calibration"
+}

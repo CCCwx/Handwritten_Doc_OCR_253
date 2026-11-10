@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.png binary
+*.pdf binary
+deblurring/results/*.svg linguist-generated=true

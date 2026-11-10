@@ -1,0 +1,9 @@
+{
+  "method": "adaptive_rl",
+  "psf_kind": "auto",
+  "motion_threshold": 0.3,
+  "iterations": 30,
+  "tv_weight": 0.005,
+  "tile_size": 384,
+  "tile_overlap": 64
+}

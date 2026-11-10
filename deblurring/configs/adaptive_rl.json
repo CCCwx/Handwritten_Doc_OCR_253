@@ -1,0 +1,11 @@
+{
+  "method": "adaptive_rl",
+  "psf_kind": "gaussian",
+  "sigma": null,
+  "iterations": 30,
+  "tv_weight": 0.005,
+  "min_iterations": 5,
+  "tolerance": 0.001,
+  "patience": 3,
+  "iteration_table": null
+}

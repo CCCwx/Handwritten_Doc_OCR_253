@@ -1,0 +1,7 @@
+{
+  "method": "docres",
+  "docres_repo": "external/DocRes",
+  "docres_python": "external/docres-env/Scripts/python.exe",
+  "docres_weights": "weights/docres.pkl",
+  "docres_timeout": 300.0
+}

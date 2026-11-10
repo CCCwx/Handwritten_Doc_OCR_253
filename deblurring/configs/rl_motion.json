@@ -1,0 +1,7 @@
+{
+  "method": "rl",
+  "psf_kind": "motion",
+  "motion_length": 7.0,
+  "motion_angle": 30.0,
+  "iterations": 30
+}

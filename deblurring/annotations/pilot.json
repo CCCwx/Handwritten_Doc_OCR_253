@@ -1,0 +1,49 @@
+{
+  "reviewer": "assistant visual review of all three clear.jpg references",
+  "review_scope": "transcription and reading order; not a user confirmation of pen type",
+  "rotation_ccw": 90,
+  "pages": {
+    "writer1-p01": {
+      "split": "tuning",
+      "lines": [
+        "I placed my notebook beside the window this morning",
+        "the small letters should remain separate and easy to read.",
+        "A thin line can disappear when the camera moves.",
+        "the words modern and corner contain narrow stroke.",
+        "Please keep the spaces between every pair of words.",
+        "There are 12 books, 35 notes, and 68 loose pages.",
+        "Can a clear photograph preserve a faint pencil mark?",
+        "We will compare each result with the original page."
+      ],
+      "notes": ["Actual stroke is singular, unlike the copy template."]
+    },
+    "writer1-p02": {
+      "split": "tuning",
+      "lines": [
+        "Today I wrote these sentences with a sharpened pencil",
+        "Some marks are light while other marks are darker.",
+        "The letters e and c have only a small differences.",
+        "A short gap may close when the image become blurred",
+        "My friend will bring a ruler, a pen and a notebook.",
+        "The meeting begins at 9:15 and ends at 10:30.",
+        "We need the exact words, including punctuation marks",
+        "Every photograph must show the same handwritten content."
+      ],
+      "notes": ["Actual differences is plural and become lacks s; crossed-over short is read as short.", "User confirmed ink pen; original pencil metadata was a template default. The word pencil remains part of the transcribed passage."]
+    },
+    "writer1-p03": {
+      "split": "test",
+      "lines": [
+        "This page is reserved for the final test of the system.",
+        "Its photograph will not be used to choose parameters.",
+        "A camera can lose focus even when the paper is flat",
+        "Motion may merge two thin strokes into a wider shape",
+        "Read the words minimum, running, clear, and close",
+        "The sample numbers are 204, 517, 860 and 932.",
+        "Does the restored image make the sentence easier to read?",
+        "The measured errors will help us answer that question."
+      ],
+      "notes": ["Actual photograph is singular, unlike the copy template."]
+    }
+  }
+}
