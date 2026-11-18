@@ -1,0 +1,17 @@
+[10604:14176:1114/191751.940:ERROR:chrome\installer\util\google_update_settings_win.cc:544] Failed opening key Software\Microsoft\EdgeUpdate\ClientStateMedium\{56EB18F8-B008-4CBD-B6D2-8C97FE7E9062} to set usagestats; result: 5
+[10604:14176:1114/191751.943:ERROR:chrome\installer\util\google_update_settings_win.cc:587] Failed opening key Software\Microsoft\EdgeUpdate\ClientStateMedium\{56EB18F8-B008-4CBD-B6D2-8C97FE7E9062} to set urlstats; result: 5
+[10604:10348:1114/191757.395:ERROR:content\browser\gpu\gpu_process_host.cc:1097] GPU process exited unexpectedly: exit_code=-1073741790
+[10604:3048:1114/191757.395:ERROR:chrome\installer\util\google_update_settings_win.cc:544] Failed opening key Software\Microsoft\EdgeUpdate\ClientStateMedium\{56EB18F8-B008-4CBD-B6D2-8C97FE7E9062} to set usagestats; result: 5
+[10604:3696:1114/191757.407:ERROR:components\viz\host\persistent_cache_sandboxed_file_factory.cc:153] Failed to open persistent cache files in directory "D:\Handwritten_Doc_OCR_253\.tmp\edge-shadow-20261114\GPUPersistentCache\DawnGraphiteCache\OMXJKWSVDDS6L3YMYJJRNHVYDBSO7SEM", error: 0: 另一个程序正在使用此文件，进程无法访问。 (0x20)
+[10604:10348:1114/191757.407:ERROR:chrome\browser\ui\edge_window_tab_manager\api\wtm_interface_impl.cc:472] Failed to open registry key
+[10604:10348:1114/191757.449:ERROR:content\browser\gpu\gpu_process_host.cc:1097] GPU process exited unexpectedly: exit_code=-1073741790
+[10604:10348:1114/191757.463:ERROR:content\browser\gpu\gpu_process_host.cc:1097] GPU process exited unexpectedly: exit_code=-1073741790
+[10604:12872:1114/191757.467:ERROR:components\viz\host\persistent_cache_sandboxed_file_factory.cc:153] Failed to open persistent cache files in directory "D:\Handwritten_Doc_OCR_253\.tmp\edge-shadow-20261114\GPUPersistentCache\DawnGraphiteCache\OMXJKWSVDDS6L3YMYJJRNHVYDBSO7SEM", error: 0: 另一个程序正在使用此文件，进程无法访问。 (0x20)
+[10604:3696:1114/191757.526:ERROR:components\viz\host\persistent_cache_sandboxed_file_factory.cc:153] Failed to open persistent cache files in directory "D:\Handwritten_Doc_OCR_253\.tmp\edge-shadow-20261114\GPUPersistentCache\DawnGraphiteCache\OMXJKWSVDDS6L3YMYJJRNHVYDBSO7SEM", error: 0: 另一个程序正在使用此文件，进程无法访问。 (0x20)
+[10604:10348:1114/191757.531:ERROR:content\browser\gpu\gpu_process_host.cc:1097] GPU process exited unexpectedly: exit_code=-1073741790
+[10604:10348:1114/191757.540:ERROR:content\browser\gpu\gpu_process_host.cc:1097] GPU process exited unexpectedly: exit_code=-1073741790
+[10604:11380:1114/191757.545:ERROR:components\viz\host\persistent_cache_sandboxed_file_factory.cc:153] Failed to open persistent cache files in directory "D:\Handwritten_Doc_OCR_253\.tmp\edge-shadow-20261114\GPUPersistentCache\DawnGraphiteCache\OMXJKWSVDDS6L3YMYJJRNHVYDBSO7SEM", error: 0: 另一个程序正在使用此文件，进程无法访问。 (0x20)
+[10604:10348:1114/191757.546:ERROR:chrome\browser\component_updater\edge_optimization_guide_models_manifest_installer.cc:264] Edge LLM: catalog update failed: 5
+[10604:20560:1114/191757.547:ERROR:services\device\public\cpp\geolocation\system_geolocation_source_win.cc:124] Failed to create IAppCapability: 拒绝访问。 (0x80070005)
+[10604:10348:1114/191757.553:ERROR:content\browser\gpu\gpu_process_host.cc:1097] GPU process exited unexpectedly: exit_code=-1073741790
+[10604:10348:1114/191757.561:FATAL:content\browser\gpu\gpu_data_manager_impl_private.cc:404] GPU process isn't usable. Goodbye.

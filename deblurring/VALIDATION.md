@@ -56,7 +56,7 @@ New-Item -ItemType Directory -Force .tmp | Out-Null
 | RL-TV | 26.35 | 0.9453 |
 | adaptive_rl | 26.35 | 0.9453 |
 
-此次实际产物目录为 `outputs/deblur-smoke-v2/`，包括 `comparison.png`、已知核/估计核的 CSV 与逐方法 JSON。生成目录默认不提交 Git，命令可重新生成。
+此次实际产物目录为 `outputs/deblur-smoke-v2/`，包括 `comparison.png`、已知核/估计核的 CSV 与逐方法 JSON。该目录现随私有研究归档分发，命令也可重新生成。
 
 这里 adaptive_rl 传入已知核，没有启用已标定查表，20 步内也未触发提前停止，因此与固定 RL-TV 相同。这组结果不能证明自动估核、自适应停止、真实手写识别或任意图像的收益。
 

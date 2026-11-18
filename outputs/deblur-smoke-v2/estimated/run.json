@@ -1,0 +1,38 @@
+{
+  "manifest": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-smoke-v2\\pairs\\manifest.jsonl",
+  "manifest_sha256": "69e97ab6c03af0934178b9b052e5438513c75cbda2ae1e67fb958d31a7a20c7e",
+  "split": "tuning",
+  "psf_source": "estimated",
+  "config": {
+    "method": "adaptive_rl",
+    "psf_kind": "gaussian",
+    "sigma": null,
+    "motion_length": 7.0,
+    "motion_angle": 0.0,
+    "iterations": 20,
+    "balance": 0.01,
+    "tv_weight": 0.005,
+    "tolerance": 0.001,
+    "patience": 3,
+    "min_iterations": 5,
+    "iteration_table": null,
+    "docres_repo": null,
+    "docres_python": null,
+    "docres_weights": null,
+    "docres_timeout": 300.0
+  },
+  "methods": [
+    "rl",
+    "wiener",
+    "rl_tv",
+    "adaptive_rl"
+  ],
+  "grayscale": true,
+  "metrics": "saved 8-bit PNG; aligned full image; data_range=1",
+  "ocr": "not run; CER/WER require fixed recognizer and transcriptions",
+  "python": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "skimage": "0.26.0",
+  "pillow": "12.3.0"
+}

@@ -1,0 +1,988 @@
+{
+  "schema": 1,
+  "pages": [
+    {
+      "page_id": "writer1-p06",
+      "writer": "Qianli Ma",
+      "device_model": "HUAWEI LIO-AN00",
+      "pen": "ink",
+      "split": "tuning",
+      "clean": "writer1-p06/clear_p1.jpg",
+      "transcript": "writer1-p06/transcript.txt",
+      "transcript_verified": true,
+      "rotation_ccw": 0,
+      "crop": [
+        0,
+        0.12,
+        1,
+        0.74
+      ],
+      "clean_reused_from": null,
+      "captures": [
+        {
+          "sample_id": "writer1-p06-shadow-soft",
+          "input": "writer1-p06/shadow_soft_p1.jpg",
+          "condition": "shadow_soft",
+          "edge": "soft",
+          "source": "unknown",
+          "review_note": "Reviewed input only; boundary across text in hard retakes; actual softness differs; no calibrated severity claim.",
+          "line_boxes": [
+            [
+              57,
+              102,
+              1149,
+              194
+            ],
+            [
+              54,
+              196,
+              1138,
+              262
+            ],
+            [
+              54,
+              269,
+              1165,
+              330
+            ],
+            [
+              55,
+              338,
+              1202,
+              399
+            ],
+            [
+              29,
+              406,
+              1234,
+              464
+            ],
+            [
+              53,
+              466,
+              1192,
+              530
+            ],
+            [
+              46,
+              539,
+              1149,
+              598
+            ],
+            [
+              41,
+              608,
+              1156,
+              668
+            ],
+            [
+              40,
+              668,
+              1217,
+              736
+            ],
+            [
+              37,
+              736,
+              1242,
+              809
+            ]
+          ],
+          "line_box_protocol": "source-only reviewed at width1280, fixed across methods"
+        },
+        {
+          "sample_id": "writer1-p06-shadow-hard",
+          "input": "writer1-p06/shadow_hard_p1.jpg",
+          "condition": "shadow_hard",
+          "edge": "visible_boundary_with_finite_penumbra",
+          "source": "unknown",
+          "review_note": "Reviewed input only; boundary across text in hard retakes; actual softness differs; no calibrated severity claim.",
+          "line_boxes": [
+            [
+              112,
+              70,
+              1230,
+              165
+            ],
+            [
+              81,
+              150,
+              1174,
+              206
+            ],
+            [
+              77,
+              206,
+              1219,
+              274
+            ],
+            [
+              75,
+              274,
+              1243,
+              344
+            ],
+            [
+              73,
+              344,
+              1239,
+              408
+            ],
+            [
+              71,
+              408,
+              1205,
+              468
+            ],
+            [
+              70,
+              468,
+              1197,
+              532
+            ],
+            [
+              68,
+              532,
+              1205,
+              596
+            ],
+            [
+              67,
+              596,
+              1268,
+              660
+            ],
+            [
+              58,
+              660,
+              1170,
+              735
+            ]
+          ],
+          "line_box_protocol": "source-only reviewed at width1280, fixed across methods"
+        }
+      ],
+      "device_note": "Prior EXIF and user confirmation; new iPhone capture EXIF lacks make/model",
+      "clean_line_boxes": [
+        [
+          34,
+          213,
+          1150,
+          276
+        ],
+        [
+          35,
+          276,
+          1138,
+          344
+        ],
+        [
+          36,
+          350,
+          1164,
+          410
+        ],
+        [
+          36,
+          410,
+          1198,
+          478
+        ],
+        [
+          37,
+          484,
+          1190,
+          546
+        ],
+        [
+          37,
+          546,
+          1155,
+          614
+        ],
+        [
+          38,
+          614,
+          1144,
+          680
+        ],
+        [
+          39,
+          682,
+          1150,
+          748
+        ],
+        [
+          39,
+          748,
+          1207,
+          814
+        ],
+        [
+          41,
+          818,
+          1228,
+          882
+        ]
+      ]
+    },
+    {
+      "page_id": "writer1-p07",
+      "writer": "Qianli Ma",
+      "device_model": "HUAWEI LIO-AN00",
+      "pen": "ink",
+      "split": "tuning",
+      "clean": "writer1-p07/clear_p2.jpg",
+      "transcript": "writer1-p07/transcript.txt",
+      "transcript_verified": true,
+      "rotation_ccw": 0,
+      "crop": [
+        0,
+        0.12,
+        1,
+        0.74
+      ],
+      "clean_reused_from": null,
+      "captures": [
+        {
+          "sample_id": "writer1-p07-shadow-soft",
+          "input": "writer1-p07/shadow_soft_p2.jpg",
+          "condition": "shadow_soft",
+          "edge": "soft",
+          "source": "unknown",
+          "review_note": "Reviewed input only; boundary across text in hard retakes; actual softness differs; no calibrated severity claim.",
+          "line_boxes": [
+            [
+              64,
+              107,
+              1193,
+              170
+            ],
+            [
+              62,
+              170,
+              1224,
+              234
+            ],
+            [
+              63,
+              241,
+              1231,
+              300
+            ],
+            [
+              57,
+              307,
+              1199,
+              368
+            ],
+            [
+              40,
+              376,
+              1186,
+              435
+            ],
+            [
+              58,
+              440,
+              1206,
+              504
+            ],
+            [
+              60,
+              509,
+              1203,
+              573
+            ],
+            [
+              56,
+              579,
+              1181,
+              641
+            ],
+            [
+              54,
+              647,
+              1211,
+              709
+            ],
+            [
+              37,
+              712,
+              1244,
+              782
+            ],
+            [
+              52,
+              786,
+              910,
+              860
+            ]
+          ],
+          "line_box_protocol": "source-only reviewed at width1280, fixed across methods"
+        },
+        {
+          "sample_id": "writer1-p07-shadow-hard",
+          "input": "writer1-p07/shadow_hard_p2.jpg",
+          "condition": "shadow_hard",
+          "edge": "visible_boundary_with_finite_penumbra",
+          "source": "unknown",
+          "review_note": "Reviewed input only; boundary across text in hard retakes; actual softness differs; no calibrated severity claim.",
+          "line_boxes": [
+            [
+              90,
+              65,
+              1258,
+              146
+            ],
+            [
+              123,
+              146,
+              1261,
+              205
+            ],
+            [
+              42,
+              205,
+              1264,
+              266
+            ],
+            [
+              42,
+              266,
+              1268,
+              326
+            ],
+            [
+              41,
+              326,
+              1271,
+              388
+            ],
+            [
+              37,
+              388,
+              1273,
+              450
+            ],
+            [
+              35,
+              450,
+              1274,
+              510
+            ],
+            [
+              33,
+              510,
+              1274,
+              570
+            ],
+            [
+              30,
+              570,
+              1274,
+              632
+            ],
+            [
+              26,
+              632,
+              1274,
+              704
+            ],
+            [
+              26,
+              704,
+              760,
+              782
+            ]
+          ],
+          "line_box_protocol": "source-only reviewed at width1280, fixed across methods"
+        }
+      ],
+      "device_note": "Prior EXIF and user confirmation; new iPhone capture EXIF lacks make/model",
+      "clean_line_boxes": [
+        [
+          32,
+          237,
+          1161,
+          302
+        ],
+        [
+          32,
+          302,
+          1187,
+          366
+        ],
+        [
+          31,
+          368,
+          1191,
+          430
+        ],
+        [
+          31,
+          435,
+          1157,
+          493
+        ],
+        [
+          30,
+          499,
+          1142,
+          557
+        ],
+        [
+          30,
+          561,
+          1159,
+          621
+        ],
+        [
+          30,
+          626,
+          1155,
+          686
+        ],
+        [
+          30,
+          691,
+          1130,
+          750
+        ],
+        [
+          30,
+          755,
+          1156,
+          813
+        ],
+        [
+          30,
+          813,
+          1184,
+          877
+        ],
+        [
+          30,
+          879,
+          700,
+          945
+        ]
+      ]
+    },
+    {
+      "page_id": "writer1-p08",
+      "writer": "Qile Zhang",
+      "device_model": "iPhone 16 Pro",
+      "pen": "ink",
+      "split": "test",
+      "clean": "writer1-p08/clear_p3.JPG",
+      "transcript": "writer1-p08/transcript.txt",
+      "transcript_verified": true,
+      "rotation_ccw": 0,
+      "crop": [
+        0.03,
+        0.015,
+        0.99,
+        0.4
+      ],
+      "clean_reused_from": null,
+      "captures": [
+        {
+          "sample_id": "writer1-p08-shadow-soft",
+          "input": "writer1-p08/shadow_soft_p3.JPG",
+          "condition": "shadow_soft",
+          "edge": "soft",
+          "source": "unknown",
+          "review_note": "Reviewed input only; boundary across text in hard retakes; actual softness differs; no calibrated severity claim.",
+          "line_boxes": [
+            [
+              112,
+              111,
+              1070,
+              174
+            ],
+            [
+              112,
+              171,
+              1153,
+              228
+            ],
+            [
+              112,
+              227,
+              1099,
+              287
+            ],
+            [
+              112,
+              279,
+              1087,
+              346
+            ],
+            [
+              112,
+              320,
+              1163,
+              399
+            ],
+            [
+              112,
+              373,
+              975,
+              451
+            ],
+            [
+              112,
+              425,
+              1229,
+              505
+            ],
+            [
+              112,
+              479,
+              1148,
+              551
+            ]
+          ],
+          "line_box_protocol": "source-only reviewed at width1280, fixed across methods"
+        },
+        {
+          "sample_id": "writer1-p08-shadow-hard",
+          "input": "writer1-p08/shadow_hard.jpg",
+          "condition": "shadow_hard",
+          "edge": "visible_boundary_with_finite_penumbra",
+          "source": "unknown",
+          "review_note": "Reviewed input only; boundary across text in hard retakes; actual softness differs; no calibrated severity claim.",
+          "line_boxes": [
+            [
+              70,
+              62,
+              1078,
+              168
+            ],
+            [
+              70,
+              145,
+              1165,
+              218
+            ],
+            [
+              69,
+              207,
+              1105,
+              271
+            ],
+            [
+              80,
+              269,
+              1089,
+              326
+            ],
+            [
+              75,
+              326,
+              1167,
+              381
+            ],
+            [
+              68,
+              384,
+              1011,
+              437
+            ],
+            [
+              65,
+              440,
+              1234,
+              495
+            ],
+            [
+              48,
+              500,
+              1144,
+              553
+            ]
+          ],
+          "line_box_protocol": "source-only reviewed at width1280, fixed across methods"
+        },
+        {
+          "sample_id": "writer1-p08-shadow-hard-dark",
+          "input": "writer1-p08/shadow_hard_dark.jpg",
+          "condition": "shadow_hard_dark",
+          "edge": "visible_boundary_with_finite_penumbra",
+          "source": "unknown",
+          "review_note": "Reviewed input only; boundary across text in hard retakes; actual softness differs; no calibrated severity claim.",
+          "line_boxes": [
+            [
+              48,
+              95,
+              1013,
+              173
+            ],
+            [
+              48,
+              172,
+              1098,
+              227
+            ],
+            [
+              47,
+              230,
+              1041,
+              280
+            ],
+            [
+              56,
+              283,
+              1027,
+              333
+            ],
+            [
+              51,
+              335,
+              1104,
+              387
+            ],
+            [
+              45,
+              392,
+              907,
+              441
+            ],
+            [
+              40,
+              440,
+              1170,
+              496
+            ],
+            [
+              36,
+              498,
+              1085,
+              550
+            ]
+          ],
+          "line_box_protocol": "source-only reviewed at width1280, fixed across methods"
+        }
+      ],
+      "device_note": "Prior EXIF and user confirmation; new iPhone capture EXIF lacks make/model",
+      "clean_line_boxes": [
+        [
+          89,
+          79,
+          1071,
+          155
+        ],
+        [
+          92,
+          156,
+          1156,
+          214
+        ],
+        [
+          93,
+          216,
+          1096,
+          270
+        ],
+        [
+          103,
+          272,
+          1081,
+          329
+        ],
+        [
+          103,
+          329,
+          1157,
+          386
+        ],
+        [
+          99,
+          390,
+          960,
+          444
+        ],
+        [
+          97,
+          443,
+          1217,
+          500
+        ],
+        [
+          84,
+          504,
+          1132,
+          559
+        ]
+      ]
+    },
+    {
+      "page_id": "writer1-p09",
+      "writer": "Qile Zhang",
+      "device_model": "iPhone 16 Pro",
+      "pen": "ink",
+      "split": "test",
+      "clean": "writer1-p09/clear_p4.JPG",
+      "transcript": "writer1-p09/transcript.txt",
+      "transcript_verified": true,
+      "rotation_ccw": 0,
+      "crop": [
+        0.03,
+        0.015,
+        0.99,
+        0.4
+      ],
+      "clean_reused_from": null,
+      "captures": [
+        {
+          "sample_id": "writer1-p09-shadow-soft",
+          "input": "writer1-p09/shadow_soft_p4.JPG",
+          "condition": "shadow_soft",
+          "edge": "soft",
+          "source": "unknown",
+          "review_note": "Reviewed input only; boundary across text in hard retakes; actual softness differs; no calibrated severity claim.",
+          "line_boxes": [
+            [
+              84,
+              151,
+              1138,
+              222
+            ],
+            [
+              84,
+              219,
+              1123,
+              271
+            ],
+            [
+              84,
+              272,
+              1141,
+              323
+            ],
+            [
+              84,
+              324,
+              1072,
+              376
+            ],
+            [
+              84,
+              377,
+              1109,
+              429
+            ],
+            [
+              84,
+              424,
+              1170,
+              482
+            ],
+            [
+              92,
+              476,
+              1200,
+              535
+            ],
+            [
+              87,
+              531,
+              1172,
+              589
+            ]
+          ],
+          "line_box_protocol": "source-only reviewed at width1280, fixed across methods"
+        },
+        {
+          "sample_id": "writer1-p09-shadow-hard",
+          "input": "writer1-p09/shadow_hard.jpg",
+          "condition": "shadow_hard",
+          "edge": "visible_boundary_with_finite_penumbra",
+          "source": "unknown",
+          "review_note": "Reviewed input only; boundary across text in hard retakes; actual softness differs; no calibrated severity claim.",
+          "line_boxes": [
+            [
+              76,
+              81,
+              1207,
+              168
+            ],
+            [
+              41,
+              161,
+              1182,
+              225
+            ],
+            [
+              47,
+              227,
+              1203,
+              283
+            ],
+            [
+              42,
+              286,
+              1190,
+              341
+            ],
+            [
+              46,
+              349,
+              1160,
+              401
+            ],
+            [
+              46,
+              403,
+              1227,
+              460
+            ],
+            [
+              41,
+              466,
+              1257,
+              520
+            ],
+            [
+              41,
+              524,
+              1247,
+              582
+            ]
+          ],
+          "line_box_protocol": "source-only reviewed at width1280, fixed across methods"
+        },
+        {
+          "sample_id": "writer1-p09-shadow-hard-dark",
+          "input": "writer1-p09/shadow_hard_dark.jpg",
+          "condition": "shadow_hard_dark",
+          "edge": "visible_boundary_with_finite_penumbra",
+          "source": "unknown",
+          "review_note": "Reviewed input only; boundary across text in hard retakes; actual softness differs; no calibrated severity claim.",
+          "line_boxes": [
+            [
+              96,
+              105,
+              1136,
+              178
+            ],
+            [
+              54,
+              176,
+              1116,
+              229
+            ],
+            [
+              69,
+              231,
+              1136,
+              282
+            ],
+            [
+              65,
+              282,
+              1065,
+              335
+            ],
+            [
+              67,
+              337,
+              1086,
+              390
+            ],
+            [
+              69,
+              384,
+              1163,
+              443
+            ],
+            [
+              55,
+              438,
+              1193,
+              498
+            ],
+            [
+              50,
+              493,
+              1162,
+              553
+            ]
+          ],
+          "line_box_protocol": "source-only reviewed at width1280, fixed across methods"
+        }
+      ],
+      "device_note": "Prior EXIF and user confirmation; new iPhone capture EXIF lacks make/model",
+      "clean_line_boxes": [
+        [
+          98,
+          133,
+          1204,
+          225
+        ],
+        [
+          98,
+          213,
+          1179,
+          281
+        ],
+        [
+          98,
+          277,
+          1198,
+          337
+        ],
+        [
+          98,
+          337,
+          1121,
+          392
+        ],
+        [
+          98,
+          398,
+          1139,
+          451
+        ],
+        [
+          98,
+          454,
+          1214,
+          509
+        ],
+        [
+          98,
+          514,
+          1240,
+          566
+        ],
+        [
+          98,
+          572,
+          1205,
+          624
+        ]
+      ]
+    }
+  ],
+  "notes": "Four-page, two-writer/phone extension. p06/p07 tuning; p08/p09 held-out. Two provenance-unknown tuning dark images excluded. New no-suffix p08/p09 hard images selected, older variants archived. Actual transcripts manually reviewed; photos unchanged.",
+  "excluded_photos": [
+    {
+      "page_id": "writer1-p06",
+      "writer": "Qianli Ma",
+      "split": "tuning",
+      "condition": "shadow_hard_dark",
+      "path": "data\\shadow_capture_extension\\writer1-p06\\shadow_hard_dark_p1.jpg",
+      "status": "provenance_pending_exclude_from_primary_real_result"
+    },
+    {
+      "page_id": "writer1-p07",
+      "writer": "Qianli Ma",
+      "split": "tuning",
+      "condition": "shadow_hard_dark",
+      "path": "data\\shadow_capture_extension\\writer1-p07\\shadow_hard_dark_p2.jpg",
+      "status": "provenance_pending_exclude_from_primary_real_result"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "cache_key": "09af46e70e22ec0f152ca38cc0869d4b218357c28f4b1ad8134d19b2ae397dba",
+  "reference": [
+    "This page is reserved for the final test of the system.",
+    "Its photograph will not be used to choose parameters.",
+    "A camera can lose focus even when the paper is flat",
+    "Motion may merge two thin strokes into a wider shape",
+    "Read the words minimum, running, clear, and close",
+    "The sample numbers are 204, 517, 860 and 932.",
+    "Does the restored image make the sentence easier to read?",
+    "The measured errors will help us answer that question."
+  ],
+  "predictions": [
+    "\" This page is revered for the final sort of the German III",
+    "\" It's photograph will not be used to choose pressure ...",
+    "A camera can be found even when the party is the",
+    "\" Mathews may merge the third streets was a wider type of",
+    "\" Read the words minimum , running clear , and close ,",
+    "The sample numbers are 204, 317,360 and 900.",
+    "\" Does the restored image make the summer easier to mark \" \"",
+    "\" The measured armies will help us severe that position"
+  ],
+  "line_boxes": [
+    [
+      0,
+      24,
+      1344,
+      116
+    ],
+    [
+      0,
+      124,
+      1344,
+      206
+    ],
+    [
+      0,
+      223,
+      1344,
+      314
+    ],
+    [
+      0,
+      338,
+      1344,
+      422
+    ],
+    [
+      0,
+      451,
+      1344,
+      534
+    ],
+    [
+      55,
+      544,
+      1048,
+      629
+    ],
+    [
+      0,
+      664,
+      1344,
+      747
+    ],
+    [
+      0,
+      770,
+      1344,
+      853
+    ]
+  ]
+}

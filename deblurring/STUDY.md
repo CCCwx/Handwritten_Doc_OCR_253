@@ -56,7 +56,7 @@ python -m deblurring.study evaluate --split test
 python -m deblurring.report
 ```
 
-环境与数据已准备时，也可以执行 `deblurring/run_study.ps1`，它按上述顺序运行并在失败时停止，不删除已有结果。完整报告生成时还会把汇总图和表归档到模块目录的 `RESULTS.md` / `results/`，并导出可供框架读取的 `configs/pilot_selected.json`；原始字迹预览留在忽略 Git 的 outputs 中。
+环境与数据已准备时，也可以执行 `deblurring/run_study.ps1`，它按上述顺序运行并在失败时停止，不删除已有结果。完整报告生成时还会把汇总图和表归档到模块目录的 `RESULTS.md` / `results/`，并导出可供框架读取的 `configs/pilot_selected.json`；原始字迹预览位于 `outputs/`，现随私有研究归档分发，图片使用 Git LFS。
 
 参数选择首先用前两页 12 个合成条件的中央文字块 PSNR，避免大范围全图搜索的额外耗时；部署候选再通过前两页真实照片 CER 选择。`frozen_parameters.json` 已存在时，tune 不会自动覆盖。要进行新的探索实验，使用新的输出目录并记录新的方案，不能覆盖既有测试结果伪装成第一次测试。
 

@@ -1,0 +1,178 @@
+{
+  "ready": false,
+  "ready_for_ocr": false,
+  "photo_count": 20,
+  "readable_count": 3,
+  "errors": [
+    "Missing photo: writer1-p01/shadow_s1.jpg",
+    "Missing photo: writer1-p01/shadow_s2.jpg",
+    "Missing photo: writer1-p01/shadow_s3.jpg",
+    "Missing photo: writer1-p02/shadow_s1.jpg",
+    "Missing photo: writer1-p02/shadow_s2.jpg",
+    "Missing photo: writer1-p02/shadow_s3.jpg",
+    "Missing photo: writer1-p03/shadow_s1.jpg",
+    "Missing photo: writer1-p03/shadow_s2.jpg",
+    "Missing photo: writer1-p03/shadow_s3.jpg",
+    "Missing photo: writer1-p04/clear.jpg",
+    "Missing photo: writer1-p04/shadow_s1.jpg",
+    "Missing photo: writer1-p04/shadow_s2.jpg",
+    "Missing photo: writer1-p04/shadow_s3.jpg",
+    "Missing photo: writer1-p05/clear.jpg",
+    "Missing photo: writer1-p05/shadow_s1.jpg",
+    "Missing photo: writer1-p05/shadow_s2.jpg",
+    "Missing photo: writer1-p05/shadow_s3.jpg"
+  ],
+  "warnings": [
+    "Device model unknown: writer1-p01",
+    "Device model unknown: writer1-p02",
+    "Device model unknown: writer1-p03",
+    "Actual handwritten transcript not yet verified: writer1-p04",
+    "Device model unknown: writer1-p04",
+    "Actual handwritten transcript not yet verified: writer1-p05",
+    "Device model unknown: writer1-p05"
+  ],
+  "photos": [
+    {
+      "page_id": "writer1-p01",
+      "sample_id": "writer1-p01-clear",
+      "path": "D:\\Handwritten_Doc_OCR_253\\data\\shadow_capture_pilot\\writer1-p01\\clear.jpg",
+      "status": "readable",
+      "shape": [
+        2336,
+        3504
+      ],
+      "sha256": "8d1d5901e3aecbeb50e09b6d8bf04394f61a60d87bf95aefda46dc808fc96420",
+      "dark_fraction": 0.0,
+      "bright_fraction": 0.0
+    },
+    {
+      "page_id": "writer1-p01",
+      "sample_id": "writer1-p01-shadow-s1",
+      "path": "D:\\Handwritten_Doc_OCR_253\\data\\shadow_capture_pilot\\writer1-p01\\shadow_s1.jpg",
+      "status": "missing"
+    },
+    {
+      "page_id": "writer1-p01",
+      "sample_id": "writer1-p01-shadow-s2",
+      "path": "D:\\Handwritten_Doc_OCR_253\\data\\shadow_capture_pilot\\writer1-p01\\shadow_s2.jpg",
+      "status": "missing"
+    },
+    {
+      "page_id": "writer1-p01",
+      "sample_id": "writer1-p01-shadow-s3",
+      "path": "D:\\Handwritten_Doc_OCR_253\\data\\shadow_capture_pilot\\writer1-p01\\shadow_s3.jpg",
+      "status": "missing"
+    },
+    {
+      "page_id": "writer1-p02",
+      "sample_id": "writer1-p02-clear",
+      "path": "D:\\Handwritten_Doc_OCR_253\\data\\shadow_capture_pilot\\writer1-p02\\clear.jpg",
+      "status": "readable",
+      "shape": [
+        2336,
+        3504
+      ],
+      "sha256": "414c767a75eb7c76d27f4f15721f3a66f2caaa977516414afb1380e49bd49ef6",
+      "dark_fraction": 4.886783011196597e-07,
+      "bright_fraction": 0.0
+    },
+    {
+      "page_id": "writer1-p02",
+      "sample_id": "writer1-p02-shadow-s1",
+      "path": "D:\\Handwritten_Doc_OCR_253\\data\\shadow_capture_pilot\\writer1-p02\\shadow_s1.jpg",
+      "status": "missing"
+    },
+    {
+      "page_id": "writer1-p02",
+      "sample_id": "writer1-p02-shadow-s2",
+      "path": "D:\\Handwritten_Doc_OCR_253\\data\\shadow_capture_pilot\\writer1-p02\\shadow_s2.jpg",
+      "status": "missing"
+    },
+    {
+      "page_id": "writer1-p02",
+      "sample_id": "writer1-p02-shadow-s3",
+      "path": "D:\\Handwritten_Doc_OCR_253\\data\\shadow_capture_pilot\\writer1-p02\\shadow_s3.jpg",
+      "status": "missing"
+    },
+    {
+      "page_id": "writer1-p03",
+      "sample_id": "writer1-p03-clear",
+      "path": "D:\\Handwritten_Doc_OCR_253\\data\\shadow_capture_pilot\\writer1-p03\\clear.jpg",
+      "status": "readable",
+      "shape": [
+        2336,
+        3504
+      ],
+      "sha256": "02280996a8199b45d79d14cfebdaa8873bf4652e0ffdc3827e8b4434077ea5c2",
+      "dark_fraction": 9.773566022393195e-07,
+      "bright_fraction": 0.0
+    },
+    {
+      "page_id": "writer1-p03",
+      "sample_id": "writer1-p03-shadow-s1",
+      "path": "D:\\Handwritten_Doc_OCR_253\\data\\shadow_capture_pilot\\writer1-p03\\shadow_s1.jpg",
+      "status": "missing"
+    },
+    {
+      "page_id": "writer1-p03",
+      "sample_id": "writer1-p03-shadow-s2",
+      "path": "D:\\Handwritten_Doc_OCR_253\\data\\shadow_capture_pilot\\writer1-p03\\shadow_s2.jpg",
+      "status": "missing"
+    },
+    {
+      "page_id": "writer1-p03",
+      "sample_id": "writer1-p03-shadow-s3",
+      "path": "D:\\Handwritten_Doc_OCR_253\\data\\shadow_capture_pilot\\writer1-p03\\shadow_s3.jpg",
+      "status": "missing"
+    },
+    {
+      "page_id": "writer1-p04",
+      "sample_id": "writer1-p04-clear",
+      "path": "D:\\Handwritten_Doc_OCR_253\\data\\shadow_capture_pilot\\writer1-p04\\clear.jpg",
+      "status": "missing"
+    },
+    {
+      "page_id": "writer1-p04",
+      "sample_id": "writer1-p04-shadow-s1",
+      "path": "D:\\Handwritten_Doc_OCR_253\\data\\shadow_capture_pilot\\writer1-p04\\shadow_s1.jpg",
+      "status": "missing"
+    },
+    {
+      "page_id": "writer1-p04",
+      "sample_id": "writer1-p04-shadow-s2",
+      "path": "D:\\Handwritten_Doc_OCR_253\\data\\shadow_capture_pilot\\writer1-p04\\shadow_s2.jpg",
+      "status": "missing"
+    },
+    {
+      "page_id": "writer1-p04",
+      "sample_id": "writer1-p04-shadow-s3",
+      "path": "D:\\Handwritten_Doc_OCR_253\\data\\shadow_capture_pilot\\writer1-p04\\shadow_s3.jpg",
+      "status": "missing"
+    },
+    {
+      "page_id": "writer1-p05",
+      "sample_id": "writer1-p05-clear",
+      "path": "D:\\Handwritten_Doc_OCR_253\\data\\shadow_capture_pilot\\writer1-p05\\clear.jpg",
+      "status": "missing"
+    },
+    {
+      "page_id": "writer1-p05",
+      "sample_id": "writer1-p05-shadow-s1",
+      "path": "D:\\Handwritten_Doc_OCR_253\\data\\shadow_capture_pilot\\writer1-p05\\shadow_s1.jpg",
+      "status": "missing"
+    },
+    {
+      "page_id": "writer1-p05",
+      "sample_id": "writer1-p05-shadow-s2",
+      "path": "D:\\Handwritten_Doc_OCR_253\\data\\shadow_capture_pilot\\writer1-p05\\shadow_s2.jpg",
+      "status": "missing"
+    },
+    {
+      "page_id": "writer1-p05",
+      "sample_id": "writer1-p05-shadow-s3",
+      "path": "D:\\Handwritten_Doc_OCR_253\\data\\shadow_capture_pilot\\writer1-p05\\shadow_s3.jpg",
+      "status": "missing"
+    }
+  ],
+  "scope": "File integrity and metadata only; visual shadow/focus/line-box review still required"
+}

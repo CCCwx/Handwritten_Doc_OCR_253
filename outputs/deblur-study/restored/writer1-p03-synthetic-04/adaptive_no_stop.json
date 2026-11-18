@@ -1,0 +1,168 @@
+{
+  "cache_key": "905990e0d923ace1e505b5e8cfc957bc562e01576593b9a54e4d9a16e33e21af",
+  "elapsed_ms": 4505.395500003942,
+  "diagnostics": {
+    "config": {
+      "method": "adaptive_rl",
+      "psf_kind": "auto",
+      "sigma": null,
+      "motion_length": 7.0,
+      "motion_angle": 0.0,
+      "auto_motion": false,
+      "motion_threshold": 0.17000000000000004,
+      "sigma_scale": 1.761678445692925,
+      "sigma_offset": -0.45211916857158574,
+      "tile_size": null,
+      "tile_overlap": 64,
+      "iterations": 35,
+      "balance": 0.01,
+      "tv_weight": 0.002,
+      "tolerance": 0,
+      "patience": 36,
+      "min_iterations": 5,
+      "iteration_table": null,
+      "docres_repo": null,
+      "docres_python": null,
+      "docres_weights": null,
+      "docres_timeout": 300.0
+    },
+    "warnings": [
+      "No tuned iteration table: using configured iteration cap and residual stopping"
+    ],
+    "analysis": {
+      "laplacian_variance": 0.0012159542138735157,
+      "model": "gaussian_edge_spread_heuristic",
+      "calibrated": false,
+      "warnings": [
+        "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+      ],
+      "sigma": 0.5536383115946428,
+      "edge_samples": 512,
+      "confidence": 1.0
+    },
+    "motion_analysis": {
+      "length": 5.0,
+      "angle": 0.0,
+      "spectral_score": 0.2337295264005661,
+      "score_above_median": 0.23502179980278015,
+      "patches": 32,
+      "warnings": [
+        "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+      ]
+    },
+    "selected_psf_kind": "motion",
+    "motion_length": 5.0,
+    "motion_angle": 0.0,
+    "psf_source": "spectral_motion_estimate",
+    "sigma": null,
+    "psf": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.12735849056603774,
+        0.24842767295597482,
+        0.24842767295597484,
+        0.2484276729559749,
+        0.12735849056603774,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "iterations_run": 35,
+    "iteration_cap": 35,
+    "selected_iteration": 35,
+    "residual_mse": [
+      0.0002324052696274014,
+      9.545647517754566e-05,
+      5.3798318524506944e-05,
+      3.682362081763266e-05,
+      2.742518190650968e-05,
+      2.2494426424063288e-05,
+      1.8758877460598524e-05,
+      1.6709191616557198e-05,
+      1.4723071008782162e-05,
+      1.369752153056821e-05,
+      1.2454163242900075e-05,
+      1.189470657326798e-05,
+      1.1023823479920654e-05,
+      1.0706129860551522e-05,
+      1.005189754140678e-05,
+      9.875483415274105e-06,
+      9.351456896468616e-06,
+      9.259994475574746e-06,
+      8.825064108712069e-06,
+      8.791374390999112e-06,
+      8.414843316190742e-06,
+      8.418329511862582e-06,
+      8.08666050729947e-06,
+      8.118372293773108e-06,
+      7.816979486933477e-06,
+      7.867153448544416e-06,
+      7.591422421908565e-06,
+      7.657561136868511e-06,
+      7.398812163753416e-06,
+      7.475143956467612e-06,
+      7.232898664135715e-06,
+      7.319275108057908e-06,
+      7.087352558462137e-06,
+      7.1796379440190695e-06,
+      6.9590494363567414e-06
+    ],
+    "stop_reason": "max_iterations",
+    "tv_weight_used": 0.002,
+    "boundary": "reflect-pad, FFT on padded canvas, crop",
+    "clipping": "final [0,1]"
+  }
+}

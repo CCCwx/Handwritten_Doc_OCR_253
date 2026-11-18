@@ -1,0 +1,73 @@
+{
+  "cache_key": "701d9221410b2840c80f287ef324e17510d2ae1f894df098000f686f38f4bafc",
+  "reference": [
+    "I placed my notebook beside the window this morning",
+    "the small letters should remain separate and easy to read.",
+    "A thin line can disappear when the camera moves.",
+    "the words modern and corner contain narrow stroke.",
+    "Please keep the spaces between every pair of words.",
+    "There are 12 books, 35 notes, and 68 loose pages.",
+    "Can a clear photograph preserve a faint pencil mark?",
+    "We will compare each result with the original page."
+  ],
+  "predictions": [
+    "# Harold any moment heard the number the morning . It",
+    "If there should be already considered experience and may be used to",
+    "MR. Allen became one dangerous action to recover since 1951",
+    "the most modern and cause course scenes were still",
+    "The problems dropped the process between many parts of which it",
+    "a Republican man who should be more more , and the last ever ever than",
+    "a little woman who believes that the people promised a strong period march in the 1960s",
+    "a little man and dangerous people because it has stopped people ."
+  ],
+  "line_boxes": [
+    [
+      92,
+      24,
+      1344,
+      118
+    ],
+    [
+      0,
+      151,
+      1344,
+      244
+    ],
+    [
+      74,
+      266,
+      1344,
+      352
+    ],
+    [
+      70,
+      377,
+      1344,
+      462
+    ],
+    [
+      0,
+      467,
+      1344,
+      562
+    ],
+    [
+      0,
+      570,
+      1344,
+      661
+    ],
+    [
+      0,
+      690,
+      1344,
+      784
+    ],
+    [
+      0,
+      805,
+      1344,
+      895
+    ]
+  ]
+}

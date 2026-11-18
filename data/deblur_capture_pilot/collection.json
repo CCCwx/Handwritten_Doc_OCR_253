@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "pages": [
+    {
+      "page_id": "writer1-p01",
+      "writer_id": "writer1",
+      "phone_id": "phone1",
+      "split": "tuning",
+      "writing_tool": "pen",
+      "clean": "writer1-p01/clear.jpg",
+      "transcript": "writer1-p01/transcript.reviewed.txt",
+      "transcript_verified": true,
+      "captures": [
+        {
+          "sample_id": "writer1-p01-phone1-defocus-s1",
+          "phone_id": "phone1",
+          "kind": "defocus",
+          "severity": 1,
+          "input": "writer1-p01/defocus_s1.jpg",
+          "aligned": false
+        },
+        {
+          "sample_id": "writer1-p01-phone1-defocus-s2",
+          "phone_id": "phone1",
+          "kind": "defocus",
+          "severity": 2,
+          "input": "writer1-p01/defocus_s2.jpg",
+          "aligned": false
+        },
+        {
+          "sample_id": "writer1-p01-phone1-defocus-s3",
+          "phone_id": "phone1",
+          "kind": "defocus",
+          "severity": 3,
+          "input": "writer1-p01/defocus_s3.jpg",
+          "aligned": false
+        },
+        {
+          "sample_id": "writer1-p01-phone1-motion-s1",
+          "phone_id": "phone1",
+          "kind": "motion",
+          "severity": 1,
+          "input": "writer1-p01/motion_s1.jpg",
+          "aligned": false
+        },
+        {
+          "sample_id": "writer1-p01-phone1-motion-s2",
+          "phone_id": "phone1",
+          "kind": "motion",
+          "severity": 2,
+          "input": "writer1-p01/motion_s2.jpg",
+          "aligned": false
+        },
+        {
+          "sample_id": "writer1-p01-phone1-motion-s3",
+          "phone_id": "phone1",
+          "kind": "motion",
+          "severity": 3,
+          "input": "writer1-p01/motion_s3.jpg",
+          "aligned": false
+        }
+      ],
+      "transcript_original": "writer1-p01/transcript.txt",
+      "transcript_verifier": "assistant visual review of clear.jpg; original transcript.txt preserved",
+      "transcript_review_scope": "Words/line order checked; primary OCR metric ignores case/punctuation; see annotations/pilot.json"
+    },
+    {
+      "page_id": "writer1-p02",
+      "writer_id": "writer1",
+      "phone_id": "phone1",
+      "split": "tuning",
+      "writing_tool": "pen",
+      "clean": "writer1-p02/clear.jpg",
+      "transcript": "writer1-p02/transcript.reviewed.txt",
+      "transcript_verified": true,
+      "captures": [
+        {
+          "sample_id": "writer1-p02-phone1-defocus-s1",
+          "phone_id": "phone1",
+          "kind": "defocus",
+          "severity": 1,
+          "input": "writer1-p02/defocus_s1.jpg",
+          "aligned": false
+        },
+        {
+          "sample_id": "writer1-p02-phone1-defocus-s2",
+          "phone_id": "phone1",
+          "kind": "defocus",
+          "severity": 2,
+          "input": "writer1-p02/defocus_s2.jpg",
+          "aligned": false
+        },
+        {
+          "sample_id": "writer1-p02-phone1-defocus-s3",
+          "phone_id": "phone1",
+          "kind": "defocus",
+          "severity": 3,
+          "input": "writer1-p02/defocus_s3.jpg",
+          "aligned": false
+        },
+        {
+          "sample_id": "writer1-p02-phone1-motion-s1",
+          "phone_id": "phone1",
+          "kind": "motion",
+          "severity": 1,
+          "input": "writer1-p02/motion_s1.jpg",
+          "aligned": false
+        },
+        {
+          "sample_id": "writer1-p02-phone1-motion-s2",
+          "phone_id": "phone1",
+          "kind": "motion",
+          "severity": 2,
+          "input": "writer1-p02/motion_s2.jpg",
+          "aligned": false
+        },
+        {
+          "sample_id": "writer1-p02-phone1-motion-s3",
+          "phone_id": "phone1",
+          "kind": "motion",
+          "severity": 3,
+          "input": "writer1-p02/motion_s3.jpg",
+          "aligned": false
+        }
+      ],
+      "writing_tool_confirmation": "User confirmed ink pen in chat; original pencil value was a template default",
+      "transcript_original": "writer1-p02/transcript.txt",
+      "transcript_verifier": "assistant visual review of clear.jpg; original transcript.txt preserved",
+      "transcript_review_scope": "Words/line order checked; primary OCR metric ignores case/punctuation; see annotations/pilot.json"
+    },
+    {
+      "page_id": "writer1-p03",
+      "writer_id": "writer1",
+      "phone_id": "phone1",
+      "split": "test",
+      "writing_tool": "pen",
+      "clean": "writer1-p03/clear.jpg",
+      "transcript": "writer1-p03/transcript.reviewed.txt",
+      "transcript_verified": true,
+      "captures": [
+        {
+          "sample_id": "writer1-p03-phone1-defocus-s1",
+          "phone_id": "phone1",
+          "kind": "defocus",
+          "severity": 1,
+          "input": "writer1-p03/defocus_s1.jpg",
+          "aligned": false
+        },
+        {
+          "sample_id": "writer1-p03-phone1-defocus-s2",
+          "phone_id": "phone1",
+          "kind": "defocus",
+          "severity": 2,
+          "input": "writer1-p03/defocus_s2.jpg",
+          "aligned": false
+        },
+        {
+          "sample_id": "writer1-p03-phone1-defocus-s3",
+          "phone_id": "phone1",
+          "kind": "defocus",
+          "severity": 3,
+          "input": "writer1-p03/defocus_s3.jpg",
+          "aligned": false
+        },
+        {
+          "sample_id": "writer1-p03-phone1-motion-s1",
+          "phone_id": "phone1",
+          "kind": "motion",
+          "severity": 1,
+          "input": "writer1-p03/motion_s1.jpg",
+          "aligned": false
+        },
+        {
+          "sample_id": "writer1-p03-phone1-motion-s2",
+          "phone_id": "phone1",
+          "kind": "motion",
+          "severity": 2,
+          "input": "writer1-p03/motion_s2.jpg",
+          "aligned": false
+        },
+        {
+          "sample_id": "writer1-p03-phone1-motion-s3",
+          "phone_id": "phone1",
+          "kind": "motion",
+          "severity": 3,
+          "input": "writer1-p03/motion_s3.jpg",
+          "aligned": false
+        }
+      ],
+      "transcript_original": "writer1-p03/transcript.txt",
+      "transcript_verifier": "assistant visual review of clear.jpg; original transcript.txt preserved",
+      "transcript_review_scope": "Words/line order checked; primary OCR metric ignores case/punctuation; see annotations/pilot.json"
+    }
+  ]
+}

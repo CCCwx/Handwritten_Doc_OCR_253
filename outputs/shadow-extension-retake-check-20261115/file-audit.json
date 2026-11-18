@@ -1,0 +1,105 @@
+{
+  "inspection_only": true,
+  "experiments_run": false,
+  "new_photo_count": 4,
+  "new_readable_count": 4,
+  "old_16_photos_unchanged": true,
+  "new_photos": [
+    {
+      "page_id": "writer1-p08",
+      "condition": "shadow_hard",
+      "path": "data\\shadow_capture_extension\\writer1-p08\\shadow_hard.jpg",
+      "size": [
+        4032,
+        3024
+      ],
+      "upright_size": [
+        3024,
+        4032
+      ],
+      "bytes": 1486680,
+      "sha256": "233960fece7484b07d81c4b8cf463a7f1a8e392299e4d3c28dae4f44cf1cba94",
+      "exif": {
+        "274": "6"
+      },
+      "text_complete": true,
+      "same_page_and_content_as_previous": true,
+      "observed_text_line_count": 8,
+      "visual_review": "Oblique shadow boundary crosses handwriting; dark text remains readable. Ordinary shadow contrast is weaker; edge is a finite penumbra, not an ideal step.",
+      "recommended_use": "Preferred new capture for this page and named condition; annotate observed edge softness, do not infer severity from filename alone."
+    },
+    {
+      "page_id": "writer1-p08",
+      "condition": "shadow_hard_dark",
+      "path": "data\\shadow_capture_extension\\writer1-p08\\shadow_hard_dark.jpg",
+      "size": [
+        4032,
+        3024
+      ],
+      "upright_size": [
+        3024,
+        4032
+      ],
+      "bytes": 1439034,
+      "sha256": "3ed0b096f9de42cf7f55c8c88f8b264ac2e0591d17a00cb19ced3eeb80d3b6c6",
+      "exif": {
+        "274": "6"
+      },
+      "text_complete": true,
+      "same_page_and_content_as_previous": true,
+      "observed_text_line_count": 8,
+      "visual_review": "Oblique shadow boundary crosses handwriting; dark text remains readable. Ordinary shadow contrast is weaker; edge is a finite penumbra, not an ideal step.",
+      "recommended_use": "Preferred new capture for this page and named condition; annotate observed edge softness, do not infer severity from filename alone.",
+      "quality_note": "Slightly softer handwriting appearance than ordinary hard photo, but readable; retain focus/edge-softness caveat."
+    },
+    {
+      "page_id": "writer1-p09",
+      "condition": "shadow_hard",
+      "path": "data\\shadow_capture_extension\\writer1-p09\\shadow_hard.jpg",
+      "size": [
+        4032,
+        3024
+      ],
+      "upright_size": [
+        3024,
+        4032
+      ],
+      "bytes": 1462238,
+      "sha256": "a525a6e2844c0c12c858c2a1b96d684d50fdd2d3ccd55a47f4c374138f14a5f3",
+      "exif": {
+        "274": "6"
+      },
+      "text_complete": true,
+      "same_page_and_content_as_previous": true,
+      "observed_text_line_count": 8,
+      "visual_review": "Oblique shadow boundary crosses handwriting; dark text remains readable. Ordinary shadow contrast is weaker; edge is a finite penumbra, not an ideal step.",
+      "recommended_use": "Preferred new capture for this page and named condition; annotate observed edge softness, do not infer severity from filename alone."
+    },
+    {
+      "page_id": "writer1-p09",
+      "condition": "shadow_hard_dark",
+      "path": "data\\shadow_capture_extension\\writer1-p09\\shadow_hard_dark.jpg",
+      "size": [
+        4032,
+        3024
+      ],
+      "upright_size": [
+        3024,
+        4032
+      ],
+      "bytes": 1623108,
+      "sha256": "79c825ed3f6fc50960847e3ca3db01f4c6c56dc9a84708d95ef5a60adb999d90",
+      "exif": {
+        "274": "6"
+      },
+      "text_complete": true,
+      "same_page_and_content_as_previous": true,
+      "observed_text_line_count": 8,
+      "visual_review": "Oblique shadow boundary crosses handwriting; dark text remains readable. Ordinary shadow contrast is weaker; edge is a finite penumbra, not an ideal step.",
+      "recommended_use": "Preferred new capture for this page and named condition; annotate observed edge softness, do not infer severity from filename alone."
+    }
+  ],
+  "visual_review_complete": true,
+  "source_photo_count_now": 20,
+  "remaining_issue": "p06/p07 older hard_dark provenance remains unknown; no new experiment authorized."
+}

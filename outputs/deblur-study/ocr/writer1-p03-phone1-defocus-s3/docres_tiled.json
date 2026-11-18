@@ -1,0 +1,73 @@
+{
+  "cache_key": "1cb9424712efd0be91fe3c857bb67fbd3cd6a88046ac5d1fd56911e426cb2322",
+  "reference": [
+    "This page is reserved for the final test of the system.",
+    "Its photograph will not be used to choose parameters.",
+    "A camera can lose focus even when the paper is flat",
+    "Motion may merge two thin strokes into a wider shape",
+    "Read the words minimum, running, clear, and close",
+    "The sample numbers are 204, 517, 860 and 932.",
+    "Does the restored image make the sentence easier to read?",
+    "The measured errors will help us answer that question."
+  ],
+  "predictions": [
+    "\" THE PROBE the measured after this final week of the species . It",
+    "\" Did photograph will not be used to choose passengers . It",
+    "With America and had become a man who has played in the 1960s",
+    "\" Make a new manager that there involves one a wider days ,",
+    "\" Rhode then would announce , running clear , and close ...",
+    "The sample numbers are any ,000 ) , even and you",
+    "\" Does the personal image make the person seems to end \"",
+    "\" The command moves out help us never that person"
+  ],
+  "line_boxes": [
+    [
+      0,
+      24,
+      1344,
+      124
+    ],
+    [
+      0,
+      119,
+      1344,
+      207
+    ],
+    [
+      0,
+      214,
+      1344,
+      313
+    ],
+    [
+      0,
+      323,
+      1344,
+      414
+    ],
+    [
+      0,
+      430,
+      1344,
+      521
+    ],
+    [
+      54,
+      522,
+      992,
+      615
+    ],
+    [
+      0,
+      640,
+      1344,
+      728
+    ],
+    [
+      0,
+      742,
+      1344,
+      831
+    ]
+  ]
+}

@@ -1,0 +1,746 @@
+[
+  {
+    "sample_id": "writer1-p01-clear",
+    "dataset": "clear",
+    "split": "tuning",
+    "true_psf": null,
+    "gaussian": {
+      "laplacian_variance": 0.00639878835199518,
+      "model": "gaussian_edge_spread_heuristic",
+      "calibrated": false,
+      "warnings": [
+        "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+      ],
+      "sigma": 0.3829850045465219,
+      "edge_samples": 512,
+      "confidence": 1.0
+    },
+    "motion": {
+      "length": 7.0,
+      "angle": 0.0,
+      "spectral_score": 0.08443573117256165,
+      "score_above_median": 0.0809052437543869,
+      "patches": 32,
+      "warnings": [
+        "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+      ]
+    }
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-01",
+    "dataset": "synthetic",
+    "split": "tuning",
+    "true_psf": {
+      "kind": "gaussian",
+      "sigma": 0.8
+    },
+    "gaussian": {
+      "laplacian_variance": 0.001268563910974021,
+      "model": "gaussian_edge_spread_heuristic",
+      "calibrated": false,
+      "warnings": [
+        "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+      ],
+      "sigma": 0.7139048553347144,
+      "edge_samples": 512,
+      "confidence": 1.0
+    },
+    "motion": {
+      "length": 3.0,
+      "angle": 140.0,
+      "spectral_score": 0.06894634664058685,
+      "score_above_median": 0.06630445271730423,
+      "patches": 32,
+      "warnings": [
+        "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+      ]
+    }
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-02",
+    "dataset": "synthetic",
+    "split": "tuning",
+    "true_psf": {
+      "kind": "gaussian",
+      "sigma": 1.4
+    },
+    "gaussian": {
+      "laplacian_variance": 0.0003202642540969199,
+      "model": "gaussian_edge_spread_heuristic",
+      "calibrated": false,
+      "warnings": [
+        "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+      ],
+      "sigma": 1.0462912969353741,
+      "edge_samples": 512,
+      "confidence": 1.0
+    },
+    "motion": {
+      "length": 7.0,
+      "angle": 0.0,
+      "spectral_score": 0.08327480405569077,
+      "score_above_median": 0.08399461209774017,
+      "patches": 32,
+      "warnings": [
+        "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+      ]
+    }
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-03",
+    "dataset": "synthetic",
+    "split": "tuning",
+    "true_psf": {
+      "kind": "gaussian",
+      "sigma": 2.0
+    },
+    "gaussian": {
+      "laplacian_variance": 0.00011795232356309934,
+      "model": "gaussian_edge_spread_heuristic",
+      "calibrated": false,
+      "warnings": [
+        "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+      ],
+      "sigma": 1.3967716547983393,
+      "edge_samples": 512,
+      "confidence": 1.0
+    },
+    "motion": {
+      "length": 11.0,
+      "angle": 50.0,
+      "spectral_score": 0.0649629682302475,
+      "score_above_median": 0.07185034453868866,
+      "patches": 32,
+      "warnings": [
+        "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+      ]
+    }
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-04",
+    "dataset": "synthetic",
+    "split": "tuning",
+    "true_psf": {
+      "kind": "motion",
+      "length": 5,
+      "angle": 0
+    },
+    "gaussian": {
+      "laplacian_variance": 0.001327646223435718,
+      "model": "gaussian_edge_spread_heuristic",
+      "calibrated": false,
+      "warnings": [
+        "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+      ],
+      "sigma": 0.5964431486344725,
+      "edge_samples": 512,
+      "confidence": 1.0
+    },
+    "motion": {
+      "length": 5.0,
+      "angle": 0.0,
+      "spectral_score": 0.17939116060733795,
+      "score_above_median": 0.17966938018798828,
+      "patches": 32,
+      "warnings": [
+        "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+      ]
+    }
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-05",
+    "dataset": "synthetic",
+    "split": "tuning",
+    "true_psf": {
+      "kind": "motion",
+      "length": 9,
+      "angle": 40
+    },
+    "gaussian": {
+      "laplacian_variance": 0.00048599019300506354,
+      "model": "gaussian_edge_spread_heuristic",
+      "calibrated": false,
+      "warnings": [
+        "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+      ],
+      "sigma": 0.7579214021911511,
+      "edge_samples": 512,
+      "confidence": 1.0
+    },
+    "motion": {
+      "length": 9.0,
+      "angle": 40.0,
+      "spectral_score": 0.36896002292633057,
+      "score_above_median": 0.36855876445770264,
+      "patches": 32,
+      "warnings": [
+        "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+      ]
+    }
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-06",
+    "dataset": "synthetic",
+    "split": "tuning",
+    "true_psf": {
+      "kind": "motion",
+      "length": 13,
+      "angle": 80
+    },
+    "gaussian": {
+      "laplacian_variance": 0.00045823379355242023,
+      "model": "gaussian_edge_spread_heuristic",
+      "calibrated": false,
+      "warnings": [
+        "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+      ],
+      "sigma": 0.7576477826997926,
+      "edge_samples": 512,
+      "confidence": 1.0
+    },
+    "motion": {
+      "length": 13.0,
+      "angle": 80.0,
+      "spectral_score": 0.4592307209968567,
+      "score_above_median": 0.4589610695838928,
+      "patches": 32,
+      "warnings": [
+        "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+      ]
+    }
+  },
+  {
+    "sample_id": "writer1-p01-phone1-defocus-s1",
+    "dataset": "real",
+    "split": "tuning",
+    "true_psf": null,
+    "gaussian": {
+      "laplacian_variance": 0.0005175045599221775,
+      "model": "gaussian_edge_spread_heuristic",
+      "calibrated": false,
+      "warnings": [
+        "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+      ],
+      "sigma": 0.9138482217757732,
+      "edge_samples": 512,
+      "confidence": 1.0
+    },
+    "motion": {
+      "length": 3.0,
+      "angle": 100.0,
+      "spectral_score": 0.09335857629776001,
+      "score_above_median": 0.09321322292089462,
+      "patches": 32,
+      "warnings": [
+        "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+      ]
+    }
+  },
+  {
+    "sample_id": "writer1-p01-phone1-defocus-s2",
+    "dataset": "real",
+    "split": "tuning",
+    "true_psf": null,
+    "gaussian": {
+      "laplacian_variance": 0.0003229063893502658,
+      "model": "gaussian_edge_spread_heuristic",
+      "calibrated": false,
+      "warnings": [
+        "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+      ],
+      "sigma": 1.3615050765344394,
+      "edge_samples": 425,
+      "confidence": 1.0
+    },
+    "motion": {
+      "length": 3.0,
+      "angle": 100.0,
+      "spectral_score": 0.1084594652056694,
+      "score_above_median": 0.10776137560606003,
+      "patches": 32,
+      "warnings": [
+        "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+      ]
+    }
+  },
+  {
+    "sample_id": "writer1-p01-phone1-defocus-s3",
+    "dataset": "real",
+    "split": "tuning",
+    "true_psf": null,
+    "gaussian": {
+      "laplacian_variance": 0.00029212453835007914,
+      "model": "gaussian_edge_spread_heuristic",
+      "calibrated": false,
+      "warnings": [
+        "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+      ],
+      "sigma": 0.607931725133018,
+      "edge_samples": 45,
+      "confidence": 0.9
+    },
+    "motion": {
+      "length": 3.0,
+      "angle": 100.0,
+      "spectral_score": 0.11731578409671783,
+      "score_above_median": 0.12107027322053909,
+      "patches": 32,
+      "warnings": [
+        "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+      ]
+    }
+  },
+  {
+    "sample_id": "writer1-p01-phone1-motion-s1",
+    "dataset": "real",
+    "split": "tuning",
+    "true_psf": null,
+    "gaussian": {
+      "laplacian_variance": 0.0013665233348440675,
+      "model": "gaussian_edge_spread_heuristic",
+      "calibrated": false,
+      "warnings": [
+        "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+      ],
+      "sigma": 0.5663661293551394,
+      "edge_samples": 512,
+      "confidence": 1.0
+    },
+    "motion": {
+      "length": 3.0,
+      "angle": 0.0,
+      "spectral_score": 0.09525614976882935,
+      "score_above_median": 0.09349178522825241,
+      "patches": 32,
+      "warnings": [
+        "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+      ]
+    }
+  },
+  {
+    "sample_id": "writer1-p01-phone1-motion-s2",
+    "dataset": "real",
+    "split": "tuning",
+    "true_psf": null,
+    "gaussian": {
+      "laplacian_variance": 0.0006760808469144035,
+      "model": "gaussian_edge_spread_heuristic",
+      "calibrated": false,
+      "warnings": [
+        "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+      ],
+      "sigma": 0.6485052164678152,
+      "edge_samples": 512,
+      "confidence": 1.0
+    },
+    "motion": {
+      "length": 17.0,
+      "angle": 90.0,
+      "spectral_score": 0.10565300285816193,
+      "score_above_median": 0.11006822437047958,
+      "patches": 32,
+      "warnings": [
+        "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+      ]
+    }
+  },
+  {
+    "sample_id": "writer1-p01-phone1-motion-s3",
+    "dataset": "real",
+    "split": "tuning",
+    "true_psf": null,
+    "gaussian": {
+      "laplacian_variance": 0.0015836029437636362,
+      "model": "gaussian_edge_spread_heuristic",
+      "calibrated": false,
+      "warnings": [
+        "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+      ],
+      "sigma": 0.5533629584880592,
+      "edge_samples": 512,
+      "confidence": 1.0
+    },
+    "motion": {
+      "length": 3.0,
+      "angle": 160.0,
+      "spectral_score": 0.062033288180828094,
+      "score_above_median": 0.05843885615468025,
+      "patches": 32,
+      "warnings": [
+        "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+      ]
+    }
+  },
+  {
+    "sample_id": "writer1-p02-clear",
+    "dataset": "clear",
+    "split": "tuning",
+    "true_psf": null,
+    "gaussian": {
+      "laplacian_variance": 0.005082159812839327,
+      "model": "gaussian_edge_spread_heuristic",
+      "calibrated": false,
+      "warnings": [
+        "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+      ],
+      "sigma": 0.4075542397928682,
+      "edge_samples": 512,
+      "confidence": 1.0
+    },
+    "motion": {
+      "length": 5.0,
+      "angle": 110.0,
+      "spectral_score": 0.05127260088920593,
+      "score_above_median": 0.05165455862879753,
+      "patches": 32,
+      "warnings": [
+        "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+      ]
+    }
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-01",
+    "dataset": "synthetic",
+    "split": "tuning",
+    "true_psf": {
+      "kind": "gaussian",
+      "sigma": 0.8
+    },
+    "gaussian": {
+      "laplacian_variance": 0.0011565827935787912,
+      "model": "gaussian_edge_spread_heuristic",
+      "calibrated": false,
+      "warnings": [
+        "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+      ],
+      "sigma": 0.7204885353491436,
+      "edge_samples": 512,
+      "confidence": 1.0
+    },
+    "motion": {
+      "length": 3.0,
+      "angle": 50.0,
+      "spectral_score": 0.05445738881826401,
+      "score_above_median": 0.05235893279314041,
+      "patches": 32,
+      "warnings": [
+        "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+      ]
+    }
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-02",
+    "dataset": "synthetic",
+    "split": "tuning",
+    "true_psf": {
+      "kind": "gaussian",
+      "sigma": 1.4
+    },
+    "gaussian": {
+      "laplacian_variance": 0.0002881635170167552,
+      "model": "gaussian_edge_spread_heuristic",
+      "calibrated": false,
+      "warnings": [
+        "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+      ],
+      "sigma": 1.032252499728453,
+      "edge_samples": 512,
+      "confidence": 1.0
+    },
+    "motion": {
+      "length": 5.0,
+      "angle": 110.0,
+      "spectral_score": 0.043953731656074524,
+      "score_above_median": 0.04153011739253998,
+      "patches": 32,
+      "warnings": [
+        "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+      ]
+    }
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-03",
+    "dataset": "synthetic",
+    "split": "tuning",
+    "true_psf": {
+      "kind": "gaussian",
+      "sigma": 2.0
+    },
+    "gaussian": {
+      "laplacian_variance": 0.00010722022939893359,
+      "model": "gaussian_edge_spread_heuristic",
+      "calibrated": false,
+      "warnings": [
+        "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+      ],
+      "sigma": 1.3983180503885686,
+      "edge_samples": 512,
+      "confidence": 1.0
+    },
+    "motion": {
+      "length": 15.0,
+      "angle": 10.0,
+      "spectral_score": 0.06874541938304901,
+      "score_above_median": 0.07578306645154953,
+      "patches": 32,
+      "warnings": [
+        "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+      ]
+    }
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-04",
+    "dataset": "synthetic",
+    "split": "tuning",
+    "true_psf": {
+      "kind": "motion",
+      "length": 5,
+      "angle": 0
+    },
+    "gaussian": {
+      "laplacian_variance": 0.0011097126346191481,
+      "model": "gaussian_edge_spread_heuristic",
+      "calibrated": false,
+      "warnings": [
+        "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+      ],
+      "sigma": 0.5910320887724723,
+      "edge_samples": 512,
+      "confidence": 1.0
+    },
+    "motion": {
+      "length": 5.0,
+      "angle": 0.0,
+      "spectral_score": 0.21080619096755981,
+      "score_above_median": 0.20809981226921082,
+      "patches": 32,
+      "warnings": [
+        "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+      ]
+    }
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-05",
+    "dataset": "synthetic",
+    "split": "tuning",
+    "true_psf": {
+      "kind": "motion",
+      "length": 9,
+      "angle": 40
+    },
+    "gaussian": {
+      "laplacian_variance": 0.0003811090284099982,
+      "model": "gaussian_edge_spread_heuristic",
+      "calibrated": false,
+      "warnings": [
+        "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+      ],
+      "sigma": 0.7398643963744556,
+      "edge_samples": 512,
+      "confidence": 1.0
+    },
+    "motion": {
+      "length": 9.0,
+      "angle": 40.0,
+      "spectral_score": 0.36251357197761536,
+      "score_above_median": 0.36252760887145996,
+      "patches": 32,
+      "warnings": [
+        "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+      ]
+    }
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-06",
+    "dataset": "synthetic",
+    "split": "tuning",
+    "true_psf": {
+      "kind": "motion",
+      "length": 13,
+      "angle": 80
+    },
+    "gaussian": {
+      "laplacian_variance": 0.0006143051158432871,
+      "model": "gaussian_edge_spread_heuristic",
+      "calibrated": false,
+      "warnings": [
+        "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+      ],
+      "sigma": 0.6883610870170698,
+      "edge_samples": 512,
+      "confidence": 1.0
+    },
+    "motion": {
+      "length": 13.0,
+      "angle": 80.0,
+      "spectral_score": 0.4357556402683258,
+      "score_above_median": 0.4373595416545868,
+      "patches": 32,
+      "warnings": [
+        "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+      ]
+    }
+  },
+  {
+    "sample_id": "writer1-p02-phone1-defocus-s1",
+    "dataset": "real",
+    "split": "tuning",
+    "true_psf": null,
+    "gaussian": {
+      "laplacian_variance": 0.00021234740680912514,
+      "model": "gaussian_edge_spread_heuristic",
+      "calibrated": false,
+      "warnings": [
+        "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+      ],
+      "sigma": 1.2144641165321521,
+      "edge_samples": 512,
+      "confidence": 1.0
+    },
+    "motion": {
+      "length": 13.0,
+      "angle": 0.0,
+      "spectral_score": 0.0592869371175766,
+      "score_above_median": 0.05910444259643555,
+      "patches": 32,
+      "warnings": [
+        "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+      ]
+    }
+  },
+  {
+    "sample_id": "writer1-p02-phone1-defocus-s2",
+    "dataset": "real",
+    "split": "tuning",
+    "true_psf": null,
+    "gaussian": {
+      "laplacian_variance": 0.00011848970776776952,
+      "model": "gaussian_edge_spread_heuristic",
+      "calibrated": false,
+      "warnings": [
+        "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+      ],
+      "sigma": 2.172860744193692,
+      "edge_samples": 512,
+      "confidence": 1.0
+    },
+    "motion": {
+      "length": 11.0,
+      "angle": 40.0,
+      "spectral_score": 0.06365188211202621,
+      "score_above_median": 0.06561154872179031,
+      "patches": 32,
+      "warnings": [
+        "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+      ]
+    }
+  },
+  {
+    "sample_id": "writer1-p02-phone1-defocus-s3",
+    "dataset": "real",
+    "split": "tuning",
+    "true_psf": null,
+    "gaussian": {
+      "laplacian_variance": 0.00014677396746030767,
+      "model": "gaussian_edge_spread_heuristic",
+      "calibrated": false,
+      "warnings": [
+        "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+      ],
+      "sigma": 2.6163584278084375,
+      "edge_samples": 512,
+      "confidence": 1.0
+    },
+    "motion": {
+      "length": 3.0,
+      "angle": 80.0,
+      "spectral_score": 0.06686142086982727,
+      "score_above_median": 0.07126787304878235,
+      "patches": 32,
+      "warnings": [
+        "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+      ]
+    }
+  },
+  {
+    "sample_id": "writer1-p02-phone1-motion-s1",
+    "dataset": "real",
+    "split": "tuning",
+    "true_psf": null,
+    "gaussian": {
+      "laplacian_variance": 0.0018248748773698256,
+      "model": "gaussian_edge_spread_heuristic",
+      "calibrated": false,
+      "warnings": [
+        "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+      ],
+      "sigma": 0.5246743372038017,
+      "edge_samples": 512,
+      "confidence": 1.0
+    },
+    "motion": {
+      "length": 19.0,
+      "angle": 10.0,
+      "spectral_score": 0.05589544028043747,
+      "score_above_median": 0.06181226298213005,
+      "patches": 32,
+      "warnings": [
+        "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+      ]
+    }
+  },
+  {
+    "sample_id": "writer1-p02-phone1-motion-s2",
+    "dataset": "real",
+    "split": "tuning",
+    "true_psf": null,
+    "gaussian": {
+      "laplacian_variance": 0.0007055981976090732,
+      "model": "gaussian_edge_spread_heuristic",
+      "calibrated": false,
+      "warnings": [
+        "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+      ],
+      "sigma": 0.5839381666877479,
+      "edge_samples": 512,
+      "confidence": 1.0
+    },
+    "motion": {
+      "length": 3.0,
+      "angle": 100.0,
+      "spectral_score": 0.050294745713472366,
+      "score_above_median": 0.05007855221629143,
+      "patches": 32,
+      "warnings": [
+        "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+      ]
+    }
+  },
+  {
+    "sample_id": "writer1-p02-phone1-motion-s3",
+    "dataset": "real",
+    "split": "tuning",
+    "true_psf": null,
+    "gaussian": {
+      "laplacian_variance": 0.0006409547013833795,
+      "model": "gaussian_edge_spread_heuristic",
+      "calibrated": false,
+      "warnings": [
+        "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+      ],
+      "sigma": 0.5702166559006181,
+      "edge_samples": 512,
+      "confidence": 1.0
+    },
+    "motion": {
+      "length": 13.0,
+      "angle": 170.0,
+      "spectral_score": 0.07808490842580795,
+      "score_above_median": 0.07860874384641647,
+      "patches": 32,
+      "warnings": [
+        "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+      ]
+    }
+  }
+]

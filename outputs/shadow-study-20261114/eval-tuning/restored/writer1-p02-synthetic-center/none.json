@@ -1,0 +1,94 @@
+{
+  "metrics": {
+    "sample_id": "writer1-p02-synthetic-center",
+    "page_id": "writer1-p02",
+    "kind": "synthetic",
+    "pen": "ink",
+    "split": "tuning",
+    "method": "none",
+    "elapsed_ms": 0.0,
+    "psnr_db": 14.85562286229092,
+    "ssim": 0.8785436749458313,
+    "cer": 0.06766917293233082,
+    "wer": 0.16216216216216217,
+    "pixel_metric_note": "Strictly aligned paired RGB, data_range=1",
+    "exact_match": false,
+    "char_errors": 27,
+    "char_count": 399,
+    "word_errors": 12,
+    "word_count": 74,
+    "raw_cer": 0.10049019607843138,
+    "raw_wer": 0.35135135135135137
+  },
+  "diagnostics": {},
+  "reference_lines": [
+    "Today I wrote these sentences with a sharpened pencil",
+    "Some marks are light while other marks are darker.",
+    "The letters e and c have only a small differences.",
+    "A short gap may close when the image become blurred",
+    "My friend will bring a ruler, a pen and a notebook.",
+    "The meeting begins at 9:15 and ends at 10:30.",
+    "We need the exact words, including punctuation marks",
+    "Every photograph must show the same handwritten content."
+  ],
+  "predicted_lines": [
+    "Today I wrote these sentences with a disreposed panel",
+    "Some marks are light while other marks are darker .",
+    "the letters a and a have only a small differences",
+    "A short gap may close when the image became blurred",
+    "Mr. Friends will bring a river , a pore and a notebook .",
+    "# the meeting begins at qins and ends at 10.30 .",
+    "We need the exact words , including punctuation nails",
+    "Every photographs must show the same handwritten content"
+  ],
+  "line_boxes": [
+    [
+      72,
+      262,
+      1154,
+      384
+    ],
+    [
+      64,
+      363,
+      1118,
+      455
+    ],
+    [
+      68,
+      455,
+      1133,
+      550
+    ],
+    [
+      75,
+      551,
+      1156,
+      649
+    ],
+    [
+      71,
+      639,
+      1148,
+      739
+    ],
+    [
+      0,
+      752,
+      1012,
+      856
+    ],
+    [
+      84,
+      851,
+      1077,
+      944
+    ],
+    [
+      79,
+      946,
+      1181,
+      1046
+    ]
+  ]
+}

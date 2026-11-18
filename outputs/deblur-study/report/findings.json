@@ -1,0 +1,278 @@
+{
+  "heldout_real": {
+    "none": {
+      "images": 6,
+      "pages": 1,
+      "cer": 0.4006568144499179,
+      "wer": 0.5800865800865801,
+      "raw_cer": 0.4278846153846154,
+      "psnr_db": 25.270108146109976,
+      "ssim": 0.8378502825895945,
+      "elapsed_ms": 0.0006499988861226788
+    },
+    "rl_fixed": {
+      "images": 6,
+      "pages": 1,
+      "cer": 0.37110016420361247,
+      "wer": 0.5541125541125541,
+      "raw_cer": 0.4050480769230769,
+      "psnr_db": 25.145395583457287,
+      "ssim": 0.8240728080272675,
+      "elapsed_ms": 1501.758866669358
+    },
+    "wiener_fixed": {
+      "images": 6,
+      "pages": 1,
+      "cer": 0.35919540229885055,
+      "wer": 0.5324675324675324,
+      "raw_cer": 0.391025641025641,
+      "psnr_db": 25.109965623140965,
+      "ssim": 0.8171622256437937,
+      "elapsed_ms": 171.01193333534562
+    },
+    "rl_tv_fixed": {
+      "images": 6,
+      "pages": 1,
+      "cer": 0.39614121510673234,
+      "wer": 0.5692640692640693,
+      "raw_cer": 0.4242788461538461,
+      "psnr_db": 25.198484493519512,
+      "ssim": 0.8379795948664347,
+      "elapsed_ms": 3078.383700001723
+    },
+    "adaptive_fixed_psf": {
+      "images": 6,
+      "pages": 1,
+      "cer": 0.3862889983579639,
+      "wer": 0.5606060606060606,
+      "raw_cer": 0.4182692307692308,
+      "psnr_db": 25.175098327496325,
+      "ssim": 0.8376773993174235,
+      "elapsed_ms": 5276.578100000431
+    },
+    "adaptive_no_tv": {
+      "images": 6,
+      "pages": 1,
+      "cer": 0.3136288998357964,
+      "wer": 0.47186147186147187,
+      "raw_cer": 0.3485576923076923,
+      "psnr_db": 25.128531253646404,
+      "ssim": 0.8231906791528066,
+      "elapsed_ms": 4003.8709833327935
+    },
+    "adaptive_no_stop": {
+      "images": 6,
+      "pages": 1,
+      "cer": 0.32922824302134646,
+      "wer": 0.49567099567099565,
+      "raw_cer": 0.36538461538461536,
+      "psnr_db": 25.20650911483486,
+      "ssim": 0.8361763755480448,
+      "elapsed_ms": 5387.4888499994995
+    },
+    "adaptive_tv": {
+      "images": 6,
+      "pages": 1,
+      "cer": 0.32922824302134646,
+      "wer": 0.49567099567099565,
+      "raw_cer": 0.36538461538461536,
+      "psnr_db": 25.20650911483486,
+      "ssim": 0.8361763755480448,
+      "elapsed_ms": 5381.318066666911
+    },
+    "adaptive_tiled": {
+      "images": 6,
+      "pages": 1,
+      "cer": 0.3218390804597701,
+      "wer": 0.48268398268398266,
+      "raw_cer": 0.3561698717948718,
+      "psnr_db": 25.474628934998464,
+      "ssim": 0.8432340423266093,
+      "elapsed_ms": 9673.371383333384
+    },
+    "docres_tiled": {
+      "images": 6,
+      "pages": 1,
+      "cer": 0.2171592775041051,
+      "wer": 0.354978354978355,
+      "raw_cer": 0.2604166666666667,
+      "psnr_db": 26.025625606005494,
+      "ssim": 0.8604015608628591,
+      "elapsed_ms": 1192.8241666658625
+    }
+  },
+  "heldout_synthetic": {
+    "none": {
+      "images": 6,
+      "pages": 1,
+      "cer": 0.10180623973727422,
+      "wer": 0.19047619047619047,
+      "raw_cer": 0.12299679487179487,
+      "psnr_db": 29.547256866280936,
+      "ssim": 0.9058629758627802,
+      "elapsed_ms": 0.0006333333052073916
+    },
+    "rl_fixed": {
+      "images": 6,
+      "pages": 1,
+      "cer": 0.08990147783251232,
+      "wer": 0.1774891774891775,
+      "raw_cer": 0.11057692307692307,
+      "psnr_db": 30.887504855211052,
+      "ssim": 0.9066009550130167,
+      "elapsed_ms": 1264.481683334452
+    },
+    "wiener_fixed": {
+      "images": 6,
+      "pages": 1,
+      "cer": 0.090311986863711,
+      "wer": 0.17532467532467533,
+      "raw_cer": 0.11017628205128205,
+      "psnr_db": 31.09087535492523,
+      "ssim": 0.8987757832999002,
+      "elapsed_ms": 173.52568333323384
+    },
+    "rl_tv_fixed": {
+      "images": 6,
+      "pages": 1,
+      "cer": 0.09195402298850575,
+      "wer": 0.17532467532467533,
+      "raw_cer": 0.11298076923076923,
+      "psnr_db": 30.86528169018128,
+      "ssim": 0.9077029542547502,
+      "elapsed_ms": 2595.5252833337
+    },
+    "adaptive_fixed_psf": {
+      "images": 6,
+      "pages": 1,
+      "cer": 0.09359605911330049,
+      "wer": 0.17965367965367965,
+      "raw_cer": 0.1141826923076923,
+      "psnr_db": 30.940731127705288,
+      "ssim": 0.9075716938687538,
+      "elapsed_ms": 4456.236416664372
+    },
+    "adaptive_no_tv": {
+      "images": 6,
+      "pages": 1,
+      "cer": 0.03366174055829228,
+      "wer": 0.09307359307359307,
+      "raw_cer": 0.05448717948717949,
+      "psnr_db": 33.23234578549501,
+      "ssim": 0.9243856156559694,
+      "elapsed_ms": 3458.335833332967
+    },
+    "adaptive_no_stop": {
+      "images": 6,
+      "pages": 1,
+      "cer": 0.03201970443349754,
+      "wer": 0.09740259740259741,
+      "raw_cer": 0.05328525641025641,
+      "psnr_db": 33.262343453508336,
+      "ssim": 0.926566936796357,
+      "elapsed_ms": 4645.847233334886
+    },
+    "adaptive_tv": {
+      "images": 6,
+      "pages": 1,
+      "cer": 0.03201970443349754,
+      "wer": 0.09740259740259741,
+      "raw_cer": 0.05328525641025641,
+      "psnr_db": 33.262343453508336,
+      "ssim": 0.926566936796357,
+      "elapsed_ms": 4642.485833336347
+    },
+    "adaptive_tiled": {
+      "images": 6,
+      "pages": 1,
+      "cer": 0.03489326765188834,
+      "wer": 0.10173160173160173,
+      "raw_cer": 0.056089743589743585,
+      "psnr_db": 33.15396535896181,
+      "ssim": 0.9259482235037638,
+      "elapsed_ms": 9154.259583333138
+    },
+    "docres_tiled": {
+      "images": 6,
+      "pages": 1,
+      "cer": 0.03284072249589491,
+      "wer": 0.09523809523809523,
+      "raw_cer": 0.05568910256410256,
+      "psnr_db": 32.45594310152577,
+      "ssim": 0.9276022919165103,
+      "elapsed_ms": 1180.5994166679739
+    },
+    "oracle_rl": {
+      "images": 6,
+      "pages": 1,
+      "cer": 0.043924466338259444,
+      "wer": 0.11904761904761904,
+      "raw_cer": 0.0641025641025641,
+      "psnr_db": 32.47289322476063,
+      "ssim": 0.9244612311310099,
+      "elapsed_ms": 1302.3005666667207
+    }
+  },
+  "heldout_clear_reference": {
+    "images": 1,
+    "pages": 1,
+    "cer": 0.019704433497536946,
+    "wer": 0.07792207792207792,
+    "raw_cer": 0.036057692307692304,
+    "psnr_db": null,
+    "ssim": null,
+    "elapsed_ms": 0.0006999980541877449
+  },
+  "selected_classical_on_tuning": "adaptive_tiled",
+  "selected_overall_on_tuning": "docres_tiled",
+  "nominal_severity_focus_reversals": [
+    {
+      "page_id": "writer1-p01",
+      "kind": "defocus",
+      "s2_focus": 0.030646920204162598,
+      "s3_focus": 0.034761371091008186
+    },
+    {
+      "page_id": "writer1-p01",
+      "kind": "motion",
+      "s2_focus": 0.11040028557181358,
+      "s3_focus": 0.22570368647575378
+    }
+  ],
+  "psf_test_type_correct": 6,
+  "psf_test_count": 6,
+  "gaussian_sigma_mae_px": 0.04715448911318861,
+  "motion_length_mae_px": 0.0,
+  "motion_angle_mae_degrees": 0.0,
+  "real_registration_valid": 16,
+  "real_registration_total": 18,
+  "ocr_excerpts": [
+    {
+      "title": "中等退化改善示例",
+      "sample_id": "writer1-p03-phone1-defocus-s2",
+      "line": 1,
+      "reference": "This page is reserved for the final test of the system.",
+      "baseline": "\" The pope is concerned for the final sort of the opinion to",
+      "comparison_method": "docres_tiled",
+      "comparison_prediction": "\" This page is revered for the final test of the system . It"
+    },
+    {
+      "title": "DocRes 改善示例（重度限制）",
+      "sample_id": "writer1-p03-phone1-defocus-s3",
+      "line": 5,
+      "reference": "Read the words minimum, running, clear, and close",
+      "baseline": "\" It would be made into a number of success of clubs and their offices in the",
+      "comparison_method": "docres_tiled",
+      "comparison_prediction": "\" Rhode then would announce , running clear , and close ..."
+    },
+    {
+      "title": "分块方法损伤示例",
+      "sample_id": "writer1-p03-phone1-motion-s3",
+      "line": 2,
+      "reference": "Its photograph will not be used to choose parameters.",
+      "baseline": "Willi photograph will not be used to close pressure",
+      "comparison_method": "adaptive_tiled",
+      "comparison_prediction": "Willi photograph will be traced to a process of"
+    }
+  ]
+}

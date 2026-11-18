@@ -1,0 +1,174 @@
+{
+  "schema": 1,
+  "pages": [
+    {
+      "page_id": "writer1-p06",
+      "writer": "writer1",
+      "device_model": null,
+      "pen": "ink",
+      "split": "tuning",
+      "clean": "writer1-p06/clear.jpg",
+      "transcript": "writer1-p06/transcript.txt",
+      "transcript_verified": false,
+      "rotation_ccw": 0,
+      "crop": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "clean_reused_from": null,
+      "planned_device": "Sony a7C II + Tamron 28-200mm; confirm actual capture device after delivery",
+      "captures": [
+        {
+          "sample_id": "writer1-p06-shadow-soft",
+          "input": "writer1-p06/shadow_soft.jpg",
+          "edge": "unknown",
+          "source": "unknown",
+          "planned_condition": "Soft edge, roughly half-page coverage"
+        },
+        {
+          "sample_id": "writer1-p06-shadow-hard",
+          "input": "writer1-p06/shadow_hard.jpg",
+          "edge": "unknown",
+          "source": "unknown",
+          "planned_condition": "Sharp visible edge across several lines, roughly half-page coverage"
+        },
+        {
+          "sample_id": "writer1-p06-shadow-hard_dark",
+          "input": "writer1-p06/shadow_hard_dark.jpg",
+          "edge": "unknown",
+          "source": "unknown",
+          "planned_condition": "Similar hard edge and coverage, darker but all text still readable"
+        }
+      ]
+    },
+    {
+      "page_id": "writer1-p07",
+      "writer": "writer1",
+      "device_model": null,
+      "pen": "ink",
+      "split": "tuning",
+      "clean": "writer1-p07/clear.jpg",
+      "transcript": "writer1-p07/transcript.txt",
+      "transcript_verified": false,
+      "rotation_ccw": 0,
+      "crop": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "clean_reused_from": null,
+      "planned_device": "Sony a7C II + Tamron 28-200mm; confirm actual capture device after delivery",
+      "captures": [
+        {
+          "sample_id": "writer1-p07-shadow-soft",
+          "input": "writer1-p07/shadow_soft.jpg",
+          "edge": "unknown",
+          "source": "unknown",
+          "planned_condition": "Soft edge, roughly half-page coverage"
+        },
+        {
+          "sample_id": "writer1-p07-shadow-hard",
+          "input": "writer1-p07/shadow_hard.jpg",
+          "edge": "unknown",
+          "source": "unknown",
+          "planned_condition": "Sharp visible edge across several lines, roughly half-page coverage"
+        },
+        {
+          "sample_id": "writer1-p07-shadow-hard_dark",
+          "input": "writer1-p07/shadow_hard_dark.jpg",
+          "edge": "unknown",
+          "source": "unknown",
+          "planned_condition": "Similar hard edge and coverage, darker but all text still readable"
+        }
+      ]
+    },
+    {
+      "page_id": "writer1-p08",
+      "writer": "writer1",
+      "device_model": null,
+      "pen": "ink",
+      "split": "test",
+      "clean": "writer1-p08/clear.jpg",
+      "transcript": "writer1-p08/transcript.txt",
+      "transcript_verified": false,
+      "rotation_ccw": 0,
+      "crop": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "clean_reused_from": null,
+      "planned_device": "Sony a7C II + Tamron 28-200mm; confirm actual capture device after delivery",
+      "captures": [
+        {
+          "sample_id": "writer1-p08-shadow-soft",
+          "input": "writer1-p08/shadow_soft.jpg",
+          "edge": "unknown",
+          "source": "unknown",
+          "planned_condition": "Soft edge, roughly half-page coverage"
+        },
+        {
+          "sample_id": "writer1-p08-shadow-hard",
+          "input": "writer1-p08/shadow_hard.jpg",
+          "edge": "unknown",
+          "source": "unknown",
+          "planned_condition": "Sharp visible edge across several lines, roughly half-page coverage"
+        },
+        {
+          "sample_id": "writer1-p08-shadow-hard_dark",
+          "input": "writer1-p08/shadow_hard_dark.jpg",
+          "edge": "unknown",
+          "source": "unknown",
+          "planned_condition": "Similar hard edge and coverage, darker but all text still readable"
+        }
+      ]
+    },
+    {
+      "page_id": "writer1-p09",
+      "writer": "writer1",
+      "device_model": null,
+      "pen": "ink",
+      "split": "test",
+      "clean": "writer1-p09/clear.jpg",
+      "transcript": "writer1-p09/transcript.txt",
+      "transcript_verified": false,
+      "rotation_ccw": 0,
+      "crop": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "clean_reused_from": null,
+      "planned_device": "Sony a7C II + Tamron 28-200mm; confirm actual capture device after delivery",
+      "captures": [
+        {
+          "sample_id": "writer1-p09-shadow-soft",
+          "input": "writer1-p09/shadow_soft.jpg",
+          "edge": "unknown",
+          "source": "unknown",
+          "planned_condition": "Soft edge, roughly half-page coverage"
+        },
+        {
+          "sample_id": "writer1-p09-shadow-hard",
+          "input": "writer1-p09/shadow_hard.jpg",
+          "edge": "unknown",
+          "source": "unknown",
+          "planned_condition": "Sharp visible edge across several lines, roughly half-page coverage"
+        },
+        {
+          "sample_id": "writer1-p09-shadow-hard_dark",
+          "input": "writer1-p09/shadow_hard_dark.jpg",
+          "edge": "unknown",
+          "source": "unknown",
+          "planned_condition": "Similar hard edge and coverage, darker but all text still readable"
+        }
+      ]
+    }
+  ],
+  "notes": "New four-page ink-only collection plan. p06/p07 tuning, p08/p09 new held-out test. Actual device/edge/source and transcripts require verification. Existing pilot and frozen results are preserved. No pencil or smartphone validation is claimed."
+}

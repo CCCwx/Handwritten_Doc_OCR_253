@@ -1,0 +1,139 @@
+{
+  "cache_key": "6451ec4a53f4072d9e338119c8bc69500a0445954985e594816e87303437b311",
+  "elapsed_ms": 5239.320200002112,
+  "diagnostics": {
+    "config": {
+      "method": "adaptive_rl",
+      "psf_kind": "auto",
+      "sigma": null,
+      "motion_length": 7.0,
+      "motion_angle": 0.0,
+      "auto_motion": false,
+      "motion_threshold": 0.17000000000000004,
+      "sigma_scale": 1.761678445692925,
+      "sigma_offset": -0.45211916857158574,
+      "tile_size": null,
+      "tile_overlap": 64,
+      "iterations": 35,
+      "balance": 0.01,
+      "tv_weight": 0.002,
+      "tolerance": 0,
+      "patience": 36,
+      "min_iterations": 5,
+      "iteration_table": null,
+      "docres_repo": null,
+      "docres_python": null,
+      "docres_weights": null,
+      "docres_timeout": 300.0
+    },
+    "warnings": [
+      "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur.",
+      "No tuned iteration table: using configured iteration cap and residual stopping"
+    ],
+    "analysis": {
+      "laplacian_variance": 0.0007055981976090732,
+      "model": "gaussian_edge_spread_heuristic",
+      "calibrated": false,
+      "warnings": [
+        "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+      ],
+      "sigma": 0.5839381666877479,
+      "edge_samples": 512,
+      "confidence": 1.0
+    },
+    "motion_analysis": {
+      "length": 3.0,
+      "angle": 100.0,
+      "spectral_score": 0.050294745713472366,
+      "score_above_median": 0.05007855221629143,
+      "patches": 32,
+      "warnings": [
+        "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+      ]
+    },
+    "selected_psf_kind": "gaussian",
+    "psf_source": "gaussian_edge_heuristic_with_configured_calibration",
+    "sigma": 0.5765921132996621,
+    "psf": [
+      [
+        2.8339109752206332e-06,
+        0.0002581393430818277,
+        0.0011614758914103463,
+        0.0002581393430818277,
+        2.8339109752206332e-06
+      ],
+      [
+        0.0002581393430818277,
+        0.02351376632130429,
+        0.10579818005422857,
+        0.02351376632130429,
+        0.0002581393430818277
+      ],
+      [
+        0.0011614758914103463,
+        0.10579818005422857,
+        0.47602986054367175,
+        0.10579818005422857,
+        0.0011614758914103463
+      ],
+      [
+        0.0002581393430818277,
+        0.02351376632130429,
+        0.10579818005422857,
+        0.02351376632130429,
+        0.0002581393430818277
+      ],
+      [
+        2.8339109752206332e-06,
+        0.0002581393430818277,
+        0.0011614758914103463,
+        0.0002581393430818277,
+        2.8339109752206332e-06
+      ]
+    ],
+    "iterations_run": 35,
+    "iteration_cap": 35,
+    "selected_iteration": 35,
+    "residual_mse": [
+      3.8578070983248585e-05,
+      1.680625238646868e-05,
+      1.0876246679969232e-05,
+      9.004338120725751e-06,
+      7.379686840870298e-06,
+      6.879972867038952e-06,
+      6.159844100760224e-06,
+      6.0824419147988205e-06,
+      5.639523684900944e-06,
+      5.667762191591609e-06,
+      5.347151720355917e-06,
+      5.450560262587477e-06,
+      5.1986683146938995e-06,
+      5.31625957911223e-06,
+      5.092817917325263e-06,
+      5.2329035102380795e-06,
+      5.038474211022374e-06,
+      5.177341534952653e-06,
+      4.9901559366158755e-06,
+      5.13933864990525e-06,
+      4.9666462029589435e-06,
+      5.111504744001828e-06,
+      4.940866580464156e-06,
+      5.092970851797455e-06,
+      4.930838205247697e-06,
+      5.076528895186364e-06,
+      4.914205973078441e-06,
+      5.0667232779956506e-06,
+      4.911119954328047e-06,
+      5.056926963689801e-06,
+      4.898935954144481e-06,
+      5.05070559485429e-06,
+      4.899099095450788e-06,
+      5.044753763307657e-06,
+      4.889812795129463e-06
+    ],
+    "stop_reason": "max_iterations",
+    "tv_weight_used": 0.002,
+    "boundary": "reflect-pad, FFT on padded canvas, crop",
+    "clipping": "final [0,1]"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "cache_key": "a7787df61d37930db43c0a021b3d74737cd408a0d9fae165ceb4ba3b067267e3",
+  "reference": [
+    "I placed my notebook beside the window this morning",
+    "the small letters should remain separate and easy to read.",
+    "A thin line can disappear when the camera moves.",
+    "the words modern and corner contain narrow stroke.",
+    "Please keep the spaces between every pair of words.",
+    "There are 12 books, 35 notes, and 68 loose pages.",
+    "Can a clear photograph preserve a faint pencil mark?",
+    "We will compare each result with the original page."
+  ],
+  "predictions": [
+    "0 0000 000, When he would be window this morning",
+    "4 000 000s struck remain separate and easy to reach a",
+    "# Mr. Allen . When his wingspan when the camera moves ,",
+    "0 0000 000, and women certain narrow stroke .",
+    "# 50 per minute anniversary of words .",
+    "# not a number of notes , and he have pages .",
+    "# now a woman planaged pressure a faint pencil mark ?",
+    "0 0000 000. and result with the original page ."
+  ],
+  "line_boxes": [
+    [
+      118,
+      24,
+      1344,
+      110
+    ],
+    [
+      96,
+      135,
+      1344,
+      222
+    ],
+    [
+      0,
+      241,
+      1344,
+      322
+    ],
+    [
+      0,
+      339,
+      1344,
+      422
+    ],
+    [
+      0,
+      426,
+      1344,
+      509
+    ],
+    [
+      43,
+      521,
+      1094,
+      605
+    ],
+    [
+      0,
+      633,
+      1344,
+      719
+    ],
+    [
+      90,
+      742,
+      1105,
+      827
+    ]
+  ]
+}

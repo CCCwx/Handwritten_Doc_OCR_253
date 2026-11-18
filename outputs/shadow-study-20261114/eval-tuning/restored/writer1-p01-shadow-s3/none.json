@@ -1,0 +1,93 @@
+{
+  "metrics": {
+    "sample_id": "writer1-p01-shadow-s3",
+    "page_id": "writer1-p01",
+    "kind": "real_shadow",
+    "pen": "ink",
+    "split": "tuning",
+    "method": "none",
+    "elapsed_ms": 0.0,
+    "psnr_db": null,
+    "ssim": null,
+    "cer": 0.48877805486284287,
+    "wer": 0.6712328767123288,
+    "pixel_metric_note": "Unaligned real photos; pixel metrics intentionally unavailable",
+    "char_errors": 196,
+    "char_count": 401,
+    "word_errors": 49,
+    "word_count": 73,
+    "raw_cer": 0.4951219512195122,
+    "raw_wer": 0.8082191780821918
+  },
+  "diagnostics": {},
+  "reference_lines": [
+    "I placed my notebook beside the window this morning",
+    "the small letters should remain separate and easy to read.",
+    "A thin line can disappear when the camera moves.",
+    "the words modern and corner contain narrow stroke.",
+    "Please keep the spaces between every pair of words.",
+    "There are 12 books, 35 notes, and 68 loose pages.",
+    "Can a clear photograph preserve a faint pencil mark?",
+    "We will compare each result with the original page."
+  ],
+  "predicted_lines": [
+    "\" There are someone should become increasingly",
+    "\" proved extreme damage because exposure had been to avoid",
+    "If there drew each developer when she removed success",
+    "the table numbers and can be used with numerous speakers .",
+    "Please keep the game however every pair of words",
+    "There are no tracks , as notes , and the last legs .",
+    "Can a clear photograph person is first pencil mark ?",
+    "the will appear more rarely with the original page ."
+  ],
+  "line_boxes": [
+    [
+      98,
+      160,
+      1047,
+      259
+    ],
+    [
+      84,
+      254,
+      1125,
+      353
+    ],
+    [
+      63,
+      351,
+      1063,
+      434
+    ],
+    [
+      55,
+      434,
+      1083,
+      524
+    ],
+    [
+      42,
+      513,
+      1015,
+      600
+    ],
+    [
+      37,
+      607,
+      1050,
+      688
+    ],
+    [
+      26,
+      712,
+      1083,
+      798
+    ],
+    [
+      23,
+      821,
+      1079,
+      910
+    ]
+  ]
+}

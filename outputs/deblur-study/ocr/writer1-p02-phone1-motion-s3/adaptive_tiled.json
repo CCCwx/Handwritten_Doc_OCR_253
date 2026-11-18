@@ -1,0 +1,73 @@
+{
+  "cache_key": "bcb5ee012eb08316beb2b4239ca547a519dde9a0e8706ed4e1b8dd87eca2eae1",
+  "reference": [
+    "Today I wrote these sentences with a sharpened pencil",
+    "Some marks are light while other marks are darker.",
+    "The letters e and c have only a small differences.",
+    "A short gap may close when the image become blurred",
+    "My friend will bring a ruler, a pen and a notebook.",
+    "The meeting begins at 9:15 and ends at 10:30.",
+    "We need the exact words, including punctuation marks",
+    "Every photograph must show the same handwritten content."
+  ],
+  "predictions": [
+    "Although it would mean resources with a widespread power",
+    "than made an depth with their success are every",
+    "than became a man in turn only in small conferences .",
+    "MR. although you may also show the same severe blood",
+    "http pleased and bring in mind , in mind and must be mistaken",
+    "After amusing because not quite made sides at Pozzo .",
+    "While I would like a small wooden , including performances work ,",
+    "Many photograph many when the same handwritten centers ."
+  ],
+  "line_boxes": [
+    [
+      30,
+      24,
+      1079,
+      126
+    ],
+    [
+      26,
+      114,
+      1052,
+      204
+    ],
+    [
+      24,
+      197,
+      1089,
+      293
+    ],
+    [
+      41,
+      289,
+      1104,
+      386
+    ],
+    [
+      41,
+      378,
+      1105,
+      468
+    ],
+    [
+      39,
+      491,
+      999,
+      584
+    ],
+    [
+      59,
+      581,
+      1069,
+      675
+    ],
+    [
+      55,
+      677,
+      1181,
+      771
+    ]
+  ]
+}

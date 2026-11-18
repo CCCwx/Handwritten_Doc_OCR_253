@@ -1,0 +1,94 @@
+{
+  "metrics": {
+    "sample_id": "writer1-p01-synthetic-coverage-0p75",
+    "page_id": "writer1-p01",
+    "kind": "synthetic",
+    "pen": "ink",
+    "split": "tuning",
+    "method": "none",
+    "elapsed_ms": 0.0,
+    "psnr_db": 12.658292387321808,
+    "ssim": 0.815395176410675,
+    "cer": 0.06982543640897755,
+    "wer": 0.1780821917808219,
+    "pixel_metric_note": "Strictly aligned paired RGB, data_range=1",
+    "exact_match": false,
+    "char_errors": 28,
+    "char_count": 401,
+    "word_errors": 13,
+    "word_count": 73,
+    "raw_cer": 0.09268292682926829,
+    "raw_wer": 0.3150684931506849
+  },
+  "diagnostics": {},
+  "reference_lines": [
+    "I placed my notebook beside the window this morning",
+    "the small letters should remain separate and easy to read.",
+    "A thin line can disappear when the camera moves.",
+    "the words modern and corner contain narrow stroke.",
+    "Please keep the spaces between every pair of words.",
+    "There are 12 books, 35 notes, and 68 loose pages.",
+    "Can a clear photograph preserve a faint pencil mark?",
+    "We will compare each result with the original page."
+  ],
+  "predicted_lines": [
+    "A placed way notebook beside the window this morning",
+    "the small letters should remain separate and easy to real",
+    "A thin line can disappear when the common mass",
+    "the world modern and corner certain narrow smoke .",
+    "please keep the spares between every pair of words",
+    "There are no hooks , 35 notes , and 68 have pages",
+    "Can a chair photograph preserve a faint pencil mark ?",
+    "We will compare each result with the original page"
+  ],
+  "line_boxes": [
+    [
+      68,
+      260,
+      1078,
+      362
+    ],
+    [
+      50,
+      372,
+      1152,
+      480
+    ],
+    [
+      43,
+      480,
+      1064,
+      572
+    ],
+    [
+      36,
+      576,
+      1073,
+      676
+    ],
+    [
+      34,
+      665,
+      993,
+      758
+    ],
+    [
+      36,
+      764,
+      993,
+      848
+    ],
+    [
+      30,
+      876,
+      1034,
+      960
+    ],
+    [
+      34,
+      977,
+      990,
+      1065
+    ]
+  ]
+}

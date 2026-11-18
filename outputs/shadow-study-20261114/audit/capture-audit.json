@@ -1,0 +1,167 @@
+{
+  "ready": true,
+  "ready_for_ocr": true,
+  "photo_count": 12,
+  "readable_count": 12,
+  "errors": [],
+  "warnings": [],
+  "photos": [
+    {
+      "page_id": "writer1-p01",
+      "sample_id": "writer1-p01-clear",
+      "path": "D:\\Handwritten_Doc_OCR_253\\data\\shadow_capture_pilot\\writer1-p01\\clear.jpg",
+      "status": "readable",
+      "shape": [
+        2336,
+        3504
+      ],
+      "sha256": "8d1d5901e3aecbeb50e09b6d8bf04394f61a60d87bf95aefda46dc808fc96420",
+      "dark_fraction": 0.0,
+      "bright_fraction": 0.0
+    },
+    {
+      "page_id": "writer1-p01",
+      "sample_id": "writer1-p01-shadow-s1",
+      "path": "D:\\Handwritten_Doc_OCR_253\\data\\shadow_capture_pilot\\writer1-p01\\shadow_s1.jpg",
+      "status": "readable",
+      "shape": [
+        1920,
+        1280
+      ],
+      "sha256": "8bf2883ee95757f3fe5994f701de5031389af0490766596dbfc403ad6ac3f435",
+      "dark_fraction": 4.8421223958333333e-05,
+      "bright_fraction": 0.0
+    },
+    {
+      "page_id": "writer1-p01",
+      "sample_id": "writer1-p01-shadow-s2",
+      "path": "D:\\Handwritten_Doc_OCR_253\\data\\shadow_capture_pilot\\writer1-p01\\shadow_s2.jpg",
+      "status": "readable",
+      "shape": [
+        1920,
+        1280
+      ],
+      "sha256": "7cc26ec5f98cefa3f8682296ff467bae1de47b23569f8f329029034ec8a363bd",
+      "dark_fraction": 7.568359375e-05,
+      "bright_fraction": 0.0
+    },
+    {
+      "page_id": "writer1-p01",
+      "sample_id": "writer1-p01-shadow-s3",
+      "path": "D:\\Handwritten_Doc_OCR_253\\data\\shadow_capture_pilot\\writer1-p01\\shadow_s3.jpg",
+      "status": "readable",
+      "shape": [
+        1440,
+        960
+      ],
+      "sha256": "2eb1655489ce6b6d61c0599d2b21f1a152c67ef0f43b05ddecdd87d23ace5955",
+      "dark_fraction": 1.736111111111111e-05,
+      "bright_fraction": 0.0
+    },
+    {
+      "page_id": "writer1-p02",
+      "sample_id": "writer1-p02-clear",
+      "path": "D:\\Handwritten_Doc_OCR_253\\data\\shadow_capture_pilot\\writer1-p02\\clear.jpg",
+      "status": "readable",
+      "shape": [
+        2336,
+        3504
+      ],
+      "sha256": "414c767a75eb7c76d27f4f15721f3a66f2caaa977516414afb1380e49bd49ef6",
+      "dark_fraction": 4.886783011196597e-07,
+      "bright_fraction": 0.0
+    },
+    {
+      "page_id": "writer1-p02",
+      "sample_id": "writer1-p02-shadow-s1",
+      "path": "D:\\Handwritten_Doc_OCR_253\\data\\shadow_capture_pilot\\writer1-p02\\shadow_s1.jpg",
+      "status": "readable",
+      "shape": [
+        3501,
+        2334
+      ],
+      "sha256": "824e4332b47a470ae88c50dffd374879f11fcc1af8d05e6c056e2861e6084b43",
+      "dark_fraction": 1.590927503391735e-06,
+      "bright_fraction": 0.0
+    },
+    {
+      "page_id": "writer1-p02",
+      "sample_id": "writer1-p02-shadow-s2",
+      "path": "D:\\Handwritten_Doc_OCR_253\\data\\shadow_capture_pilot\\writer1-p02\\shadow_s2.jpg",
+      "status": "readable",
+      "shape": [
+        3501,
+        2334
+      ],
+      "sha256": "be065a8c15442d14ad56ea4b9401f56eb9e6e10a2b64c71e02025245308d0c32",
+      "dark_fraction": 1.4318347530525615e-05,
+      "bright_fraction": 0.0
+    },
+    {
+      "page_id": "writer1-p02",
+      "sample_id": "writer1-p02-shadow-s3",
+      "path": "D:\\Handwritten_Doc_OCR_253\\data\\shadow_capture_pilot\\writer1-p02\\shadow_s3.jpg",
+      "status": "readable",
+      "shape": [
+        3501,
+        2334
+      ],
+      "sha256": "6d64d459ddf309a157866278be6de84cb3db351581958f70e8e5c2be9ae8a33d",
+      "dark_fraction": 0.0012633188167317602,
+      "bright_fraction": 0.0
+    },
+    {
+      "page_id": "writer1-p03",
+      "sample_id": "writer1-p03-clear",
+      "path": "D:\\Handwritten_Doc_OCR_253\\data\\shadow_capture_pilot\\writer1-p03\\clear.jpg",
+      "status": "readable",
+      "shape": [
+        2336,
+        3504
+      ],
+      "sha256": "02280996a8199b45d79d14cfebdaa8873bf4652e0ffdc3827e8b4434077ea5c2",
+      "dark_fraction": 9.773566022393195e-07,
+      "bright_fraction": 0.0
+    },
+    {
+      "page_id": "writer1-p03",
+      "sample_id": "writer1-p03-shadow-s1",
+      "path": "D:\\Handwritten_Doc_OCR_253\\data\\shadow_capture_pilot\\writer1-p03\\shadow_s1.jpg",
+      "status": "readable",
+      "shape": [
+        2336,
+        3504
+      ],
+      "sha256": "cbc21c041e1b8a46c2efdce4887526f28408b4fce1c22af13355e7973130fbec",
+      "dark_fraction": 2.076882779758554e-06,
+      "bright_fraction": 0.0
+    },
+    {
+      "page_id": "writer1-p03",
+      "sample_id": "writer1-p03-shadow-s2",
+      "path": "D:\\Handwritten_Doc_OCR_253\\data\\shadow_capture_pilot\\writer1-p03\\shadow_s2.jpg",
+      "status": "readable",
+      "shape": [
+        2336,
+        3504
+      ],
+      "sha256": "3cfa3af1c769827211cb339aae96a50e4682885295c1147fc9842d2770dafc1f",
+      "dark_fraction": 5.008952586476512e-06,
+      "bright_fraction": 0.0
+    },
+    {
+      "page_id": "writer1-p03",
+      "sample_id": "writer1-p03-shadow-s3",
+      "path": "D:\\Handwritten_Doc_OCR_253\\data\\shadow_capture_pilot\\writer1-p03\\shadow_s3.jpg",
+      "status": "readable",
+      "shape": [
+        2336,
+        3504
+      ],
+      "sha256": "24459bc12c5b0c50980e8367b4bddd623458b544da1be71ca3edbdc90a72e630",
+      "dark_fraction": 1.2216957527991494e-07,
+      "bright_fraction": 0.0
+    }
+  ],
+  "scope": "File integrity and metadata only; visual shadow/focus/line-box review still required"
+}

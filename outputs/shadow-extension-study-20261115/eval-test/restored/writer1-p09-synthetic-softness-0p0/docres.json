@@ -1,0 +1,119 @@
+{
+  "metrics": {
+    "sample_id": "writer1-p09-synthetic-softness-0p0",
+    "page_id": "writer1-p09",
+    "kind": "synthetic",
+    "writer": "Qile Zhang",
+    "device_model": "iPhone 16 Pro",
+    "condition": "clear",
+    "edge": null,
+    "pen": "ink",
+    "split": "test",
+    "method": "docres",
+    "elapsed_ms": 532.9664000018965,
+    "psnr_db": 25.175192546105283,
+    "ssim": 0.9543125033378601,
+    "cer": 0.02748414376321353,
+    "wer": 0.04819277108433735,
+    "pixel_metric_note": "Strictly aligned paired RGB, data_range=1",
+    "exact_match": false,
+    "char_errors": 13,
+    "char_count": 473,
+    "word_errors": 4,
+    "word_count": 83,
+    "raw_cer": 0.060041407867494824,
+    "raw_wer": 0.30120481927710846
+  },
+  "diagnostics": {
+    "architecture_revision": "d3e3a18c7c7ad10e4615ca2eb6a10f83128d8560",
+    "weights_sha256": "1d6a89d754fe1e58ffd1865eab0ef3f03344798d39197b2d9a77ce4fbc8c02fd",
+    "device": "cuda",
+    "dtype": "torch.float16",
+    "max_side": 1024,
+    "task": "deshadowing",
+    "prompt": "upstream 1024x1024 channel dilation 7 and median 21; whole image",
+    "source_note": "Existing community mirror; official OneDrive bytes not independently verified",
+    "memory_policy": "aspect-preserving downscale and illumination reconstruction; no tiling",
+    "input_shape": [
+      685,
+      1280,
+      3
+    ],
+    "inference_shape": [
+      552,
+      1024
+    ],
+    "downscale_factor": 0.8,
+    "output_writeback": "FP32 to uint8; upstream FP16 may differ by 1 level"
+  },
+  "reference_lines": [
+    "The morning train arrived beside a narrow covered platform.",
+    "Several travelers compared their notes before the next departure.",
+    "Emma placed a small camera inside the front pocket of her bag.",
+    "Our tickets show seats 206, 418 and 735 for this journey.",
+    "A round mark and an open curve can be easy to confuse.",
+    "The written route passes through Mill Road and Central Avenue.",
+    "Please leave enough room between neighboring words and numbers.",
+    "We reached the station at 12:35 and walked home before lunch."
+  ],
+  "predicted_lines": [
+    " , The morning train arrived beside a narrow covered platform .",
+    "several travelers compared their notes before the next departure .",
+    "Emma placed a small camera inside the front pocket of her bag .",
+    "Our tickets show seats # about a job . Its for this journey .",
+    "A round mark and an open curve can be easy to confuse .",
+    "The written route passes through Mill Road and Central Avenue .",
+    "Please leave enough room between neighboring words and numbers .",
+    "We reached the station at 12.35 and walked home before lunch ."
+  ],
+  "line_boxes": [
+    [
+      98,
+      133,
+      1204,
+      225
+    ],
+    [
+      98,
+      213,
+      1179,
+      281
+    ],
+    [
+      98,
+      277,
+      1198,
+      337
+    ],
+    [
+      98,
+      337,
+      1121,
+      392
+    ],
+    [
+      98,
+      398,
+      1139,
+      451
+    ],
+    [
+      98,
+      454,
+      1214,
+      509
+    ],
+    [
+      98,
+      514,
+      1240,
+      566
+    ],
+    [
+      98,
+      572,
+      1205,
+      624
+    ]
+  ]
+}

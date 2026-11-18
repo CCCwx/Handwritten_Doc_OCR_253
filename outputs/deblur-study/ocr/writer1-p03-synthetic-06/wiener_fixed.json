@@ -1,0 +1,73 @@
+{
+  "cache_key": "5327cee0acc2257c4278be4e420627ccb26379ad9d28211c6b16f980c6fc7ad7",
+  "reference": [
+    "This page is reserved for the final test of the system.",
+    "Its photograph will not be used to choose parameters.",
+    "A camera can lose focus even when the paper is flat",
+    "Motion may merge two thin strokes into a wider shape",
+    "Read the words minimum, running, clear, and close",
+    "The sample numbers are 204, 517, 860 and 932.",
+    "Does the restored image make the sentence easier to read?",
+    "The measured errors will help us answer that question."
+  ],
+  "predictions": [
+    "That proper is concerned that the final cost of the species",
+    "This photograph will not be used to choose permanent",
+    "A common can lose facts even when the purpose is the",
+    "William may recognise two ships services into a wider degree",
+    "Round the moulds maximum , running , clear , and close",
+    "The sample numbers are 241, 1st. 1860s and",
+    "Name the research image make the science easier to mark \"",
+    "who measured across will help us answer that discussions ."
+  ],
+  "line_boxes": [
+    [
+      44,
+      24,
+      1177,
+      116
+    ],
+    [
+      33,
+      118,
+      952,
+      198
+    ],
+    [
+      38,
+      212,
+      1008,
+      299
+    ],
+    [
+      35,
+      315,
+      1088,
+      398
+    ],
+    [
+      31,
+      420,
+      1043,
+      501
+    ],
+    [
+      24,
+      506,
+      940,
+      592
+    ],
+    [
+      36,
+      618,
+      1121,
+      700
+    ],
+    [
+      27,
+      714,
+      1047,
+      798
+    ]
+  ]
+}

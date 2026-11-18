@@ -1,0 +1,185 @@
+{
+  "groups": [
+    {
+      "kind": "clear",
+      "method": "none",
+      "photos": 1,
+      "pages": 1,
+      "cer": 0.03201970443349754,
+      "wer": 0.09090909090909091,
+      "psnr_db": null,
+      "ssim": 1.0
+    },
+    {
+      "kind": "clear",
+      "method": "fixed",
+      "photos": 1,
+      "pages": 1,
+      "cer": 0.009852216748768473,
+      "wer": 0.05194805194805195,
+      "psnr_db": 16.32880502897508,
+      "ssim": 0.93634033203125
+    },
+    {
+      "kind": "clear",
+      "method": "stroke_aware",
+      "photos": 1,
+      "pages": 1,
+      "cer": 0.009852216748768473,
+      "wer": 0.05194805194805195,
+      "psnr_db": 16.283022820146865,
+      "ssim": 0.9319650530815125
+    },
+    {
+      "kind": "clear",
+      "method": "docres",
+      "photos": 1,
+      "pages": 1,
+      "cer": 0.009852216748768473,
+      "wer": 0.05194805194805195,
+      "psnr_db": 18.13591116212064,
+      "ssim": 0.9504541754722595
+    },
+    {
+      "kind": "real_shadow",
+      "method": "none",
+      "photos": 3,
+      "pages": 1,
+      "cer": 0.08045977011494253,
+      "wer": 0.18181818181818182,
+      "psnr_db": null,
+      "ssim": null
+    },
+    {
+      "kind": "real_shadow",
+      "method": "fixed",
+      "photos": 3,
+      "pages": 1,
+      "cer": 0.011494252873563218,
+      "wer": 0.06060606060606061,
+      "psnr_db": null,
+      "ssim": null
+    },
+    {
+      "kind": "real_shadow",
+      "method": "stroke_aware",
+      "photos": 3,
+      "pages": 1,
+      "cer": 0.012315270935960592,
+      "wer": 0.06060606060606061,
+      "psnr_db": null,
+      "ssim": null
+    },
+    {
+      "kind": "real_shadow",
+      "method": "docres",
+      "photos": 3,
+      "pages": 1,
+      "cer": 0.0090311986863711,
+      "wer": 0.05627705627705628,
+      "psnr_db": null,
+      "ssim": null
+    },
+    {
+      "kind": "synthetic",
+      "method": "none",
+      "photos": 7,
+      "pages": 1,
+      "cer": 0.07248416608022519,
+      "wer": 0.16883116883116883,
+      "psnr_db": 15.686572705224693,
+      "ssim": 0.8699189679963248
+    },
+    {
+      "kind": "synthetic",
+      "method": "fixed",
+      "photos": 7,
+      "pages": 1,
+      "cer": 0.014426460239268121,
+      "wer": 0.06307977736549165,
+      "psnr_db": 17.19420307053404,
+      "ssim": 0.937163097517831
+    },
+    {
+      "kind": "synthetic",
+      "method": "stroke_aware",
+      "photos": 7,
+      "pages": 1,
+      "cer": 0.013722730471498945,
+      "wer": 0.0575139146567718,
+      "psnr_db": 17.609102105510203,
+      "ssim": 0.9361415931156704
+    },
+    {
+      "kind": "synthetic",
+      "method": "docres",
+      "photos": 7,
+      "pages": 1,
+      "cer": 0.015482054890921885,
+      "wer": 0.059369202226345084,
+      "psnr_db": 18.006492116185417,
+      "ssim": 0.9400952884129116
+    }
+  ],
+  "provenance": {
+    "manifest_digest": "bf44290dabe269bf080ab60df29b82dd534a449c0a7b45b84bca2b8afe3026c8",
+    "split": "test",
+    "config": {
+      "method": "stroke_aware",
+      "window": 31,
+      "smooth_sigma": 3.0,
+      "adaptive_window": true,
+      "protect_text": true,
+      "per_channel": true,
+      "stroke_multiplier": 10.0,
+      "sauvola_k": 0.15,
+      "gamma": 1.0,
+      "percentile": 95.0,
+      "epsilon": 0.0001,
+      "max_gain": 8.0
+    },
+    "methods": [
+      "none",
+      "fixed",
+      "stroke_aware",
+      "docres"
+    ],
+    "ocr": {
+      "model": "microsoft/trocr-base-handwritten",
+      "path": "D:\\Handwritten_Doc_OCR_253\\weights\\trocr",
+      "device": "cuda",
+      "dtype": "float32",
+      "num_beams": 1,
+      "do_sample": false,
+      "max_new_tokens": 96,
+      "batch_size": 8,
+      "input": "unaltered grayscale/RGB line crops; grayscale replicated to RGB; standard TrOCR processor; no OCR fine tuning"
+    },
+    "model": {
+      "architecture_revision": "d3e3a18c7c7ad10e4615ca2eb6a10f83128d8560",
+      "weights_sha256": "1d6a89d754fe1e58ffd1865eab0ef3f03344798d39197b2d9a77ce4fbc8c02fd",
+      "device": "cuda",
+      "dtype": "torch.float16",
+      "max_side": 1024,
+      "task": "deshadowing",
+      "prompt": "upstream 1024x1024 channel dilation 7 and median 21; whole image",
+      "source_note": "Existing community mirror; official OneDrive bytes not independently verified",
+      "memory_policy": "aspect-preserving downscale and illumination reconstruction; no tiling"
+    },
+    "source_hashes": {
+      "D:\\Handwritten_Doc_OCR_253\\shadow_removal\\__init__.py": "a4eb5867bf71457894b9e83490e6601b5f4782ee38acc41fc15c5f03be9b15ad",
+      "D:\\Handwritten_Doc_OCR_253\\shadow_removal\\__main__.py": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+      "D:\\Handwritten_Doc_OCR_253\\shadow_removal\\api.py": "dd1a2448753185332f6071420eda033cc20506ddcea54cc3f90342aeb2d22dde",
+      "D:\\Handwritten_Doc_OCR_253\\shadow_removal\\cli.py": "ac624a905b22f008a625194910f0c01b8c858541b7ebdf4f020d5b568be4b814",
+      "D:\\Handwritten_Doc_OCR_253\\shadow_removal\\collection.py": "80fc520be32adf858e2963a668b9941c77de05a82b4e8c709b7b8f4d4c177bd7",
+      "D:\\Handwritten_Doc_OCR_253\\shadow_removal\\docres.py": "96667e3c15a950fb7483f13869842ef8b6a7d1e13d004a1a3de9245dbfaf8ae6",
+      "D:\\Handwritten_Doc_OCR_253\\shadow_removal\\pilot_report.py": "aef6cb625e194ff6543bceaf08891b6130d528f703d430ed366b251f10d1949d",
+      "D:\\Handwritten_Doc_OCR_253\\shadow_removal\\report.py": "91b6910e505cde08c23eeb385f4028b597fb2f86d211358df7a0da8091ae26c3",
+      "D:\\Handwritten_Doc_OCR_253\\shadow_removal\\smoke.py": "95a17abc074e5462b575390adab9e16c0d65dbcadcc33ee7ebb9ea54db3f78fb",
+      "D:\\Handwritten_Doc_OCR_253\\shadow_removal\\study.py": "9763e55b9d8ad07e6ed0ed7c378071e3f8468a213a1e4ffe1c04a761da78eae8",
+      "D:\\Handwritten_Doc_OCR_253\\shadow_removal\\synthetic.py": "af6c0ebf6b659984481762ccfe1ec448f5bd83b5c561776a2e84de15fee5e607",
+      "D:\\Handwritten_Doc_OCR_253\\shadow_removal\\verify_model.py": "e8393db92b405a793649dc4e00203850a526fdd64b8fc6aceeb073276678682f"
+    },
+    "scope": "No test-set selection. Real unaligned PSNR/SSIM excluded. Line boxes require visual review."
+  }
+}

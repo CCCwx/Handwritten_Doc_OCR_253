@@ -1,0 +1,73 @@
+{
+  "cache_key": "a4d5a141494bd828bc480bb6a6b45bb27775cb269a8d4ed0d857c395a6a69964",
+  "reference": [
+    "This page is reserved for the final test of the system.",
+    "Its photograph will not be used to choose parameters.",
+    "A camera can lose focus even when the paper is flat",
+    "Motion may merge two thin strokes into a wider shape",
+    "Read the words minimum, running, clear, and close",
+    "The sample numbers are 204, 517, 860 and 932.",
+    "Does the restored image make the sentence easier to read?",
+    "The measured errors will help us answer that question."
+  ],
+  "predictions": [
+    "\" This page is reserved for the final rest of the person . It",
+    "\" It's photograph will not be used to choose pressure .",
+    "A camera can be found even who are paying a few . It",
+    "\" Medicare may recognise the three studies was a wider type of",
+    "Read the words minimum , running clear , and close",
+    "The sample numbers are soft , sir , who and you .",
+    "\" Does the restored image make the source error is not : \"",
+    "If the measured arrives will help us answer that you ever will"
+  ],
+  "line_boxes": [
+    [
+      4,
+      24,
+      1344,
+      121
+    ],
+    [
+      0,
+      121,
+      1344,
+      208
+    ],
+    [
+      72,
+      217,
+      1344,
+      317
+    ],
+    [
+      0,
+      328,
+      1344,
+      420
+    ],
+    [
+      63,
+      439,
+      1142,
+      527
+    ],
+    [
+      55,
+      532,
+      1036,
+      621
+    ],
+    [
+      0,
+      651,
+      1344,
+      736
+    ],
+    [
+      0,
+      754,
+      1344,
+      841
+    ]
+  ]
+}

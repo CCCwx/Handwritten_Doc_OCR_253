@@ -1,0 +1,93 @@
+{
+  "metrics": {
+    "sample_id": "writer1-p01-shadow-s1",
+    "page_id": "writer1-p01",
+    "kind": "real_shadow",
+    "pen": "ink",
+    "split": "tuning",
+    "method": "none",
+    "elapsed_ms": 0.0,
+    "psnr_db": null,
+    "ssim": null,
+    "cer": 0.06234413965087282,
+    "wer": 0.1506849315068493,
+    "pixel_metric_note": "Unaligned real photos; pixel metrics intentionally unavailable",
+    "char_errors": 25,
+    "char_count": 401,
+    "word_errors": 11,
+    "word_count": 73,
+    "raw_cer": 0.08536585365853659,
+    "raw_wer": 0.3835616438356164
+  },
+  "diagnostics": {},
+  "reference_lines": [
+    "I placed my notebook beside the window this morning",
+    "the small letters should remain separate and easy to read.",
+    "A thin line can disappear when the camera moves.",
+    "the words modern and corner contain narrow stroke.",
+    "Please keep the spaces between every pair of words.",
+    "There are 12 books, 35 notes, and 68 loose pages.",
+    "Can a clear photograph preserve a faint pencil mark?",
+    "We will compare each result with the original page."
+  ],
+  "predicted_lines": [
+    "A black my notebook beside the window this morning",
+    "He shall better should remain separate and easy to reach",
+    "to thin line can disappear when the camera moves .",
+    "the words remain and corner contain narrow stroke .",
+    "please keep the spaces between every pair of words .",
+    "There are no books , 35 notes , and 68 loose pages .",
+    "Cam a clear photograph piece a faint pencil mark ?",
+    "We will compare each result with the original page ."
+  ],
+  "line_boxes": [
+    [
+      100,
+      232,
+      1024,
+      315
+    ],
+    [
+      83,
+      335,
+      1096,
+      418
+    ],
+    [
+      77,
+      431,
+      1026,
+      506
+    ],
+    [
+      72,
+      520,
+      1037,
+      599
+    ],
+    [
+      71,
+      600,
+      981,
+      679
+    ],
+    [
+      64,
+      684,
+      991,
+      767
+    ],
+    [
+      66,
+      787,
+      1013,
+      873
+    ],
+    [
+      69,
+      889,
+      1000,
+      971
+    ]
+  ]
+}

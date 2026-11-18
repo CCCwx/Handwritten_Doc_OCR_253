@@ -1,0 +1,114 @@
+{
+  "metrics": {
+    "sample_id": "writer1-p06-synthetic-coverage-0p25",
+    "page_id": "writer1-p06",
+    "kind": "synthetic",
+    "writer": "Qianli Ma",
+    "device_model": "HUAWEI LIO-AN00",
+    "condition": "clear",
+    "edge": null,
+    "pen": "ink",
+    "split": "tuning",
+    "method": "none",
+    "elapsed_ms": 0.0,
+    "psnr_db": 16.4344845327815,
+    "ssim": 0.9354779720306396,
+    "cer": 0.02947845804988662,
+    "wer": 0.0875,
+    "pixel_metric_note": "Strictly aligned paired RGB, data_range=1",
+    "exact_match": false,
+    "char_errors": 13,
+    "char_count": 441,
+    "word_errors": 7,
+    "word_count": 80,
+    "raw_cer": 0.09090909090909091,
+    "raw_wer": 0.4375
+  },
+  "diagnostics": {},
+  "reference_lines": [
+    "The library opens early on Monday and closes",
+    "after sunset. I left a narrow notebook beside",
+    "the green reading lamp. Small letters need clear",
+    "spaces between their separate strokes. Our study",
+    "group will meet in room 218 at noon. Please bring",
+    "16 cards, 29 clips, and 43 paper sheets. Maria",
+    "wrote a short note near the bottom of the",
+    "page. A careful reader can distinguish modern",
+    "from corner and clear. Keep the original spelling",
+    "even when a sentence sounds unusual."
+  ],
+  "predicted_lines": [
+    "\" The Library opens early on Monday , and closes",
+    "\" after sunset . I left a narrow notebook beside",
+    "# she green reading lamp . Small letters need clear",
+    "\" spaces between their separate strokes . Our study",
+    "\" drama will meet in room 218 at noon . Please bring",
+    "To cards , 29clips , and 43 paper sheets . Maria",
+    "\" make a short note near the bottom of the",
+    "\" page . A careful reader can distinguish modern",
+    "# from corner and clear . Keep the original spelling",
+    "Seven when a sentence sounds unusual ."
+  ],
+  "line_boxes": [
+    [
+      34,
+      213,
+      1150,
+      276
+    ],
+    [
+      35,
+      276,
+      1138,
+      344
+    ],
+    [
+      36,
+      350,
+      1164,
+      410
+    ],
+    [
+      36,
+      410,
+      1198,
+      478
+    ],
+    [
+      37,
+      484,
+      1190,
+      546
+    ],
+    [
+      37,
+      546,
+      1155,
+      614
+    ],
+    [
+      38,
+      614,
+      1144,
+      680
+    ],
+    [
+      39,
+      682,
+      1150,
+      748
+    ],
+    [
+      39,
+      748,
+      1207,
+      814
+    ],
+    [
+      41,
+      818,
+      1228,
+      882
+    ]
+  ]
+}

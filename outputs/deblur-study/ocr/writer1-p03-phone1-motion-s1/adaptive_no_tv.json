@@ -1,0 +1,73 @@
+{
+  "cache_key": "cda1d1f9b7df366409a92ebea8920b3117887345a31d1ec33037798e16cb2ba4",
+  "reference": [
+    "This page is reserved for the final test of the system.",
+    "Its photograph will not be used to choose parameters.",
+    "A camera can lose focus even when the paper is flat",
+    "Motion may merge two thin strokes into a wider shape",
+    "Read the words minimum, running, clear, and close",
+    "The sample numbers are 204, 517, 860 and 932.",
+    "Does the restored image make the sentence easier to read?",
+    "The measured errors will help us answer that question."
+  ],
+  "predictions": [
+    "This program is concerned for the final test of the system",
+    "MR photograph will not be used to choose parameters .",
+    "A common can lose focus were when the proper is that",
+    "William may merge the third strikers into a wider stage",
+    "Round the words minimum , running , clear , and close",
+    "The sample numbers are 204,1571960 and 932.",
+    "Does the revered image make the sentence easier to read ?",
+    "The measured arms will help us answer that question ."
+  ],
+  "line_boxes": [
+    [
+      54,
+      24,
+      1203,
+      113
+    ],
+    [
+      41,
+      117,
+      978,
+      194
+    ],
+    [
+      45,
+      205,
+      1038,
+      292
+    ],
+    [
+      40,
+      309,
+      1125,
+      393
+    ],
+    [
+      34,
+      415,
+      1082,
+      496
+    ],
+    [
+      26,
+      503,
+      978,
+      587
+    ],
+    [
+      37,
+      618,
+      1170,
+      699
+    ],
+    [
+      24,
+      720,
+      1098,
+      799
+    ]
+  ]
+}

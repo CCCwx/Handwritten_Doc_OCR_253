@@ -1,0 +1,615 @@
+{
+  "schema": 1,
+  "pages": [
+    {
+      "page_id": "writer1-p01",
+      "writer": "writer1",
+      "device_model": "Sony a7C II",
+      "pen": "ink",
+      "split": "tuning",
+      "clean": "writer1-p01/clear.jpg",
+      "transcript": "writer1-p01/transcript.txt",
+      "transcript_verified": true,
+      "rotation_ccw": 90,
+      "crop": [
+        0,
+        0,
+        1,
+        0.75
+      ],
+      "clean_reused_from": "data\\deblur_capture_pilot\\writer1-p01\\clear.jpg",
+      "captures": [
+        {
+          "sample_id": "writer1-p01-shadow-s1",
+          "input": "writer1-p01/shadow_s1.jpg",
+          "severity": 1,
+          "edge": "soft",
+          "source": "unknown",
+          "rotation_ccw": 0,
+          "quality_note": "Lower-resolution JPEG; compression history unknown",
+          "line_boxes": [
+            [
+              100,
+              232,
+              1024,
+              315
+            ],
+            [
+              83,
+              335,
+              1096,
+              418
+            ],
+            [
+              77,
+              431,
+              1026,
+              506
+            ],
+            [
+              72,
+              520,
+              1037,
+              599
+            ],
+            [
+              71,
+              600,
+              981,
+              679
+            ],
+            [
+              64,
+              684,
+              991,
+              767
+            ],
+            [
+              66,
+              787,
+              1013,
+              873
+            ],
+            [
+              69,
+              889,
+              1000,
+              971
+            ]
+          ],
+          "line_boxes_review": "Source-only visual review before tuning/test, width 1280, page crop 0,0,1,0.75; fixed for all methods. Axis-aligned boxes retain some residual skew."
+        },
+        {
+          "sample_id": "writer1-p01-shadow-s2",
+          "input": "writer1-p01/shadow_s2.jpg",
+          "severity": 2,
+          "edge": "soft",
+          "source": "unknown",
+          "rotation_ccw": 0,
+          "quality_note": "Lower-resolution JPEG; compression history unknown",
+          "line_boxes": [
+            [
+              85,
+              147,
+              1059,
+              228
+            ],
+            [
+              85,
+              244,
+              1131,
+              328
+            ],
+            [
+              85,
+              340,
+              1062,
+              414
+            ],
+            [
+              85,
+              428,
+              1074,
+              505
+            ],
+            [
+              85,
+              505,
+              1018,
+              584
+            ],
+            [
+              112,
+              590,
+              1030,
+              669
+            ],
+            [
+              109,
+              689,
+              1052,
+              772
+            ],
+            [
+              113,
+              790,
+              1039,
+              874
+            ]
+          ],
+          "line_boxes_review": "Source-only visual review before tuning/test, width 1280, page crop 0,0,1,0.75; fixed for all methods. Axis-aligned boxes retain some residual skew."
+        },
+        {
+          "sample_id": "writer1-p01-shadow-s3",
+          "input": "writer1-p01/shadow_s3.jpg",
+          "severity": 3,
+          "edge": "soft",
+          "source": "unknown",
+          "rotation_ccw": 0,
+          "quality_note": "Lower-resolution JPEG; compression history unknown",
+          "line_boxes": [
+            [
+              98,
+              160,
+              1047,
+              259
+            ],
+            [
+              84,
+              254,
+              1125,
+              353
+            ],
+            [
+              63,
+              351,
+              1063,
+              434
+            ],
+            [
+              55,
+              434,
+              1083,
+              524
+            ],
+            [
+              42,
+              513,
+              1015,
+              600
+            ],
+            [
+              37,
+              607,
+              1050,
+              688
+            ],
+            [
+              26,
+              712,
+              1083,
+              798
+            ],
+            [
+              23,
+              821,
+              1079,
+              910
+            ]
+          ],
+          "line_boxes_review": "Source-only visual review before tuning/test, width 1280, page crop 0,0,1,0.75; fixed for all methods. Axis-aligned boxes retain some residual skew."
+        }
+      ],
+      "lens": "Tamron 28-200mm",
+      "same_physical_page_confirmed": true,
+      "device_scope": "User confirms new shadow photos; old clean-reference device not reconfirmed"
+    },
+    {
+      "page_id": "writer1-p02",
+      "writer": "writer1",
+      "device_model": "Sony a7C II",
+      "pen": "ink",
+      "split": "tuning",
+      "clean": "writer1-p02/clear.jpg",
+      "transcript": "writer1-p02/transcript.txt",
+      "transcript_verified": true,
+      "rotation_ccw": 90,
+      "crop": [
+        0,
+        0,
+        1,
+        0.75
+      ],
+      "clean_reused_from": "data\\deblur_capture_pilot\\writer1-p02\\clear.jpg",
+      "captures": [
+        {
+          "sample_id": "writer1-p02-shadow-s1",
+          "input": "writer1-p02/shadow_s1.jpg",
+          "severity": 1,
+          "edge": "soft",
+          "source": "unknown",
+          "rotation_ccw": 0,
+          "quality_note": "Visible shadow across text; visual line-box review required",
+          "line_boxes": [
+            [
+              80,
+              135,
+              1071,
+              249
+            ],
+            [
+              84,
+              237,
+              1042,
+              314
+            ],
+            [
+              84,
+              320,
+              1060,
+              397
+            ],
+            [
+              87,
+              404,
+              1085,
+              485
+            ],
+            [
+              81,
+              486,
+              1081,
+              568
+            ],
+            [
+              83,
+              592,
+              960,
+              672
+            ],
+            [
+              75,
+              678,
+              1024,
+              758
+            ],
+            [
+              75,
+              769,
+              1126,
+              854
+            ]
+          ],
+          "line_boxes_review": "Source-only visual review before tuning/test, width 1280, page crop 0,0,1,0.75; fixed for all methods. Axis-aligned boxes retain some residual skew."
+        },
+        {
+          "sample_id": "writer1-p02-shadow-s2",
+          "input": "writer1-p02/shadow_s2.jpg",
+          "severity": 2,
+          "edge": "soft",
+          "source": "unknown",
+          "rotation_ccw": 0,
+          "quality_note": "Visible shadow across text; visual line-box review required",
+          "line_boxes": [
+            [
+              90,
+              210,
+              1100,
+              323
+            ],
+            [
+              90,
+              310,
+              1070,
+              388
+            ],
+            [
+              90,
+              385,
+              1090,
+              468
+            ],
+            [
+              90,
+              470,
+              1110,
+              557
+            ],
+            [
+              80,
+              560,
+              1100,
+              638
+            ],
+            [
+              80,
+              660,
+              990,
+              744
+            ],
+            [
+              80,
+              750,
+              1050,
+              835
+            ],
+            [
+              70,
+              837,
+              1150,
+              940
+            ]
+          ],
+          "line_boxes_review": "Source-only visual review before tuning/test, width 1280, page crop 0,0,1,0.75; fixed for all methods. Axis-aligned boxes retain some residual skew."
+        },
+        {
+          "sample_id": "writer1-p02-shadow-s3",
+          "input": "writer1-p02/shadow_s3.jpg",
+          "severity": 3,
+          "edge": "soft",
+          "source": "unknown",
+          "rotation_ccw": 0,
+          "quality_note": "Visible shadow across text; visual line-box review required",
+          "line_boxes": [
+            [
+              52,
+              111,
+              1036,
+              199
+            ],
+            [
+              45,
+              194,
+              1006,
+              269
+            ],
+            [
+              50,
+              279,
+              1023,
+              354
+            ],
+            [
+              56,
+              365,
+              1047,
+              443
+            ],
+            [
+              53,
+              448,
+              1041,
+              525
+            ],
+            [
+              57,
+              556,
+              923,
+              631
+            ],
+            [
+              66,
+              642,
+              989,
+              717
+            ],
+            [
+              62,
+              731,
+              1084,
+              819
+            ]
+          ],
+          "line_boxes_review": "Source-only visual review before tuning/test, width 1280, page crop 0,0,1,0.75; fixed for all methods. Axis-aligned boxes retain some residual skew."
+        }
+      ],
+      "lens": "Tamron 28-200mm",
+      "same_physical_page_confirmed": true,
+      "device_scope": "User confirms new shadow photos; old clean-reference device not reconfirmed"
+    },
+    {
+      "page_id": "writer1-p03",
+      "writer": "writer1",
+      "device_model": "Sony a7C II",
+      "pen": "ink",
+      "split": "test",
+      "clean": "writer1-p03/clear.jpg",
+      "transcript": "writer1-p03/transcript.txt",
+      "transcript_verified": true,
+      "rotation_ccw": 90,
+      "crop": [
+        0,
+        0,
+        1,
+        0.75
+      ],
+      "clean_reused_from": "data\\deblur_capture_pilot\\writer1-p03\\clear.jpg",
+      "captures": [
+        {
+          "sample_id": "writer1-p03-shadow-s1",
+          "input": "writer1-p03/shadow_s1.jpg",
+          "severity": 1,
+          "edge": "soft",
+          "source": "unknown",
+          "rotation_ccw": 90,
+          "quality_note": "Visible shadow across text; visual line-box review required",
+          "line_boxes": [
+            [
+              121,
+              148,
+              1272,
+              238
+            ],
+            [
+              102,
+              237,
+              1050,
+              319
+            ],
+            [
+              103,
+              326,
+              1114,
+              425
+            ],
+            [
+              92,
+              430,
+              1198,
+              525
+            ],
+            [
+              79,
+              537,
+              1154,
+              631
+            ],
+            [
+              83,
+              633,
+              1044,
+              715
+            ],
+            [
+              69,
+              751,
+              1243,
+              835
+            ],
+            [
+              65,
+              855,
+              1149,
+              941
+            ]
+          ],
+          "line_boxes_review": "Source-only visual review before tuning/test, width 1280, page crop 0,0,1,0.75; fixed for all methods. Axis-aligned boxes retain some residual skew."
+        },
+        {
+          "sample_id": "writer1-p03-shadow-s2",
+          "input": "writer1-p03/shadow_s2.jpg",
+          "severity": 2,
+          "edge": "soft",
+          "source": "unknown",
+          "rotation_ccw": 90,
+          "quality_note": "Visible shadow across text; visual line-box review required",
+          "line_boxes": [
+            [
+              102,
+              108,
+              1264,
+              194
+            ],
+            [
+              88,
+              201,
+              1023,
+              279
+            ],
+            [
+              91,
+              295,
+              1082,
+              387
+            ],
+            [
+              85,
+              401,
+              1161,
+              489
+            ],
+            [
+              77,
+              508,
+              1112,
+              597
+            ],
+            [
+              83,
+              600,
+              1002,
+              681
+            ],
+            [
+              76,
+              714,
+              1192,
+              796
+            ],
+            [
+              74,
+              814,
+              1096,
+              898
+            ]
+          ],
+          "line_boxes_review": "Source-only visual review before tuning/test, width 1280, page crop 0,0,1,0.75; fixed for all methods. Axis-aligned boxes retain some residual skew."
+        },
+        {
+          "sample_id": "writer1-p03-shadow-s3",
+          "input": "writer1-p03/shadow_s3.jpg",
+          "severity": 3,
+          "edge": "soft",
+          "source": "unknown",
+          "rotation_ccw": 90,
+          "quality_note": "Visible shadow across text; visual line-box review required",
+          "line_boxes": [
+            [
+              105,
+              65,
+              1210,
+              174
+            ],
+            [
+              90,
+              174,
+              1005,
+              254
+            ],
+            [
+              90,
+              260,
+              1060,
+              352
+            ],
+            [
+              85,
+              355,
+              1130,
+              453
+            ],
+            [
+              80,
+              458,
+              1085,
+              553
+            ],
+            [
+              80,
+              557,
+              985,
+              639
+            ],
+            [
+              60,
+              665,
+              1160,
+              751
+            ],
+            [
+              60,
+              758,
+              1070,
+              845
+            ]
+          ],
+          "line_boxes_review": "Source-only visual review before tuning/test, width 1280, page crop 0,0,1,0.75; fixed for all methods. Axis-aligned boxes retain some residual skew."
+        }
+      ],
+      "lens": "Tamron 28-200mm",
+      "same_physical_page_confirmed": true,
+      "device_scope": "User confirms new shadow photos; old clean-reference device not reconfirmed"
+    }
+  ],
+  "notes": "Three-page ink-only pilot authorized by user; no pencil validation. p01/p02 tuning, p03 test; same page variants stay together. Nominal severity is not measured darkness. Device/source not inferred."
+}

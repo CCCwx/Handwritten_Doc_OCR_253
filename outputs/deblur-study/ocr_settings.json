@@ -1,0 +1,11 @@
+{
+  "model": "microsoft/trocr-base-handwritten",
+  "path": "D:\\Handwritten_Doc_OCR_253\\weights\\trocr",
+  "device": "cuda",
+  "dtype": "float32",
+  "num_beams": 1,
+  "do_sample": false,
+  "max_new_tokens": 96,
+  "batch_size": 8,
+  "input": "unaltered line crops replicated to RGB; standard TrOCR processor; no OCR fine tuning"
+}

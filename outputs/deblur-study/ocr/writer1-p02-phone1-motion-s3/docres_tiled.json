@@ -1,0 +1,73 @@
+{
+  "cache_key": "aed69778644728fcef0ead8c51c085493cfe27e3897b42ee58e41740fdaa5b97",
+  "reference": [
+    "Today I wrote these sentences with a sharpened pencil",
+    "Some marks are light while other marks are darker.",
+    "The letters e and c have only a small differences.",
+    "A short gap may close when the image become blurred",
+    "My friend will bring a ruler, a pen and a notebook.",
+    "The meeting begins at 9:15 and ends at 10:30.",
+    "We need the exact words, including punctuation marks",
+    "Every photograph must show the same handwritten content."
+  ],
+  "predictions": [
+    "Although it would be seen resources with a widespread period",
+    "than women and despite white white snakes are darker",
+    "than bottom a good of less only in small differences .",
+    "MR allowed your way which when the same decree blurred",
+    "http forward will bring a man's , in turn and a rive-break .",
+    "When amusing happens not quite made words at 10.30 .",
+    "While would the annual results , including punctuation most",
+    "Among photographs must then the same handwritten century ."
+  ],
+  "line_boxes": [
+    [
+      30,
+      24,
+      1079,
+      126
+    ],
+    [
+      26,
+      114,
+      1052,
+      204
+    ],
+    [
+      24,
+      197,
+      1089,
+      293
+    ],
+    [
+      41,
+      289,
+      1104,
+      386
+    ],
+    [
+      41,
+      378,
+      1105,
+      468
+    ],
+    [
+      39,
+      491,
+      999,
+      584
+    ],
+    [
+      59,
+      581,
+      1069,
+      675
+    ],
+    [
+      55,
+      677,
+      1181,
+      771
+    ]
+  ]
+}

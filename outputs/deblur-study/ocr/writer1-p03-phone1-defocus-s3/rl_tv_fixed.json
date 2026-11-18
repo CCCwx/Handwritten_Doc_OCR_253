@@ -1,0 +1,73 @@
+{
+  "cache_key": "4f89b753621cecdce505bbd2a634411f368c4ad2411ad5bca546fd86facd71e1",
+  "reference": [
+    "This page is reserved for the final test of the system.",
+    "Its photograph will not be used to choose parameters.",
+    "A camera can lose focus even when the paper is flat",
+    "Motion may merge two thin strokes into a wider shape",
+    "Read the words minimum, running, clear, and close",
+    "The sample numbers are 204, 517, 860 and 932.",
+    "Does the restored image make the sentence easier to read?",
+    "The measured errors will help us answer that question."
+  ],
+  "predictions": [
+    "In the years he announced that that it would be found in",
+    "\" What the first appearance was the first appearance of the American American American",
+    "\" What the most important feature names have the purpose of the",
+    "A few different among teenagers have also been used to be a number of articles",
+    "\" It would be made into a number of successing a number of words about them and to",
+    "Other people members who were very able into",
+    "A few months were made through a number of number of ships that were built in the",
+    "Atherton pronounced a number of books that are created that it was"
+  ],
+  "line_boxes": [
+    [
+      0,
+      24,
+      1344,
+      124
+    ],
+    [
+      0,
+      119,
+      1344,
+      207
+    ],
+    [
+      0,
+      214,
+      1344,
+      313
+    ],
+    [
+      0,
+      323,
+      1344,
+      414
+    ],
+    [
+      0,
+      430,
+      1344,
+      521
+    ],
+    [
+      54,
+      522,
+      992,
+      615
+    ],
+    [
+      0,
+      640,
+      1344,
+      728
+    ],
+    [
+      0,
+      742,
+      1344,
+      831
+    ]
+  ]
+}

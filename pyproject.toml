@@ -24,9 +24,13 @@ research = [
 
 [project.scripts]
 deblur = "deblurring.cli:main"
+deshadow = "shadow_removal.cli:main"
 
 [tool.setuptools.packages.find]
-include = ["framework*", "deblurring*"]
+include = ["framework*", "deblurring*", "shadow_removal*"]
 
 [tool.pytest.ini_options]
-testpaths = ["deblurring/tests", "framework/tests"]
+testpaths = ["deblurring/tests", "framework/tests", "shadow_removal/tests"]
+
+[tool.setuptools.package-data]
+shadow_removal = ["configs/*.json"]

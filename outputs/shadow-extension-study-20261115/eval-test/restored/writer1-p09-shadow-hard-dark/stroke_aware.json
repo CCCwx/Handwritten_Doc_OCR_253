@@ -1,0 +1,133 @@
+{
+  "metrics": {
+    "sample_id": "writer1-p09-shadow-hard-dark",
+    "page_id": "writer1-p09",
+    "kind": "real_shadow",
+    "writer": "Qile Zhang",
+    "device_model": "iPhone 16 Pro",
+    "condition": "shadow_hard_dark",
+    "edge": "visible_boundary_with_finite_penumbra",
+    "pen": "ink",
+    "split": "test",
+    "method": "stroke_aware",
+    "elapsed_ms": 516.9924000001629,
+    "psnr_db": null,
+    "ssim": null,
+    "cer": 0.016913319238900635,
+    "wer": 0.03614457831325301,
+    "pixel_metric_note": "Unaligned real photos; pixel metrics intentionally unavailable",
+    "char_errors": 8,
+    "char_count": 473,
+    "word_errors": 3,
+    "word_count": 83,
+    "raw_cer": 0.045548654244306416,
+    "raw_wer": 0.25301204819277107
+  },
+  "diagnostics": {
+    "stroke_width_px": 4.0,
+    "stroke_samples": 22038,
+    "initial_mask_fraction": 0.08431227189781022,
+    "stroke_evidence_valid": true,
+    "config": {
+      "method": "stroke_aware",
+      "window": 31,
+      "smooth_sigma": 3.0,
+      "adaptive_window": true,
+      "protect_text": true,
+      "per_channel": true,
+      "stroke_multiplier": 6.0,
+      "sauvola_k": 0.15,
+      "gamma": 1.0,
+      "percentile": 95.0,
+      "epsilon": 0.0001,
+      "max_gain": 8.0
+    },
+    "window_px": 23,
+    "text_protection_used": true,
+    "per_channel_used": true,
+    "mask_fraction": 0.18552349452554745,
+    "paper_reference": [
+      0.5178137421607971,
+      0.48335710167884827,
+      0.3804137408733368
+    ],
+    "gamma_used": 1.0,
+    "max_gain_before_cap": 43.6431999206543,
+    "max_gain_used": 8.0,
+    "clipped_fraction_before_output": 0.0,
+    "u": 0.33276817202568054,
+    "u_region": "input ROI excluding candidate text; estimated background luminance",
+    "warnings": [],
+    "interpolation": "nearest valid paper then closing and Gaussian"
+  },
+  "reference_lines": [
+    "The morning train arrived beside a narrow covered platform.",
+    "Several travelers compared their notes before the next departure.",
+    "Emma placed a small camera inside the front pocket of her bag.",
+    "Our tickets show seats 206, 418 and 735 for this journey.",
+    "A round mark and an open curve can be easy to confuse.",
+    "The written route passes through Mill Road and Central Avenue.",
+    "Please leave enough room between neighboring words and numbers.",
+    "We reached the station at 12:35 and walked home before lunch."
+  ],
+  "predicted_lines": [
+    "The morning train arrived beside a narrow covered platform .",
+    "Several travelers compared their notes before the next departure .",
+    "Emma placed a small camera inside the front pocket of her bag .",
+    "Our tickets show seats zob.a18 and . T.S. for this journey -",
+    "A round mark and an open curve can be easy to confuse .",
+    "The written route passes through Mill Road and Central Avenue .",
+    "Please leave enough room between neighboring words and numbers .",
+    "We reached the station at 12.35 and walked home before lunch ."
+  ],
+  "line_boxes": [
+    [
+      96,
+      105,
+      1136,
+      178
+    ],
+    [
+      54,
+      176,
+      1116,
+      229
+    ],
+    [
+      69,
+      231,
+      1136,
+      282
+    ],
+    [
+      65,
+      282,
+      1065,
+      335
+    ],
+    [
+      67,
+      337,
+      1086,
+      390
+    ],
+    [
+      69,
+      384,
+      1163,
+      443
+    ],
+    [
+      55,
+      438,
+      1193,
+      498
+    ],
+    [
+      50,
+      493,
+      1162,
+      553
+    ]
+  ]
+}

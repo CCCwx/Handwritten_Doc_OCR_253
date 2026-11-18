@@ -1,0 +1,135 @@
+{
+  "inspection_only": true,
+  "live_collection_updated": false,
+  "selection": [
+    {
+      "page_id": "writer1-p06",
+      "writer": "Qianli Ma",
+      "split": "tuning",
+      "condition": "clear",
+      "path": "data\\shadow_capture_extension\\writer1-p06\\clear_p1.jpg",
+      "status": "candidate_for_future_experiment_after_annotation_preparation_and_user_start_instruction"
+    },
+    {
+      "page_id": "writer1-p06",
+      "writer": "Qianli Ma",
+      "split": "tuning",
+      "condition": "shadow_soft",
+      "path": "data\\shadow_capture_extension\\writer1-p06\\shadow_soft_p1.jpg",
+      "status": "candidate_for_future_experiment_after_annotation_preparation_and_user_start_instruction"
+    },
+    {
+      "page_id": "writer1-p06",
+      "writer": "Qianli Ma",
+      "split": "tuning",
+      "condition": "shadow_hard",
+      "path": "data\\shadow_capture_extension\\writer1-p06\\shadow_hard_p1.jpg",
+      "status": "candidate_for_future_experiment_after_annotation_preparation_and_user_start_instruction"
+    },
+    {
+      "page_id": "writer1-p06",
+      "writer": "Qianli Ma",
+      "split": "tuning",
+      "condition": "shadow_hard_dark",
+      "path": "data\\shadow_capture_extension\\writer1-p06\\shadow_hard_dark_p1.jpg",
+      "status": "provenance_pending_exclude_from_primary_real_result"
+    },
+    {
+      "page_id": "writer1-p07",
+      "writer": "Qianli Ma",
+      "split": "tuning",
+      "condition": "clear",
+      "path": "data\\shadow_capture_extension\\writer1-p07\\clear_p2.jpg",
+      "status": "candidate_for_future_experiment_after_annotation_preparation_and_user_start_instruction"
+    },
+    {
+      "page_id": "writer1-p07",
+      "writer": "Qianli Ma",
+      "split": "tuning",
+      "condition": "shadow_soft",
+      "path": "data\\shadow_capture_extension\\writer1-p07\\shadow_soft_p2.jpg",
+      "status": "candidate_for_future_experiment_after_annotation_preparation_and_user_start_instruction"
+    },
+    {
+      "page_id": "writer1-p07",
+      "writer": "Qianli Ma",
+      "split": "tuning",
+      "condition": "shadow_hard",
+      "path": "data\\shadow_capture_extension\\writer1-p07\\shadow_hard_p2.jpg",
+      "status": "candidate_for_future_experiment_after_annotation_preparation_and_user_start_instruction"
+    },
+    {
+      "page_id": "writer1-p07",
+      "writer": "Qianli Ma",
+      "split": "tuning",
+      "condition": "shadow_hard_dark",
+      "path": "data\\shadow_capture_extension\\writer1-p07\\shadow_hard_dark_p2.jpg",
+      "status": "provenance_pending_exclude_from_primary_real_result"
+    },
+    {
+      "page_id": "writer1-p08",
+      "writer": "Qile Zhang",
+      "split": "test",
+      "condition": "clear",
+      "path": "data\\shadow_capture_extension\\writer1-p08\\clear_p3.JPG",
+      "status": "candidate_for_future_experiment_after_annotation_preparation_and_user_start_instruction"
+    },
+    {
+      "page_id": "writer1-p08",
+      "writer": "Qile Zhang",
+      "split": "test",
+      "condition": "shadow_soft",
+      "path": "data\\shadow_capture_extension\\writer1-p08\\shadow_soft_p3.JPG",
+      "status": "candidate_for_future_experiment_after_annotation_preparation_and_user_start_instruction"
+    },
+    {
+      "page_id": "writer1-p08",
+      "writer": "Qile Zhang",
+      "split": "test",
+      "condition": "shadow_hard",
+      "path": "data\\shadow_capture_extension\\writer1-p08\\shadow_hard.jpg",
+      "status": "candidate_for_future_experiment_after_annotation_preparation_and_user_start_instruction"
+    },
+    {
+      "page_id": "writer1-p08",
+      "writer": "Qile Zhang",
+      "split": "test",
+      "condition": "shadow_hard_dark",
+      "path": "data\\shadow_capture_extension\\writer1-p08\\shadow_hard_dark.jpg",
+      "status": "candidate_for_future_experiment_after_annotation_preparation_and_user_start_instruction"
+    },
+    {
+      "page_id": "writer1-p09",
+      "writer": "Qile Zhang",
+      "split": "test",
+      "condition": "clear",
+      "path": "data\\shadow_capture_extension\\writer1-p09\\clear_p4.JPG",
+      "status": "candidate_for_future_experiment_after_annotation_preparation_and_user_start_instruction"
+    },
+    {
+      "page_id": "writer1-p09",
+      "writer": "Qile Zhang",
+      "split": "test",
+      "condition": "shadow_soft",
+      "path": "data\\shadow_capture_extension\\writer1-p09\\shadow_soft_p4.JPG",
+      "status": "candidate_for_future_experiment_after_annotation_preparation_and_user_start_instruction"
+    },
+    {
+      "page_id": "writer1-p09",
+      "writer": "Qile Zhang",
+      "split": "test",
+      "condition": "shadow_hard",
+      "path": "data\\shadow_capture_extension\\writer1-p09\\shadow_hard.jpg",
+      "status": "candidate_for_future_experiment_after_annotation_preparation_and_user_start_instruction"
+    },
+    {
+      "page_id": "writer1-p09",
+      "writer": "Qile Zhang",
+      "split": "test",
+      "condition": "shadow_hard_dark",
+      "path": "data\\shadow_capture_extension\\writer1-p09\\shadow_hard_dark.jpg",
+      "status": "candidate_for_future_experiment_after_annotation_preparation_and_user_start_instruction"
+    }
+  ],
+  "older_p08_p09_shadow_versions": "Retain as archived/auxiliary captures; do not count as new independent pages."
+}

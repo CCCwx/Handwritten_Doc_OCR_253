@@ -1,0 +1,73 @@
+{
+  "cache_key": "c01dab05481a39a07ff585d6e36bbb8f6af8974e7b60fccc0650596cb09b90cd",
+  "reference": [
+    "This page is reserved for the final test of the system.",
+    "Its photograph will not be used to choose parameters.",
+    "A camera can lose focus even when the paper is flat",
+    "Motion may merge two thin strokes into a wider shape",
+    "Read the words minimum, running, clear, and close",
+    "The sample numbers are 204, 517, 860 and 932.",
+    "Does the restored image make the sentence easier to read?",
+    "The measured errors will help us answer that question."
+  ],
+  "predictions": [
+    "\" That page to succeed for the final end of the years . It",
+    "\" It's photographs must not be used to choose pressure ...",
+    "\" It's a member of the American American Government and Company in July 1891",
+    "\" It does not enjoy enough and these species can be used here . It is",
+    "\" It'll Remember with the American anniversary of the first class of the",
+    "The couple makes an own way that it has",
+    "\" There who remained stronger under the summer course to find \" it",
+    "\" He published several well half in a small part of the"
+  ],
+  "line_boxes": [
+    [
+      0,
+      24,
+      1344,
+      124
+    ],
+    [
+      0,
+      119,
+      1344,
+      207
+    ],
+    [
+      0,
+      214,
+      1344,
+      313
+    ],
+    [
+      0,
+      323,
+      1344,
+      414
+    ],
+    [
+      0,
+      430,
+      1344,
+      521
+    ],
+    [
+      54,
+      522,
+      992,
+      615
+    ],
+    [
+      0,
+      640,
+      1344,
+      728
+    ],
+    [
+      0,
+      742,
+      1344,
+      831
+    ]
+  ]
+}

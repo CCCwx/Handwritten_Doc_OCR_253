@@ -1,0 +1,179 @@
+{
+  "ready_for_export": true,
+  "page_count": 3,
+  "expected_photos": 21,
+  "readable_photos": 21,
+  "issues": [],
+  "warnings": [],
+  "files": [
+    {
+      "page_id": "writer1-p01",
+      "label": "clean",
+      "path": "writer1-p01/clear.jpg",
+      "width": 3504,
+      "height": 2336,
+      "sha256": "8d1d5901e3aecbeb50e09b6d8bf04394f61a60d87bf95aefda46dc808fc96420"
+    },
+    {
+      "page_id": "writer1-p01",
+      "label": "writer1-p01-phone1-defocus-s1",
+      "path": "writer1-p01/defocus_s1.jpg",
+      "width": 3504,
+      "height": 2336,
+      "sha256": "15825b06ae492494496d6067934aaf6d0e9fdb1bb5e9f7be76bf6e2de90190c2"
+    },
+    {
+      "page_id": "writer1-p01",
+      "label": "writer1-p01-phone1-defocus-s2",
+      "path": "writer1-p01/defocus_s2.jpg",
+      "width": 3504,
+      "height": 2336,
+      "sha256": "35d7bb37522804110651cb60fdab1edb98ea9bfbbb951ad89c0071a3ad8528b9"
+    },
+    {
+      "page_id": "writer1-p01",
+      "label": "writer1-p01-phone1-defocus-s3",
+      "path": "writer1-p01/defocus_s3.jpg",
+      "width": 3504,
+      "height": 2336,
+      "sha256": "bf9880aca7d1b1305ef0516f2577b4e33f000d3e71045950c3b9856869636894"
+    },
+    {
+      "page_id": "writer1-p01",
+      "label": "writer1-p01-phone1-motion-s1",
+      "path": "writer1-p01/motion_s1.jpg",
+      "width": 3504,
+      "height": 2336,
+      "sha256": "7ca630ea60d14329deae43e368bf088001611f64e32e26cae7d23b2dd49171b5"
+    },
+    {
+      "page_id": "writer1-p01",
+      "label": "writer1-p01-phone1-motion-s2",
+      "path": "writer1-p01/motion_s2.jpg",
+      "width": 3504,
+      "height": 2336,
+      "sha256": "b3403183f11ed4002c217b9b14b6f6390c9888a0d14e0b60e124b2f98be4d255"
+    },
+    {
+      "page_id": "writer1-p01",
+      "label": "writer1-p01-phone1-motion-s3",
+      "path": "writer1-p01/motion_s3.jpg",
+      "width": 3504,
+      "height": 2336,
+      "sha256": "ee35097ad58e133e66a7d4b71827bc43a88e7f0917ad92f1f3ca5921629f3b88"
+    },
+    {
+      "page_id": "writer1-p02",
+      "label": "clean",
+      "path": "writer1-p02/clear.jpg",
+      "width": 3504,
+      "height": 2336,
+      "sha256": "414c767a75eb7c76d27f4f15721f3a66f2caaa977516414afb1380e49bd49ef6"
+    },
+    {
+      "page_id": "writer1-p02",
+      "label": "writer1-p02-phone1-defocus-s1",
+      "path": "writer1-p02/defocus_s1.jpg",
+      "width": 3504,
+      "height": 2336,
+      "sha256": "ba718460b74a89e844a06b2cce8e302c6772659921f737d5c704c4582cf30222"
+    },
+    {
+      "page_id": "writer1-p02",
+      "label": "writer1-p02-phone1-defocus-s2",
+      "path": "writer1-p02/defocus_s2.jpg",
+      "width": 3504,
+      "height": 2336,
+      "sha256": "3b9402e5c00506699089215102fec80cc9045835e44dcb68dd8d42244a154f63"
+    },
+    {
+      "page_id": "writer1-p02",
+      "label": "writer1-p02-phone1-defocus-s3",
+      "path": "writer1-p02/defocus_s3.jpg",
+      "width": 3504,
+      "height": 2336,
+      "sha256": "93f712b4ff9efa415b1beef795d4650488d9b1c45eccade524b1c86bd6da5944"
+    },
+    {
+      "page_id": "writer1-p02",
+      "label": "writer1-p02-phone1-motion-s1",
+      "path": "writer1-p02/motion_s1.jpg",
+      "width": 3504,
+      "height": 2336,
+      "sha256": "60263e4170193b3bdede6f313f44cbdb489c0ab88f4ade9af755a05a8d7cf66c"
+    },
+    {
+      "page_id": "writer1-p02",
+      "label": "writer1-p02-phone1-motion-s2",
+      "path": "writer1-p02/motion_s2.jpg",
+      "width": 3504,
+      "height": 2336,
+      "sha256": "eaa56f0019014197732ad6ea4be8b0d8181d7fd21e4683c9040808743e0a475d"
+    },
+    {
+      "page_id": "writer1-p02",
+      "label": "writer1-p02-phone1-motion-s3",
+      "path": "writer1-p02/motion_s3.jpg",
+      "width": 3504,
+      "height": 2336,
+      "sha256": "b868fa12cc16f44e55aede06b376a06173e77972bda155de2bb773683ebf66b5"
+    },
+    {
+      "page_id": "writer1-p03",
+      "label": "clean",
+      "path": "writer1-p03/clear.jpg",
+      "width": 3504,
+      "height": 2336,
+      "sha256": "02280996a8199b45d79d14cfebdaa8873bf4652e0ffdc3827e8b4434077ea5c2"
+    },
+    {
+      "page_id": "writer1-p03",
+      "label": "writer1-p03-phone1-defocus-s1",
+      "path": "writer1-p03/defocus_s1.jpg",
+      "width": 3504,
+      "height": 2336,
+      "sha256": "1873315fde4ba6238dbb18d1451683b32b7cd7ca09232f0b8b2f3781fdb841c6"
+    },
+    {
+      "page_id": "writer1-p03",
+      "label": "writer1-p03-phone1-defocus-s2",
+      "path": "writer1-p03/defocus_s2.jpg",
+      "width": 3504,
+      "height": 2336,
+      "sha256": "da74e0f2447272e19daa4fc8f5b93b063eb712c730e960f538937473bffb34b0"
+    },
+    {
+      "page_id": "writer1-p03",
+      "label": "writer1-p03-phone1-defocus-s3",
+      "path": "writer1-p03/defocus_s3.jpg",
+      "width": 3504,
+      "height": 2336,
+      "sha256": "c1d0c3d7a7cf736d7d384a94a5affaf87a3abf9d81bd17fb1f0d77c32e44ad4b"
+    },
+    {
+      "page_id": "writer1-p03",
+      "label": "writer1-p03-phone1-motion-s1",
+      "path": "writer1-p03/motion_s1.jpg",
+      "width": 3504,
+      "height": 2336,
+      "sha256": "bb48e80fb36c3d5868901d10ee167101fdef7f4f4417803485efdbdfabda5382"
+    },
+    {
+      "page_id": "writer1-p03",
+      "label": "writer1-p03-phone1-motion-s2",
+      "path": "writer1-p03/motion_s2.jpg",
+      "width": 3504,
+      "height": 2336,
+      "sha256": "2db02be9fd8e1a866bd0bc50c2c67d074c5efb4c59ecea47a27eb25c2a5b87e3"
+    },
+    {
+      "page_id": "writer1-p03",
+      "label": "writer1-p03-phone1-motion-s3",
+      "path": "writer1-p03/motion_s3.jpg",
+      "width": 3504,
+      "height": 2336,
+      "sha256": "6028a6fbb71a49be6284a04deb365ee7ff54725491af23a7eead65b2d565d151"
+    }
+  ],
+  "note": "Checks completeness and exact file duplicates, not blur severity, transcript accuracy or alignment"
+}

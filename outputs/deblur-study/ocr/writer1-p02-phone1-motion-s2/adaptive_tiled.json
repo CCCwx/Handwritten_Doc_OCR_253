@@ -1,0 +1,73 @@
+{
+  "cache_key": "ed9a9de3dea197b5447b3884ddbd9303af3a8bec200e1bba006ccfb881e14ac9",
+  "reference": [
+    "Today I wrote these sentences with a sharpened pencil",
+    "Some marks are light while other marks are darker.",
+    "The letters e and c have only a small differences.",
+    "A short gap may close when the image become blurred",
+    "My friend will bring a ruler, a pen and a notebook.",
+    "The meeting begins at 9:15 and ends at 10:30.",
+    "We need the exact words, including punctuation marks",
+    "Every photograph must show the same handwritten content."
+  ],
+  "predictions": [
+    "Today I make there was no reason with a different period",
+    "There was also begun with the ranks of which it",
+    "the letter ends to the city in rural Africans . \"",
+    "A short gap may also add it more more shared",
+    "top friend will bring a mess , a man and a musical",
+    "The meeting begins in 1958 and ends at Miss",
+    "We need to count much , making possession and",
+    "Every photograph must also be sure tomorrow causes"
+  ],
+  "line_boxes": [
+    [
+      105,
+      24,
+      1218,
+      113
+    ],
+    [
+      5,
+      107,
+      1344,
+      194
+    ],
+    [
+      97,
+      202,
+      1344,
+      288
+    ],
+    [
+      114,
+      293,
+      1238,
+      388
+    ],
+    [
+      112,
+      388,
+      1236,
+      475
+    ],
+    [
+      108,
+      508,
+      1101,
+      594
+    ],
+    [
+      128,
+      602,
+      1179,
+      687
+    ],
+    [
+      127,
+      701,
+      1293,
+      792
+    ]
+  ]
+}

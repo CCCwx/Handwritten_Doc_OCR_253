@@ -1,0 +1,13 @@
+{
+  "sources_sha256": {
+    "outputs/shadow-study-20261114/eval-tuning/metrics.json": "a0306c0c7a254ad38ece45442aef7bc5885fd2de3add2ee9a6b219cfdeab4c44",
+    "outputs/shadow-study-20261114/eval-test/metrics.json": "b4040e0044606dc5cd5ab2f543b2f4754053c68d57eda4d6361a008ebf44719b",
+    "outputs/shadow-study-20261114/synthetic/records.json": "448402ab7fc7283e4e1af8f67f62da525b7aab1a5ac9f99ecf868a5042a41c01",
+    "outputs/shadow-study-20261114/tuning-final/frozen.json": "e9fa88efacc94609f27f739d93f61edc6e014f592ed9bff10fb087232718bde7",
+    "outputs/shadow-extension-study-20261115/eval-tuning/metrics.json": "c44a198ecdce60b6d38929a4dc16f53608ca03d3f028579b38ba10e5577201f8",
+    "outputs/shadow-extension-study-20261115/eval-test/metrics.json": "fdad57340978e5ae980cd04a5ac875329f1c72f6009e114390e959bcfaf58933",
+    "outputs/shadow-extension-study-20261115/synthetic-final/records.json": "ed4ec08fe8bc57c611c4a45ac9fb75050d9b7d781812ada535092313a14578ca",
+    "outputs/shadow-extension-study-20261115/tuning-final/frozen.json": "3d8b28495ea5244cffb17145e691e8886608a45dcc575ed3f3a10f357855c8f9"
+  },
+  "note": "Saved metrics copied without recomputing restoration or OCR; full image outputs remain local."
+}

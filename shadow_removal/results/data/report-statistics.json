@@ -1,0 +1,467 @@
+{
+  "real_test": {
+    "pilot": {
+      "none": {
+        "photos": 3,
+        "pages": 1,
+        "char_errors": 98,
+        "char_count": 1218,
+        "word_errors": 42,
+        "word_count": 231,
+        "cer": 0.08045977011494253,
+        "wer": 0.18181818181818182,
+        "psnr_db": null,
+        "ssim": null
+      },
+      "fixed": {
+        "photos": 3,
+        "pages": 1,
+        "char_errors": 14,
+        "char_count": 1218,
+        "word_errors": 14,
+        "word_count": 231,
+        "cer": 0.011494252873563218,
+        "wer": 0.06060606060606061,
+        "psnr_db": null,
+        "ssim": null
+      },
+      "stroke_aware": {
+        "photos": 3,
+        "pages": 1,
+        "char_errors": 15,
+        "char_count": 1218,
+        "word_errors": 14,
+        "word_count": 231,
+        "cer": 0.012315270935960592,
+        "wer": 0.06060606060606061,
+        "psnr_db": null,
+        "ssim": null
+      },
+      "docres": {
+        "photos": 3,
+        "pages": 1,
+        "char_errors": 11,
+        "char_count": 1218,
+        "word_errors": 13,
+        "word_count": 231,
+        "cer": 0.0090311986863711,
+        "wer": 0.05627705627705628,
+        "psnr_db": null,
+        "ssim": null
+      }
+    },
+    "extension": {
+      "none": {
+        "photos": 6,
+        "pages": 2,
+        "char_errors": 74,
+        "char_count": 2727,
+        "word_errors": 38,
+        "word_count": 498,
+        "cer": 0.027136046938027136,
+        "wer": 0.07630522088353414,
+        "psnr_db": null,
+        "ssim": null
+      },
+      "fixed": {
+        "photos": 6,
+        "pages": 2,
+        "char_errors": 56,
+        "char_count": 2727,
+        "word_errors": 32,
+        "word_count": 498,
+        "cer": 0.020535386872020535,
+        "wer": 0.0642570281124498,
+        "psnr_db": null,
+        "ssim": null
+      },
+      "stroke_aware": {
+        "photos": 6,
+        "pages": 2,
+        "char_errors": 61,
+        "char_count": 2727,
+        "word_errors": 33,
+        "word_count": 498,
+        "cer": 0.022368903557022368,
+        "wer": 0.06626506024096386,
+        "psnr_db": null,
+        "ssim": null
+      },
+      "docres": {
+        "photos": 6,
+        "pages": 2,
+        "char_errors": 63,
+        "char_count": 2727,
+        "word_errors": 35,
+        "word_count": 498,
+        "cer": 0.0231023102310231,
+        "wer": 0.07028112449799197,
+        "psnr_db": null,
+        "ssim": null
+      }
+    }
+  },
+  "synthetic_test": {
+    "pilot": {
+      "none": {
+        "photos": 7,
+        "pages": 1,
+        "char_errors": 206,
+        "char_count": 2842,
+        "word_errors": 91,
+        "word_count": 539,
+        "cer": 0.07248416608022519,
+        "wer": 0.16883116883116883,
+        "psnr_db": 15.686572705224693,
+        "ssim": 0.8699189679963248
+      },
+      "fixed": {
+        "photos": 7,
+        "pages": 1,
+        "char_errors": 41,
+        "char_count": 2842,
+        "word_errors": 34,
+        "word_count": 539,
+        "cer": 0.014426460239268121,
+        "wer": 0.06307977736549165,
+        "psnr_db": 17.19420307053404,
+        "ssim": 0.937163097517831
+      },
+      "stroke_aware": {
+        "photos": 7,
+        "pages": 1,
+        "char_errors": 39,
+        "char_count": 2842,
+        "word_errors": 31,
+        "word_count": 539,
+        "cer": 0.013722730471498945,
+        "wer": 0.0575139146567718,
+        "psnr_db": 17.609102105510203,
+        "ssim": 0.9361415931156704
+      },
+      "docres": {
+        "photos": 7,
+        "pages": 1,
+        "char_errors": 44,
+        "char_count": 2842,
+        "word_errors": 32,
+        "word_count": 539,
+        "cer": 0.015482054890921885,
+        "wer": 0.059369202226345084,
+        "psnr_db": 18.006492116185417,
+        "ssim": 0.9400952884129116
+      }
+    },
+    "extension": {
+      "none": {
+        "photos": 14,
+        "pages": 2,
+        "char_errors": 236,
+        "char_count": 6363,
+        "word_errors": 120,
+        "word_count": 1162,
+        "cer": 0.03708942322803709,
+        "wer": 0.10327022375215146,
+        "psnr_db": 17.49389174977623,
+        "ssim": 0.8625957284654889
+      },
+      "fixed": {
+        "photos": 14,
+        "pages": 2,
+        "char_errors": 140,
+        "char_count": 6363,
+        "word_errors": 89,
+        "word_count": 1162,
+        "cer": 0.022002200220022004,
+        "wer": 0.076592082616179,
+        "psnr_db": 18.495999969884945,
+        "ssim": 0.8897972915853772
+      },
+      "stroke_aware": {
+        "photos": 14,
+        "pages": 2,
+        "char_errors": 147,
+        "char_count": 6363,
+        "word_errors": 88,
+        "word_count": 1162,
+        "cer": 0.0231023102310231,
+        "wer": 0.0757314974182444,
+        "psnr_db": 22.11869438598212,
+        "ssim": 0.9089552972997937
+      },
+      "docres": {
+        "photos": 14,
+        "pages": 2,
+        "char_errors": 139,
+        "char_count": 6363,
+        "word_errors": 69,
+        "word_count": 1162,
+        "cer": 0.021845041647021845,
+        "wer": 0.05938037865748709,
+        "psnr_db": 20.04119332745317,
+        "ssim": 0.9222956725529262
+      }
+    }
+  },
+  "extension_conditions": {
+    "shadow_soft": {
+      "none": {
+        "photos": 2,
+        "pages": 2,
+        "char_errors": 22,
+        "char_count": 909,
+        "word_errors": 11,
+        "word_count": 166,
+        "cer": 0.0242024202420242,
+        "wer": 0.06626506024096386,
+        "psnr_db": null,
+        "ssim": null
+      },
+      "fixed": {
+        "photos": 2,
+        "pages": 2,
+        "char_errors": 22,
+        "char_count": 909,
+        "word_errors": 11,
+        "word_count": 166,
+        "cer": 0.0242024202420242,
+        "wer": 0.06626506024096386,
+        "psnr_db": null,
+        "ssim": null
+      },
+      "stroke_aware": {
+        "photos": 2,
+        "pages": 2,
+        "char_errors": 25,
+        "char_count": 909,
+        "word_errors": 12,
+        "word_count": 166,
+        "cer": 0.027502750275027504,
+        "wer": 0.07228915662650602,
+        "psnr_db": null,
+        "ssim": null
+      },
+      "docres": {
+        "photos": 2,
+        "pages": 2,
+        "char_errors": 24,
+        "char_count": 909,
+        "word_errors": 11,
+        "word_count": 166,
+        "cer": 0.026402640264026403,
+        "wer": 0.06626506024096386,
+        "psnr_db": null,
+        "ssim": null
+      }
+    },
+    "shadow_hard": {
+      "none": {
+        "photos": 2,
+        "pages": 2,
+        "char_errors": 20,
+        "char_count": 909,
+        "word_errors": 12,
+        "word_count": 166,
+        "cer": 0.022002200220022004,
+        "wer": 0.07228915662650602,
+        "psnr_db": null,
+        "ssim": null
+      },
+      "fixed": {
+        "photos": 2,
+        "pages": 2,
+        "char_errors": 26,
+        "char_count": 909,
+        "word_errors": 15,
+        "word_count": 166,
+        "cer": 0.028602860286028604,
+        "wer": 0.09036144578313253,
+        "psnr_db": null,
+        "ssim": null
+      },
+      "stroke_aware": {
+        "photos": 2,
+        "pages": 2,
+        "char_errors": 24,
+        "char_count": 909,
+        "word_errors": 14,
+        "word_count": 166,
+        "cer": 0.026402640264026403,
+        "wer": 0.08433734939759036,
+        "psnr_db": null,
+        "ssim": null
+      },
+      "docres": {
+        "photos": 2,
+        "pages": 2,
+        "char_errors": 23,
+        "char_count": 909,
+        "word_errors": 12,
+        "word_count": 166,
+        "cer": 0.025302530253025302,
+        "wer": 0.07228915662650602,
+        "psnr_db": null,
+        "ssim": null
+      }
+    },
+    "shadow_hard_dark": {
+      "none": {
+        "photos": 2,
+        "pages": 2,
+        "char_errors": 32,
+        "char_count": 909,
+        "word_errors": 15,
+        "word_count": 166,
+        "cer": 0.0352035203520352,
+        "wer": 0.09036144578313253,
+        "psnr_db": null,
+        "ssim": null
+      },
+      "fixed": {
+        "photos": 2,
+        "pages": 2,
+        "char_errors": 8,
+        "char_count": 909,
+        "word_errors": 6,
+        "word_count": 166,
+        "cer": 0.0088008800880088,
+        "wer": 0.03614457831325301,
+        "psnr_db": null,
+        "ssim": null
+      },
+      "stroke_aware": {
+        "photos": 2,
+        "pages": 2,
+        "char_errors": 12,
+        "char_count": 909,
+        "word_errors": 7,
+        "word_count": 166,
+        "cer": 0.013201320132013201,
+        "wer": 0.04216867469879518,
+        "psnr_db": null,
+        "ssim": null
+      },
+      "docres": {
+        "photos": 2,
+        "pages": 2,
+        "char_errors": 16,
+        "char_count": 909,
+        "word_errors": 12,
+        "word_count": 166,
+        "cer": 0.0176017601760176,
+        "wer": 0.07228915662650602,
+        "psnr_db": null,
+        "ssim": null
+      }
+    }
+  },
+  "extension_ablations": {
+    "stroke_aware": {
+      "photos": 6,
+      "pages": 2,
+      "char_errors": 61,
+      "char_count": 2727,
+      "word_errors": 33,
+      "word_count": 498,
+      "cer": 0.022368903557022368,
+      "wer": 0.06626506024096386,
+      "psnr_db": null,
+      "ssim": null
+    },
+    "no_adaptive_window": {
+      "photos": 6,
+      "pages": 2,
+      "char_errors": 52,
+      "char_count": 2727,
+      "word_errors": 27,
+      "word_count": 498,
+      "cer": 0.01906857352401907,
+      "wer": 0.05421686746987952,
+      "psnr_db": null,
+      "ssim": null
+    },
+    "no_mask": {
+      "photos": 6,
+      "pages": 2,
+      "char_errors": 69,
+      "char_count": 2727,
+      "word_errors": 37,
+      "word_count": 498,
+      "cer": 0.025302530253025302,
+      "wer": 0.07429718875502007,
+      "psnr_db": null,
+      "ssim": null
+    },
+    "no_color": {
+      "photos": 6,
+      "pages": 2,
+      "char_errors": 59,
+      "char_count": 2727,
+      "word_errors": 32,
+      "word_count": 498,
+      "cer": 0.021635496883021636,
+      "wer": 0.0642570281124498,
+      "psnr_db": null,
+      "ssim": null
+    },
+    "gamma_095": {
+      "photos": 6,
+      "pages": 2,
+      "char_errors": 55,
+      "char_count": 2727,
+      "word_errors": 30,
+      "word_count": 498,
+      "cer": 0.02016868353502017,
+      "wer": 0.060240963855421686,
+      "psnr_db": null,
+      "ssim": null
+    },
+    "adaptive_only": {
+      "photos": 6,
+      "pages": 2,
+      "char_errors": 66,
+      "char_count": 2727,
+      "word_errors": 37,
+      "word_count": 498,
+      "cer": 0.0242024202420242,
+      "wer": 0.07429718875502007,
+      "psnr_db": null,
+      "ssim": null
+    },
+    "adaptive_mask": {
+      "photos": 6,
+      "pages": 2,
+      "char_errors": 62,
+      "char_count": 2727,
+      "word_errors": 34,
+      "word_count": 498,
+      "cer": 0.022735606894022736,
+      "wer": 0.06827309236947791,
+      "psnr_db": null,
+      "ssim": null
+    }
+  },
+  "case_selection": {
+    "pilot": {
+      "largest_fixed_gain": "writer1-p03-shadow-s3",
+      "largest_fixed_loss": "writer1-p03-shadow-s2",
+      "raw_minus_fixed_errors": {
+        "writer1-p03-shadow-s1": 27,
+        "writer1-p03-shadow-s2": 16,
+        "writer1-p03-shadow-s3": 41
+      }
+    },
+    "extension": {
+      "largest_fixed_gain": "writer1-p08-shadow-hard-dark",
+      "largest_fixed_loss": "writer1-p08-shadow-hard",
+      "raw_minus_fixed_errors": {
+        "writer1-p08-shadow-hard": -6,
+        "writer1-p08-shadow-hard-dark": 15,
+        "writer1-p08-shadow-soft": -2,
+        "writer1-p09-shadow-hard": 0,
+        "writer1-p09-shadow-hard-dark": 9,
+        "writer1-p09-shadow-soft": 2
+      }
+    }
+  }
+}

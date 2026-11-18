@@ -1,0 +1,16 @@
+{
+  "HCCD": {
+    "dataset": "https://data.mendeley.com/datasets/r4t8258k5c/4",
+    "checked_endpoints_http_status": [
+      403,
+      403,
+      403
+    ],
+    "evaluated": false,
+    "note": "Public file/API requests denied; no claimed HCCD metric rows"
+  },
+  "IAM": {
+    "evaluated": false,
+    "note": "Not downloaded; no external IAM evaluation is claimed"
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "metrics": {
+    "sample_id": "writer1-p07-synthetic-coverage-0p25",
+    "page_id": "writer1-p07",
+    "kind": "synthetic",
+    "writer": "Qianli Ma",
+    "device_model": "HUAWEI LIO-AN00",
+    "condition": "clear",
+    "edge": null,
+    "pen": "ink",
+    "split": "tuning",
+    "method": "docres",
+    "elapsed_ms": 762.1338999961154,
+    "psnr_db": 23.336255214913898,
+    "ssim": 0.978664219379425,
+    "cer": 0.02178649237472767,
+    "wer": 0.07407407407407407,
+    "pixel_metric_note": "Strictly aligned paired RGB, data_range=1",
+    "exact_match": false,
+    "char_errors": 10,
+    "char_count": 459,
+    "word_errors": 6,
+    "word_count": 81,
+    "raw_cer": 0.05473684210526316,
+    "raw_wer": 0.43209876543209874
+  },
+  "diagnostics": {
+    "architecture_revision": "d3e3a18c7c7ad10e4615ca2eb6a10f83128d8560",
+    "weights_sha256": "1d6a89d754fe1e58ffd1865eab0ef3f03344798d39197b2d9a77ce4fbc8c02fd",
+    "device": "cuda",
+    "dtype": "torch.float16",
+    "max_side": 1024,
+    "task": "deshadowing",
+    "prompt": "upstream 1024x1024 channel dilation 7 and median 21; whole image",
+    "source_note": "Existing community mirror; official OneDrive bytes not independently verified",
+    "memory_policy": "aspect-preserving downscale and illumination reconstruction; no tiling",
+    "input_shape": [
+      1058,
+      1280,
+      3
+    ],
+    "inference_shape": [
+      848,
+      1024
+    ],
+    "downscale_factor": 0.8,
+    "output_writeback": "FP32 to uint8; upstream FP16 may differ by 1 level"
+  },
+  "reference_lines": [
+    "We checked the supply list before leaving the",
+    "quiet classroom. The first drawer contains rulers,",
+    "markers, folders, and spare clips. A narrow curve",
+    "may look different from a closed circle. Write",
+    "the words running, minimum, river, and little",
+    "with care. The total cost was 24.60 after a",
+    "discount of 3.15. Please record each delivery",
+    "beside its correct number and date. No item",
+    "should disappear when the light becomes less",
+    "even. The final count includes 18 blue lables",
+    "and 32 white labels."
+  ],
+  "predicted_lines": [
+    "I We checked the supply list before leaving the",
+    "I quiet classroom . The first drawer contains rulers ,",
+    "I markers , folders , and spare clips . A narrow curve",
+    "I may took different from a closed circle . Write",
+    "the words running , minimum , river , and little",
+    "with care . The total cost was 24.60 after a",
+    "discount of 3.15 . Please record each delivery",
+    "beside its correct number and date . No item",
+    "should disappear when the light becomes less",
+    "even . The final count includes 18 blue tables .",
+    "and 32 white labels ."
+  ],
+  "line_boxes": [
+    [
+      32,
+      237,
+      1161,
+      302
+    ],
+    [
+      32,
+      302,
+      1187,
+      366
+    ],
+    [
+      31,
+      368,
+      1191,
+      430
+    ],
+    [
+      31,
+      435,
+      1157,
+      493
+    ],
+    [
+      30,
+      499,
+      1142,
+      557
+    ],
+    [
+      30,
+      561,
+      1159,
+      621
+    ],
+    [
+      30,
+      626,
+      1155,
+      686
+    ],
+    [
+      30,
+      691,
+      1130,
+      750
+    ],
+    [
+      30,
+      755,
+      1156,
+      813
+    ],
+    [
+      30,
+      813,
+      1184,
+      877
+    ],
+    [
+      30,
+      879,
+      700,
+      945
+    ]
+  ]
+}

@@ -1,0 +1,933 @@
+[
+  {
+    "sample_id": "writer1-p06-clear",
+    "page_id": "writer1-p06",
+    "kind": "clear",
+    "line_boxes": [
+      [
+        104,
+        0,
+        1211,
+        54
+      ],
+      [
+        48,
+        92,
+        1230,
+        217
+      ],
+      [
+        56,
+        194,
+        1148,
+        287
+      ],
+      [
+        56,
+        262,
+        1175,
+        356
+      ],
+      [
+        48,
+        333,
+        1210,
+        426
+      ],
+      [
+        39,
+        403,
+        1203,
+        519
+      ],
+      [
+        58,
+        471,
+        1166,
+        606
+      ],
+      [
+        50,
+        577,
+        1160,
+        706
+      ],
+      [
+        58,
+        672,
+        1220,
+        773
+      ],
+      [
+        61,
+        747,
+        1090,
+        842
+      ]
+    ],
+    "segmentation": {
+      "mode": "known_line_count_peak_fallback",
+      "detected_lines": 10,
+      "expected_lines_used": 10
+    },
+    "shape": [
+      973,
+      1280
+    ],
+    "expected": 10
+  },
+  {
+    "sample_id": "writer1-p06-shadow-soft",
+    "page_id": "writer1-p06",
+    "kind": "real_shadow",
+    "line_boxes": [
+      [
+        27,
+        0,
+        1231,
+        79
+      ],
+      [
+        23,
+        31,
+        1217,
+        133
+      ],
+      [
+        23,
+        101,
+        1233,
+        202
+      ],
+      [
+        21,
+        176,
+        1235,
+        272
+      ],
+      [
+        6,
+        248,
+        1216,
+        341
+      ],
+      [
+        13,
+        458,
+        1061,
+        545
+      ],
+      [
+        407,
+        531,
+        1167,
+        617
+      ],
+      [
+        60,
+        604,
+        1205,
+        687
+      ],
+      [
+        32,
+        849,
+        1247,
+        916
+      ],
+      [
+        2,
+        922,
+        1222,
+        973
+      ]
+    ],
+    "segmentation": {
+      "mode": "known_line_count_peak_fallback",
+      "detected_lines": 10,
+      "expected_lines_used": 10
+    },
+    "shape": [
+      973,
+      1280
+    ],
+    "expected": 10
+  },
+  {
+    "sample_id": "writer1-p06-shadow-hard",
+    "page_id": "writer1-p06",
+    "kind": "real_shadow",
+    "line_boxes": [
+      [
+        129,
+        0,
+        1264,
+        84
+      ],
+      [
+        130,
+        36,
+        1265,
+        151
+      ],
+      [
+        129,
+        103,
+        1268,
+        220
+      ],
+      [
+        131,
+        172,
+        1279,
+        291
+      ],
+      [
+        118,
+        243,
+        1280,
+        363
+      ],
+      [
+        123,
+        378,
+        1109,
+        478
+      ],
+      [
+        481,
+        442,
+        1218,
+        536
+      ],
+      [
+        266,
+        510,
+        1258,
+        608
+      ],
+      [
+        119,
+        818,
+        1280,
+        891
+      ],
+      [
+        110,
+        889,
+        1276,
+        960
+      ]
+    ],
+    "segmentation": {
+      "mode": "known_line_count_peak_fallback",
+      "detected_lines": 10,
+      "expected_lines_used": 10
+    },
+    "shape": [
+      973,
+      1280
+    ],
+    "expected": 10
+  },
+  {
+    "sample_id": "writer1-p07-clear",
+    "page_id": "writer1-p07",
+    "kind": "clear",
+    "line_boxes": [],
+    "segmentation": {
+      "error": "Cannot locate 11 separated lines; found 13 bands/9 peaks"
+    },
+    "shape": [
+      973,
+      1280
+    ],
+    "expected": 11
+  },
+  {
+    "sample_id": "writer1-p07-shadow-soft",
+    "page_id": "writer1-p07",
+    "kind": "real_shadow",
+    "line_boxes": [
+      [
+        25,
+        0,
+        1225,
+        37
+      ],
+      [
+        33,
+        12,
+        1227,
+        106
+      ],
+      [
+        31,
+        82,
+        1238,
+        174
+      ],
+      [
+        27,
+        154,
+        1245,
+        242
+      ],
+      [
+        21,
+        219,
+        1220,
+        311
+      ],
+      [
+        384,
+        295,
+        1198,
+        372
+      ],
+      [
+        69,
+        436,
+        1193,
+        514
+      ],
+      [
+        114,
+        503,
+        1192,
+        586
+      ],
+      [
+        295,
+        648,
+        1258,
+        727
+      ],
+      [
+        109,
+        816,
+        1254,
+        882
+      ],
+      [
+        309,
+        888,
+        1174,
+        951
+      ]
+    ],
+    "segmentation": {
+      "mode": "projection",
+      "detected_lines": 11,
+      "expected_lines_used": 11
+    },
+    "shape": [
+      973,
+      1280
+    ],
+    "expected": 11
+  },
+  {
+    "sample_id": "writer1-p07-shadow-hard",
+    "page_id": "writer1-p07",
+    "kind": "real_shadow",
+    "line_boxes": [
+      [
+        96,
+        0,
+        1196,
+        107
+      ],
+      [
+        94,
+        83,
+        1216,
+        231
+      ],
+      [
+        86,
+        206,
+        1219,
+        342
+      ],
+      [
+        85,
+        294,
+        1206,
+        430
+      ],
+      [
+        81,
+        396,
+        1166,
+        521
+      ],
+      [
+        78,
+        494,
+        1197,
+        601
+      ],
+      [
+        73,
+        555,
+        1231,
+        653
+      ],
+      [
+        73,
+        627,
+        614,
+        715
+      ],
+      [
+        65,
+        794,
+        1229,
+        852
+      ],
+      [
+        82,
+        862,
+        1230,
+        920
+      ],
+      [
+        94,
+        931,
+        1243,
+        973
+      ]
+    ],
+    "segmentation": {
+      "mode": "known_line_count_peak_fallback",
+      "detected_lines": 11,
+      "expected_lines_used": 11
+    },
+    "shape": [
+      973,
+      1280
+    ],
+    "expected": 11
+  },
+  {
+    "sample_id": "writer1-p08-clear",
+    "page_id": "writer1-p08",
+    "kind": "clear",
+    "line_boxes": [
+      [
+        56,
+        88,
+        1051,
+        174
+      ],
+      [
+        59,
+        154,
+        1140,
+        236
+      ],
+      [
+        60,
+        218,
+        1077,
+        295
+      ],
+      [
+        71,
+        277,
+        1061,
+        357
+      ],
+      [
+        71,
+        337,
+        1141,
+        417
+      ],
+      [
+        66,
+        401,
+        933,
+        479
+      ],
+      [
+        64,
+        457,
+        1205,
+        538
+      ],
+      [
+        50,
+        521,
+        1115,
+        600
+      ]
+    ],
+    "segmentation": {
+      "mode": "known_line_count_peak_fallback",
+      "detected_lines": 8,
+      "expected_lines_used": 8
+    },
+    "shape": [
+      722,
+      1280
+    ],
+    "expected": 8
+  },
+  {
+    "sample_id": "writer1-p08-shadow-soft",
+    "page_id": "writer1-p08",
+    "kind": "real_shadow",
+    "line_boxes": [
+      [
+        9,
+        107,
+        1050,
+        194
+      ],
+      [
+        11,
+        170,
+        1137,
+        251
+      ],
+      [
+        12,
+        229,
+        1080,
+        313
+      ],
+      [
+        13,
+        284,
+        1067,
+        375
+      ],
+      [
+        11,
+        327,
+        1148,
+        431
+      ],
+      [
+        6,
+        383,
+        949,
+        486
+      ],
+      [
+        0,
+        438,
+        1217,
+        543
+      ],
+      [
+        0,
+        495,
+        1132,
+        592
+      ]
+    ],
+    "segmentation": {
+      "mode": "known_line_count_peak_fallback",
+      "detected_lines": 8,
+      "expected_lines_used": 8
+    },
+    "shape": [
+      722,
+      1280
+    ],
+    "expected": 8
+  },
+  {
+    "sample_id": "writer1-p08-shadow-hard",
+    "page_id": "writer1-p08",
+    "kind": "real_shadow",
+    "line_boxes": [
+      [
+        36,
+        74,
+        1058,
+        179
+      ],
+      [
+        36,
+        143,
+        1150,
+        240
+      ],
+      [
+        35,
+        208,
+        1086,
+        296
+      ],
+      [
+        46,
+        273,
+        1070,
+        354
+      ],
+      [
+        41,
+        334,
+        1152,
+        412
+      ],
+      [
+        34,
+        395,
+        987,
+        471
+      ],
+      [
+        30,
+        454,
+        1222,
+        532
+      ],
+      [
+        13,
+        517,
+        1128,
+        594
+      ]
+    ],
+    "segmentation": {
+      "mode": "known_line_count_peak_fallback",
+      "detected_lines": 8,
+      "expected_lines_used": 8
+    },
+    "shape": [
+      722,
+      1280
+    ],
+    "expected": 8
+  },
+  {
+    "sample_id": "writer1-p08-shadow-hard-dark",
+    "page_id": "writer1-p08",
+    "kind": "real_shadow",
+    "line_boxes": [
+      [
+        12,
+        110,
+        989,
+        193
+      ],
+      [
+        12,
+        171,
+        1079,
+        250
+      ],
+      [
+        11,
+        232,
+        1019,
+        306
+      ],
+      [
+        21,
+        288,
+        1004,
+        362
+      ],
+      [
+        16,
+        343,
+        1085,
+        419
+      ],
+      [
+        9,
+        403,
+        878,
+        476
+      ],
+      [
+        4,
+        454,
+        1155,
+        533
+      ],
+      [
+        0,
+        515,
+        1065,
+        591
+      ]
+    ],
+    "segmentation": {
+      "mode": "projection",
+      "detected_lines": 8,
+      "expected_lines_used": 8
+    },
+    "shape": [
+      722,
+      1280
+    ],
+    "expected": 8
+  },
+  {
+    "sample_id": "writer1-p09-clear",
+    "page_id": "writer1-p09",
+    "kind": "clear",
+    "line_boxes": [
+      [
+        0,
+        152,
+        1191,
+        248
+      ],
+      [
+        0,
+        214,
+        1165,
+        307
+      ],
+      [
+        0,
+        282,
+        1184,
+        366
+      ],
+      [
+        0,
+        345,
+        1103,
+        424
+      ],
+      [
+        0,
+        410,
+        1122,
+        486
+      ],
+      [
+        0,
+        469,
+        1201,
+        547
+      ],
+      [
+        65,
+        532,
+        1229,
+        607
+      ],
+      [
+        61,
+        593,
+        1192,
+        669
+      ]
+    ],
+    "segmentation": {
+      "mode": "projection",
+      "detected_lines": 8,
+      "expected_lines_used": 8
+    },
+    "shape": [
+      722,
+      1280
+    ],
+    "expected": 8
+  },
+  {
+    "sample_id": "writer1-p09-shadow-soft",
+    "page_id": "writer1-p09",
+    "kind": "real_shadow",
+    "line_boxes": [
+      [
+        0,
+        164,
+        1121,
+        244
+      ],
+      [
+        0,
+        221,
+        1105,
+        296
+      ],
+      [
+        0,
+        277,
+        1124,
+        351
+      ],
+      [
+        0,
+        332,
+        1052,
+        407
+      ],
+      [
+        0,
+        387,
+        1091,
+        463
+      ],
+      [
+        0,
+        437,
+        1155,
+        519
+      ],
+      [
+        59,
+        492,
+        1187,
+        575
+      ],
+      [
+        54,
+        550,
+        1157,
+        632
+      ]
+    ],
+    "segmentation": {
+      "mode": "projection",
+      "detected_lines": 8,
+      "expected_lines_used": 8
+    },
+    "shape": [
+      722,
+      1280
+    ],
+    "expected": 8
+  },
+  {
+    "sample_id": "writer1-p09-shadow-hard",
+    "page_id": "writer1-p09",
+    "kind": "real_shadow",
+    "line_boxes": [
+      [
+        42,
+        93,
+        1194,
+        187
+      ],
+      [
+        0,
+        160,
+        1168,
+        248
+      ],
+      [
+        11,
+        229,
+        1190,
+        309
+      ],
+      [
+        6,
+        291,
+        1176,
+        370
+      ],
+      [
+        10,
+        358,
+        1144,
+        433
+      ],
+      [
+        10,
+        415,
+        1215,
+        495
+      ],
+      [
+        0,
+        481,
+        1247,
+        559
+      ],
+      [
+        0,
+        543,
+        1236,
+        624
+      ]
+    ],
+    "segmentation": {
+      "mode": "known_line_count_peak_fallback",
+      "detected_lines": 8,
+      "expected_lines_used": 8
+    },
+    "shape": [
+      722,
+      1280
+    ],
+    "expected": 8
+  },
+  {
+    "sample_id": "writer1-p09-shadow-hard-dark",
+    "page_id": "writer1-p09",
+    "kind": "real_shadow",
+    "line_boxes": [
+      [
+        63,
+        115,
+        1119,
+        198
+      ],
+      [
+        19,
+        175,
+        1098,
+        252
+      ],
+      [
+        35,
+        233,
+        1119,
+        308
+      ],
+      [
+        30,
+        287,
+        1044,
+        364
+      ],
+      [
+        33,
+        345,
+        1066,
+        422
+      ],
+      [
+        35,
+        395,
+        1148,
+        478
+      ],
+      [
+        20,
+        452,
+        1179,
+        536
+      ],
+      [
+        14,
+        510,
+        1147,
+        594
+      ]
+    ],
+    "segmentation": {
+      "mode": "known_line_count_peak_fallback",
+      "detected_lines": 8,
+      "expected_lines_used": 8
+    },
+    "shape": [
+      722,
+      1280
+    ],
+    "expected": 8
+  }
+]

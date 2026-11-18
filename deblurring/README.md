@@ -121,7 +121,7 @@ sigma 分箱依据输入图估计值而非真实 PSF；用每页平均 PSNR 增�
 
 ## DocRes 适配与当前状态
 
-上游：[官方仓库](https://github.com/ZZZHANG-jx/DocRes)、[推理入口](https://github.com/ZZZHANG-jx/DocRes/blob/master/inference.py)。本批固定 commit 为 `d3e3a18c7c7ad10e4615ca2eb6a10f83128d8560`，位于忽略提交的 `external/DocRes`。
+上游：[官方仓库](https://github.com/ZZZHANG-jx/DocRes)、[推理入口](https://github.com/ZZZHANG-jx/DocRes/blob/master/inference.py)。本批固定 commit 为 `d3e3a18c7c7ad10e4615ca2eb6a10f83128d8560`，源码快照位于 `external/DocRes` 并保留原始许可证；嵌套 `.git` 元数据不上传。
 
 环境和模型设置见 STUDY.md。推荐实际推理入口：
 

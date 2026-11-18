@@ -1,0 +1,35 @@
+{
+  "scope": "Three original ink pages, one writer; Sony a7C II + Tamron 28-200 shadow captures; no phone/pencil generalization claim. Original p03 seen in previous deblur work; not a wholly unseen writer.",
+  "split": {
+    "tuning": [
+      "writer1-p01",
+      "writer1-p02"
+    ],
+    "test": [
+      "writer1-p03"
+    ]
+  },
+  "selection": "Synthetic tuning PSNR grid only; no real-test-based selection or post-test tuning.",
+  "tuning_methods": [
+    "none",
+    "fixed",
+    "adaptive_only",
+    "adaptive_mask",
+    "no_mask",
+    "no_color",
+    "gamma_095",
+    "stroke_aware",
+    "docres"
+  ],
+  "test_methods": [
+    "none",
+    "fixed",
+    "stroke_aware",
+    "docres"
+  ],
+  "docres_max_side": 1024,
+  "ocr": "Fixed local TrOCR, greedy, batch 8, max_new_tokens 96; lowercased punctuation-stripped CER/WER primary, raw variants saved.",
+  "line_boxes": "Input-only visual review before evaluation; source-only corrections, shared unchanged across all methods; evaluates restoration with reviewed line crops, not fully automatic line segmentation.",
+  "pixel_metrics": "Synthetic strictly aligned pairs only; real unregistered metrics N/A.",
+  "quality": "p01 shadow JPEGs 960x1440 or 1280x1920, smaller than others; compression history unknown. Soft visible boundaries, not a dedicated sharp-edge study. Nominal s1/s2/s3 not measured physical ordering."
+}

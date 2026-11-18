@@ -1,0 +1,549 @@
+{
+  "schema": 1,
+  "manifest_digest": "085290ad4878ce7fe03024428e55edf27eb105be4bb308edb473cf9c6b3ad05a",
+  "config": {
+    "method": "stroke_aware",
+    "window": 31,
+    "smooth_sigma": 3.0,
+    "adaptive_window": true,
+    "protect_text": true,
+    "per_channel": true,
+    "stroke_multiplier": 6.0,
+    "sauvola_k": 0.15,
+    "gamma": 1.0,
+    "percentile": 95.0,
+    "epsilon": 0.0001,
+    "max_gain": 8.0
+  },
+  "search": [
+    {
+      "config": {
+        "method": "stroke_aware",
+        "window": 31,
+        "smooth_sigma": 1.5,
+        "adaptive_window": true,
+        "protect_text": true,
+        "per_channel": true,
+        "stroke_multiplier": 6.0,
+        "sauvola_k": 0.15,
+        "gamma": 1.0,
+        "percentile": 95.0,
+        "epsilon": 0.0001,
+        "max_gain": 8.0
+      },
+      "mean_psnr_db": 22.675972331633783,
+      "char_errors": 54,
+      "char_count": 1800,
+      "word_errors": 30,
+      "word_count": 322,
+      "real_cer": 0.03,
+      "real_wer": 0.09316770186335403,
+      "predictions": [
+        {
+          "sample_id": "writer1-p06-shadow-soft",
+          "predicted_lines": [
+            "The library opens early on Monday and closes",
+            "after sunset . I left a narrow notebook beside",
+            "the green reading lamp . Small letters need clear",
+            "spaces between their separate strokes Our study",
+            "group will meet in room 218 at noon . Please bring",
+            "16 cards , 29 chips , and 43 paper sheets . Maria \"",
+            "wrote a short note near the bottom of the",
+            "page . A careful reader can distinguish modern",
+            "from corner and clear . Keep the original spelling",
+            "even when a sentence sounds unusual . \""
+          ],
+          "metrics": {
+            "cer": 0.0022675736961451248,
+            "wer": 0.0125,
+            "char_errors": 1,
+            "char_count": 441,
+            "word_errors": 1,
+            "word_count": 80,
+            "raw_cer": 0.03325942350332594,
+            "raw_wer": 0.2625
+          }
+        },
+        {
+          "sample_id": "writer1-p06-shadow-hard",
+          "predicted_lines": [
+            "I the library opens early on Monday , and closes",
+            "\" I never sunset . I left a narrow notebook beside",
+            "\" The green reading lamp . Small letters need clear .",
+            "\" I space between their separate strokes . Our study",
+            "\" group will meet in room 218 at noon . Please bring",
+            "1 1/6 cards , 29 chips , and 43 paper sheets . Mona",
+            "\" wrote a short note near the bottom of the",
+            "\" page . A careful reader can distinguish modern",
+            "# from corner and clear . Keep the original spelling",
+            "\" I even when a sentence sounds unusual ..."
+          ],
+          "metrics": {
+            "cer": 0.04081632653061224,
+            "wer": 0.1125,
+            "char_errors": 18,
+            "char_count": 441,
+            "word_errors": 9,
+            "word_count": 80,
+            "raw_cer": 0.11751662971175167,
+            "raw_wer": 0.5125
+          }
+        },
+        {
+          "sample_id": "writer1-p07-shadow-soft",
+          "predicted_lines": [
+            "We checked the supply list before leaving the",
+            "quiet classroom . The first drawer contains rulers ,",
+            "markers , folders , and spare clips . A narrow curve",
+            "may took different from a closed circle . Write",
+            "the words running , minimum , river , and little",
+            "with care . The total cost was 24.60 after a",
+            "discount of 3.15 . Please record each delivery",
+            "beside its correct number and date . No item",
+            "should disappear when the light becomes less",
+            "even . The final court includes 18 blue tables .",
+            "and 32 white labels ."
+          ],
+          "metrics": {
+            "cer": 0.006535947712418301,
+            "wer": 0.037037037037037035,
+            "char_errors": 3,
+            "char_count": 459,
+            "word_errors": 3,
+            "word_count": 81,
+            "raw_cer": 0.04,
+            "raw_wer": 0.3950617283950617
+          }
+        },
+        {
+          "sample_id": "writer1-p07-shadow-hard",
+          "predicted_lines": [
+            "I've checked the supply list , before leaving the I",
+            "quiet classroom . The first drawer contains rulers , I",
+            "\" markers , folders , and spare clips . A narrow curve !",
+            "I may look different from a closed circle . Write . I",
+            "\" The words running , minimum , river , and little ... I",
+            "I with care . The total cost was 24.60 after a. I",
+            "I discount of 3.15 . Please record each delivery . I",
+            "I beside its correct number and date . No item ... I",
+            "# should disappear when the light becomes less . I",
+            "\" even . The final court includes 18 blue tables . I",
+            "I and 32 white labels ."
+          ],
+          "metrics": {
+            "cer": 0.06971677559912855,
+            "wer": 0.20987654320987653,
+            "char_errors": 32,
+            "char_count": 459,
+            "word_errors": 17,
+            "word_count": 81,
+            "raw_cer": 0.16210526315789472,
+            "raw_wer": 0.7283950617283951
+          }
+        }
+      ]
+    },
+    {
+      "config": {
+        "method": "stroke_aware",
+        "window": 31,
+        "smooth_sigma": 3.0,
+        "adaptive_window": true,
+        "protect_text": true,
+        "per_channel": true,
+        "stroke_multiplier": 6.0,
+        "sauvola_k": 0.15,
+        "gamma": 1.0,
+        "percentile": 95.0,
+        "epsilon": 0.0001,
+        "max_gain": 8.0
+      },
+      "mean_psnr_db": 22.681677660303244,
+      "char_errors": 50,
+      "char_count": 1800,
+      "word_errors": 28,
+      "word_count": 322,
+      "real_cer": 0.027777777777777776,
+      "real_wer": 0.08695652173913043,
+      "predictions": [
+        {
+          "sample_id": "writer1-p06-shadow-soft",
+          "predicted_lines": [
+            "The library opens early on Monday and closes",
+            "after sunset . I left a narrow notebook beside",
+            "the green reading lamp . Small letters need clear",
+            "spaces between their separate strokes Our study",
+            "group will meet in room 218 at noon . Please bring",
+            "16 cards , 29 chips , and 43 paper sheets . Maria \"",
+            "wrote a short note near the bottom of the",
+            "page . A careful reader can distinguish modern",
+            "from corner and clear . Keep the original spelling",
+            "even when a sentence sounds unusual . \""
+          ],
+          "metrics": {
+            "cer": 0.0022675736961451248,
+            "wer": 0.0125,
+            "char_errors": 1,
+            "char_count": 441,
+            "word_errors": 1,
+            "word_count": 80,
+            "raw_cer": 0.03325942350332594,
+            "raw_wer": 0.2625
+          }
+        },
+        {
+          "sample_id": "writer1-p06-shadow-hard",
+          "predicted_lines": [
+            "I the library opens early on Monday , and closes",
+            "\" I never sunset . I left a narrow notebook beside",
+            "\" The green reading lamp . Small letters need clear .",
+            "\" I space between their separate strokes . Our study",
+            "\" group will meet in room 218 at noon . Please bring",
+            "1 1/6 cards , 29 chips , and 43 paper sheets . Mona",
+            "\" wrote a short note near the bottom of the",
+            "\" page . A careful reader can distinguish modern",
+            "# from corner and clear . Keep the original spelling",
+            "I even when a sentence sounds unusual ."
+          ],
+          "metrics": {
+            "cer": 0.04081632653061224,
+            "wer": 0.1125,
+            "char_errors": 18,
+            "char_count": 441,
+            "word_errors": 9,
+            "word_count": 80,
+            "raw_cer": 0.10864745011086474,
+            "raw_wer": 0.5
+          }
+        },
+        {
+          "sample_id": "writer1-p07-shadow-soft",
+          "predicted_lines": [
+            "We checked the supply list before leaving the",
+            "quiet classroom . The first drawer contains rulers ,",
+            "markers , folders , and spare clips . A narrow curve",
+            "may took different from a closed circle . Write",
+            "the words running , minimum , river , and little",
+            "with care . The total cost was 24.60 after a",
+            "discount of 3.15 . Please record each delivery",
+            "beside its correct number and date . No item",
+            "should disappear when the light becomes less",
+            "even . The final court includes 18 blue tables .",
+            "and 32 white labels ."
+          ],
+          "metrics": {
+            "cer": 0.006535947712418301,
+            "wer": 0.037037037037037035,
+            "char_errors": 3,
+            "char_count": 459,
+            "word_errors": 3,
+            "word_count": 81,
+            "raw_cer": 0.04,
+            "raw_wer": 0.3950617283950617
+          }
+        },
+        {
+          "sample_id": "writer1-p07-shadow-hard",
+          "predicted_lines": [
+            "I've checked the supply list , before leaving the I",
+            "quiet classroom . The first drawer contains rulers , I",
+            "\" markers , folders , and spare clips . A narrow curve !",
+            "\" I may look different from a closed circle . Write . I",
+            "\" The words running , minimum , river , and little ... I",
+            "\" with care . The total cost was 24.60 after a. )",
+            "I discount of 3.15 . Please record each delivery . I",
+            "I beside its correct number and date . No item ... I",
+            "# should disappear when the light becomes less . I",
+            "\" even . The final court includes 18 blue tables . I",
+            "I and 32 white labels ."
+          ],
+          "metrics": {
+            "cer": 0.06100217864923747,
+            "wer": 0.18518518518518517,
+            "char_errors": 28,
+            "char_count": 459,
+            "word_errors": 15,
+            "word_count": 81,
+            "raw_cer": 0.16631578947368422,
+            "raw_wer": 0.7407407407407407
+          }
+        }
+      ]
+    },
+    {
+      "config": {
+        "method": "stroke_aware",
+        "window": 31,
+        "smooth_sigma": 1.5,
+        "adaptive_window": true,
+        "protect_text": true,
+        "per_channel": true,
+        "stroke_multiplier": 10.0,
+        "sauvola_k": 0.15,
+        "gamma": 1.0,
+        "percentile": 95.0,
+        "epsilon": 0.0001,
+        "max_gain": 8.0
+      },
+      "mean_psnr_db": 22.84803139629962,
+      "char_errors": 62,
+      "char_count": 1800,
+      "word_errors": 33,
+      "word_count": 322,
+      "real_cer": 0.034444444444444444,
+      "real_wer": 0.10248447204968944,
+      "predictions": [
+        {
+          "sample_id": "writer1-p06-shadow-soft",
+          "predicted_lines": [
+            "The library opens early on Monday and closes",
+            "after sunset . I left a narrow notebook beside",
+            "the green reading lamp . Small letters need clear",
+            "spaces between their separate strokes Our study",
+            "group will meet in room 218 at noon . Please bring",
+            "16 cards , 29 chips , and 43 paper sheets . Maria \"",
+            "wrote a short note near the bottom of the",
+            "page . A careful reader can distinguish modern",
+            "from corner and clear . Keep the original spelling",
+            "even when a sentence sounds unusual . \""
+          ],
+          "metrics": {
+            "cer": 0.0022675736961451248,
+            "wer": 0.0125,
+            "char_errors": 1,
+            "char_count": 441,
+            "word_errors": 1,
+            "word_count": 80,
+            "raw_cer": 0.03325942350332594,
+            "raw_wer": 0.2625
+          }
+        },
+        {
+          "sample_id": "writer1-p06-shadow-hard",
+          "predicted_lines": [
+            "I the library opens early on Monday , and closes",
+            "\" I never sunset . I left a narrow notebook beside",
+            "\" The green reading lamp . Small letters need clear .",
+            "IT spaces between their separate strokes . Our study",
+            "\" Group will meet in room 218 at noon . Please bring",
+            "1 1 lb cards , 2 9clips , and 43 paper sheets . Mona",
+            "\" I wrote a short note near the bottom of the",
+            "\" page . A careful reader can distinguish modern",
+            "\" From corner and clear . Keep the original spelling",
+            "There when a sentence sounds unusual ..."
+          ],
+          "metrics": {
+            "cer": 0.05895691609977324,
+            "wer": 0.15,
+            "char_errors": 26,
+            "char_count": 441,
+            "word_errors": 12,
+            "word_count": 80,
+            "raw_cer": 0.1286031042128603,
+            "raw_wer": 0.5375
+          }
+        },
+        {
+          "sample_id": "writer1-p07-shadow-soft",
+          "predicted_lines": [
+            "We checked the supply list before leaving the",
+            "quiet classroom . The first drawer contains rulers ,",
+            "markers , folders , and spare clips . A narrow curve",
+            "may took different from a closed circle . Write",
+            "the words running , minimum , river , and little",
+            "with care . The total cost was 24.60 after a",
+            "discount of 3.15 . Please record each delivery",
+            "beside its correct number and date . No item",
+            "should disappear when the light becomes less",
+            "even . The final court includes 18 blue tables .",
+            "and 32 white labels ."
+          ],
+          "metrics": {
+            "cer": 0.006535947712418301,
+            "wer": 0.037037037037037035,
+            "char_errors": 3,
+            "char_count": 459,
+            "word_errors": 3,
+            "word_count": 81,
+            "raw_cer": 0.04,
+            "raw_wer": 0.3950617283950617
+          }
+        },
+        {
+          "sample_id": "writer1-p07-shadow-hard",
+          "predicted_lines": [
+            "I've checked the supply list , before leaving the I",
+            "quiet classroom . The first drawer contains rulers , I",
+            "\" markers , folders , and spare clips . A narrow curve !",
+            "\" I may look different from a closed circle . Write . I",
+            "\" The words running , minimum , river , and little ... I",
+            "\" with care . The total cost was 24.60 after a. I",
+            "1 discount of 3.15 . Please record each delivery . I",
+            "I beside its correct number and date . No item ... I",
+            "# should disappear when the light becomes less . I",
+            "\" I even . The final court includes 18 blue tables . I",
+            "I and 32 white labels ."
+          ],
+          "metrics": {
+            "cer": 0.06971677559912855,
+            "wer": 0.20987654320987653,
+            "char_errors": 32,
+            "char_count": 459,
+            "word_errors": 17,
+            "word_count": 81,
+            "raw_cer": 0.1705263157894737,
+            "raw_wer": 0.7530864197530864
+          }
+        }
+      ]
+    },
+    {
+      "config": {
+        "method": "stroke_aware",
+        "window": 31,
+        "smooth_sigma": 3.0,
+        "adaptive_window": true,
+        "protect_text": true,
+        "per_channel": true,
+        "stroke_multiplier": 10.0,
+        "sauvola_k": 0.15,
+        "gamma": 1.0,
+        "percentile": 95.0,
+        "epsilon": 0.0001,
+        "max_gain": 8.0
+      },
+      "mean_psnr_db": 22.85801166074551,
+      "char_errors": 63,
+      "char_count": 1800,
+      "word_errors": 33,
+      "word_count": 322,
+      "real_cer": 0.035,
+      "real_wer": 0.10248447204968944,
+      "predictions": [
+        {
+          "sample_id": "writer1-p06-shadow-soft",
+          "predicted_lines": [
+            "The library opens early on Monday and closes",
+            "after sunset . I left a narrow notebook beside",
+            "the green reading lamp . Small letters need clear",
+            "spaces between their separate strokes Our study",
+            "group will meet in room 218 at noon . Please bring",
+            "16 cards , 29 chips , and 43 paper sheets . Maria \"",
+            "wrote a short note near the bottom of the",
+            "page . A careful reader can distinguish modern",
+            "from corner and clear . Keep the original spelling",
+            "even when a sentence sounds unusual . \""
+          ],
+          "metrics": {
+            "cer": 0.0022675736961451248,
+            "wer": 0.0125,
+            "char_errors": 1,
+            "char_count": 441,
+            "word_errors": 1,
+            "word_count": 80,
+            "raw_cer": 0.03325942350332594,
+            "raw_wer": 0.2625
+          }
+        },
+        {
+          "sample_id": "writer1-p06-shadow-hard",
+          "predicted_lines": [
+            "I the library opens early on Monday , and closes",
+            "\" I never sunset . I left a narrow notebook beside",
+            "\" The green reading lamp . Small letters need clear .",
+            "IT spaces between their separate strokes . Our study",
+            "\" Group will meet in room 218 at noon . Please bring",
+            "1 1 lb cards , 29 chips , and 43 paper sheets . Mona",
+            "\" I wrote a short note near the bottom of the",
+            "\" page . A careful reader can distinguish modern",
+            "\" From corner and clear . Keep the original spelling",
+            "There when a sentence sounds unusual ..."
+          ],
+          "metrics": {
+            "cer": 0.05668934240362812,
+            "wer": 0.1375,
+            "char_errors": 25,
+            "char_count": 441,
+            "word_errors": 11,
+            "word_count": 80,
+            "raw_cer": 0.12638580931263857,
+            "raw_wer": 0.525
+          }
+        },
+        {
+          "sample_id": "writer1-p07-shadow-soft",
+          "predicted_lines": [
+            "We checked the supply list before leaving the",
+            "quiet classroom . The first drawer contains rulers ,",
+            "markers , folders , and spare clips . A narrow curve",
+            "may took different from a closed circle . Write",
+            "the words running , minimum , river , and little",
+            "with care . The total cost was 24.60 after a",
+            "discount of 3.15 . Please record each delivery",
+            "beside its correct number and date . No item",
+            "should disappear when the light becomes less",
+            "even . The final court includes 18 blue tables .",
+            "and 32 white labels ."
+          ],
+          "metrics": {
+            "cer": 0.006535947712418301,
+            "wer": 0.037037037037037035,
+            "char_errors": 3,
+            "char_count": 459,
+            "word_errors": 3,
+            "word_count": 81,
+            "raw_cer": 0.04,
+            "raw_wer": 0.3950617283950617
+          }
+        },
+        {
+          "sample_id": "writer1-p07-shadow-hard",
+          "predicted_lines": [
+            "I've checked the supply list , before leaving the I",
+            "quiet classroom . The first drawer contains rulers , I",
+            "\" marketers , folders , and spare clips . A narrow curve !",
+            "\" I may look different from a closed circle . Write . I",
+            "\" The words running , minimum , river , and little ... I",
+            "\" with care . The total cost was 24.60 after a. I",
+            "1 discount of 3.15 . Please record each delivery . I",
+            "I beside its correct number and date . No item ... I",
+            "# should disappear when the light becomes less . I",
+            "\" I even . The final court includes 18 blue tables . I",
+            "I and 32 white labels ."
+          ],
+          "metrics": {
+            "cer": 0.07407407407407407,
+            "wer": 0.2222222222222222,
+            "char_errors": 34,
+            "char_count": 459,
+            "word_errors": 18,
+            "word_count": 81,
+            "raw_cer": 0.17473684210526316,
+            "raw_wer": 0.7530864197530864
+          }
+        }
+      ]
+    }
+  ],
+  "selection": "Real tuning micro CER; tie-break WER, then synthetic PSNR",
+  "objective": "real_cer",
+  "ocr": {
+    "model": "microsoft/trocr-base-handwritten",
+    "path": "D:\\Handwritten_Doc_OCR_253\\weights\\trocr",
+    "device": "cuda",
+    "dtype": "float32",
+    "num_beams": 1,
+    "do_sample": false,
+    "max_new_tokens": 96,
+    "batch_size": 8,
+    "input": "unaltered grayscale/RGB line crops; grayscale replicated to RGB; standard TrOCR processor; no OCR fine tuning"
+  },
+  "tuning_pages": [
+    "writer1-p06",
+    "writer1-p07"
+  ],
+  "fixed_baseline": {
+    "window": 31,
+    "smooth_sigma": 3.0
+  }
+}

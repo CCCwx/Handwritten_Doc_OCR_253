@@ -1,0 +1,4471 @@
+{
+  "records": [
+    {
+      "sample_id": "writer1-p06-clear",
+      "page_id": "writer1-p06",
+      "split": "tuning",
+      "kind": "clear",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p06-clear.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p06-clear.png",
+      "aligned": true,
+      "lines": [
+        "The library opens early on Monday and closes",
+        "after sunset. I left a narrow notebook beside",
+        "the green reading lamp. Small letters need clear",
+        "spaces between their separate strokes. Our study",
+        "group will meet in room 218 at noon. Please bring",
+        "16 cards, 29 clips, and 43 paper sheets. Maria",
+        "wrote a short note near the bottom of the",
+        "page. A careful reader can distinguish modern",
+        "from corner and clear. Keep the original spelling",
+        "even when a sentence sounds unusual."
+      ],
+      "line_boxes": [
+        [
+          34,
+          213,
+          1150,
+          276
+        ],
+        [
+          35,
+          276,
+          1138,
+          344
+        ],
+        [
+          36,
+          350,
+          1164,
+          410
+        ],
+        [
+          36,
+          410,
+          1198,
+          478
+        ],
+        [
+          37,
+          484,
+          1190,
+          546
+        ],
+        [
+          37,
+          546,
+          1155,
+          614
+        ],
+        [
+          38,
+          614,
+          1144,
+          680
+        ],
+        [
+          39,
+          682,
+          1150,
+          748
+        ],
+        [
+          39,
+          748,
+          1207,
+          814
+        ],
+        [
+          41,
+          818,
+          1228,
+          882
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qianli Ma",
+      "device_model": "HUAWEI LIO-AN00",
+      "condition": "clear",
+      "nominal_severity": null,
+      "edge": null,
+      "source_sha256": "18f2ef455636d40cd41dfb37795a9848765be9fa352f7da26f44e878de066f80",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 10
+      },
+      "preparation": {
+        "crop": [
+          0,
+          438,
+          2736,
+          2700
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      }
+    },
+    {
+      "sample_id": "writer1-p06-shadow-soft",
+      "page_id": "writer1-p06",
+      "split": "tuning",
+      "kind": "real_shadow",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p06-shadow-soft.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p06-clear.png",
+      "aligned": false,
+      "lines": [
+        "The library opens early on Monday and closes",
+        "after sunset. I left a narrow notebook beside",
+        "the green reading lamp. Small letters need clear",
+        "spaces between their separate strokes. Our study",
+        "group will meet in room 218 at noon. Please bring",
+        "16 cards, 29 clips, and 43 paper sheets. Maria",
+        "wrote a short note near the bottom of the",
+        "page. A careful reader can distinguish modern",
+        "from corner and clear. Keep the original spelling",
+        "even when a sentence sounds unusual."
+      ],
+      "line_boxes": [
+        [
+          57,
+          102,
+          1149,
+          194
+        ],
+        [
+          54,
+          196,
+          1138,
+          262
+        ],
+        [
+          54,
+          269,
+          1165,
+          330
+        ],
+        [
+          55,
+          338,
+          1202,
+          399
+        ],
+        [
+          29,
+          406,
+          1234,
+          464
+        ],
+        [
+          53,
+          466,
+          1192,
+          530
+        ],
+        [
+          46,
+          539,
+          1149,
+          598
+        ],
+        [
+          41,
+          608,
+          1156,
+          668
+        ],
+        [
+          40,
+          668,
+          1217,
+          736
+        ],
+        [
+          37,
+          736,
+          1242,
+          809
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qianli Ma",
+      "device_model": "HUAWEI LIO-AN00",
+      "condition": "shadow_soft",
+      "nominal_severity": null,
+      "edge": "soft",
+      "source_sha256": "26f84ca1a41294bced5155a16ec5acad890e8b3c4954fff4a76fb5e9c0a1f1ec",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 10
+      },
+      "preparation": {
+        "crop": [
+          0,
+          438,
+          2736,
+          2700
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      }
+    },
+    {
+      "sample_id": "writer1-p06-shadow-hard",
+      "page_id": "writer1-p06",
+      "split": "tuning",
+      "kind": "real_shadow",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p06-shadow-hard.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p06-clear.png",
+      "aligned": false,
+      "lines": [
+        "The library opens early on Monday and closes",
+        "after sunset. I left a narrow notebook beside",
+        "the green reading lamp. Small letters need clear",
+        "spaces between their separate strokes. Our study",
+        "group will meet in room 218 at noon. Please bring",
+        "16 cards, 29 clips, and 43 paper sheets. Maria",
+        "wrote a short note near the bottom of the",
+        "page. A careful reader can distinguish modern",
+        "from corner and clear. Keep the original spelling",
+        "even when a sentence sounds unusual."
+      ],
+      "line_boxes": [
+        [
+          112,
+          70,
+          1230,
+          140
+        ],
+        [
+          81,
+          140,
+          1174,
+          206
+        ],
+        [
+          77,
+          206,
+          1219,
+          274
+        ],
+        [
+          75,
+          274,
+          1243,
+          344
+        ],
+        [
+          73,
+          344,
+          1239,
+          408
+        ],
+        [
+          71,
+          408,
+          1205,
+          468
+        ],
+        [
+          70,
+          468,
+          1197,
+          532
+        ],
+        [
+          68,
+          532,
+          1205,
+          596
+        ],
+        [
+          67,
+          596,
+          1268,
+          660
+        ],
+        [
+          58,
+          660,
+          1170,
+          735
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qianli Ma",
+      "device_model": "HUAWEI LIO-AN00",
+      "condition": "shadow_hard",
+      "nominal_severity": null,
+      "edge": "visible_boundary_with_finite_penumbra",
+      "source_sha256": "b4bcd7a5f3e75a9386202b3ec199455fbadf470794e32018f01b4da234902b75",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 10
+      },
+      "preparation": {
+        "crop": [
+          0,
+          438,
+          2736,
+          2700
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      }
+    },
+    {
+      "sample_id": "writer1-p07-clear",
+      "page_id": "writer1-p07",
+      "split": "tuning",
+      "kind": "clear",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p07-clear.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p07-clear.png",
+      "aligned": true,
+      "lines": [
+        "We checked the supply list before leaving the",
+        "quiet classroom. The first drawer contains rulers,",
+        "markers, folders, and spare clips. A narrow curve",
+        "may look different from a closed circle. Write",
+        "the words running, minimum, river, and little",
+        "with care. The total cost was 24.60 after a",
+        "discount of 3.15. Please record each delivery",
+        "beside its correct number and date. No item",
+        "should disappear when the light becomes less",
+        "even. The final count includes 18 blue lables",
+        "and 32 white labels."
+      ],
+      "line_boxes": [
+        [
+          32,
+          237,
+          1161,
+          302
+        ],
+        [
+          32,
+          302,
+          1187,
+          366
+        ],
+        [
+          31,
+          368,
+          1191,
+          430
+        ],
+        [
+          31,
+          435,
+          1157,
+          493
+        ],
+        [
+          30,
+          499,
+          1142,
+          557
+        ],
+        [
+          30,
+          561,
+          1159,
+          621
+        ],
+        [
+          30,
+          626,
+          1155,
+          686
+        ],
+        [
+          30,
+          691,
+          1130,
+          750
+        ],
+        [
+          30,
+          755,
+          1156,
+          813
+        ],
+        [
+          30,
+          813,
+          1184,
+          877
+        ],
+        [
+          30,
+          879,
+          700,
+          945
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qianli Ma",
+      "device_model": "HUAWEI LIO-AN00",
+      "condition": "clear",
+      "nominal_severity": null,
+      "edge": null,
+      "source_sha256": "b3c19ddc6384b2f8babff5f71ea74be355a8672b7dcdebc65ff7e7283c01509b",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 11
+      },
+      "preparation": {
+        "crop": [
+          0,
+          438,
+          2736,
+          2700
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      }
+    },
+    {
+      "sample_id": "writer1-p07-shadow-soft",
+      "page_id": "writer1-p07",
+      "split": "tuning",
+      "kind": "real_shadow",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p07-shadow-soft.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p07-clear.png",
+      "aligned": false,
+      "lines": [
+        "We checked the supply list before leaving the",
+        "quiet classroom. The first drawer contains rulers,",
+        "markers, folders, and spare clips. A narrow curve",
+        "may look different from a closed circle. Write",
+        "the words running, minimum, river, and little",
+        "with care. The total cost was 24.60 after a",
+        "discount of 3.15. Please record each delivery",
+        "beside its correct number and date. No item",
+        "should disappear when the light becomes less",
+        "even. The final count includes 18 blue lables",
+        "and 32 white labels."
+      ],
+      "line_boxes": [
+        [
+          64,
+          107,
+          1193,
+          170
+        ],
+        [
+          62,
+          170,
+          1224,
+          234
+        ],
+        [
+          63,
+          241,
+          1231,
+          300
+        ],
+        [
+          57,
+          307,
+          1199,
+          368
+        ],
+        [
+          40,
+          376,
+          1186,
+          435
+        ],
+        [
+          58,
+          440,
+          1206,
+          504
+        ],
+        [
+          60,
+          509,
+          1203,
+          573
+        ],
+        [
+          56,
+          579,
+          1181,
+          641
+        ],
+        [
+          54,
+          647,
+          1211,
+          709
+        ],
+        [
+          37,
+          712,
+          1244,
+          782
+        ],
+        [
+          52,
+          786,
+          910,
+          860
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qianli Ma",
+      "device_model": "HUAWEI LIO-AN00",
+      "condition": "shadow_soft",
+      "nominal_severity": null,
+      "edge": "soft",
+      "source_sha256": "712d5d0b91c692a80308c46c0dab47cbe06e5547fd69d1f9b625661c45d80499",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 11
+      },
+      "preparation": {
+        "crop": [
+          0,
+          438,
+          2736,
+          2700
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      }
+    },
+    {
+      "sample_id": "writer1-p07-shadow-hard",
+      "page_id": "writer1-p07",
+      "split": "tuning",
+      "kind": "real_shadow",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p07-shadow-hard.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p07-clear.png",
+      "aligned": false,
+      "lines": [
+        "We checked the supply list before leaving the",
+        "quiet classroom. The first drawer contains rulers,",
+        "markers, folders, and spare clips. A narrow curve",
+        "may look different from a closed circle. Write",
+        "the words running, minimum, river, and little",
+        "with care. The total cost was 24.60 after a",
+        "discount of 3.15. Please record each delivery",
+        "beside its correct number and date. No item",
+        "should disappear when the light becomes less",
+        "even. The final count includes 18 blue lables",
+        "and 32 white labels."
+      ],
+      "line_boxes": [
+        [
+          90,
+          65,
+          1258,
+          146
+        ],
+        [
+          123,
+          146,
+          1261,
+          205
+        ],
+        [
+          42,
+          205,
+          1264,
+          266
+        ],
+        [
+          42,
+          266,
+          1268,
+          326
+        ],
+        [
+          41,
+          326,
+          1271,
+          388
+        ],
+        [
+          37,
+          388,
+          1273,
+          450
+        ],
+        [
+          35,
+          450,
+          1274,
+          510
+        ],
+        [
+          33,
+          510,
+          1274,
+          570
+        ],
+        [
+          30,
+          570,
+          1274,
+          632
+        ],
+        [
+          26,
+          632,
+          1274,
+          704
+        ],
+        [
+          26,
+          704,
+          760,
+          782
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qianli Ma",
+      "device_model": "HUAWEI LIO-AN00",
+      "condition": "shadow_hard",
+      "nominal_severity": null,
+      "edge": "visible_boundary_with_finite_penumbra",
+      "source_sha256": "ff0119fd3f2c53235065e929482f92b6a152de39bc961942b1700b8996bc1aad",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 11
+      },
+      "preparation": {
+        "crop": [
+          0,
+          438,
+          2736,
+          2700
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      }
+    },
+    {
+      "sample_id": "writer1-p08-clear",
+      "page_id": "writer1-p08",
+      "split": "test",
+      "kind": "clear",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p08-clear.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p08-clear.png",
+      "aligned": true,
+      "lines": [
+        "A small garden stands behind the workshop near the river.",
+        "Fresh rain left several bright drops along the wooden fence.",
+        "Oliver carried a thin folder through the open side door.",
+        "The repair session begins at 8:40 and ends at 10:25.",
+        "There are 37 metal rings and 82 short wires in storage.",
+        "Look closely at the letters e, c, m, n, and r.",
+        "Each written sentence should remain complete from left to right.",
+        "After the meeting we returned every tool to its usual place."
+      ],
+      "line_boxes": [
+        [
+          56,
+          88,
+          1051,
+          159
+        ],
+        [
+          59,
+          169,
+          1140,
+          221
+        ],
+        [
+          60,
+          233,
+          1077,
+          280
+        ],
+        [
+          71,
+          292,
+          1061,
+          342
+        ],
+        [
+          71,
+          352,
+          1141,
+          402
+        ],
+        [
+          66,
+          416,
+          933,
+          464
+        ],
+        [
+          64,
+          472,
+          1205,
+          523
+        ],
+        [
+          50,
+          536,
+          1115,
+          585
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qile Zhang",
+      "device_model": "iPhone 16 Pro",
+      "condition": "clear",
+      "nominal_severity": null,
+      "edge": null,
+      "source_sha256": "37d45498ae1d447d8e117b45538fd0e38086e6835ef714b246ea36c71274330e",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 8
+      },
+      "preparation": {
+        "crop": [
+          242,
+          60,
+          2994,
+          1613
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      }
+    },
+    {
+      "sample_id": "writer1-p08-shadow-soft",
+      "page_id": "writer1-p08",
+      "split": "test",
+      "kind": "real_shadow",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p08-shadow-soft.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p08-clear.png",
+      "aligned": false,
+      "lines": [
+        "A small garden stands behind the workshop near the river.",
+        "Fresh rain left several bright drops along the wooden fence.",
+        "Oliver carried a thin folder through the open side door.",
+        "The repair session begins at 8:40 and ends at 10:25.",
+        "There are 37 metal rings and 82 short wires in storage.",
+        "Look closely at the letters e, c, m, n, and r.",
+        "Each written sentence should remain complete from left to right.",
+        "After the meeting we returned every tool to its usual place."
+      ],
+      "line_boxes": [
+        [
+          80,
+          122,
+          1050,
+          179
+        ],
+        [
+          80,
+          185,
+          1137,
+          236
+        ],
+        [
+          80,
+          244,
+          1080,
+          298
+        ],
+        [
+          80,
+          299,
+          1067,
+          360
+        ],
+        [
+          80,
+          342,
+          1148,
+          416
+        ],
+        [
+          80,
+          398,
+          949,
+          471
+        ],
+        [
+          80,
+          453,
+          1217,
+          528
+        ],
+        [
+          80,
+          510,
+          1132,
+          577
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qile Zhang",
+      "device_model": "iPhone 16 Pro",
+      "condition": "shadow_soft",
+      "nominal_severity": null,
+      "edge": "soft",
+      "source_sha256": "83cf347489dbe44289743ac43796047e0432c33a1b3cafa8bec21d07dc2419cf",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 8
+      },
+      "preparation": {
+        "crop": [
+          242,
+          60,
+          2994,
+          1613
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      }
+    },
+    {
+      "sample_id": "writer1-p08-shadow-hard",
+      "page_id": "writer1-p08",
+      "split": "test",
+      "kind": "real_shadow",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p08-shadow-hard.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p08-clear.png",
+      "aligned": false,
+      "lines": [
+        "A small garden stands behind the workshop near the river.",
+        "Fresh rain left several bright drops along the wooden fence.",
+        "Oliver carried a thin folder through the open side door.",
+        "The repair session begins at 8:40 and ends at 10:25.",
+        "There are 37 metal rings and 82 short wires in storage.",
+        "Look closely at the letters e, c, m, n, and r.",
+        "Each written sentence should remain complete from left to right.",
+        "After the meeting we returned every tool to its usual place."
+      ],
+      "line_boxes": [
+        [
+          36,
+          70,
+          1058,
+          173
+        ],
+        [
+          36,
+          158,
+          1150,
+          225
+        ],
+        [
+          35,
+          223,
+          1086,
+          281
+        ],
+        [
+          46,
+          288,
+          1070,
+          339
+        ],
+        [
+          41,
+          349,
+          1152,
+          397
+        ],
+        [
+          34,
+          410,
+          987,
+          456
+        ],
+        [
+          30,
+          469,
+          1222,
+          517
+        ],
+        [
+          13,
+          532,
+          1128,
+          579
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qile Zhang",
+      "device_model": "iPhone 16 Pro",
+      "condition": "shadow_hard",
+      "nominal_severity": null,
+      "edge": "visible_boundary_with_finite_penumbra",
+      "source_sha256": "233960fece7484b07d81c4b8cf463a7f1a8e392299e4d3c28dae4f44cf1cba94",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 8
+      },
+      "preparation": {
+        "crop": [
+          242,
+          60,
+          2994,
+          1613
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      }
+    },
+    {
+      "sample_id": "writer1-p08-shadow-hard-dark",
+      "page_id": "writer1-p08",
+      "split": "test",
+      "kind": "real_shadow",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p08-shadow-hard-dark.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p08-clear.png",
+      "aligned": false,
+      "lines": [
+        "A small garden stands behind the workshop near the river.",
+        "Fresh rain left several bright drops along the wooden fence.",
+        "Oliver carried a thin folder through the open side door.",
+        "The repair session begins at 8:40 and ends at 10:25.",
+        "There are 37 metal rings and 82 short wires in storage.",
+        "Look closely at the letters e, c, m, n, and r.",
+        "Each written sentence should remain complete from left to right.",
+        "After the meeting we returned every tool to its usual place."
+      ],
+      "line_boxes": [
+        [
+          12,
+          105,
+          989,
+          178
+        ],
+        [
+          12,
+          186,
+          1079,
+          235
+        ],
+        [
+          11,
+          247,
+          1019,
+          291
+        ],
+        [
+          21,
+          303,
+          1004,
+          347
+        ],
+        [
+          16,
+          358,
+          1085,
+          404
+        ],
+        [
+          9,
+          418,
+          878,
+          461
+        ],
+        [
+          4,
+          469,
+          1155,
+          518
+        ],
+        [
+          0,
+          530,
+          1065,
+          576
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qile Zhang",
+      "device_model": "iPhone 16 Pro",
+      "condition": "shadow_hard_dark",
+      "nominal_severity": null,
+      "edge": "visible_boundary_with_finite_penumbra",
+      "source_sha256": "3ed0b096f9de42cf7f55c8c88f8b264ac2e0591d17a00cb19ced3eeb80d3b6c6",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 8
+      },
+      "preparation": {
+        "crop": [
+          242,
+          60,
+          2994,
+          1613
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      }
+    },
+    {
+      "sample_id": "writer1-p09-clear",
+      "page_id": "writer1-p09",
+      "split": "test",
+      "kind": "clear",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p09-clear.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p09-clear.png",
+      "aligned": true,
+      "lines": [
+        "The morning train arrived beside a narrow covered platform.",
+        "Several travelers compared their notes before the next departure.",
+        "Emma placed a small camera inside the front pocket of her bag.",
+        "Our tickets show seats 206, 418 and 735 for this journey.",
+        "A round mark and an open curve can be easy to confuse.",
+        "The written route passes through Mill Road and Central Avenue.",
+        "Please leave enough room between neighboring words and numbers.",
+        "We reached the station at 12:35 and walked home before lunch."
+      ],
+      "line_boxes": [
+        [
+          65,
+          145,
+          1191,
+          233
+        ],
+        [
+          65,
+          229,
+          1165,
+          292
+        ],
+        [
+          65,
+          297,
+          1184,
+          351
+        ],
+        [
+          65,
+          360,
+          1103,
+          409
+        ],
+        [
+          65,
+          425,
+          1122,
+          471
+        ],
+        [
+          65,
+          484,
+          1201,
+          532
+        ],
+        [
+          65,
+          547,
+          1229,
+          592
+        ],
+        [
+          65,
+          608,
+          1192,
+          654
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qile Zhang",
+      "device_model": "iPhone 16 Pro",
+      "condition": "clear",
+      "nominal_severity": null,
+      "edge": null,
+      "source_sha256": "b578e20c03374f711b8161656e99aa2afd84c62955e883016a95315958a4c140",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 8
+      },
+      "preparation": {
+        "crop": [
+          242,
+          60,
+          2994,
+          1613
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      }
+    },
+    {
+      "sample_id": "writer1-p09-shadow-soft",
+      "page_id": "writer1-p09",
+      "split": "test",
+      "kind": "real_shadow",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p09-shadow-soft.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p09-clear.png",
+      "aligned": false,
+      "lines": [
+        "The morning train arrived beside a narrow covered platform.",
+        "Several travelers compared their notes before the next departure.",
+        "Emma placed a small camera inside the front pocket of her bag.",
+        "Our tickets show seats 206, 418 and 735 for this journey.",
+        "A round mark and an open curve can be easy to confuse.",
+        "The written route passes through Mill Road and Central Avenue.",
+        "Please leave enough room between neighboring words and numbers.",
+        "We reached the station at 12:35 and walked home before lunch."
+      ],
+      "line_boxes": [
+        [
+          50,
+          164,
+          1121,
+          229
+        ],
+        [
+          50,
+          236,
+          1105,
+          281
+        ],
+        [
+          50,
+          292,
+          1124,
+          336
+        ],
+        [
+          50,
+          347,
+          1052,
+          392
+        ],
+        [
+          50,
+          402,
+          1091,
+          448
+        ],
+        [
+          50,
+          452,
+          1155,
+          504
+        ],
+        [
+          59,
+          507,
+          1187,
+          560
+        ],
+        [
+          54,
+          565,
+          1157,
+          617
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qile Zhang",
+      "device_model": "iPhone 16 Pro",
+      "condition": "shadow_soft",
+      "nominal_severity": null,
+      "edge": "soft",
+      "source_sha256": "93e0e5109c76ad0d9520c5b52419dcb9660fe8a6b885149bb01d9d65e8856d4f",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 8
+      },
+      "preparation": {
+        "crop": [
+          242,
+          60,
+          2994,
+          1613
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      }
+    },
+    {
+      "sample_id": "writer1-p09-shadow-hard",
+      "page_id": "writer1-p09",
+      "split": "test",
+      "kind": "real_shadow",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p09-shadow-hard.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p09-clear.png",
+      "aligned": false,
+      "lines": [
+        "The morning train arrived beside a narrow covered platform.",
+        "Several travelers compared their notes before the next departure.",
+        "Emma placed a small camera inside the front pocket of her bag.",
+        "Our tickets show seats 206, 418 and 735 for this journey.",
+        "A round mark and an open curve can be easy to confuse.",
+        "The written route passes through Mill Road and Central Avenue.",
+        "Please leave enough room between neighboring words and numbers.",
+        "We reached the station at 12:35 and walked home before lunch."
+      ],
+      "line_boxes": [
+        [
+          42,
+          90,
+          1194,
+          172
+        ],
+        [
+          5,
+          175,
+          1168,
+          233
+        ],
+        [
+          11,
+          244,
+          1190,
+          294
+        ],
+        [
+          6,
+          306,
+          1176,
+          355
+        ],
+        [
+          10,
+          373,
+          1144,
+          418
+        ],
+        [
+          10,
+          430,
+          1215,
+          480
+        ],
+        [
+          5,
+          496,
+          1247,
+          544
+        ],
+        [
+          5,
+          558,
+          1236,
+          609
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qile Zhang",
+      "device_model": "iPhone 16 Pro",
+      "condition": "shadow_hard",
+      "nominal_severity": null,
+      "edge": "visible_boundary_with_finite_penumbra",
+      "source_sha256": "a525a6e2844c0c12c858c2a1b96d684d50fdd2d3ccd55a47f4c374138f14a5f3",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 8
+      },
+      "preparation": {
+        "crop": [
+          242,
+          60,
+          2994,
+          1613
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      }
+    },
+    {
+      "sample_id": "writer1-p09-shadow-hard-dark",
+      "page_id": "writer1-p09",
+      "split": "test",
+      "kind": "real_shadow",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p09-shadow-hard-dark.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p09-clear.png",
+      "aligned": false,
+      "lines": [
+        "The morning train arrived beside a narrow covered platform.",
+        "Several travelers compared their notes before the next departure.",
+        "Emma placed a small camera inside the front pocket of her bag.",
+        "Our tickets show seats 206, 418 and 735 for this journey.",
+        "A round mark and an open curve can be easy to confuse.",
+        "The written route passes through Mill Road and Central Avenue.",
+        "Please leave enough room between neighboring words and numbers.",
+        "We reached the station at 12:35 and walked home before lunch."
+      ],
+      "line_boxes": [
+        [
+          63,
+          115,
+          1119,
+          183
+        ],
+        [
+          19,
+          190,
+          1098,
+          237
+        ],
+        [
+          35,
+          248,
+          1119,
+          293
+        ],
+        [
+          30,
+          302,
+          1044,
+          349
+        ],
+        [
+          33,
+          360,
+          1066,
+          407
+        ],
+        [
+          35,
+          410,
+          1148,
+          463
+        ],
+        [
+          20,
+          467,
+          1179,
+          521
+        ],
+        [
+          15,
+          525,
+          1147,
+          579
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qile Zhang",
+      "device_model": "iPhone 16 Pro",
+      "condition": "shadow_hard_dark",
+      "nominal_severity": null,
+      "edge": "visible_boundary_with_finite_penumbra",
+      "source_sha256": "79c825ed3f6fc50960847e3ca3db01f4c6c56dc9a84708d95ef5a60adb999d90",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 8
+      },
+      "preparation": {
+        "crop": [
+          242,
+          60,
+          2994,
+          1613
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      }
+    },
+    {
+      "sample_id": "writer1-p06-synthetic-center",
+      "page_id": "writer1-p06",
+      "split": "tuning",
+      "kind": "synthetic",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\synthetic\\images\\writer1-p06-synthetic-center.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p06-clear.png",
+      "aligned": true,
+      "lines": [
+        "The library opens early on Monday and closes",
+        "after sunset. I left a narrow notebook beside",
+        "the green reading lamp. Small letters need clear",
+        "spaces between their separate strokes. Our study",
+        "group will meet in room 218 at noon. Please bring",
+        "16 cards, 29 clips, and 43 paper sheets. Maria",
+        "wrote a short note near the bottom of the",
+        "page. A careful reader can distinguish modern",
+        "from corner and clear. Keep the original spelling",
+        "even when a sentence sounds unusual."
+      ],
+      "line_boxes": [
+        [
+          34,
+          213,
+          1150,
+          276
+        ],
+        [
+          35,
+          276,
+          1138,
+          344
+        ],
+        [
+          36,
+          350,
+          1164,
+          410
+        ],
+        [
+          36,
+          410,
+          1198,
+          478
+        ],
+        [
+          37,
+          484,
+          1190,
+          546
+        ],
+        [
+          37,
+          546,
+          1155,
+          614
+        ],
+        [
+          38,
+          614,
+          1144,
+          680
+        ],
+        [
+          39,
+          682,
+          1150,
+          748
+        ],
+        [
+          39,
+          748,
+          1207,
+          814
+        ],
+        [
+          41,
+          818,
+          1228,
+          882
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qianli Ma",
+      "device_model": "HUAWEI LIO-AN00",
+      "condition": "clear",
+      "nominal_severity": null,
+      "edge": null,
+      "source_sha256": "18f2ef455636d40cd41dfb37795a9848765be9fa352f7da26f44e878de066f80",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 10
+      },
+      "preparation": {
+        "crop": [
+          0,
+          438,
+          2736,
+          2700
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "shadow_spec": {
+        "coverage": 0.5,
+        "darkness": 0.5,
+        "softness": 0.025,
+        "angle": 25.0,
+        "gradient": 0.05,
+        "noise_std": 0.0,
+        "seed": 253
+      }
+    },
+    {
+      "sample_id": "writer1-p06-synthetic-darkness-0p25",
+      "page_id": "writer1-p06",
+      "split": "tuning",
+      "kind": "synthetic",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\synthetic\\images\\writer1-p06-synthetic-darkness-0p25.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p06-clear.png",
+      "aligned": true,
+      "lines": [
+        "The library opens early on Monday and closes",
+        "after sunset. I left a narrow notebook beside",
+        "the green reading lamp. Small letters need clear",
+        "spaces between their separate strokes. Our study",
+        "group will meet in room 218 at noon. Please bring",
+        "16 cards, 29 clips, and 43 paper sheets. Maria",
+        "wrote a short note near the bottom of the",
+        "page. A careful reader can distinguish modern",
+        "from corner and clear. Keep the original spelling",
+        "even when a sentence sounds unusual."
+      ],
+      "line_boxes": [
+        [
+          34,
+          213,
+          1150,
+          276
+        ],
+        [
+          35,
+          276,
+          1138,
+          344
+        ],
+        [
+          36,
+          350,
+          1164,
+          410
+        ],
+        [
+          36,
+          410,
+          1198,
+          478
+        ],
+        [
+          37,
+          484,
+          1190,
+          546
+        ],
+        [
+          37,
+          546,
+          1155,
+          614
+        ],
+        [
+          38,
+          614,
+          1144,
+          680
+        ],
+        [
+          39,
+          682,
+          1150,
+          748
+        ],
+        [
+          39,
+          748,
+          1207,
+          814
+        ],
+        [
+          41,
+          818,
+          1228,
+          882
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qianli Ma",
+      "device_model": "HUAWEI LIO-AN00",
+      "condition": "clear",
+      "nominal_severity": null,
+      "edge": null,
+      "source_sha256": "18f2ef455636d40cd41dfb37795a9848765be9fa352f7da26f44e878de066f80",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 10
+      },
+      "preparation": {
+        "crop": [
+          0,
+          438,
+          2736,
+          2700
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "shadow_spec": {
+        "coverage": 0.5,
+        "darkness": 0.25,
+        "softness": 0.025,
+        "angle": 25.0,
+        "gradient": 0.05,
+        "noise_std": 0.0,
+        "seed": 254
+      }
+    },
+    {
+      "sample_id": "writer1-p06-synthetic-darkness-0p75",
+      "page_id": "writer1-p06",
+      "split": "tuning",
+      "kind": "synthetic",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\synthetic\\images\\writer1-p06-synthetic-darkness-0p75.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p06-clear.png",
+      "aligned": true,
+      "lines": [
+        "The library opens early on Monday and closes",
+        "after sunset. I left a narrow notebook beside",
+        "the green reading lamp. Small letters need clear",
+        "spaces between their separate strokes. Our study",
+        "group will meet in room 218 at noon. Please bring",
+        "16 cards, 29 clips, and 43 paper sheets. Maria",
+        "wrote a short note near the bottom of the",
+        "page. A careful reader can distinguish modern",
+        "from corner and clear. Keep the original spelling",
+        "even when a sentence sounds unusual."
+      ],
+      "line_boxes": [
+        [
+          34,
+          213,
+          1150,
+          276
+        ],
+        [
+          35,
+          276,
+          1138,
+          344
+        ],
+        [
+          36,
+          350,
+          1164,
+          410
+        ],
+        [
+          36,
+          410,
+          1198,
+          478
+        ],
+        [
+          37,
+          484,
+          1190,
+          546
+        ],
+        [
+          37,
+          546,
+          1155,
+          614
+        ],
+        [
+          38,
+          614,
+          1144,
+          680
+        ],
+        [
+          39,
+          682,
+          1150,
+          748
+        ],
+        [
+          39,
+          748,
+          1207,
+          814
+        ],
+        [
+          41,
+          818,
+          1228,
+          882
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qianli Ma",
+      "device_model": "HUAWEI LIO-AN00",
+      "condition": "clear",
+      "nominal_severity": null,
+      "edge": null,
+      "source_sha256": "18f2ef455636d40cd41dfb37795a9848765be9fa352f7da26f44e878de066f80",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 10
+      },
+      "preparation": {
+        "crop": [
+          0,
+          438,
+          2736,
+          2700
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "shadow_spec": {
+        "coverage": 0.5,
+        "darkness": 0.75,
+        "softness": 0.025,
+        "angle": 25.0,
+        "gradient": 0.05,
+        "noise_std": 0.0,
+        "seed": 255
+      }
+    },
+    {
+      "sample_id": "writer1-p06-synthetic-coverage-0p25",
+      "page_id": "writer1-p06",
+      "split": "tuning",
+      "kind": "synthetic",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\synthetic\\images\\writer1-p06-synthetic-coverage-0p25.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p06-clear.png",
+      "aligned": true,
+      "lines": [
+        "The library opens early on Monday and closes",
+        "after sunset. I left a narrow notebook beside",
+        "the green reading lamp. Small letters need clear",
+        "spaces between their separate strokes. Our study",
+        "group will meet in room 218 at noon. Please bring",
+        "16 cards, 29 clips, and 43 paper sheets. Maria",
+        "wrote a short note near the bottom of the",
+        "page. A careful reader can distinguish modern",
+        "from corner and clear. Keep the original spelling",
+        "even when a sentence sounds unusual."
+      ],
+      "line_boxes": [
+        [
+          34,
+          213,
+          1150,
+          276
+        ],
+        [
+          35,
+          276,
+          1138,
+          344
+        ],
+        [
+          36,
+          350,
+          1164,
+          410
+        ],
+        [
+          36,
+          410,
+          1198,
+          478
+        ],
+        [
+          37,
+          484,
+          1190,
+          546
+        ],
+        [
+          37,
+          546,
+          1155,
+          614
+        ],
+        [
+          38,
+          614,
+          1144,
+          680
+        ],
+        [
+          39,
+          682,
+          1150,
+          748
+        ],
+        [
+          39,
+          748,
+          1207,
+          814
+        ],
+        [
+          41,
+          818,
+          1228,
+          882
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qianli Ma",
+      "device_model": "HUAWEI LIO-AN00",
+      "condition": "clear",
+      "nominal_severity": null,
+      "edge": null,
+      "source_sha256": "18f2ef455636d40cd41dfb37795a9848765be9fa352f7da26f44e878de066f80",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 10
+      },
+      "preparation": {
+        "crop": [
+          0,
+          438,
+          2736,
+          2700
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "shadow_spec": {
+        "coverage": 0.25,
+        "darkness": 0.5,
+        "softness": 0.025,
+        "angle": 25.0,
+        "gradient": 0.05,
+        "noise_std": 0.0,
+        "seed": 256
+      }
+    },
+    {
+      "sample_id": "writer1-p06-synthetic-coverage-0p75",
+      "page_id": "writer1-p06",
+      "split": "tuning",
+      "kind": "synthetic",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\synthetic\\images\\writer1-p06-synthetic-coverage-0p75.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p06-clear.png",
+      "aligned": true,
+      "lines": [
+        "The library opens early on Monday and closes",
+        "after sunset. I left a narrow notebook beside",
+        "the green reading lamp. Small letters need clear",
+        "spaces between their separate strokes. Our study",
+        "group will meet in room 218 at noon. Please bring",
+        "16 cards, 29 clips, and 43 paper sheets. Maria",
+        "wrote a short note near the bottom of the",
+        "page. A careful reader can distinguish modern",
+        "from corner and clear. Keep the original spelling",
+        "even when a sentence sounds unusual."
+      ],
+      "line_boxes": [
+        [
+          34,
+          213,
+          1150,
+          276
+        ],
+        [
+          35,
+          276,
+          1138,
+          344
+        ],
+        [
+          36,
+          350,
+          1164,
+          410
+        ],
+        [
+          36,
+          410,
+          1198,
+          478
+        ],
+        [
+          37,
+          484,
+          1190,
+          546
+        ],
+        [
+          37,
+          546,
+          1155,
+          614
+        ],
+        [
+          38,
+          614,
+          1144,
+          680
+        ],
+        [
+          39,
+          682,
+          1150,
+          748
+        ],
+        [
+          39,
+          748,
+          1207,
+          814
+        ],
+        [
+          41,
+          818,
+          1228,
+          882
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qianli Ma",
+      "device_model": "HUAWEI LIO-AN00",
+      "condition": "clear",
+      "nominal_severity": null,
+      "edge": null,
+      "source_sha256": "18f2ef455636d40cd41dfb37795a9848765be9fa352f7da26f44e878de066f80",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 10
+      },
+      "preparation": {
+        "crop": [
+          0,
+          438,
+          2736,
+          2700
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "shadow_spec": {
+        "coverage": 0.75,
+        "darkness": 0.5,
+        "softness": 0.025,
+        "angle": 25.0,
+        "gradient": 0.05,
+        "noise_std": 0.0,
+        "seed": 257
+      }
+    },
+    {
+      "sample_id": "writer1-p06-synthetic-softness-0p0",
+      "page_id": "writer1-p06",
+      "split": "tuning",
+      "kind": "synthetic",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\synthetic\\images\\writer1-p06-synthetic-softness-0p0.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p06-clear.png",
+      "aligned": true,
+      "lines": [
+        "The library opens early on Monday and closes",
+        "after sunset. I left a narrow notebook beside",
+        "the green reading lamp. Small letters need clear",
+        "spaces between their separate strokes. Our study",
+        "group will meet in room 218 at noon. Please bring",
+        "16 cards, 29 clips, and 43 paper sheets. Maria",
+        "wrote a short note near the bottom of the",
+        "page. A careful reader can distinguish modern",
+        "from corner and clear. Keep the original spelling",
+        "even when a sentence sounds unusual."
+      ],
+      "line_boxes": [
+        [
+          34,
+          213,
+          1150,
+          276
+        ],
+        [
+          35,
+          276,
+          1138,
+          344
+        ],
+        [
+          36,
+          350,
+          1164,
+          410
+        ],
+        [
+          36,
+          410,
+          1198,
+          478
+        ],
+        [
+          37,
+          484,
+          1190,
+          546
+        ],
+        [
+          37,
+          546,
+          1155,
+          614
+        ],
+        [
+          38,
+          614,
+          1144,
+          680
+        ],
+        [
+          39,
+          682,
+          1150,
+          748
+        ],
+        [
+          39,
+          748,
+          1207,
+          814
+        ],
+        [
+          41,
+          818,
+          1228,
+          882
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qianli Ma",
+      "device_model": "HUAWEI LIO-AN00",
+      "condition": "clear",
+      "nominal_severity": null,
+      "edge": null,
+      "source_sha256": "18f2ef455636d40cd41dfb37795a9848765be9fa352f7da26f44e878de066f80",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 10
+      },
+      "preparation": {
+        "crop": [
+          0,
+          438,
+          2736,
+          2700
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "shadow_spec": {
+        "coverage": 0.5,
+        "darkness": 0.5,
+        "softness": 0.0,
+        "angle": 25.0,
+        "gradient": 0.05,
+        "noise_std": 0.0,
+        "seed": 258
+      }
+    },
+    {
+      "sample_id": "writer1-p06-synthetic-softness-0p07",
+      "page_id": "writer1-p06",
+      "split": "tuning",
+      "kind": "synthetic",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\synthetic\\images\\writer1-p06-synthetic-softness-0p07.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p06-clear.png",
+      "aligned": true,
+      "lines": [
+        "The library opens early on Monday and closes",
+        "after sunset. I left a narrow notebook beside",
+        "the green reading lamp. Small letters need clear",
+        "spaces between their separate strokes. Our study",
+        "group will meet in room 218 at noon. Please bring",
+        "16 cards, 29 clips, and 43 paper sheets. Maria",
+        "wrote a short note near the bottom of the",
+        "page. A careful reader can distinguish modern",
+        "from corner and clear. Keep the original spelling",
+        "even when a sentence sounds unusual."
+      ],
+      "line_boxes": [
+        [
+          34,
+          213,
+          1150,
+          276
+        ],
+        [
+          35,
+          276,
+          1138,
+          344
+        ],
+        [
+          36,
+          350,
+          1164,
+          410
+        ],
+        [
+          36,
+          410,
+          1198,
+          478
+        ],
+        [
+          37,
+          484,
+          1190,
+          546
+        ],
+        [
+          37,
+          546,
+          1155,
+          614
+        ],
+        [
+          38,
+          614,
+          1144,
+          680
+        ],
+        [
+          39,
+          682,
+          1150,
+          748
+        ],
+        [
+          39,
+          748,
+          1207,
+          814
+        ],
+        [
+          41,
+          818,
+          1228,
+          882
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qianli Ma",
+      "device_model": "HUAWEI LIO-AN00",
+      "condition": "clear",
+      "nominal_severity": null,
+      "edge": null,
+      "source_sha256": "18f2ef455636d40cd41dfb37795a9848765be9fa352f7da26f44e878de066f80",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 10
+      },
+      "preparation": {
+        "crop": [
+          0,
+          438,
+          2736,
+          2700
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "shadow_spec": {
+        "coverage": 0.5,
+        "darkness": 0.5,
+        "softness": 0.07,
+        "angle": 25.0,
+        "gradient": 0.05,
+        "noise_std": 0.0,
+        "seed": 259
+      }
+    },
+    {
+      "sample_id": "writer1-p07-synthetic-center",
+      "page_id": "writer1-p07",
+      "split": "tuning",
+      "kind": "synthetic",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\synthetic\\images\\writer1-p07-synthetic-center.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p07-clear.png",
+      "aligned": true,
+      "lines": [
+        "We checked the supply list before leaving the",
+        "quiet classroom. The first drawer contains rulers,",
+        "markers, folders, and spare clips. A narrow curve",
+        "may look different from a closed circle. Write",
+        "the words running, minimum, river, and little",
+        "with care. The total cost was 24.60 after a",
+        "discount of 3.15. Please record each delivery",
+        "beside its correct number and date. No item",
+        "should disappear when the light becomes less",
+        "even. The final count includes 18 blue lables",
+        "and 32 white labels."
+      ],
+      "line_boxes": [
+        [
+          32,
+          237,
+          1161,
+          302
+        ],
+        [
+          32,
+          302,
+          1187,
+          366
+        ],
+        [
+          31,
+          368,
+          1191,
+          430
+        ],
+        [
+          31,
+          435,
+          1157,
+          493
+        ],
+        [
+          30,
+          499,
+          1142,
+          557
+        ],
+        [
+          30,
+          561,
+          1159,
+          621
+        ],
+        [
+          30,
+          626,
+          1155,
+          686
+        ],
+        [
+          30,
+          691,
+          1130,
+          750
+        ],
+        [
+          30,
+          755,
+          1156,
+          813
+        ],
+        [
+          30,
+          813,
+          1184,
+          877
+        ],
+        [
+          30,
+          879,
+          700,
+          945
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qianli Ma",
+      "device_model": "HUAWEI LIO-AN00",
+      "condition": "clear",
+      "nominal_severity": null,
+      "edge": null,
+      "source_sha256": "b3c19ddc6384b2f8babff5f71ea74be355a8672b7dcdebc65ff7e7283c01509b",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 11
+      },
+      "preparation": {
+        "crop": [
+          0,
+          438,
+          2736,
+          2700
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "shadow_spec": {
+        "coverage": 0.5,
+        "darkness": 0.5,
+        "softness": 0.025,
+        "angle": 25.0,
+        "gradient": 0.05,
+        "noise_std": 0.0,
+        "seed": 253
+      }
+    },
+    {
+      "sample_id": "writer1-p07-synthetic-darkness-0p25",
+      "page_id": "writer1-p07",
+      "split": "tuning",
+      "kind": "synthetic",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\synthetic\\images\\writer1-p07-synthetic-darkness-0p25.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p07-clear.png",
+      "aligned": true,
+      "lines": [
+        "We checked the supply list before leaving the",
+        "quiet classroom. The first drawer contains rulers,",
+        "markers, folders, and spare clips. A narrow curve",
+        "may look different from a closed circle. Write",
+        "the words running, minimum, river, and little",
+        "with care. The total cost was 24.60 after a",
+        "discount of 3.15. Please record each delivery",
+        "beside its correct number and date. No item",
+        "should disappear when the light becomes less",
+        "even. The final count includes 18 blue lables",
+        "and 32 white labels."
+      ],
+      "line_boxes": [
+        [
+          32,
+          237,
+          1161,
+          302
+        ],
+        [
+          32,
+          302,
+          1187,
+          366
+        ],
+        [
+          31,
+          368,
+          1191,
+          430
+        ],
+        [
+          31,
+          435,
+          1157,
+          493
+        ],
+        [
+          30,
+          499,
+          1142,
+          557
+        ],
+        [
+          30,
+          561,
+          1159,
+          621
+        ],
+        [
+          30,
+          626,
+          1155,
+          686
+        ],
+        [
+          30,
+          691,
+          1130,
+          750
+        ],
+        [
+          30,
+          755,
+          1156,
+          813
+        ],
+        [
+          30,
+          813,
+          1184,
+          877
+        ],
+        [
+          30,
+          879,
+          700,
+          945
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qianli Ma",
+      "device_model": "HUAWEI LIO-AN00",
+      "condition": "clear",
+      "nominal_severity": null,
+      "edge": null,
+      "source_sha256": "b3c19ddc6384b2f8babff5f71ea74be355a8672b7dcdebc65ff7e7283c01509b",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 11
+      },
+      "preparation": {
+        "crop": [
+          0,
+          438,
+          2736,
+          2700
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "shadow_spec": {
+        "coverage": 0.5,
+        "darkness": 0.25,
+        "softness": 0.025,
+        "angle": 25.0,
+        "gradient": 0.05,
+        "noise_std": 0.0,
+        "seed": 254
+      }
+    },
+    {
+      "sample_id": "writer1-p07-synthetic-darkness-0p75",
+      "page_id": "writer1-p07",
+      "split": "tuning",
+      "kind": "synthetic",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\synthetic\\images\\writer1-p07-synthetic-darkness-0p75.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p07-clear.png",
+      "aligned": true,
+      "lines": [
+        "We checked the supply list before leaving the",
+        "quiet classroom. The first drawer contains rulers,",
+        "markers, folders, and spare clips. A narrow curve",
+        "may look different from a closed circle. Write",
+        "the words running, minimum, river, and little",
+        "with care. The total cost was 24.60 after a",
+        "discount of 3.15. Please record each delivery",
+        "beside its correct number and date. No item",
+        "should disappear when the light becomes less",
+        "even. The final count includes 18 blue lables",
+        "and 32 white labels."
+      ],
+      "line_boxes": [
+        [
+          32,
+          237,
+          1161,
+          302
+        ],
+        [
+          32,
+          302,
+          1187,
+          366
+        ],
+        [
+          31,
+          368,
+          1191,
+          430
+        ],
+        [
+          31,
+          435,
+          1157,
+          493
+        ],
+        [
+          30,
+          499,
+          1142,
+          557
+        ],
+        [
+          30,
+          561,
+          1159,
+          621
+        ],
+        [
+          30,
+          626,
+          1155,
+          686
+        ],
+        [
+          30,
+          691,
+          1130,
+          750
+        ],
+        [
+          30,
+          755,
+          1156,
+          813
+        ],
+        [
+          30,
+          813,
+          1184,
+          877
+        ],
+        [
+          30,
+          879,
+          700,
+          945
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qianli Ma",
+      "device_model": "HUAWEI LIO-AN00",
+      "condition": "clear",
+      "nominal_severity": null,
+      "edge": null,
+      "source_sha256": "b3c19ddc6384b2f8babff5f71ea74be355a8672b7dcdebc65ff7e7283c01509b",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 11
+      },
+      "preparation": {
+        "crop": [
+          0,
+          438,
+          2736,
+          2700
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "shadow_spec": {
+        "coverage": 0.5,
+        "darkness": 0.75,
+        "softness": 0.025,
+        "angle": 25.0,
+        "gradient": 0.05,
+        "noise_std": 0.0,
+        "seed": 255
+      }
+    },
+    {
+      "sample_id": "writer1-p07-synthetic-coverage-0p25",
+      "page_id": "writer1-p07",
+      "split": "tuning",
+      "kind": "synthetic",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\synthetic\\images\\writer1-p07-synthetic-coverage-0p25.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p07-clear.png",
+      "aligned": true,
+      "lines": [
+        "We checked the supply list before leaving the",
+        "quiet classroom. The first drawer contains rulers,",
+        "markers, folders, and spare clips. A narrow curve",
+        "may look different from a closed circle. Write",
+        "the words running, minimum, river, and little",
+        "with care. The total cost was 24.60 after a",
+        "discount of 3.15. Please record each delivery",
+        "beside its correct number and date. No item",
+        "should disappear when the light becomes less",
+        "even. The final count includes 18 blue lables",
+        "and 32 white labels."
+      ],
+      "line_boxes": [
+        [
+          32,
+          237,
+          1161,
+          302
+        ],
+        [
+          32,
+          302,
+          1187,
+          366
+        ],
+        [
+          31,
+          368,
+          1191,
+          430
+        ],
+        [
+          31,
+          435,
+          1157,
+          493
+        ],
+        [
+          30,
+          499,
+          1142,
+          557
+        ],
+        [
+          30,
+          561,
+          1159,
+          621
+        ],
+        [
+          30,
+          626,
+          1155,
+          686
+        ],
+        [
+          30,
+          691,
+          1130,
+          750
+        ],
+        [
+          30,
+          755,
+          1156,
+          813
+        ],
+        [
+          30,
+          813,
+          1184,
+          877
+        ],
+        [
+          30,
+          879,
+          700,
+          945
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qianli Ma",
+      "device_model": "HUAWEI LIO-AN00",
+      "condition": "clear",
+      "nominal_severity": null,
+      "edge": null,
+      "source_sha256": "b3c19ddc6384b2f8babff5f71ea74be355a8672b7dcdebc65ff7e7283c01509b",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 11
+      },
+      "preparation": {
+        "crop": [
+          0,
+          438,
+          2736,
+          2700
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "shadow_spec": {
+        "coverage": 0.25,
+        "darkness": 0.5,
+        "softness": 0.025,
+        "angle": 25.0,
+        "gradient": 0.05,
+        "noise_std": 0.0,
+        "seed": 256
+      }
+    },
+    {
+      "sample_id": "writer1-p07-synthetic-coverage-0p75",
+      "page_id": "writer1-p07",
+      "split": "tuning",
+      "kind": "synthetic",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\synthetic\\images\\writer1-p07-synthetic-coverage-0p75.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p07-clear.png",
+      "aligned": true,
+      "lines": [
+        "We checked the supply list before leaving the",
+        "quiet classroom. The first drawer contains rulers,",
+        "markers, folders, and spare clips. A narrow curve",
+        "may look different from a closed circle. Write",
+        "the words running, minimum, river, and little",
+        "with care. The total cost was 24.60 after a",
+        "discount of 3.15. Please record each delivery",
+        "beside its correct number and date. No item",
+        "should disappear when the light becomes less",
+        "even. The final count includes 18 blue lables",
+        "and 32 white labels."
+      ],
+      "line_boxes": [
+        [
+          32,
+          237,
+          1161,
+          302
+        ],
+        [
+          32,
+          302,
+          1187,
+          366
+        ],
+        [
+          31,
+          368,
+          1191,
+          430
+        ],
+        [
+          31,
+          435,
+          1157,
+          493
+        ],
+        [
+          30,
+          499,
+          1142,
+          557
+        ],
+        [
+          30,
+          561,
+          1159,
+          621
+        ],
+        [
+          30,
+          626,
+          1155,
+          686
+        ],
+        [
+          30,
+          691,
+          1130,
+          750
+        ],
+        [
+          30,
+          755,
+          1156,
+          813
+        ],
+        [
+          30,
+          813,
+          1184,
+          877
+        ],
+        [
+          30,
+          879,
+          700,
+          945
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qianli Ma",
+      "device_model": "HUAWEI LIO-AN00",
+      "condition": "clear",
+      "nominal_severity": null,
+      "edge": null,
+      "source_sha256": "b3c19ddc6384b2f8babff5f71ea74be355a8672b7dcdebc65ff7e7283c01509b",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 11
+      },
+      "preparation": {
+        "crop": [
+          0,
+          438,
+          2736,
+          2700
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "shadow_spec": {
+        "coverage": 0.75,
+        "darkness": 0.5,
+        "softness": 0.025,
+        "angle": 25.0,
+        "gradient": 0.05,
+        "noise_std": 0.0,
+        "seed": 257
+      }
+    },
+    {
+      "sample_id": "writer1-p07-synthetic-softness-0p0",
+      "page_id": "writer1-p07",
+      "split": "tuning",
+      "kind": "synthetic",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\synthetic\\images\\writer1-p07-synthetic-softness-0p0.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p07-clear.png",
+      "aligned": true,
+      "lines": [
+        "We checked the supply list before leaving the",
+        "quiet classroom. The first drawer contains rulers,",
+        "markers, folders, and spare clips. A narrow curve",
+        "may look different from a closed circle. Write",
+        "the words running, minimum, river, and little",
+        "with care. The total cost was 24.60 after a",
+        "discount of 3.15. Please record each delivery",
+        "beside its correct number and date. No item",
+        "should disappear when the light becomes less",
+        "even. The final count includes 18 blue lables",
+        "and 32 white labels."
+      ],
+      "line_boxes": [
+        [
+          32,
+          237,
+          1161,
+          302
+        ],
+        [
+          32,
+          302,
+          1187,
+          366
+        ],
+        [
+          31,
+          368,
+          1191,
+          430
+        ],
+        [
+          31,
+          435,
+          1157,
+          493
+        ],
+        [
+          30,
+          499,
+          1142,
+          557
+        ],
+        [
+          30,
+          561,
+          1159,
+          621
+        ],
+        [
+          30,
+          626,
+          1155,
+          686
+        ],
+        [
+          30,
+          691,
+          1130,
+          750
+        ],
+        [
+          30,
+          755,
+          1156,
+          813
+        ],
+        [
+          30,
+          813,
+          1184,
+          877
+        ],
+        [
+          30,
+          879,
+          700,
+          945
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qianli Ma",
+      "device_model": "HUAWEI LIO-AN00",
+      "condition": "clear",
+      "nominal_severity": null,
+      "edge": null,
+      "source_sha256": "b3c19ddc6384b2f8babff5f71ea74be355a8672b7dcdebc65ff7e7283c01509b",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 11
+      },
+      "preparation": {
+        "crop": [
+          0,
+          438,
+          2736,
+          2700
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "shadow_spec": {
+        "coverage": 0.5,
+        "darkness": 0.5,
+        "softness": 0.0,
+        "angle": 25.0,
+        "gradient": 0.05,
+        "noise_std": 0.0,
+        "seed": 258
+      }
+    },
+    {
+      "sample_id": "writer1-p07-synthetic-softness-0p07",
+      "page_id": "writer1-p07",
+      "split": "tuning",
+      "kind": "synthetic",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\synthetic\\images\\writer1-p07-synthetic-softness-0p07.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p07-clear.png",
+      "aligned": true,
+      "lines": [
+        "We checked the supply list before leaving the",
+        "quiet classroom. The first drawer contains rulers,",
+        "markers, folders, and spare clips. A narrow curve",
+        "may look different from a closed circle. Write",
+        "the words running, minimum, river, and little",
+        "with care. The total cost was 24.60 after a",
+        "discount of 3.15. Please record each delivery",
+        "beside its correct number and date. No item",
+        "should disappear when the light becomes less",
+        "even. The final count includes 18 blue lables",
+        "and 32 white labels."
+      ],
+      "line_boxes": [
+        [
+          32,
+          237,
+          1161,
+          302
+        ],
+        [
+          32,
+          302,
+          1187,
+          366
+        ],
+        [
+          31,
+          368,
+          1191,
+          430
+        ],
+        [
+          31,
+          435,
+          1157,
+          493
+        ],
+        [
+          30,
+          499,
+          1142,
+          557
+        ],
+        [
+          30,
+          561,
+          1159,
+          621
+        ],
+        [
+          30,
+          626,
+          1155,
+          686
+        ],
+        [
+          30,
+          691,
+          1130,
+          750
+        ],
+        [
+          30,
+          755,
+          1156,
+          813
+        ],
+        [
+          30,
+          813,
+          1184,
+          877
+        ],
+        [
+          30,
+          879,
+          700,
+          945
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qianli Ma",
+      "device_model": "HUAWEI LIO-AN00",
+      "condition": "clear",
+      "nominal_severity": null,
+      "edge": null,
+      "source_sha256": "b3c19ddc6384b2f8babff5f71ea74be355a8672b7dcdebc65ff7e7283c01509b",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 11
+      },
+      "preparation": {
+        "crop": [
+          0,
+          438,
+          2736,
+          2700
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "shadow_spec": {
+        "coverage": 0.5,
+        "darkness": 0.5,
+        "softness": 0.07,
+        "angle": 25.0,
+        "gradient": 0.05,
+        "noise_std": 0.0,
+        "seed": 259
+      }
+    },
+    {
+      "sample_id": "writer1-p08-synthetic-center",
+      "page_id": "writer1-p08",
+      "split": "test",
+      "kind": "synthetic",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\synthetic\\images\\writer1-p08-synthetic-center.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p08-clear.png",
+      "aligned": true,
+      "lines": [
+        "A small garden stands behind the workshop near the river.",
+        "Fresh rain left several bright drops along the wooden fence.",
+        "Oliver carried a thin folder through the open side door.",
+        "The repair session begins at 8:40 and ends at 10:25.",
+        "There are 37 metal rings and 82 short wires in storage.",
+        "Look closely at the letters e, c, m, n, and r.",
+        "Each written sentence should remain complete from left to right.",
+        "After the meeting we returned every tool to its usual place."
+      ],
+      "line_boxes": [
+        [
+          56,
+          88,
+          1051,
+          159
+        ],
+        [
+          59,
+          169,
+          1140,
+          221
+        ],
+        [
+          60,
+          233,
+          1077,
+          280
+        ],
+        [
+          71,
+          292,
+          1061,
+          342
+        ],
+        [
+          71,
+          352,
+          1141,
+          402
+        ],
+        [
+          66,
+          416,
+          933,
+          464
+        ],
+        [
+          64,
+          472,
+          1205,
+          523
+        ],
+        [
+          50,
+          536,
+          1115,
+          585
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qile Zhang",
+      "device_model": "iPhone 16 Pro",
+      "condition": "clear",
+      "nominal_severity": null,
+      "edge": null,
+      "source_sha256": "37d45498ae1d447d8e117b45538fd0e38086e6835ef714b246ea36c71274330e",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 8
+      },
+      "preparation": {
+        "crop": [
+          242,
+          60,
+          2994,
+          1613
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "shadow_spec": {
+        "coverage": 0.5,
+        "darkness": 0.5,
+        "softness": 0.025,
+        "angle": 25.0,
+        "gradient": 0.05,
+        "noise_std": 0.0,
+        "seed": 253
+      }
+    },
+    {
+      "sample_id": "writer1-p08-synthetic-darkness-0p25",
+      "page_id": "writer1-p08",
+      "split": "test",
+      "kind": "synthetic",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\synthetic\\images\\writer1-p08-synthetic-darkness-0p25.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p08-clear.png",
+      "aligned": true,
+      "lines": [
+        "A small garden stands behind the workshop near the river.",
+        "Fresh rain left several bright drops along the wooden fence.",
+        "Oliver carried a thin folder through the open side door.",
+        "The repair session begins at 8:40 and ends at 10:25.",
+        "There are 37 metal rings and 82 short wires in storage.",
+        "Look closely at the letters e, c, m, n, and r.",
+        "Each written sentence should remain complete from left to right.",
+        "After the meeting we returned every tool to its usual place."
+      ],
+      "line_boxes": [
+        [
+          56,
+          88,
+          1051,
+          159
+        ],
+        [
+          59,
+          169,
+          1140,
+          221
+        ],
+        [
+          60,
+          233,
+          1077,
+          280
+        ],
+        [
+          71,
+          292,
+          1061,
+          342
+        ],
+        [
+          71,
+          352,
+          1141,
+          402
+        ],
+        [
+          66,
+          416,
+          933,
+          464
+        ],
+        [
+          64,
+          472,
+          1205,
+          523
+        ],
+        [
+          50,
+          536,
+          1115,
+          585
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qile Zhang",
+      "device_model": "iPhone 16 Pro",
+      "condition": "clear",
+      "nominal_severity": null,
+      "edge": null,
+      "source_sha256": "37d45498ae1d447d8e117b45538fd0e38086e6835ef714b246ea36c71274330e",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 8
+      },
+      "preparation": {
+        "crop": [
+          242,
+          60,
+          2994,
+          1613
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "shadow_spec": {
+        "coverage": 0.5,
+        "darkness": 0.25,
+        "softness": 0.025,
+        "angle": 25.0,
+        "gradient": 0.05,
+        "noise_std": 0.0,
+        "seed": 254
+      }
+    },
+    {
+      "sample_id": "writer1-p08-synthetic-darkness-0p75",
+      "page_id": "writer1-p08",
+      "split": "test",
+      "kind": "synthetic",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\synthetic\\images\\writer1-p08-synthetic-darkness-0p75.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p08-clear.png",
+      "aligned": true,
+      "lines": [
+        "A small garden stands behind the workshop near the river.",
+        "Fresh rain left several bright drops along the wooden fence.",
+        "Oliver carried a thin folder through the open side door.",
+        "The repair session begins at 8:40 and ends at 10:25.",
+        "There are 37 metal rings and 82 short wires in storage.",
+        "Look closely at the letters e, c, m, n, and r.",
+        "Each written sentence should remain complete from left to right.",
+        "After the meeting we returned every tool to its usual place."
+      ],
+      "line_boxes": [
+        [
+          56,
+          88,
+          1051,
+          159
+        ],
+        [
+          59,
+          169,
+          1140,
+          221
+        ],
+        [
+          60,
+          233,
+          1077,
+          280
+        ],
+        [
+          71,
+          292,
+          1061,
+          342
+        ],
+        [
+          71,
+          352,
+          1141,
+          402
+        ],
+        [
+          66,
+          416,
+          933,
+          464
+        ],
+        [
+          64,
+          472,
+          1205,
+          523
+        ],
+        [
+          50,
+          536,
+          1115,
+          585
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qile Zhang",
+      "device_model": "iPhone 16 Pro",
+      "condition": "clear",
+      "nominal_severity": null,
+      "edge": null,
+      "source_sha256": "37d45498ae1d447d8e117b45538fd0e38086e6835ef714b246ea36c71274330e",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 8
+      },
+      "preparation": {
+        "crop": [
+          242,
+          60,
+          2994,
+          1613
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "shadow_spec": {
+        "coverage": 0.5,
+        "darkness": 0.75,
+        "softness": 0.025,
+        "angle": 25.0,
+        "gradient": 0.05,
+        "noise_std": 0.0,
+        "seed": 255
+      }
+    },
+    {
+      "sample_id": "writer1-p08-synthetic-coverage-0p25",
+      "page_id": "writer1-p08",
+      "split": "test",
+      "kind": "synthetic",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\synthetic\\images\\writer1-p08-synthetic-coverage-0p25.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p08-clear.png",
+      "aligned": true,
+      "lines": [
+        "A small garden stands behind the workshop near the river.",
+        "Fresh rain left several bright drops along the wooden fence.",
+        "Oliver carried a thin folder through the open side door.",
+        "The repair session begins at 8:40 and ends at 10:25.",
+        "There are 37 metal rings and 82 short wires in storage.",
+        "Look closely at the letters e, c, m, n, and r.",
+        "Each written sentence should remain complete from left to right.",
+        "After the meeting we returned every tool to its usual place."
+      ],
+      "line_boxes": [
+        [
+          56,
+          88,
+          1051,
+          159
+        ],
+        [
+          59,
+          169,
+          1140,
+          221
+        ],
+        [
+          60,
+          233,
+          1077,
+          280
+        ],
+        [
+          71,
+          292,
+          1061,
+          342
+        ],
+        [
+          71,
+          352,
+          1141,
+          402
+        ],
+        [
+          66,
+          416,
+          933,
+          464
+        ],
+        [
+          64,
+          472,
+          1205,
+          523
+        ],
+        [
+          50,
+          536,
+          1115,
+          585
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qile Zhang",
+      "device_model": "iPhone 16 Pro",
+      "condition": "clear",
+      "nominal_severity": null,
+      "edge": null,
+      "source_sha256": "37d45498ae1d447d8e117b45538fd0e38086e6835ef714b246ea36c71274330e",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 8
+      },
+      "preparation": {
+        "crop": [
+          242,
+          60,
+          2994,
+          1613
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "shadow_spec": {
+        "coverage": 0.25,
+        "darkness": 0.5,
+        "softness": 0.025,
+        "angle": 25.0,
+        "gradient": 0.05,
+        "noise_std": 0.0,
+        "seed": 256
+      }
+    },
+    {
+      "sample_id": "writer1-p08-synthetic-coverage-0p75",
+      "page_id": "writer1-p08",
+      "split": "test",
+      "kind": "synthetic",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\synthetic\\images\\writer1-p08-synthetic-coverage-0p75.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p08-clear.png",
+      "aligned": true,
+      "lines": [
+        "A small garden stands behind the workshop near the river.",
+        "Fresh rain left several bright drops along the wooden fence.",
+        "Oliver carried a thin folder through the open side door.",
+        "The repair session begins at 8:40 and ends at 10:25.",
+        "There are 37 metal rings and 82 short wires in storage.",
+        "Look closely at the letters e, c, m, n, and r.",
+        "Each written sentence should remain complete from left to right.",
+        "After the meeting we returned every tool to its usual place."
+      ],
+      "line_boxes": [
+        [
+          56,
+          88,
+          1051,
+          159
+        ],
+        [
+          59,
+          169,
+          1140,
+          221
+        ],
+        [
+          60,
+          233,
+          1077,
+          280
+        ],
+        [
+          71,
+          292,
+          1061,
+          342
+        ],
+        [
+          71,
+          352,
+          1141,
+          402
+        ],
+        [
+          66,
+          416,
+          933,
+          464
+        ],
+        [
+          64,
+          472,
+          1205,
+          523
+        ],
+        [
+          50,
+          536,
+          1115,
+          585
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qile Zhang",
+      "device_model": "iPhone 16 Pro",
+      "condition": "clear",
+      "nominal_severity": null,
+      "edge": null,
+      "source_sha256": "37d45498ae1d447d8e117b45538fd0e38086e6835ef714b246ea36c71274330e",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 8
+      },
+      "preparation": {
+        "crop": [
+          242,
+          60,
+          2994,
+          1613
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "shadow_spec": {
+        "coverage": 0.75,
+        "darkness": 0.5,
+        "softness": 0.025,
+        "angle": 25.0,
+        "gradient": 0.05,
+        "noise_std": 0.0,
+        "seed": 257
+      }
+    },
+    {
+      "sample_id": "writer1-p08-synthetic-softness-0p0",
+      "page_id": "writer1-p08",
+      "split": "test",
+      "kind": "synthetic",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\synthetic\\images\\writer1-p08-synthetic-softness-0p0.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p08-clear.png",
+      "aligned": true,
+      "lines": [
+        "A small garden stands behind the workshop near the river.",
+        "Fresh rain left several bright drops along the wooden fence.",
+        "Oliver carried a thin folder through the open side door.",
+        "The repair session begins at 8:40 and ends at 10:25.",
+        "There are 37 metal rings and 82 short wires in storage.",
+        "Look closely at the letters e, c, m, n, and r.",
+        "Each written sentence should remain complete from left to right.",
+        "After the meeting we returned every tool to its usual place."
+      ],
+      "line_boxes": [
+        [
+          56,
+          88,
+          1051,
+          159
+        ],
+        [
+          59,
+          169,
+          1140,
+          221
+        ],
+        [
+          60,
+          233,
+          1077,
+          280
+        ],
+        [
+          71,
+          292,
+          1061,
+          342
+        ],
+        [
+          71,
+          352,
+          1141,
+          402
+        ],
+        [
+          66,
+          416,
+          933,
+          464
+        ],
+        [
+          64,
+          472,
+          1205,
+          523
+        ],
+        [
+          50,
+          536,
+          1115,
+          585
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qile Zhang",
+      "device_model": "iPhone 16 Pro",
+      "condition": "clear",
+      "nominal_severity": null,
+      "edge": null,
+      "source_sha256": "37d45498ae1d447d8e117b45538fd0e38086e6835ef714b246ea36c71274330e",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 8
+      },
+      "preparation": {
+        "crop": [
+          242,
+          60,
+          2994,
+          1613
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "shadow_spec": {
+        "coverage": 0.5,
+        "darkness": 0.5,
+        "softness": 0.0,
+        "angle": 25.0,
+        "gradient": 0.05,
+        "noise_std": 0.0,
+        "seed": 258
+      }
+    },
+    {
+      "sample_id": "writer1-p08-synthetic-softness-0p07",
+      "page_id": "writer1-p08",
+      "split": "test",
+      "kind": "synthetic",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\synthetic\\images\\writer1-p08-synthetic-softness-0p07.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p08-clear.png",
+      "aligned": true,
+      "lines": [
+        "A small garden stands behind the workshop near the river.",
+        "Fresh rain left several bright drops along the wooden fence.",
+        "Oliver carried a thin folder through the open side door.",
+        "The repair session begins at 8:40 and ends at 10:25.",
+        "There are 37 metal rings and 82 short wires in storage.",
+        "Look closely at the letters e, c, m, n, and r.",
+        "Each written sentence should remain complete from left to right.",
+        "After the meeting we returned every tool to its usual place."
+      ],
+      "line_boxes": [
+        [
+          56,
+          88,
+          1051,
+          159
+        ],
+        [
+          59,
+          169,
+          1140,
+          221
+        ],
+        [
+          60,
+          233,
+          1077,
+          280
+        ],
+        [
+          71,
+          292,
+          1061,
+          342
+        ],
+        [
+          71,
+          352,
+          1141,
+          402
+        ],
+        [
+          66,
+          416,
+          933,
+          464
+        ],
+        [
+          64,
+          472,
+          1205,
+          523
+        ],
+        [
+          50,
+          536,
+          1115,
+          585
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qile Zhang",
+      "device_model": "iPhone 16 Pro",
+      "condition": "clear",
+      "nominal_severity": null,
+      "edge": null,
+      "source_sha256": "37d45498ae1d447d8e117b45538fd0e38086e6835ef714b246ea36c71274330e",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 8
+      },
+      "preparation": {
+        "crop": [
+          242,
+          60,
+          2994,
+          1613
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "shadow_spec": {
+        "coverage": 0.5,
+        "darkness": 0.5,
+        "softness": 0.07,
+        "angle": 25.0,
+        "gradient": 0.05,
+        "noise_std": 0.0,
+        "seed": 259
+      }
+    },
+    {
+      "sample_id": "writer1-p09-synthetic-center",
+      "page_id": "writer1-p09",
+      "split": "test",
+      "kind": "synthetic",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\synthetic\\images\\writer1-p09-synthetic-center.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p09-clear.png",
+      "aligned": true,
+      "lines": [
+        "The morning train arrived beside a narrow covered platform.",
+        "Several travelers compared their notes before the next departure.",
+        "Emma placed a small camera inside the front pocket of her bag.",
+        "Our tickets show seats 206, 418 and 735 for this journey.",
+        "A round mark and an open curve can be easy to confuse.",
+        "The written route passes through Mill Road and Central Avenue.",
+        "Please leave enough room between neighboring words and numbers.",
+        "We reached the station at 12:35 and walked home before lunch."
+      ],
+      "line_boxes": [
+        [
+          65,
+          145,
+          1191,
+          233
+        ],
+        [
+          65,
+          229,
+          1165,
+          292
+        ],
+        [
+          65,
+          297,
+          1184,
+          351
+        ],
+        [
+          65,
+          360,
+          1103,
+          409
+        ],
+        [
+          65,
+          425,
+          1122,
+          471
+        ],
+        [
+          65,
+          484,
+          1201,
+          532
+        ],
+        [
+          65,
+          547,
+          1229,
+          592
+        ],
+        [
+          65,
+          608,
+          1192,
+          654
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qile Zhang",
+      "device_model": "iPhone 16 Pro",
+      "condition": "clear",
+      "nominal_severity": null,
+      "edge": null,
+      "source_sha256": "b578e20c03374f711b8161656e99aa2afd84c62955e883016a95315958a4c140",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 8
+      },
+      "preparation": {
+        "crop": [
+          242,
+          60,
+          2994,
+          1613
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "shadow_spec": {
+        "coverage": 0.5,
+        "darkness": 0.5,
+        "softness": 0.025,
+        "angle": 25.0,
+        "gradient": 0.05,
+        "noise_std": 0.0,
+        "seed": 253
+      }
+    },
+    {
+      "sample_id": "writer1-p09-synthetic-darkness-0p25",
+      "page_id": "writer1-p09",
+      "split": "test",
+      "kind": "synthetic",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\synthetic\\images\\writer1-p09-synthetic-darkness-0p25.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p09-clear.png",
+      "aligned": true,
+      "lines": [
+        "The morning train arrived beside a narrow covered platform.",
+        "Several travelers compared their notes before the next departure.",
+        "Emma placed a small camera inside the front pocket of her bag.",
+        "Our tickets show seats 206, 418 and 735 for this journey.",
+        "A round mark and an open curve can be easy to confuse.",
+        "The written route passes through Mill Road and Central Avenue.",
+        "Please leave enough room between neighboring words and numbers.",
+        "We reached the station at 12:35 and walked home before lunch."
+      ],
+      "line_boxes": [
+        [
+          65,
+          145,
+          1191,
+          233
+        ],
+        [
+          65,
+          229,
+          1165,
+          292
+        ],
+        [
+          65,
+          297,
+          1184,
+          351
+        ],
+        [
+          65,
+          360,
+          1103,
+          409
+        ],
+        [
+          65,
+          425,
+          1122,
+          471
+        ],
+        [
+          65,
+          484,
+          1201,
+          532
+        ],
+        [
+          65,
+          547,
+          1229,
+          592
+        ],
+        [
+          65,
+          608,
+          1192,
+          654
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qile Zhang",
+      "device_model": "iPhone 16 Pro",
+      "condition": "clear",
+      "nominal_severity": null,
+      "edge": null,
+      "source_sha256": "b578e20c03374f711b8161656e99aa2afd84c62955e883016a95315958a4c140",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 8
+      },
+      "preparation": {
+        "crop": [
+          242,
+          60,
+          2994,
+          1613
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "shadow_spec": {
+        "coverage": 0.5,
+        "darkness": 0.25,
+        "softness": 0.025,
+        "angle": 25.0,
+        "gradient": 0.05,
+        "noise_std": 0.0,
+        "seed": 254
+      }
+    },
+    {
+      "sample_id": "writer1-p09-synthetic-darkness-0p75",
+      "page_id": "writer1-p09",
+      "split": "test",
+      "kind": "synthetic",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\synthetic\\images\\writer1-p09-synthetic-darkness-0p75.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p09-clear.png",
+      "aligned": true,
+      "lines": [
+        "The morning train arrived beside a narrow covered platform.",
+        "Several travelers compared their notes before the next departure.",
+        "Emma placed a small camera inside the front pocket of her bag.",
+        "Our tickets show seats 206, 418 and 735 for this journey.",
+        "A round mark and an open curve can be easy to confuse.",
+        "The written route passes through Mill Road and Central Avenue.",
+        "Please leave enough room between neighboring words and numbers.",
+        "We reached the station at 12:35 and walked home before lunch."
+      ],
+      "line_boxes": [
+        [
+          65,
+          145,
+          1191,
+          233
+        ],
+        [
+          65,
+          229,
+          1165,
+          292
+        ],
+        [
+          65,
+          297,
+          1184,
+          351
+        ],
+        [
+          65,
+          360,
+          1103,
+          409
+        ],
+        [
+          65,
+          425,
+          1122,
+          471
+        ],
+        [
+          65,
+          484,
+          1201,
+          532
+        ],
+        [
+          65,
+          547,
+          1229,
+          592
+        ],
+        [
+          65,
+          608,
+          1192,
+          654
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qile Zhang",
+      "device_model": "iPhone 16 Pro",
+      "condition": "clear",
+      "nominal_severity": null,
+      "edge": null,
+      "source_sha256": "b578e20c03374f711b8161656e99aa2afd84c62955e883016a95315958a4c140",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 8
+      },
+      "preparation": {
+        "crop": [
+          242,
+          60,
+          2994,
+          1613
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "shadow_spec": {
+        "coverage": 0.5,
+        "darkness": 0.75,
+        "softness": 0.025,
+        "angle": 25.0,
+        "gradient": 0.05,
+        "noise_std": 0.0,
+        "seed": 255
+      }
+    },
+    {
+      "sample_id": "writer1-p09-synthetic-coverage-0p25",
+      "page_id": "writer1-p09",
+      "split": "test",
+      "kind": "synthetic",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\synthetic\\images\\writer1-p09-synthetic-coverage-0p25.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p09-clear.png",
+      "aligned": true,
+      "lines": [
+        "The morning train arrived beside a narrow covered platform.",
+        "Several travelers compared their notes before the next departure.",
+        "Emma placed a small camera inside the front pocket of her bag.",
+        "Our tickets show seats 206, 418 and 735 for this journey.",
+        "A round mark and an open curve can be easy to confuse.",
+        "The written route passes through Mill Road and Central Avenue.",
+        "Please leave enough room between neighboring words and numbers.",
+        "We reached the station at 12:35 and walked home before lunch."
+      ],
+      "line_boxes": [
+        [
+          65,
+          145,
+          1191,
+          233
+        ],
+        [
+          65,
+          229,
+          1165,
+          292
+        ],
+        [
+          65,
+          297,
+          1184,
+          351
+        ],
+        [
+          65,
+          360,
+          1103,
+          409
+        ],
+        [
+          65,
+          425,
+          1122,
+          471
+        ],
+        [
+          65,
+          484,
+          1201,
+          532
+        ],
+        [
+          65,
+          547,
+          1229,
+          592
+        ],
+        [
+          65,
+          608,
+          1192,
+          654
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qile Zhang",
+      "device_model": "iPhone 16 Pro",
+      "condition": "clear",
+      "nominal_severity": null,
+      "edge": null,
+      "source_sha256": "b578e20c03374f711b8161656e99aa2afd84c62955e883016a95315958a4c140",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 8
+      },
+      "preparation": {
+        "crop": [
+          242,
+          60,
+          2994,
+          1613
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "shadow_spec": {
+        "coverage": 0.25,
+        "darkness": 0.5,
+        "softness": 0.025,
+        "angle": 25.0,
+        "gradient": 0.05,
+        "noise_std": 0.0,
+        "seed": 256
+      }
+    },
+    {
+      "sample_id": "writer1-p09-synthetic-coverage-0p75",
+      "page_id": "writer1-p09",
+      "split": "test",
+      "kind": "synthetic",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\synthetic\\images\\writer1-p09-synthetic-coverage-0p75.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p09-clear.png",
+      "aligned": true,
+      "lines": [
+        "The morning train arrived beside a narrow covered platform.",
+        "Several travelers compared their notes before the next departure.",
+        "Emma placed a small camera inside the front pocket of her bag.",
+        "Our tickets show seats 206, 418 and 735 for this journey.",
+        "A round mark and an open curve can be easy to confuse.",
+        "The written route passes through Mill Road and Central Avenue.",
+        "Please leave enough room between neighboring words and numbers.",
+        "We reached the station at 12:35 and walked home before lunch."
+      ],
+      "line_boxes": [
+        [
+          65,
+          145,
+          1191,
+          233
+        ],
+        [
+          65,
+          229,
+          1165,
+          292
+        ],
+        [
+          65,
+          297,
+          1184,
+          351
+        ],
+        [
+          65,
+          360,
+          1103,
+          409
+        ],
+        [
+          65,
+          425,
+          1122,
+          471
+        ],
+        [
+          65,
+          484,
+          1201,
+          532
+        ],
+        [
+          65,
+          547,
+          1229,
+          592
+        ],
+        [
+          65,
+          608,
+          1192,
+          654
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qile Zhang",
+      "device_model": "iPhone 16 Pro",
+      "condition": "clear",
+      "nominal_severity": null,
+      "edge": null,
+      "source_sha256": "b578e20c03374f711b8161656e99aa2afd84c62955e883016a95315958a4c140",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 8
+      },
+      "preparation": {
+        "crop": [
+          242,
+          60,
+          2994,
+          1613
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "shadow_spec": {
+        "coverage": 0.75,
+        "darkness": 0.5,
+        "softness": 0.025,
+        "angle": 25.0,
+        "gradient": 0.05,
+        "noise_std": 0.0,
+        "seed": 257
+      }
+    },
+    {
+      "sample_id": "writer1-p09-synthetic-softness-0p0",
+      "page_id": "writer1-p09",
+      "split": "test",
+      "kind": "synthetic",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\synthetic\\images\\writer1-p09-synthetic-softness-0p0.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p09-clear.png",
+      "aligned": true,
+      "lines": [
+        "The morning train arrived beside a narrow covered platform.",
+        "Several travelers compared their notes before the next departure.",
+        "Emma placed a small camera inside the front pocket of her bag.",
+        "Our tickets show seats 206, 418 and 735 for this journey.",
+        "A round mark and an open curve can be easy to confuse.",
+        "The written route passes through Mill Road and Central Avenue.",
+        "Please leave enough room between neighboring words and numbers.",
+        "We reached the station at 12:35 and walked home before lunch."
+      ],
+      "line_boxes": [
+        [
+          65,
+          145,
+          1191,
+          233
+        ],
+        [
+          65,
+          229,
+          1165,
+          292
+        ],
+        [
+          65,
+          297,
+          1184,
+          351
+        ],
+        [
+          65,
+          360,
+          1103,
+          409
+        ],
+        [
+          65,
+          425,
+          1122,
+          471
+        ],
+        [
+          65,
+          484,
+          1201,
+          532
+        ],
+        [
+          65,
+          547,
+          1229,
+          592
+        ],
+        [
+          65,
+          608,
+          1192,
+          654
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qile Zhang",
+      "device_model": "iPhone 16 Pro",
+      "condition": "clear",
+      "nominal_severity": null,
+      "edge": null,
+      "source_sha256": "b578e20c03374f711b8161656e99aa2afd84c62955e883016a95315958a4c140",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 8
+      },
+      "preparation": {
+        "crop": [
+          242,
+          60,
+          2994,
+          1613
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "shadow_spec": {
+        "coverage": 0.5,
+        "darkness": 0.5,
+        "softness": 0.0,
+        "angle": 25.0,
+        "gradient": 0.05,
+        "noise_std": 0.0,
+        "seed": 258
+      }
+    },
+    {
+      "sample_id": "writer1-p09-synthetic-softness-0p07",
+      "page_id": "writer1-p09",
+      "split": "test",
+      "kind": "synthetic",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\synthetic\\images\\writer1-p09-synthetic-softness-0p07.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-extension-study-20261115\\prepared\\images\\writer1-p09-clear.png",
+      "aligned": true,
+      "lines": [
+        "The morning train arrived beside a narrow covered platform.",
+        "Several travelers compared their notes before the next departure.",
+        "Emma placed a small camera inside the front pocket of her bag.",
+        "Our tickets show seats 206, 418 and 735 for this journey.",
+        "A round mark and an open curve can be easy to confuse.",
+        "The written route passes through Mill Road and Central Avenue.",
+        "Please leave enough room between neighboring words and numbers.",
+        "We reached the station at 12:35 and walked home before lunch."
+      ],
+      "line_boxes": [
+        [
+          65,
+          145,
+          1191,
+          233
+        ],
+        [
+          65,
+          229,
+          1165,
+          292
+        ],
+        [
+          65,
+          297,
+          1184,
+          351
+        ],
+        [
+          65,
+          360,
+          1103,
+          409
+        ],
+        [
+          65,
+          425,
+          1122,
+          471
+        ],
+        [
+          65,
+          484,
+          1201,
+          532
+        ],
+        [
+          65,
+          547,
+          1229,
+          592
+        ],
+        [
+          65,
+          608,
+          1192,
+          654
+        ]
+      ],
+      "transcript_verified": true,
+      "pen": "ink",
+      "writer": "Qile Zhang",
+      "device_model": "iPhone 16 Pro",
+      "condition": "clear",
+      "nominal_severity": null,
+      "edge": null,
+      "source_sha256": "b578e20c03374f711b8161656e99aa2afd84c62955e883016a95315958a4c140",
+      "segmentation": {
+        "mode": "provided_on_prepared_input",
+        "detected_lines": 8
+      },
+      "preparation": {
+        "crop": [
+          242,
+          60,
+          2994,
+          1613
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "shadow_spec": {
+        "coverage": 0.5,
+        "darkness": 0.5,
+        "softness": 0.07,
+        "angle": 25.0,
+        "gradient": 0.05,
+        "noise_std": 0.0,
+        "seed": 259
+      }
+    }
+  ],
+  "seed": 253
+}

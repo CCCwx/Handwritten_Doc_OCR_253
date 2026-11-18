@@ -1,0 +1,487 @@
+{
+  "inspection_only": true,
+  "experiments_run": false,
+  "photo_count": 16,
+  "readable_count": 16,
+  "duplicate_count": 0,
+  "configured_filename_mismatches": 16,
+  "photos": [
+    {
+      "page_id": "writer1-p06",
+      "condition": "clear",
+      "actual_path": "data\\shadow_capture_extension\\writer1-p06\\clear_p1.jpg",
+      "configured_path": "data\\shadow_capture_extension\\writer1-p06\\clear.jpg",
+      "configured_name_matches": false,
+      "size": [
+        2736,
+        3648
+      ],
+      "exif_transposed_size": [
+        2736,
+        3648
+      ],
+      "bytes": 1861903,
+      "sha256": "18f2ef455636d40cd41dfb37795a9848765be9fa352f7da26f44e878de066f80",
+      "exif": {
+        "271": "HUAWEI",
+        "272": "LIO-AN00",
+        "274": "0"
+      },
+      "near_black_fraction": 0.0,
+      "near_white_fraction": 0.0,
+      "confirmed_writer": "Qianli Ma",
+      "physical_text_lines": 10,
+      "review_status": "readable; annotations/ROI need preparation before any experiment",
+      "primary_real_shadow_eligible": "pending protocol and annotation review",
+      "source_hash_unchanged": true
+    },
+    {
+      "page_id": "writer1-p06",
+      "condition": "shadow_soft",
+      "actual_path": "data\\shadow_capture_extension\\writer1-p06\\shadow_soft_p1.jpg",
+      "configured_path": "data\\shadow_capture_extension\\writer1-p06\\shadow_soft.jpg",
+      "configured_name_matches": false,
+      "size": [
+        2736,
+        3648
+      ],
+      "exif_transposed_size": [
+        2736,
+        3648
+      ],
+      "bytes": 1823093,
+      "sha256": "26f84ca1a41294bced5155a16ec5acad890e8b3c4954fff4a76fb5e9c0a1f1ec",
+      "exif": {
+        "271": "HUAWEI",
+        "272": "LIO-AN00",
+        "274": "0"
+      },
+      "near_black_fraction": 0.0,
+      "near_white_fraction": 0.0,
+      "confirmed_writer": "Qianli Ma",
+      "physical_text_lines": 10,
+      "review_status": "readable; annotations/ROI need preparation before any experiment",
+      "primary_real_shadow_eligible": "pending protocol and annotation review",
+      "source_hash_unchanged": true
+    },
+    {
+      "page_id": "writer1-p06",
+      "condition": "shadow_hard",
+      "actual_path": "data\\shadow_capture_extension\\writer1-p06\\shadow_hard_p1.jpg",
+      "configured_path": "data\\shadow_capture_extension\\writer1-p06\\shadow_hard.jpg",
+      "configured_name_matches": false,
+      "size": [
+        2736,
+        3648
+      ],
+      "exif_transposed_size": [
+        2736,
+        3648
+      ],
+      "bytes": 1894071,
+      "sha256": "b4bcd7a5f3e75a9386202b3ec199455fbadf470794e32018f01b4da234902b75",
+      "exif": {
+        "271": "HUAWEI",
+        "272": "LIO-AN00",
+        "274": "0"
+      },
+      "near_black_fraction": 2.3043949420334464e-06,
+      "near_white_fraction": 0.003973979173078896,
+      "confirmed_writer": "Qianli Ma",
+      "physical_text_lines": 10,
+      "review_status": "readable; annotations/ROI need preparation before any experiment",
+      "primary_real_shadow_eligible": "pending protocol and annotation review",
+      "source_hash_unchanged": true
+    },
+    {
+      "page_id": "writer1-p06",
+      "condition": "shadow_hard_dark",
+      "actual_path": "data\\shadow_capture_extension\\writer1-p06\\shadow_hard_dark_p1.jpg",
+      "configured_path": "data\\shadow_capture_extension\\writer1-p06\\shadow_hard_dark.jpg",
+      "configured_name_matches": false,
+      "size": [
+        2736,
+        3648
+      ],
+      "exif_transposed_size": [
+        2736,
+        3648
+      ],
+      "bytes": 396291,
+      "sha256": "12fd0a387b1df754d7b9072df40d80efd067062eef471262fe5cb14fb01e6ae0",
+      "exif": {},
+      "near_black_fraction": 0.00023675153252282753,
+      "near_white_fraction": 0.0,
+      "confirmed_writer": "Qianli Ma",
+      "physical_text_lines": 10,
+      "review_status": "provenance_unconfirmed",
+      "primary_real_shadow_eligible": false,
+      "review_note": "User does not know whether independently photographed or digitally darkened. Do not infer editing solely from missing EXIF/small JPEG.",
+      "source_hash_unchanged": true
+    },
+    {
+      "page_id": "writer1-p07",
+      "condition": "clear",
+      "actual_path": "data\\shadow_capture_extension\\writer1-p07\\clear_p2.jpg",
+      "configured_path": "data\\shadow_capture_extension\\writer1-p07\\clear.jpg",
+      "configured_name_matches": false,
+      "size": [
+        2736,
+        3648
+      ],
+      "exif_transposed_size": [
+        2736,
+        3648
+      ],
+      "bytes": 1961631,
+      "sha256": "b3c19ddc6384b2f8babff5f71ea74be355a8672b7dcdebc65ff7e7283c01509b",
+      "exif": {
+        "271": "HUAWEI",
+        "272": "LIO-AN00",
+        "274": "0"
+      },
+      "near_black_fraction": 0.0,
+      "near_white_fraction": 0.0,
+      "confirmed_writer": "Qianli Ma",
+      "physical_text_lines": 11,
+      "review_status": "readable; annotations/ROI need preparation before any experiment",
+      "primary_real_shadow_eligible": "pending protocol and annotation review",
+      "source_hash_unchanged": true
+    },
+    {
+      "page_id": "writer1-p07",
+      "condition": "shadow_soft",
+      "actual_path": "data\\shadow_capture_extension\\writer1-p07\\shadow_soft_p2.jpg",
+      "configured_path": "data\\shadow_capture_extension\\writer1-p07\\shadow_soft.jpg",
+      "configured_name_matches": false,
+      "size": [
+        2736,
+        3648
+      ],
+      "exif_transposed_size": [
+        2736,
+        3648
+      ],
+      "bytes": 1781689,
+      "sha256": "712d5d0b91c692a80308c46c0dab47cbe06e5547fd69d1f9b625661c45d80499",
+      "exif": {
+        "271": "HUAWEI",
+        "272": "LIO-AN00",
+        "274": "0"
+      },
+      "near_black_fraction": 0.0,
+      "near_white_fraction": 0.0,
+      "confirmed_writer": "Qianli Ma",
+      "physical_text_lines": 11,
+      "review_status": "readable; annotations/ROI need preparation before any experiment",
+      "primary_real_shadow_eligible": "pending protocol and annotation review",
+      "source_hash_unchanged": true
+    },
+    {
+      "page_id": "writer1-p07",
+      "condition": "shadow_hard",
+      "actual_path": "data\\shadow_capture_extension\\writer1-p07\\shadow_hard_p2.jpg",
+      "configured_path": "data\\shadow_capture_extension\\writer1-p07\\shadow_hard.jpg",
+      "configured_name_matches": false,
+      "size": [
+        2736,
+        3648
+      ],
+      "exif_transposed_size": [
+        2736,
+        3648
+      ],
+      "bytes": 1739329,
+      "sha256": "ff0119fd3f2c53235065e929482f92b6a152de39bc961942b1700b8996bc1aad",
+      "exif": {
+        "271": "HUAWEI",
+        "272": "LIO-AN00",
+        "274": "0"
+      },
+      "near_black_fraction": 6.612611572791629e-06,
+      "near_white_fraction": 0.004391775995178004,
+      "confirmed_writer": "Qianli Ma",
+      "physical_text_lines": 11,
+      "review_status": "readable; annotations/ROI need preparation before any experiment",
+      "primary_real_shadow_eligible": "pending protocol and annotation review",
+      "source_hash_unchanged": true
+    },
+    {
+      "page_id": "writer1-p07",
+      "condition": "shadow_hard_dark",
+      "actual_path": "data\\shadow_capture_extension\\writer1-p07\\shadow_hard_dark_p2.jpg",
+      "configured_path": "data\\shadow_capture_extension\\writer1-p07\\shadow_hard_dark.jpg",
+      "configured_name_matches": false,
+      "size": [
+        2736,
+        3648
+      ],
+      "exif_transposed_size": [
+        2736,
+        3648
+      ],
+      "bytes": 367624,
+      "sha256": "6c6504641bc4cd8a6c762b9224d184a598e1538caa76b3b7035fd0e46cd7aaf9",
+      "exif": {},
+      "near_black_fraction": 0.00027492433569303377,
+      "near_white_fraction": 0.0,
+      "confirmed_writer": "Qianli Ma",
+      "physical_text_lines": 11,
+      "review_status": "provenance_unconfirmed",
+      "primary_real_shadow_eligible": false,
+      "review_note": "User does not know whether independently photographed or digitally darkened. Do not infer editing solely from missing EXIF/small JPEG.",
+      "source_hash_unchanged": true
+    },
+    {
+      "page_id": "writer1-p08",
+      "condition": "clear",
+      "actual_path": "data\\shadow_capture_extension\\writer1-p08\\clear_p3.JPG",
+      "configured_path": "data\\shadow_capture_extension\\writer1-p08\\clear.jpg",
+      "configured_name_matches": false,
+      "size": [
+        4032,
+        3024
+      ],
+      "exif_transposed_size": [
+        3024,
+        4032
+      ],
+      "bytes": 2018186,
+      "sha256": "37d45498ae1d447d8e117b45538fd0e38086e6835ef714b246ea36c71274330e",
+      "exif": {
+        "271": "Apple",
+        "272": "iPhone 16 Pro",
+        "274": "6"
+      },
+      "near_black_fraction": 0.008800544716343327,
+      "near_white_fraction": 0.0,
+      "confirmed_writer": "Qile Zhang",
+      "physical_text_lines": 8,
+      "review_status": "readable; annotations/ROI need preparation before any experiment",
+      "primary_real_shadow_eligible": "pending protocol and annotation review",
+      "source_hash_unchanged": true
+    },
+    {
+      "page_id": "writer1-p08",
+      "condition": "shadow_soft",
+      "actual_path": "data\\shadow_capture_extension\\writer1-p08\\shadow_soft_p3.JPG",
+      "configured_path": "data\\shadow_capture_extension\\writer1-p08\\shadow_soft.jpg",
+      "configured_name_matches": false,
+      "size": [
+        4032,
+        3024
+      ],
+      "exif_transposed_size": [
+        3024,
+        4032
+      ],
+      "bytes": 1700024,
+      "sha256": "83cf347489dbe44289743ac43796047e0432c33a1b3cafa8bec21d07dc2419cf",
+      "exif": {
+        "271": "Apple",
+        "272": "iPhone 16 Pro",
+        "274": "6"
+      },
+      "near_black_fraction": 0.006867759642437222,
+      "near_white_fraction": 0.0,
+      "confirmed_writer": "Qile Zhang",
+      "physical_text_lines": 8,
+      "review_status": "readable; annotations/ROI need preparation before any experiment",
+      "primary_real_shadow_eligible": "pending protocol and annotation review",
+      "source_hash_unchanged": true
+    },
+    {
+      "page_id": "writer1-p08",
+      "condition": "shadow_hard",
+      "actual_path": "data\\shadow_capture_extension\\writer1-p08\\shadow_hard_p3.JPG",
+      "configured_path": "data\\shadow_capture_extension\\writer1-p08\\shadow_hard.jpg",
+      "configured_name_matches": false,
+      "size": [
+        4032,
+        3024
+      ],
+      "exif_transposed_size": [
+        3024,
+        4032
+      ],
+      "bytes": 1671277,
+      "sha256": "13fb8801fe9b3c02e4d7fa111cc769b0a3348c4ef4cedc44a3dbdb105a01eb8d",
+      "exif": {
+        "271": "Apple",
+        "272": "iPhone 16 Pro",
+        "274": "6"
+      },
+      "near_black_fraction": 0.007447775599437306,
+      "near_white_fraction": 0.0,
+      "confirmed_writer": "Qile Zhang",
+      "physical_text_lines": 8,
+      "review_status": "usable_illumination_sample_but_hard_edge_text_overlap_not_established",
+      "primary_real_shadow_eligible": "pending protocol; not eligible for sharp-edge-over-text claim",
+      "review_note": "No clear sharp boundary across the handwriting in visual review; major shadow boundary appears in lower blank page. Preserve original; recommend retaking these four photos for the intended hard-edge study.",
+      "source_hash_unchanged": true
+    },
+    {
+      "page_id": "writer1-p08",
+      "condition": "shadow_hard_dark",
+      "actual_path": "data\\shadow_capture_extension\\writer1-p08\\shadow_hard_dark_p3.JPG",
+      "configured_path": "data\\shadow_capture_extension\\writer1-p08\\shadow_hard_dark.jpg",
+      "configured_name_matches": false,
+      "size": [
+        4032,
+        3024
+      ],
+      "exif_transposed_size": [
+        3024,
+        4032
+      ],
+      "bytes": 1648830,
+      "sha256": "1ee6a3cfb5435c45884638dd847d25ded797c290fb895a1a5085fd5c86f262ba",
+      "exif": {
+        "271": "Apple",
+        "272": "iPhone 16 Pro",
+        "274": "6"
+      },
+      "near_black_fraction": 0.031855522880448475,
+      "near_white_fraction": 0.0,
+      "confirmed_writer": "Qile Zhang",
+      "physical_text_lines": 8,
+      "review_status": "usable_illumination_sample_but_hard_edge_text_overlap_not_established",
+      "primary_real_shadow_eligible": "pending protocol; not eligible for sharp-edge-over-text claim",
+      "review_note": "No clear sharp boundary across the handwriting in visual review; major shadow boundary appears in lower blank page. Preserve original; recommend retaking these four photos for the intended hard-edge study.",
+      "source_hash_unchanged": true
+    },
+    {
+      "page_id": "writer1-p09",
+      "condition": "clear",
+      "actual_path": "data\\shadow_capture_extension\\writer1-p09\\clear_p4.JPG",
+      "configured_path": "data\\shadow_capture_extension\\writer1-p09\\clear.jpg",
+      "configured_name_matches": false,
+      "size": [
+        4032,
+        3024
+      ],
+      "exif_transposed_size": [
+        3024,
+        4032
+      ],
+      "bytes": 2189930,
+      "sha256": "b578e20c03374f711b8161656e99aa2afd84c62955e883016a95315958a4c140",
+      "exif": {
+        "271": "Apple",
+        "272": "iPhone 16 Pro",
+        "274": "6"
+      },
+      "near_black_fraction": 0.009042081338708322,
+      "near_white_fraction": 0.0,
+      "confirmed_writer": "Qile Zhang",
+      "physical_text_lines": 8,
+      "review_status": "readable; annotations/ROI need preparation before any experiment",
+      "primary_real_shadow_eligible": "pending protocol and annotation review",
+      "source_hash_unchanged": true
+    },
+    {
+      "page_id": "writer1-p09",
+      "condition": "shadow_soft",
+      "actual_path": "data\\shadow_capture_extension\\writer1-p09\\shadow_soft_p4.JPG",
+      "configured_path": "data\\shadow_capture_extension\\writer1-p09\\shadow_soft.jpg",
+      "configured_name_matches": false,
+      "size": [
+        4032,
+        3024
+      ],
+      "exif_transposed_size": [
+        3024,
+        4032
+      ],
+      "bytes": 1748597,
+      "sha256": "93e0e5109c76ad0d9520c5b52419dcb9660fe8a6b885149bb01d9d65e8856d4f",
+      "exif": {
+        "271": "Apple",
+        "272": "iPhone 16 Pro",
+        "274": "6"
+      },
+      "near_black_fraction": 0.004127610727933149,
+      "near_white_fraction": 0.0,
+      "confirmed_writer": "Qile Zhang",
+      "physical_text_lines": 8,
+      "review_status": "readable; annotations/ROI need preparation before any experiment",
+      "primary_real_shadow_eligible": "pending protocol and annotation review",
+      "source_hash_unchanged": true
+    },
+    {
+      "page_id": "writer1-p09",
+      "condition": "shadow_hard",
+      "actual_path": "data\\shadow_capture_extension\\writer1-p09\\shadow_hard_p4.JPG",
+      "configured_path": "data\\shadow_capture_extension\\writer1-p09\\shadow_hard.jpg",
+      "configured_name_matches": false,
+      "size": [
+        4032,
+        3024
+      ],
+      "exif_transposed_size": [
+        3024,
+        4032
+      ],
+      "bytes": 1712975,
+      "sha256": "c5400b5a4fa5c4fcbcfb233ec999285a90162596f44ac7032184802f1f68f3f0",
+      "exif": {
+        "271": "Apple",
+        "272": "iPhone 16 Pro",
+        "274": "6"
+      },
+      "near_black_fraction": 0.012490600985764676,
+      "near_white_fraction": 0.0,
+      "confirmed_writer": "Qile Zhang",
+      "physical_text_lines": 8,
+      "review_status": "usable_illumination_sample_but_hard_edge_text_overlap_not_established",
+      "primary_real_shadow_eligible": "pending protocol; not eligible for sharp-edge-over-text claim",
+      "review_note": "No clear sharp boundary across the handwriting in visual review; major shadow boundary appears in lower blank page. Preserve original; recommend retaking these four photos for the intended hard-edge study.",
+      "source_hash_unchanged": true
+    },
+    {
+      "page_id": "writer1-p09",
+      "condition": "shadow_hard_dark",
+      "actual_path": "data\\shadow_capture_extension\\writer1-p09\\shadow_hard_dark_p4.JPG",
+      "configured_path": "data\\shadow_capture_extension\\writer1-p09\\shadow_hard_dark.jpg",
+      "configured_name_matches": false,
+      "size": [
+        4032,
+        3024
+      ],
+      "exif_transposed_size": [
+        3024,
+        4032
+      ],
+      "bytes": 1489308,
+      "sha256": "db06f514c033b0a9f3c213490e9064cfaf7fd15f7567ff4039ddef1e6f4b605f",
+      "exif": {
+        "271": "Apple",
+        "272": "iPhone 16 Pro",
+        "274": "6"
+      },
+      "near_black_fraction": 0.036491713776560006,
+      "near_white_fraction": 0.0,
+      "confirmed_writer": "Qile Zhang",
+      "physical_text_lines": 8,
+      "review_status": "usable_illumination_sample_but_hard_edge_text_overlap_not_established",
+      "primary_real_shadow_eligible": "pending protocol; not eligible for sharp-edge-over-text claim",
+      "review_note": "No clear sharp boundary across the handwriting in visual review; major shadow boundary appears in lower blank page. Preserve original; recommend retaking these four photos for the intended hard-edge study.",
+      "source_hash_unchanged": true
+    }
+  ],
+  "user_confirmations": {
+    "p06_p07_writer": "Qianli Ma",
+    "p08_p09_writer": "Qile Zhang",
+    "environment_phone_paper_changed": true,
+    "p06_p07_hard_dark_original_capture_status": "unknown to user"
+  },
+  "text_line_counts": {
+    "writer1-p06": 10,
+    "writer1-p07": 11,
+    "writer1-p08": 8,
+    "writer1-p09": 8
+  },
+  "transcript_note": "Input-only manual drafts saved separately; live transcript.txt and collection.json were not edited; no automated OCR. p07 lables is an observed misspelling and must not be silently corrected.",
+  "experiment_status": "NOT STARTED. User explicitly requested inspection only and notification before any run.",
+  "split_note": "Preserve planned p06/p07 tuning and p08/p09 test. Author, phone and paper differ together across splits, so their effects cannot be isolated. Do not reassign test pages to tuning after results."
+}

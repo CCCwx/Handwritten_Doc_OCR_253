@@ -1,0 +1,138 @@
+{
+  "cache_key": "9ba16452a22bde284b6b8f78c8e5a413a50930b934c9a97ff923572968bac9ce",
+  "elapsed_ms": 4085.5000000010477,
+  "diagnostics": {
+    "config": {
+      "method": "adaptive_rl",
+      "psf_kind": "auto",
+      "sigma": null,
+      "motion_length": 7.0,
+      "motion_angle": 0.0,
+      "auto_motion": false,
+      "motion_threshold": 0.17000000000000004,
+      "sigma_scale": 1.761678445692925,
+      "sigma_offset": -0.45211916857158574,
+      "tile_size": null,
+      "tile_overlap": 64,
+      "iterations": 35,
+      "balance": 0.01,
+      "tv_weight": 0,
+      "tolerance": 0.001,
+      "patience": 3,
+      "min_iterations": 5,
+      "iteration_table": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\tuning\\iteration_table_no_tv.json",
+      "docres_repo": null,
+      "docres_python": null,
+      "docres_weights": null,
+      "docres_timeout": 300.0
+    },
+    "warnings": [
+      "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+    ],
+    "analysis": {
+      "laplacian_variance": 0.0015836029437636362,
+      "model": "gaussian_edge_spread_heuristic",
+      "calibrated": false,
+      "warnings": [
+        "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+      ],
+      "sigma": 0.5533629584880592,
+      "edge_samples": 512,
+      "confidence": 1.0
+    },
+    "motion_analysis": {
+      "length": 3.0,
+      "angle": 160.0,
+      "spectral_score": 0.062033288180828094,
+      "score_above_median": 0.05843885615468025,
+      "patches": 32,
+      "warnings": [
+        "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+      ]
+    },
+    "selected_psf_kind": "gaussian",
+    "psf_source": "gaussian_edge_heuristic_with_configured_calibration",
+    "sigma": 0.522728428041697,
+    "psf": [
+      [
+        2.5108694313755406e-07,
+        6.0802003817455315e-05,
+        0.00037897958273235406,
+        6.0802003817455315e-05,
+        2.5108694313755406e-07
+      ],
+      [
+        6.0802003817455315e-05,
+        0.014723520156094192,
+        0.09177186893149848,
+        0.014723520156094192,
+        6.0802003817455315e-05
+      ],
+      [
+        0.00037897958273235406,
+        0.09177186893149848,
+        0.5720151049403879,
+        0.09177186893149848,
+        0.00037897958273235406
+      ],
+      [
+        6.0802003817455315e-05,
+        0.014723520156094192,
+        0.09177186893149848,
+        0.014723520156094192,
+        6.0802003817455315e-05
+      ],
+      [
+        2.5108694313755406e-07,
+        6.0802003817455315e-05,
+        0.00037897958273235406,
+        6.0802003817455315e-05,
+        2.5108694313755406e-07
+      ]
+    ],
+    "iterations_run": 35,
+    "iteration_cap": 35,
+    "selected_iteration": 35,
+    "residual_mse": [
+      6.369573164047221e-05,
+      1.6377483473979248e-05,
+      7.034663016093413e-06,
+      3.741121326467354e-06,
+      2.2332959457086056e-06,
+      1.4350235869101147e-06,
+      9.714485878092793e-07,
+      6.842385490856982e-07,
+      4.974487833519798e-07,
+      3.712333667942032e-07,
+      2.8324347811992325e-07,
+      2.2027643873369785e-07,
+      1.741992619695942e-07,
+      1.398245216994007e-07,
+      1.1374404858852637e-07,
+      9.366038149179908e-08,
+      7.798941170217842e-08,
+      6.561675520408996e-08,
+      5.5744266776236e-08,
+      4.779098765924769e-08,
+      4.1327826940970326e-08,
+      3.6033638196330505e-08,
+      3.166515257034287e-08,
+      2.8036058457852703e-08,
+      2.500222526996333e-08,
+      2.245112145546425e-08,
+      2.0294138769175347e-08,
+      1.846095840000177e-08,
+      1.689537026267417e-08,
+      1.5552138970357282e-08,
+      1.4394632188279108e-08,
+      1.3393010115708174e-08,
+      1.252283201372312e-08,
+      1.1763975527070914e-08,
+      1.109979261414118e-08
+    ],
+    "stop_reason": "max_iterations",
+    "tv_weight_used": 0,
+    "boundary": "reflect-pad, FFT on padded canvas, crop",
+    "clipping": "final [0,1]"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "metrics": {
+    "sample_id": "writer1-p08-shadow-hard-dark",
+    "page_id": "writer1-p08",
+    "kind": "real_shadow",
+    "writer": "Qile Zhang",
+    "device_model": "iPhone 16 Pro",
+    "condition": "shadow_hard_dark",
+    "edge": "visible_boundary_with_finite_penumbra",
+    "pen": "ink",
+    "split": "test",
+    "method": "docres",
+    "elapsed_ms": 533.3048000029521,
+    "psnr_db": null,
+    "ssim": null,
+    "cer": 0.01834862385321101,
+    "wer": 0.08433734939759036,
+    "pixel_metric_note": "Unaligned real photos; pixel metrics intentionally unavailable",
+    "char_errors": 8,
+    "char_count": 436,
+    "word_errors": 7,
+    "word_count": 83,
+    "raw_cer": 0.04666666666666667,
+    "raw_wer": 0.2891566265060241
+  },
+  "diagnostics": {
+    "architecture_revision": "d3e3a18c7c7ad10e4615ca2eb6a10f83128d8560",
+    "weights_sha256": "1d6a89d754fe1e58ffd1865eab0ef3f03344798d39197b2d9a77ce4fbc8c02fd",
+    "device": "cuda",
+    "dtype": "torch.float16",
+    "max_side": 1024,
+    "task": "deshadowing",
+    "prompt": "upstream 1024x1024 channel dilation 7 and median 21; whole image",
+    "source_note": "Existing community mirror; official OneDrive bytes not independently verified",
+    "memory_policy": "aspect-preserving downscale and illumination reconstruction; no tiling",
+    "input_shape": [
+      685,
+      1280,
+      3
+    ],
+    "inference_shape": [
+      552,
+      1024
+    ],
+    "downscale_factor": 0.8,
+    "output_writeback": "FP32 to uint8; upstream FP16 may differ by 1 level"
+  },
+  "reference_lines": [
+    "A small garden stands behind the workshop near the river.",
+    "Fresh rain left several bright drops along the wooden fence.",
+    "Oliver carried a thin folder through the open side door.",
+    "The repair session begins at 8:40 and ends at 10:25.",
+    "There are 37 metal rings and 82 short wires in storage.",
+    "Look closely at the letters e, c, m, n, and r.",
+    "Each written sentence should remain complete from left to right.",
+    "After the meeting we returned every tool to its usual place."
+  ],
+  "predicted_lines": [
+    "A small garden stands behind the workshop near the river .",
+    "Fresh rain left several bright drops along the wooden fence .",
+    "Olivar carried a skin folder through the open side door .",
+    "The repair session begins at 8.40 and ends at 10.25 .",
+    "There are 37 metal rings and 8short wires in storage .",
+    "Look closely at the letters e. c.m. n. and r.",
+    "Each written sentence should remain complete from life to right .",
+    "After the meeting we returned every tool to its usual place ."
+  ],
+  "line_boxes": [
+    [
+      48,
+      95,
+      1013,
+      173
+    ],
+    [
+      48,
+      172,
+      1098,
+      227
+    ],
+    [
+      47,
+      230,
+      1041,
+      280
+    ],
+    [
+      56,
+      283,
+      1027,
+      333
+    ],
+    [
+      51,
+      335,
+      1104,
+      387
+    ],
+    [
+      45,
+      392,
+      907,
+      441
+    ],
+    [
+      40,
+      440,
+      1170,
+      496
+    ],
+    [
+      36,
+      498,
+      1085,
+      550
+    ]
+  ]
+}

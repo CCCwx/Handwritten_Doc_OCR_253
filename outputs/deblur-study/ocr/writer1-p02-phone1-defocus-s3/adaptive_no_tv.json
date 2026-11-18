@@ -1,0 +1,73 @@
+{
+  "cache_key": "9fb5fd992ba9a417cd31d5cd5848cc8100eff82f74bb22e9d4a22f633068cc1d",
+  "reference": [
+    "Today I wrote these sentences with a sharpened pencil",
+    "Some marks are light while other marks are darker.",
+    "The letters e and c have only a small differences.",
+    "A short gap may close when the image become blurred",
+    "My friend will bring a ruler, a pen and a notebook.",
+    "The meeting begins at 9:15 and ends at 10:30.",
+    "We need the exact words, including punctuation marks",
+    "Every photograph must show the same handwritten content."
+  ],
+  "predictions": [
+    "Tableholder has remained a degree from Mr.",
+    "What links here has multiple issues Please help",
+    "When he was married to the only in small defence . \"",
+    "THE announcement may close into the same time should",
+    "developed and bring a rare or small a number",
+    "What may be thought that it is said to do it like",
+    "While someone had considered a military phenomenon until 1951",
+    "Every struggle were due to some documents came"
+  ],
+  "line_boxes": [
+    [
+      48,
+      24,
+      1344,
+      123
+    ],
+    [
+      43,
+      117,
+      1344,
+      207
+    ],
+    [
+      43,
+      217,
+      1344,
+      307
+    ],
+    [
+      0,
+      313,
+      1344,
+      413
+    ],
+    [
+      56,
+      414,
+      1184,
+      502
+    ],
+    [
+      55,
+      537,
+      1061,
+      626
+    ],
+    [
+      73,
+      636,
+      1344,
+      723
+    ],
+    [
+      72,
+      739,
+      1246,
+      829
+    ]
+  ]
+}

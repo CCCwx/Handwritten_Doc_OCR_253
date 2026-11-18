@@ -1,0 +1,236 @@
+{
+  "records": [
+    {
+      "sample_id": "writer1-p01-clear",
+      "page_id": "writer1-p01",
+      "split": "tuning",
+      "kind": "clear",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-development-smoke\\clean.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-development-smoke\\clean.png",
+      "aligned": true,
+      "pen": "ink",
+      "lines": [
+        "I placed my notebook beside the window this morning",
+        "the small letters should remain separate and easy to read.",
+        "A thin line can disappear when the camera moves.",
+        "the words modern and corner contain narrow stroke.",
+        "Please keep the spaces between every pair of words.",
+        "There are 12 books, 35 notes, and 68 loose pages.",
+        "Can a clear photograph preserve a faint pencil mark?",
+        "We will compare each result with the original page."
+      ],
+      "line_boxes": [
+        [
+          46,
+          24,
+          1058,
+          106
+        ],
+        [
+          32,
+          140,
+          1135,
+          221
+        ],
+        [
+          30,
+          244,
+          1054,
+          321
+        ],
+        [
+          25,
+          345,
+          1064,
+          422
+        ],
+        [
+          30,
+          431,
+          1004,
+          509
+        ],
+        [
+          24,
+          521,
+          1013,
+          605
+        ],
+        [
+          30,
+          632,
+          1034,
+          715
+        ],
+        [
+          36,
+          739,
+          1018,
+          820
+        ]
+      ],
+      "transcript_verified": true
+    },
+    {
+      "sample_id": "writer1-p01-soft",
+      "page_id": "writer1-p01",
+      "split": "tuning",
+      "kind": "synthetic",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-development-smoke\\soft.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-development-smoke\\clean.png",
+      "aligned": true,
+      "pen": "ink",
+      "lines": [
+        "I placed my notebook beside the window this morning",
+        "the small letters should remain separate and easy to read.",
+        "A thin line can disappear when the camera moves.",
+        "the words modern and corner contain narrow stroke.",
+        "Please keep the spaces between every pair of words.",
+        "There are 12 books, 35 notes, and 68 loose pages.",
+        "Can a clear photograph preserve a faint pencil mark?",
+        "We will compare each result with the original page."
+      ],
+      "line_boxes": [
+        [
+          46,
+          24,
+          1058,
+          106
+        ],
+        [
+          32,
+          140,
+          1135,
+          221
+        ],
+        [
+          30,
+          244,
+          1054,
+          321
+        ],
+        [
+          25,
+          345,
+          1064,
+          422
+        ],
+        [
+          30,
+          431,
+          1004,
+          509
+        ],
+        [
+          24,
+          521,
+          1013,
+          605
+        ],
+        [
+          30,
+          632,
+          1034,
+          715
+        ],
+        [
+          36,
+          739,
+          1018,
+          820
+        ]
+      ],
+      "transcript_verified": true,
+      "shadow_spec": {
+        "coverage": 0.5,
+        "darkness": 0.65,
+        "softness": 0.04,
+        "angle": 25.0,
+        "gradient": 0.04,
+        "noise_std": 0.0,
+        "seed": 253
+      }
+    },
+    {
+      "sample_id": "writer1-p01-hard",
+      "page_id": "writer1-p01",
+      "split": "tuning",
+      "kind": "synthetic",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-development-smoke\\hard.png",
+      "reference": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-development-smoke\\clean.png",
+      "aligned": true,
+      "pen": "ink",
+      "lines": [
+        "I placed my notebook beside the window this morning",
+        "the small letters should remain separate and easy to read.",
+        "A thin line can disappear when the camera moves.",
+        "the words modern and corner contain narrow stroke.",
+        "Please keep the spaces between every pair of words.",
+        "There are 12 books, 35 notes, and 68 loose pages.",
+        "Can a clear photograph preserve a faint pencil mark?",
+        "We will compare each result with the original page."
+      ],
+      "line_boxes": [
+        [
+          46,
+          24,
+          1058,
+          106
+        ],
+        [
+          32,
+          140,
+          1135,
+          221
+        ],
+        [
+          30,
+          244,
+          1054,
+          321
+        ],
+        [
+          25,
+          345,
+          1064,
+          422
+        ],
+        [
+          30,
+          431,
+          1004,
+          509
+        ],
+        [
+          24,
+          521,
+          1013,
+          605
+        ],
+        [
+          30,
+          632,
+          1034,
+          715
+        ],
+        [
+          36,
+          739,
+          1018,
+          820
+        ]
+      ],
+      "transcript_verified": true,
+      "shadow_spec": {
+        "coverage": 0.5,
+        "darkness": 0.65,
+        "softness": 0,
+        "angle": 25.0,
+        "gradient": 0.04,
+        "noise_std": 0.0,
+        "seed": 253
+      }
+    }
+  ],
+  "scope": "One previously seen tuning page; prior grayscale preparation replicated to RGB; not real shadows or color validation"
+}

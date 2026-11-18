@@ -1,0 +1,73 @@
+{
+  "cache_key": "373651b301a24d616bf1647f979192bd20bc171a77782d208275c7ad6faf6cd6",
+  "reference": [
+    "Today I wrote these sentences with a sharpened pencil",
+    "Some marks are light while other marks are darker.",
+    "The letters e and c have only a small differences.",
+    "A short gap may close when the image become blurred",
+    "My friend will bring a ruler, a pen and a notebook.",
+    "The meeting begins at 9:15 and ends at 10:30.",
+    "We need the exact words, including punctuation marks",
+    "Every photograph must show the same handwritten content."
+  ],
+  "predictions": [
+    "Although it would have remained with a widespread power",
+    "than made an eight minute class success are correct .",
+    "than bottom a good or less ring in sound references .",
+    "MR. although you may also show the image become stored",
+    "http pleased and bring in mind , in mind and must be overtaken",
+    "When amusing because we will have much it to go .",
+    "While would be able enough with a baldering conversation work",
+    "Among photograph many when the same handwritten centers ."
+  ],
+  "line_boxes": [
+    [
+      30,
+      24,
+      1079,
+      126
+    ],
+    [
+      26,
+      114,
+      1052,
+      204
+    ],
+    [
+      24,
+      197,
+      1089,
+      293
+    ],
+    [
+      41,
+      289,
+      1104,
+      386
+    ],
+    [
+      41,
+      378,
+      1105,
+      468
+    ],
+    [
+      39,
+      491,
+      999,
+      584
+    ],
+    [
+      59,
+      581,
+      1069,
+      675
+    ],
+    [
+      55,
+      677,
+      1181,
+      771
+    ]
+  ]
+}

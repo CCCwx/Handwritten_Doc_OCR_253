@@ -364,10 +364,10 @@ def build_report(root):
     css='''body{font:16px/1.85 "Microsoft YaHei",system-ui,sans-serif;color:#24344c;background:#edf1f5;margin:0}main{max-width:1200px;margin:36px auto;padding:44px 52px;background:white;border-radius:12px}h1{font-size:30px;line-height:1.4;color:#16354e}h2{margin-top:38px;font-size:23px;border-bottom:2px solid #dce8ec;padding-bottom:9px;color:#176f70}p{margin:14px 0}strong{color:#123c55}code{background:#f0f4f7;padding:2px 5px;border-radius:4px;font-size:14px;overflow-wrap:anywhere}figure{margin:26px -12px}img{width:100%;height:auto}table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:10px;border-bottom:1px solid #dce3e9;text-align:right;white-space:nowrap}td:first-child,th:first-child{text-align:left}tr:first-child{background:#eaf3f3;font-weight:600}.table-wrap{overflow:auto}footer{color:#64748b;font-size:13px;margin-top:40px}@media print{body{background:white}main{margin:0;padding:0;max-width:none}figure{break-inside:avoid}h2{break-after:avoid}}'''
     document='<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>去模糊试验报告</title><style>'+css+'</style><main>'+''.join(fragments)+'<footer>全部推理在本机完成；本页为包含图像的独立 HTML，无外部脚本或网络依赖。</footer></main></html>'
     (target/'REPORT.html').write_text(document,encoding='utf-8')
-    revision=subprocess.run(['git','-C','external/DocRes','rev-parse','HEAD'],capture_output=True,text=True,check=False)
+    from framework.provenance import source_revision
     provenance={'prepared':digest_file(root/'prepared/records.json'),'samples':digest_file(root/'samples.json'),
                 'parameters':digest_file(root/'tuning/frozen_parameters.json'),'selection':selection,
-                'upstream_docres_commit':revision.stdout.strip(),
+                'upstream_docres_commit':source_revision('external/DocRes'),
                 'model_sources':json.loads(Path('weights/model_sources.json').read_text(encoding='utf-8')),
                 'source_hashes':{str(path):digest_file(path) for path in Path('deblurring').glob('*.py')}}
     provenance['capture_collection_sha256']=digest_file('data/deblur_capture_pilot/collection.json')

@@ -1,0 +1,168 @@
+{
+  "cache_key": "4b1088b2a1054bc45b977635b70ec05a1e5806954af51136af6fd5f3e970c38f",
+  "elapsed_ms": 4442.1736000003875,
+  "diagnostics": {
+    "config": {
+      "method": "adaptive_rl",
+      "psf_kind": "auto",
+      "sigma": null,
+      "motion_length": 7.0,
+      "motion_angle": 0.0,
+      "auto_motion": false,
+      "motion_threshold": 0.17000000000000004,
+      "sigma_scale": 1.761678445692925,
+      "sigma_offset": -0.45211916857158574,
+      "tile_size": null,
+      "tile_overlap": 64,
+      "iterations": 35,
+      "balance": 0.01,
+      "tv_weight": 0.002,
+      "tolerance": 0.001,
+      "patience": 3,
+      "min_iterations": 5,
+      "iteration_table": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\tuning\\iteration_table_tv.json",
+      "docres_repo": null,
+      "docres_python": null,
+      "docres_weights": null,
+      "docres_timeout": 300.0
+    },
+    "warnings": [
+      "No tuned iteration table: using configured iteration cap and residual stopping"
+    ],
+    "analysis": {
+      "laplacian_variance": 0.001327646223435718,
+      "model": "gaussian_edge_spread_heuristic",
+      "calibrated": false,
+      "warnings": [
+        "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+      ],
+      "sigma": 0.5964431486344725,
+      "edge_samples": 512,
+      "confidence": 1.0
+    },
+    "motion_analysis": {
+      "length": 5.0,
+      "angle": 0.0,
+      "spectral_score": 0.17939116060733795,
+      "score_above_median": 0.17966938018798828,
+      "patches": 32,
+      "warnings": [
+        "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+      ]
+    },
+    "selected_psf_kind": "motion",
+    "motion_length": 5.0,
+    "motion_angle": 0.0,
+    "psf_source": "spectral_motion_estimate",
+    "sigma": null,
+    "psf": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.12735849056603774,
+        0.24842767295597482,
+        0.24842767295597484,
+        0.2484276729559749,
+        0.12735849056603774,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "iterations_run": 35,
+    "iteration_cap": 35,
+    "selected_iteration": 35,
+    "residual_mse": [
+      0.000275778626480809,
+      0.00010598454886587715,
+      5.779426930900058e-05,
+      3.8543043046993596e-05,
+      2.818475426654524e-05,
+      2.2637238548521194e-05,
+      1.8608318458527254e-05,
+      1.6296215046757163e-05,
+      1.4207263120591622e-05,
+      1.3048430310094778e-05,
+      1.1776236175395195e-05,
+      1.1139369597085475e-05,
+      1.02711079984144e-05,
+      9.902852226406332e-06,
+      9.265751336895355e-06,
+      9.054195937442468e-06,
+      8.554799177462642e-06,
+      8.437549217865162e-06,
+      8.030894381429329e-06,
+      7.977119314003454e-06,
+      7.630061790655705e-06,
+      7.617012370078749e-06,
+      7.315665698889946e-06,
+      7.3333787060765426e-06,
+      7.062107623553752e-06,
+      7.099843817911117e-06,
+      6.854300044087052e-06,
+      6.908569683812372e-06,
+      6.679442846253721e-06,
+      6.744427505665328e-06,
+      6.531501387167819e-06,
+      6.606678276358526e-06,
+      6.402951209424149e-06,
+      6.484398924477904e-06,
+      6.291828591212708e-06
+    ],
+    "stop_reason": "max_iterations",
+    "tv_weight_used": 0.002,
+    "boundary": "reflect-pad, FFT on padded canvas, crop",
+    "clipping": "final [0,1]"
+  }
+}

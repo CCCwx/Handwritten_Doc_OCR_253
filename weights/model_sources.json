@@ -1,0 +1,78 @@
+{
+  "files": [
+    {
+      "repo": "microsoft/trocr-base-handwritten",
+      "revision": "eaacaf452b06415df8f10bb6fad3a4c11e609406",
+      "file": "config.json",
+      "sha256": "4c779f24e063c437c3dafd5b2e6c9f59f2fa2bd1dbb4ae6a30153bbbbf19e647",
+      "bytes": 4165,
+      "url": "https://huggingface.co/microsoft/trocr-base-handwritten/resolve/eaacaf452b06415df8f10bb6fad3a4c11e609406/config.json?download=true"
+    },
+    {
+      "repo": "microsoft/trocr-base-handwritten",
+      "revision": "eaacaf452b06415df8f10bb6fad3a4c11e609406",
+      "file": "generation_config.json",
+      "sha256": "41149cdcffec4d657f32dfcddd9b208037f01286c9e07945c724908c58ed0193",
+      "bytes": 190,
+      "url": "https://huggingface.co/microsoft/trocr-base-handwritten/resolve/eaacaf452b06415df8f10bb6fad3a4c11e609406/generation_config.json?download=true"
+    },
+    {
+      "repo": "microsoft/trocr-base-handwritten",
+      "revision": "eaacaf452b06415df8f10bb6fad3a4c11e609406",
+      "file": "merges.txt",
+      "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+      "bytes": 456318,
+      "url": "https://huggingface.co/microsoft/trocr-base-handwritten/resolve/eaacaf452b06415df8f10bb6fad3a4c11e609406/merges.txt?download=true"
+    },
+    {
+      "repo": "microsoft/trocr-base-handwritten",
+      "revision": "eaacaf452b06415df8f10bb6fad3a4c11e609406",
+      "file": "model.safetensors",
+      "sha256": "25a40cddc7e6120140a3d5b9e3dd3878a92ada7b4f312953ab22edc19c2a5acc",
+      "bytes": 1333384464,
+      "url": "https://huggingface.co/microsoft/trocr-base-handwritten/resolve/eaacaf452b06415df8f10bb6fad3a4c11e609406/model.safetensors?download=true"
+    },
+    {
+      "repo": "microsoft/trocr-base-handwritten",
+      "revision": "eaacaf452b06415df8f10bb6fad3a4c11e609406",
+      "file": "preprocessor_config.json",
+      "sha256": "2fcc0da9466ee00be0403b26027373039e032820ebac409e207b32e52e52119d",
+      "bytes": 224,
+      "url": "https://huggingface.co/microsoft/trocr-base-handwritten/resolve/eaacaf452b06415df8f10bb6fad3a4c11e609406/preprocessor_config.json?download=true"
+    },
+    {
+      "repo": "microsoft/trocr-base-handwritten",
+      "revision": "eaacaf452b06415df8f10bb6fad3a4c11e609406",
+      "file": "special_tokens_map.json",
+      "sha256": "c611b1f7d416eb001ee4f293d903ea8c88e703463f1d403f1866a0352743fd00",
+      "bytes": 772,
+      "url": "https://huggingface.co/microsoft/trocr-base-handwritten/resolve/eaacaf452b06415df8f10bb6fad3a4c11e609406/special_tokens_map.json?download=true"
+    },
+    {
+      "repo": "microsoft/trocr-base-handwritten",
+      "revision": "eaacaf452b06415df8f10bb6fad3a4c11e609406",
+      "file": "tokenizer_config.json",
+      "sha256": "5a1356884c6ae736a621841535264ba7c5bebd52f169258add2c48fcbb32d50a",
+      "bytes": 1118,
+      "url": "https://huggingface.co/microsoft/trocr-base-handwritten/resolve/eaacaf452b06415df8f10bb6fad3a4c11e609406/tokenizer_config.json?download=true"
+    },
+    {
+      "repo": "microsoft/trocr-base-handwritten",
+      "revision": "eaacaf452b06415df8f10bb6fad3a4c11e609406",
+      "file": "vocab.json",
+      "sha256": "06b4d46c8e752d410213d9548eb27a54db70fda0319b6271fb8d59dead5e1cab",
+      "bytes": 898822,
+      "url": "https://huggingface.co/microsoft/trocr-base-handwritten/resolve/eaacaf452b06415df8f10bb6fad3a4c11e609406/vocab.json?download=true"
+    },
+    {
+      "repo": "DaVinciCode/doctra-docres-main",
+      "revision": "1e63badacc1b20489c0c29b12437c98bda51b12e",
+      "file": "docres.pkl",
+      "sha256": "1d6a89d754fe1e58ffd1865eab0ef3f03344798d39197b2d9a77ce4fbc8c02fd",
+      "bytes": 183260711,
+      "url": "https://huggingface.co/DaVinciCode/doctra-docres-main/resolve/1e63badacc1b20489c0c29b12437c98bda51b12e/docres.pkl?download=true"
+    }
+  ],
+  "docres_provenance": "Community mirror states these are official weights; upstream OneDrive bytes not independently verified",
+  "image_data": "Inference runs locally; no captured images uploaded"
+}

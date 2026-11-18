@@ -1,0 +1,28 @@
+{
+  "raw_extension_photos_unchanged": 20,
+  "old_pilot_photos_unchanged": 12,
+  "old_pilot_report_unchanged": true,
+  "final_manifest_matches_frozen": true,
+  "evaluation_results": 420,
+  "evaluation_lines": 3860,
+  "separate_tuning_lines": 168,
+  "all_metrics_recomputed_from_predictions": true,
+  "all_output_dimensions_match": true,
+  "all_pngs_verified": true,
+  "same_reviewed_boxes_for_all_methods": true,
+  "real_unregistered_pixel_metrics_null": true,
+  "tuning_uses_only_p06_p07": true,
+  "test_pages": [
+    "writer1-p08",
+    "writer1-p09"
+  ],
+  "excluded_unknown_provenance_photos": 2,
+  "report_embedded_images": 56,
+  "report_external_dependencies": [],
+  "test_suite": "81 passed",
+  "report_sha256": "f3e0807f7d99e0ea2d20360e2c04f65e5d1cb42a3d40cc7a6072dec9d7731d80",
+  "report_generator_sha256": "39b48e5646fee33344af344f631f64259b30212dc9f188c4e055e17d4e99d5e1",
+  "utf8_report_context_verified": true,
+  "browser_rendered": true,
+  "browser_screenshot": "audit/report-browser-final.png"
+}

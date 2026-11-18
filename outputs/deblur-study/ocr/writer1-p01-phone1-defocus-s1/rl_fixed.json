@@ -1,0 +1,73 @@
+{
+  "cache_key": "177374949e921e987409431efdc15f03bedf2044cb7230b480421ddf07050103",
+  "reference": [
+    "I placed my notebook beside the window this morning",
+    "the small letters should remain separate and easy to read.",
+    "A thin line can disappear when the camera moves.",
+    "the words modern and corner contain narrow stroke.",
+    "Please keep the spaces between every pair of words.",
+    "There are 12 books, 35 notes, and 68 loose pages.",
+    "Can a clear photograph preserve a faint pencil mark?",
+    "We will compare each result with the original page."
+  ],
+  "predictions": [
+    "I placed my notebook beside the window this morning",
+    "If the small letters should remain separate and easy to read it",
+    "A thin line can disappear when the common mass",
+    "the words modern and corner certain narrow stroke .",
+    "# please keeps the prices between every pair of winds .",
+    "There are no books , 35 notes , and 68 have pages .",
+    "\" Can a clear photograph preserve a faint pencil mark ?",
+    "We will compose each result with the original page ."
+  ],
+  "line_boxes": [
+    [
+      110,
+      24,
+      1200,
+      109
+    ],
+    [
+      0,
+      148,
+      1344,
+      232
+    ],
+    [
+      87,
+      260,
+      1344,
+      339
+    ],
+    [
+      0,
+      368,
+      1344,
+      448
+    ],
+    [
+      0,
+      462,
+      1344,
+      542
+    ],
+    [
+      76,
+      560,
+      1155,
+      647
+    ],
+    [
+      0,
+      682,
+      1344,
+      768
+    ],
+    [
+      84,
+      800,
+      1163,
+      885
+    ]
+  ]
+}

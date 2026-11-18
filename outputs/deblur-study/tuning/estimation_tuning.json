@@ -1,0 +1,206 @@
+[
+  {
+    "sample_id": "writer1-p01-synthetic-01",
+    "page_id": "writer1-p01",
+    "true_kind": "gaussian",
+    "true_sigma": 0.8,
+    "raw_sigma": 0.7139048553347144,
+    "true_length": null,
+    "true_angle": null,
+    "length": 3.0,
+    "angle": 140.0,
+    "spectral_score": 0.06894634664058685,
+    "score_above_median": 0.06630445271730423,
+    "patches": 32,
+    "warnings": [
+      "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+    ]
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-02",
+    "page_id": "writer1-p01",
+    "true_kind": "gaussian",
+    "true_sigma": 1.4,
+    "raw_sigma": 1.0462912969353741,
+    "true_length": null,
+    "true_angle": null,
+    "length": 7.0,
+    "angle": 0.0,
+    "spectral_score": 0.08327480405569077,
+    "score_above_median": 0.08399461209774017,
+    "patches": 32,
+    "warnings": [
+      "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+    ]
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-03",
+    "page_id": "writer1-p01",
+    "true_kind": "gaussian",
+    "true_sigma": 2.0,
+    "raw_sigma": 1.3967716547983393,
+    "true_length": null,
+    "true_angle": null,
+    "length": 11.0,
+    "angle": 50.0,
+    "spectral_score": 0.0649629682302475,
+    "score_above_median": 0.07185034453868866,
+    "patches": 32,
+    "warnings": [
+      "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+    ]
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-04",
+    "page_id": "writer1-p01",
+    "true_kind": "motion",
+    "true_sigma": null,
+    "raw_sigma": 0.5964431486344725,
+    "true_length": 5,
+    "true_angle": 0,
+    "length": 5.0,
+    "angle": 0.0,
+    "spectral_score": 0.17939116060733795,
+    "score_above_median": 0.17966938018798828,
+    "patches": 32,
+    "warnings": [
+      "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+    ]
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-05",
+    "page_id": "writer1-p01",
+    "true_kind": "motion",
+    "true_sigma": null,
+    "raw_sigma": 0.7579214021911511,
+    "true_length": 9,
+    "true_angle": 40,
+    "length": 9.0,
+    "angle": 40.0,
+    "spectral_score": 0.36896002292633057,
+    "score_above_median": 0.36855876445770264,
+    "patches": 32,
+    "warnings": [
+      "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+    ]
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-06",
+    "page_id": "writer1-p01",
+    "true_kind": "motion",
+    "true_sigma": null,
+    "raw_sigma": 0.7576477826997926,
+    "true_length": 13,
+    "true_angle": 80,
+    "length": 13.0,
+    "angle": 80.0,
+    "spectral_score": 0.4592307209968567,
+    "score_above_median": 0.4589610695838928,
+    "patches": 32,
+    "warnings": [
+      "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+    ]
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-01",
+    "page_id": "writer1-p02",
+    "true_kind": "gaussian",
+    "true_sigma": 0.8,
+    "raw_sigma": 0.7204885353491436,
+    "true_length": null,
+    "true_angle": null,
+    "length": 3.0,
+    "angle": 50.0,
+    "spectral_score": 0.05445738881826401,
+    "score_above_median": 0.05235893279314041,
+    "patches": 32,
+    "warnings": [
+      "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+    ]
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-02",
+    "page_id": "writer1-p02",
+    "true_kind": "gaussian",
+    "true_sigma": 1.4,
+    "raw_sigma": 1.032252499728453,
+    "true_length": null,
+    "true_angle": null,
+    "length": 5.0,
+    "angle": 110.0,
+    "spectral_score": 0.043953731656074524,
+    "score_above_median": 0.04153011739253998,
+    "patches": 32,
+    "warnings": [
+      "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+    ]
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-03",
+    "page_id": "writer1-p02",
+    "true_kind": "gaussian",
+    "true_sigma": 2.0,
+    "raw_sigma": 1.3983180503885686,
+    "true_length": null,
+    "true_angle": null,
+    "length": 15.0,
+    "angle": 10.0,
+    "spectral_score": 0.06874541938304901,
+    "score_above_median": 0.07578306645154953,
+    "patches": 32,
+    "warnings": [
+      "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+    ]
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-04",
+    "page_id": "writer1-p02",
+    "true_kind": "motion",
+    "true_sigma": null,
+    "raw_sigma": 0.5910320887724723,
+    "true_length": 5,
+    "true_angle": 0,
+    "length": 5.0,
+    "angle": 0.0,
+    "spectral_score": 0.21080619096755981,
+    "score_above_median": 0.20809981226921082,
+    "patches": 32,
+    "warnings": [
+      "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+    ]
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-05",
+    "page_id": "writer1-p02",
+    "true_kind": "motion",
+    "true_sigma": null,
+    "raw_sigma": 0.7398643963744556,
+    "true_length": 9,
+    "true_angle": 40,
+    "length": 9.0,
+    "angle": 40.0,
+    "spectral_score": 0.36251357197761536,
+    "score_above_median": 0.36252760887145996,
+    "patches": 32,
+    "warnings": [
+      "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+    ]
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-06",
+    "page_id": "writer1-p02",
+    "true_kind": "motion",
+    "true_sigma": null,
+    "raw_sigma": 0.6883610870170698,
+    "true_length": 13,
+    "true_angle": 80,
+    "length": 13.0,
+    "angle": 80.0,
+    "spectral_score": 0.4357556402683258,
+    "score_above_median": 0.4373595416545868,
+    "patches": 32,
+    "warnings": [
+      "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+    ]
+  }
+]

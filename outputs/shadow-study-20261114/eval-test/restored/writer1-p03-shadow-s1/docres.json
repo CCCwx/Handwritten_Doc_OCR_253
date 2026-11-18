@@ -1,0 +1,114 @@
+{
+  "metrics": {
+    "sample_id": "writer1-p03-shadow-s1",
+    "page_id": "writer1-p03",
+    "kind": "real_shadow",
+    "pen": "ink",
+    "split": "test",
+    "method": "docres",
+    "elapsed_ms": 700.6230999995751,
+    "psnr_db": null,
+    "ssim": null,
+    "cer": 0.007389162561576354,
+    "wer": 0.05194805194805195,
+    "pixel_metric_note": "Unaligned real photos; pixel metrics intentionally unavailable",
+    "char_errors": 3,
+    "char_count": 406,
+    "word_errors": 4,
+    "word_count": 77,
+    "raw_cer": 0.028846153846153848,
+    "raw_wer": 0.23376623376623376
+  },
+  "diagnostics": {
+    "architecture_revision": "d3e3a18c7c7ad10e4615ca2eb6a10f83128d8560",
+    "weights_sha256": "1d6a89d754fe1e58ffd1865eab0ef3f03344798d39197b2d9a77ce4fbc8c02fd",
+    "device": "cuda",
+    "dtype": "torch.float16",
+    "max_side": 1024,
+    "task": "deshadowing",
+    "prompt": "upstream 1024x1024 channel dilation 7 and median 21; whole image",
+    "source_note": "Existing community mirror; official OneDrive bytes not independently verified",
+    "memory_policy": "aspect-preserving downscale and illumination reconstruction; no tiling",
+    "input_shape": [
+      1440,
+      1280,
+      3
+    ],
+    "inference_shape": [
+      1024,
+      912
+    ],
+    "downscale_factor": 0.7111111111111111,
+    "output_writeback": "FP32 to uint8; upstream FP16 may differ by 1 level"
+  },
+  "reference_lines": [
+    "This page is reserved for the final test of the system.",
+    "Its photograph will not be used to choose parameters.",
+    "A camera can lose focus even when the paper is flat",
+    "Motion may merge two thin strokes into a wider shape",
+    "Read the words minimum, running, clear, and close",
+    "The sample numbers are 204, 517, 860 and 932.",
+    "Does the restored image make the sentence easier to read?",
+    "The measured errors will help us answer that question."
+  ],
+  "predicted_lines": [
+    "This page is reserved for the final test of the system",
+    "its photograph will not be used to choose parameters .",
+    "A camera can lose focus even when the paper is flat",
+    "Motion may merge two thin strikes into a wider shape",
+    "Read the words minimum , running , clear , and close",
+    "The sample numbers are 204, 51.7,860 and 032.",
+    "Does the restored image make the sentence easier to read ?",
+    "The measured errors will help us answer that question ."
+  ],
+  "line_boxes": [
+    [
+      121,
+      148,
+      1272,
+      238
+    ],
+    [
+      102,
+      237,
+      1050,
+      319
+    ],
+    [
+      103,
+      326,
+      1114,
+      425
+    ],
+    [
+      92,
+      430,
+      1198,
+      525
+    ],
+    [
+      79,
+      537,
+      1154,
+      631
+    ],
+    [
+      83,
+      633,
+      1044,
+      715
+    ],
+    [
+      69,
+      751,
+      1243,
+      835
+    ],
+    [
+      65,
+      855,
+      1149,
+      941
+    ]
+  ]
+}

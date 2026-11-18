@@ -1,0 +1,5 @@
+{
+  "method": "fixed",
+  "window": 31,
+  "smooth_sigma": 3.0
+}

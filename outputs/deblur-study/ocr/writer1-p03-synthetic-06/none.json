@@ -1,0 +1,73 @@
+{
+  "cache_key": "bd5ec75e7c5e316c44be7274e1cb9f6909a8c9a0786a1ca7baa18c792783aa24",
+  "reference": [
+    "This page is reserved for the final test of the system.",
+    "Its photograph will not be used to choose parameters.",
+    "A camera can lose focus even when the paper is flat",
+    "Motion may merge two thin strokes into a wider shape",
+    "Read the words minimum, running, clear, and close",
+    "The sample numbers are 204, 517, 860 and 932.",
+    "Does the restored image make the sentence easier to read?",
+    "The measured errors will help us answer that question."
+  ],
+  "predictions": [
+    "That person is concerned that the final cost of the species",
+    "the photograph will not be used to choose phenomena .",
+    "A common can have found even when the purpose is the",
+    "Mackdown may recognise two ships wonders into a wider degree",
+    "Round the world minimum , running , clear , and close",
+    "The sample numbers are 2.4. 1.7.860 and 0.2.",
+    "Name the research image make the science easier to each \"",
+    "the measured waves will help us answer that give over ."
+  ],
+  "line_boxes": [
+    [
+      44,
+      24,
+      1177,
+      116
+    ],
+    [
+      33,
+      118,
+      952,
+      198
+    ],
+    [
+      38,
+      212,
+      1008,
+      299
+    ],
+    [
+      35,
+      315,
+      1088,
+      398
+    ],
+    [
+      31,
+      420,
+      1043,
+      501
+    ],
+    [
+      24,
+      506,
+      940,
+      592
+    ],
+    [
+      36,
+      618,
+      1121,
+      700
+    ],
+    [
+      27,
+      714,
+      1047,
+      798
+    ]
+  ]
+}

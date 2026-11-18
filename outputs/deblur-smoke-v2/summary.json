@@ -1,0 +1,83 @@
+{
+  "warning": "Artificial stroke phantom; not real handwriting or OCR validation",
+  "config": {
+    "method": "adaptive_rl",
+    "psf_kind": "gaussian",
+    "sigma": 1.2,
+    "motion_length": 7.0,
+    "motion_angle": 0.0,
+    "iterations": 20,
+    "balance": 0.01,
+    "tv_weight": 0.005,
+    "tolerance": 0.001,
+    "patience": 3,
+    "min_iterations": 5,
+    "iteration_table": null,
+    "docres_repo": null,
+    "docres_python": null,
+    "docres_weights": null,
+    "docres_timeout": 300.0
+  },
+  "metrics": [
+    {
+      "sample_id": "artificial-strokes-00-gaussian",
+      "page_id": "artificial-strokes",
+      "split": "tuning",
+      "psf_source": "oracle",
+      "degradation": "{\"kind\": \"gaussian\", \"sigma\": 1.2}",
+      "method": "none",
+      "psnr_db": "21.58253730195461",
+      "ssim": "0.9096286481806164",
+      "exact_match": "False",
+      "elapsed_ms": "0.0"
+    },
+    {
+      "sample_id": "artificial-strokes-00-gaussian",
+      "page_id": "artificial-strokes",
+      "split": "tuning",
+      "psf_source": "oracle",
+      "degradation": "{\"kind\": \"gaussian\", \"sigma\": 1.2}",
+      "method": "rl",
+      "psnr_db": "25.50469420917732",
+      "ssim": "0.932234678208448",
+      "exact_match": "False",
+      "elapsed_ms": "18.32799999829149"
+    },
+    {
+      "sample_id": "artificial-strokes-00-gaussian",
+      "page_id": "artificial-strokes",
+      "split": "tuning",
+      "psf_source": "oracle",
+      "degradation": "{\"kind\": \"gaussian\", \"sigma\": 1.2}",
+      "method": "wiener",
+      "psnr_db": "23.95326694814541",
+      "ssim": "0.942827165096944",
+      "exact_match": "False",
+      "elapsed_ms": "8.050700002058875"
+    },
+    {
+      "sample_id": "artificial-strokes-00-gaussian",
+      "page_id": "artificial-strokes",
+      "split": "tuning",
+      "psf_source": "oracle",
+      "degradation": "{\"kind\": \"gaussian\", \"sigma\": 1.2}",
+      "method": "rl_tv",
+      "psnr_db": "26.354452725071074",
+      "ssim": "0.9453228679490708",
+      "exact_match": "False",
+      "elapsed_ms": "30.63269999984186"
+    },
+    {
+      "sample_id": "artificial-strokes-00-gaussian",
+      "page_id": "artificial-strokes",
+      "split": "tuning",
+      "psf_source": "oracle",
+      "degradation": "{\"kind\": \"gaussian\", \"sigma\": 1.2}",
+      "method": "adaptive_rl",
+      "psnr_db": "26.354452725071074",
+      "ssim": "0.9453228679490708",
+      "exact_match": "False",
+      "elapsed_ms": "31.30990000499878"
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "schema": 1,
+  "pages": [
+    {
+      "page_id": "writer1-p01",
+      "writer": "writer1",
+      "device_model": null,
+      "pen": "ink",
+      "split": "tuning",
+      "clean": "writer1-p01/clear.jpg",
+      "transcript": "writer1-p01/transcript.txt",
+      "transcript_verified": true,
+      "rotation_ccw": 90,
+      "crop": [
+        0,
+        0,
+        1,
+        0.75
+      ],
+      "clean_reused_from": "data\\deblur_capture_pilot\\writer1-p01\\clear.jpg",
+      "captures": [
+        {
+          "sample_id": "writer1-p01-shadow-s1",
+          "input": "writer1-p01/shadow_s1.jpg",
+          "severity": 1,
+          "edge": "unknown",
+          "source": "unknown"
+        },
+        {
+          "sample_id": "writer1-p01-shadow-s2",
+          "input": "writer1-p01/shadow_s2.jpg",
+          "severity": 2,
+          "edge": "unknown",
+          "source": "unknown"
+        },
+        {
+          "sample_id": "writer1-p01-shadow-s3",
+          "input": "writer1-p01/shadow_s3.jpg",
+          "severity": 3,
+          "edge": "unknown",
+          "source": "unknown"
+        }
+      ]
+    },
+    {
+      "page_id": "writer1-p02",
+      "writer": "writer1",
+      "device_model": null,
+      "pen": "ink",
+      "split": "tuning",
+      "clean": "writer1-p02/clear.jpg",
+      "transcript": "writer1-p02/transcript.txt",
+      "transcript_verified": true,
+      "rotation_ccw": 90,
+      "crop": [
+        0,
+        0,
+        1,
+        0.75
+      ],
+      "clean_reused_from": "data\\deblur_capture_pilot\\writer1-p02\\clear.jpg",
+      "captures": [
+        {
+          "sample_id": "writer1-p02-shadow-s1",
+          "input": "writer1-p02/shadow_s1.jpg",
+          "severity": 1,
+          "edge": "unknown",
+          "source": "unknown"
+        },
+        {
+          "sample_id": "writer1-p02-shadow-s2",
+          "input": "writer1-p02/shadow_s2.jpg",
+          "severity": 2,
+          "edge": "unknown",
+          "source": "unknown"
+        },
+        {
+          "sample_id": "writer1-p02-shadow-s3",
+          "input": "writer1-p02/shadow_s3.jpg",
+          "severity": 3,
+          "edge": "unknown",
+          "source": "unknown"
+        }
+      ]
+    },
+    {
+      "page_id": "writer1-p03",
+      "writer": "writer1",
+      "device_model": null,
+      "pen": "ink",
+      "split": "test",
+      "clean": "writer1-p03/clear.jpg",
+      "transcript": "writer1-p03/transcript.txt",
+      "transcript_verified": true,
+      "rotation_ccw": 90,
+      "crop": [
+        0,
+        0,
+        1,
+        0.75
+      ],
+      "clean_reused_from": "data\\deblur_capture_pilot\\writer1-p03\\clear.jpg",
+      "captures": [
+        {
+          "sample_id": "writer1-p03-shadow-s1",
+          "input": "writer1-p03/shadow_s1.jpg",
+          "severity": 1,
+          "edge": "unknown",
+          "source": "unknown"
+        },
+        {
+          "sample_id": "writer1-p03-shadow-s2",
+          "input": "writer1-p03/shadow_s2.jpg",
+          "severity": 2,
+          "edge": "unknown",
+          "source": "unknown"
+        },
+        {
+          "sample_id": "writer1-p03-shadow-s3",
+          "input": "writer1-p03/shadow_s3.jpg",
+          "severity": 3,
+          "edge": "unknown",
+          "source": "unknown"
+        }
+      ]
+    },
+    {
+      "page_id": "writer1-p04",
+      "writer": "writer1",
+      "device_model": null,
+      "pen": "pencil",
+      "split": "tuning",
+      "clean": "writer1-p04/clear.jpg",
+      "transcript": "writer1-p04/transcript.txt",
+      "transcript_verified": false,
+      "rotation_ccw": 0,
+      "crop": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "clean_reused_from": null,
+      "captures": [
+        {
+          "sample_id": "writer1-p04-shadow-s1",
+          "input": "writer1-p04/shadow_s1.jpg",
+          "severity": 1,
+          "edge": "unknown",
+          "source": "unknown"
+        },
+        {
+          "sample_id": "writer1-p04-shadow-s2",
+          "input": "writer1-p04/shadow_s2.jpg",
+          "severity": 2,
+          "edge": "unknown",
+          "source": "unknown"
+        },
+        {
+          "sample_id": "writer1-p04-shadow-s3",
+          "input": "writer1-p04/shadow_s3.jpg",
+          "severity": 3,
+          "edge": "unknown",
+          "source": "unknown"
+        }
+      ]
+    },
+    {
+      "page_id": "writer1-p05",
+      "writer": "writer1",
+      "device_model": null,
+      "pen": "pencil",
+      "split": "test",
+      "clean": "writer1-p05/clear.jpg",
+      "transcript": "writer1-p05/transcript.txt",
+      "transcript_verified": false,
+      "rotation_ccw": 0,
+      "crop": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "clean_reused_from": null,
+      "captures": [
+        {
+          "sample_id": "writer1-p05-shadow-s1",
+          "input": "writer1-p05/shadow_s1.jpg",
+          "severity": 1,
+          "edge": "unknown",
+          "source": "unknown"
+        },
+        {
+          "sample_id": "writer1-p05-shadow-s2",
+          "input": "writer1-p05/shadow_s2.jpg",
+          "severity": 2,
+          "edge": "unknown",
+          "source": "unknown"
+        },
+        {
+          "sample_id": "writer1-p05-shadow-s3",
+          "input": "writer1-p05/shadow_s3.jpg",
+          "severity": 3,
+          "edge": "unknown",
+          "source": "unknown"
+        }
+      ]
+    }
+  ],
+  "notes": "Nominal severity is not measured physical darkness. Verify actual new handwriting before OCR."
+}

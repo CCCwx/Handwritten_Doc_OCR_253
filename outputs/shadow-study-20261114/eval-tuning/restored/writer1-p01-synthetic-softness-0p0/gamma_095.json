@@ -1,0 +1,130 @@
+{
+  "metrics": {
+    "sample_id": "writer1-p01-synthetic-softness-0p0",
+    "page_id": "writer1-p01",
+    "kind": "synthetic",
+    "pen": "ink",
+    "split": "tuning",
+    "method": "gamma_095",
+    "elapsed_ms": 700.5105999996886,
+    "psnr_db": 16.69213303126545,
+    "ssim": 0.9302098751068115,
+    "cer": 0.00997506234413965,
+    "wer": 0.0273972602739726,
+    "pixel_metric_note": "Strictly aligned paired RGB, data_range=1",
+    "exact_match": false,
+    "char_errors": 4,
+    "char_count": 401,
+    "word_errors": 2,
+    "word_count": 73,
+    "raw_cer": 0.03902439024390244,
+    "raw_wer": 0.2328767123287671
+  },
+  "diagnostics": {
+    "stroke_width_px": 2.8284271247461903,
+    "stroke_samples": 27301,
+    "initial_mask_fraction": 0.044673936631944446,
+    "stroke_evidence_valid": true,
+    "config": {
+      "method": "stroke_aware",
+      "window": 31,
+      "smooth_sigma": 3.0,
+      "adaptive_window": true,
+      "protect_text": true,
+      "per_channel": true,
+      "stroke_multiplier": 10.0,
+      "sauvola_k": 0.15,
+      "gamma": 0.95,
+      "percentile": 95.0,
+      "epsilon": 0.0001,
+      "max_gain": 8.0
+    },
+    "window_px": 27,
+    "text_protection_used": true,
+    "per_channel_used": true,
+    "mask_fraction": 0.07363932291666667,
+    "paper_reference": [
+      0.5690587759017944,
+      0.6666742563247681,
+      0.7817973494529724
+    ],
+    "gamma_used": 0.95,
+    "max_gain_before_cap": 24.840608596801758,
+    "max_gain_used": 8.0,
+    "clipped_fraction_before_output": 0.0,
+    "u": 0.4458598494529724,
+    "u_region": "input ROI excluding candidate text; estimated background luminance",
+    "warnings": [],
+    "interpolation": "nearest valid paper then closing and Gaussian"
+  },
+  "reference_lines": [
+    "I placed my notebook beside the window this morning",
+    "the small letters should remain separate and easy to read.",
+    "A thin line can disappear when the camera moves.",
+    "the words modern and corner contain narrow stroke.",
+    "Please keep the spaces between every pair of words.",
+    "There are 12 books, 35 notes, and 68 loose pages.",
+    "Can a clear photograph preserve a faint pencil mark?",
+    "We will compare each result with the original page."
+  ],
+  "predicted_lines": [
+    "I placed my notebook beside the window , this morning",
+    "the small letters should remain separate and easy to read",
+    "A thin line can disappear when the camera moves",
+    "the words modern and corner certain narrow stroke .",
+    "please keep the pares between every pair of words",
+    "There are 12 books , 35 notes , and 68 loose pages",
+    "Can a clear photograph preserve a faint pencil mark ?",
+    "We will compare each result with the original page"
+  ],
+  "line_boxes": [
+    [
+      68,
+      260,
+      1078,
+      362
+    ],
+    [
+      50,
+      372,
+      1152,
+      480
+    ],
+    [
+      43,
+      480,
+      1064,
+      572
+    ],
+    [
+      36,
+      576,
+      1073,
+      676
+    ],
+    [
+      34,
+      665,
+      993,
+      758
+    ],
+    [
+      36,
+      764,
+      993,
+      848
+    ],
+    [
+      30,
+      876,
+      1034,
+      960
+    ],
+    [
+      34,
+      977,
+      990,
+      1065
+    ]
+  ]
+}

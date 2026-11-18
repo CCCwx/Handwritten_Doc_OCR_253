@@ -2,3 +2,22 @@
 *.png binary
 *.pdf binary
 deblurring/results/*.svg linguist-generated=true
+
+# Preserve audited bytes and recorded SHA-256 values across platforms.
+data/** -text
+outputs/** -text
+weights/** -text
+external/** -text
+reports/** -text
+shadow_removal/results/data/** -text
+
+# Private research assets managed with Git LFS
+data/**/*.JPG filter=lfs diff=lfs merge=lfs -text
+data/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+external/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+external/**/*.png filter=lfs diff=lfs merge=lfs -text
+outputs/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+outputs/**/*.npy filter=lfs diff=lfs merge=lfs -text
+outputs/**/*.png filter=lfs diff=lfs merge=lfs -text
+weights/**/*.pkl filter=lfs diff=lfs merge=lfs -text
+weights/**/*.safetensors filter=lfs diff=lfs merge=lfs -text

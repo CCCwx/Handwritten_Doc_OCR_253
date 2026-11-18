@@ -1,0 +1,73 @@
+{
+  "cache_key": "7be22e54260955296c81865b3f67516d67135360340b53bf404c3f1305611569",
+  "reference": [
+    "Today I wrote these sentences with a sharpened pencil",
+    "Some marks are light while other marks are darker.",
+    "The letters e and c have only a small differences.",
+    "A short gap may close when the image become blurred",
+    "My friend will bring a ruler, a pen and a notebook.",
+    "The meeting begins at 9:15 and ends at 10:30.",
+    "We need the exact words, including punctuation marks",
+    "Every photograph must show the same handwritten content."
+  ],
+  "predictions": [
+    "That's it would have someone and a deepened panel . It",
+    "When there are eight sides were males are taken . \"",
+    "When there was a good or been only a small difference of",
+    "I'll always you may also then the image bears through it",
+    "Appelefemale and bring a river , in turn and a rive-back",
+    "When meeting begins at 4.13 and ends at 1/3.30 .",
+    "While moved the exact mark , making precautions and ,",
+    "Being photographs must show the same hard-never course ,"
+  ],
+  "line_boxes": [
+    [
+      48,
+      24,
+      1344,
+      123
+    ],
+    [
+      43,
+      117,
+      1344,
+      207
+    ],
+    [
+      43,
+      217,
+      1344,
+      307
+    ],
+    [
+      0,
+      313,
+      1344,
+      413
+    ],
+    [
+      56,
+      414,
+      1184,
+      502
+    ],
+    [
+      55,
+      537,
+      1061,
+      626
+    ],
+    [
+      73,
+      636,
+      1344,
+      723
+    ],
+    [
+      72,
+      739,
+      1246,
+      829
+    ]
+  ]
+}

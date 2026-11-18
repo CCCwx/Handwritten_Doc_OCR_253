@@ -1,0 +1,73 @@
+{
+  "cache_key": "950da2ee65b531f1402d3cafc6a90cfb199547309adda428e38b2fd34c9cdb8e",
+  "reference": [
+    "This page is reserved for the final test of the system.",
+    "Its photograph will not be used to choose parameters.",
+    "A camera can lose focus even when the paper is flat",
+    "Motion may merge two thin strokes into a wider shape",
+    "Read the words minimum, running, clear, and close",
+    "The sample numbers are 204, 517, 860 and 932.",
+    "Does the restored image make the sentence easier to read?",
+    "The measured errors will help us answer that question."
+  ],
+  "predictions": [
+    "\" This page is revered for the final test of the system . It",
+    "\" It's photograph will not be used to choose pressure ,",
+    "A camera can be focus even when the paper is that it is",
+    "' Medicare may manage two than strikers into a wider hope . \"",
+    "Read the world minimum , running , clear , and close",
+    "The sample numbers are 2.4.5.7.860 and 933.",
+    "Does the restored image make the arms ever to rock ? I",
+    "The measured armies will help us answer that question"
+  ],
+  "line_boxes": [
+    [
+      4,
+      24,
+      1344,
+      121
+    ],
+    [
+      0,
+      121,
+      1344,
+      208
+    ],
+    [
+      72,
+      217,
+      1344,
+      317
+    ],
+    [
+      0,
+      328,
+      1344,
+      420
+    ],
+    [
+      63,
+      439,
+      1142,
+      527
+    ],
+    [
+      55,
+      532,
+      1036,
+      621
+    ],
+    [
+      0,
+      651,
+      1344,
+      736
+    ],
+    [
+      0,
+      754,
+      1344,
+      841
+    ]
+  ]
+}

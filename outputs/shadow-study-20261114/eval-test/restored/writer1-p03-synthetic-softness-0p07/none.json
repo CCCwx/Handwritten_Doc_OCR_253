@@ -1,0 +1,94 @@
+{
+  "metrics": {
+    "sample_id": "writer1-p03-synthetic-softness-0p07",
+    "page_id": "writer1-p03",
+    "kind": "synthetic",
+    "pen": "ink",
+    "split": "test",
+    "method": "none",
+    "elapsed_ms": 0.0,
+    "psnr_db": 15.407130102955929,
+    "ssim": 0.8889340758323669,
+    "cer": 0.06157635467980296,
+    "wer": 0.15584415584415584,
+    "pixel_metric_note": "Strictly aligned paired RGB, data_range=1",
+    "exact_match": false,
+    "char_errors": 25,
+    "char_count": 406,
+    "word_errors": 12,
+    "word_count": 77,
+    "raw_cer": 0.07932692307692307,
+    "raw_wer": 0.33766233766233766
+  },
+  "diagnostics": {},
+  "reference_lines": [
+    "This page is reserved for the final test of the system.",
+    "Its photograph will not be used to choose parameters.",
+    "A camera can lose focus even when the paper is flat",
+    "Motion may merge two thin strokes into a wider shape",
+    "Read the words minimum, running, clear, and close",
+    "The sample numbers are 204, 517, 860 and 932.",
+    "Does the restored image make the sentence easier to read?",
+    "The measured errors will help us answer that question."
+  ],
+  "predicted_lines": [
+    "THE ROOR is reserved for the final test of the system .",
+    "Mr. photograph will not be used to choose parameters .",
+    "A common can lose focus even when the paper is that",
+    "Mations may merge two time strikes into a wider shape",
+    "Road the words minimum , running , clear , and close",
+    "The sample numbers are 204,157,860 and 932.",
+    "Does the restored image make the sentence easier to read ?",
+    "The measured errors will help us answer that question ."
+  ],
+  "line_boxes": [
+    [
+      86,
+      265,
+      1218,
+      363
+    ],
+    [
+      72,
+      356,
+      992,
+      449
+    ],
+    [
+      76,
+      446,
+      1045,
+      555
+    ],
+    [
+      70,
+      547,
+      1121,
+      650
+    ],
+    [
+      63,
+      653,
+      1075,
+      754
+    ],
+    [
+      55,
+      746,
+      970,
+      834
+    ],
+    [
+      64,
+      863,
+      1152,
+      943
+    ],
+    [
+      53,
+      957,
+      1061,
+      1041
+    ]
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "cache_key": "ba6b92f4ab6243b4e4e44b74ec582a63f19a8a3a77854be236f2b6bd18a291b2",
+  "reference": [
+    "This page is reserved for the final test of the system.",
+    "Its photograph will not be used to choose parameters.",
+    "A camera can lose focus even when the paper is flat",
+    "Motion may merge two thin strokes into a wider shape",
+    "Read the words minimum, running, clear, and close",
+    "The sample numbers are 204, 517, 860 and 932.",
+    "Does the restored image make the sentence easier to read?",
+    "The measured errors will help us answer that question."
+  ],
+  "predictions": [
+    "\" MISS GOOD a resource , to the final issue of 1.000th",
+    "' All photograph will not be used to come from",
+    "In addition to the American House of Representatives",
+    "Million may merge the time since the course of a",
+    "\" Round the world minisource , running over and to",
+    "The sample numbers are 24,00052",
+    "\" Now the restored image made the issue of 1 000 in",
+    "The measured errors will be a total area of 1-000"
+  ],
+  "line_boxes": [
+    [
+      0,
+      24,
+      1344,
+      111
+    ],
+    [
+      0,
+      120,
+      1344,
+      200
+    ],
+    [
+      0,
+      214,
+      1344,
+      304
+    ],
+    [
+      0,
+      327,
+      1344,
+      410
+    ],
+    [
+      0,
+      437,
+      1344,
+      521
+    ],
+    [
+      49,
+      531,
+      1086,
+      615
+    ],
+    [
+      0,
+      653,
+      1344,
+      733
+    ],
+    [
+      0,
+      759,
+      1344,
+      839
+    ]
+  ]
+}

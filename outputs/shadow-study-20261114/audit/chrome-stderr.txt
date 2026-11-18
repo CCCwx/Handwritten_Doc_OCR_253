@@ -1,0 +1,2 @@
+[7936:3948:1114/191914.402:ERROR:chrome\installer\util\google_update_settings_win.cc:270] Failed opening key Software\Google\Update\ClientStateMedium\{8A69D345-D564-463c-AFF1-A69D9E530F96} to set usagestats; result: 5
+146963 bytes written to file D:\Handwritten_Doc_OCR_253\outputs\shadow-study-20261114\audit\report-browser.png

@@ -1,0 +1,129 @@
+{
+  "metrics": {
+    "sample_id": "writer1-p01-shadow-s3",
+    "page_id": "writer1-p01",
+    "kind": "real_shadow",
+    "pen": "ink",
+    "split": "tuning",
+    "method": "no_mask",
+    "elapsed_ms": 571.121999999832,
+    "psnr_db": null,
+    "ssim": null,
+    "cer": 0.22194513715710723,
+    "wer": 0.3287671232876712,
+    "pixel_metric_note": "Unaligned real photos; pixel metrics intentionally unavailable",
+    "char_errors": 89,
+    "char_count": 401,
+    "word_errors": 24,
+    "word_count": 73,
+    "raw_cer": 0.24146341463414633,
+    "raw_wer": 0.4794520547945205
+  },
+  "diagnostics": {
+    "stroke_width_px": 4.0,
+    "stroke_samples": 14731,
+    "initial_mask_fraction": 0.036142578125,
+    "stroke_evidence_valid": true,
+    "config": {
+      "method": "stroke_aware",
+      "window": 31,
+      "smooth_sigma": 3.0,
+      "adaptive_window": true,
+      "protect_text": false,
+      "per_channel": true,
+      "stroke_multiplier": 10.0,
+      "sauvola_k": 0.15,
+      "gamma": 1.0,
+      "percentile": 95.0,
+      "epsilon": 0.0001,
+      "max_gain": 8.0
+    },
+    "window_px": 39,
+    "text_protection_used": false,
+    "per_channel_used": true,
+    "mask_fraction": 0.036142578125,
+    "paper_reference": [
+      0.702661395072937,
+      0.6752314567565918,
+      0.6360067129135132
+    ],
+    "gamma_used": 1.0,
+    "max_gain_before_cap": 23.0847225189209,
+    "max_gain_used": 8.0,
+    "clipped_fraction_before_output": 0.0,
+    "u": 0.5631721615791321,
+    "u_region": "input ROI excluding candidate text; estimated background luminance",
+    "warnings": [],
+    "interpolation": "nearest valid paper then closing and Gaussian"
+  },
+  "reference_lines": [
+    "I placed my notebook beside the window this morning",
+    "the small letters should remain separate and easy to read.",
+    "A thin line can disappear when the camera moves.",
+    "the words modern and corner contain narrow stroke.",
+    "Please keep the spaces between every pair of words.",
+    "There are 12 books, 35 notes, and 68 loose pages.",
+    "Can a clear photograph preserve a faint pencil mark?",
+    "We will compare each result with the original page."
+  ],
+  "predicted_lines": [
+    "of shared any substance towards the mountains there meaning",
+    "the Somali happen's should remain expensive and easy in mind",
+    "A third time can disappear when the common means",
+    "the words modern and canor remain narrow smoke .",
+    "Please keep the power between every pair of words",
+    "There are 12 books 1 35 notes , and 68 have pages .",
+    "Can a clear photograph preserve a faint pencil mark ?",
+    "We will appear each result with the original page ."
+  ],
+  "line_boxes": [
+    [
+      98,
+      160,
+      1047,
+      259
+    ],
+    [
+      84,
+      254,
+      1125,
+      353
+    ],
+    [
+      63,
+      351,
+      1063,
+      434
+    ],
+    [
+      55,
+      434,
+      1083,
+      524
+    ],
+    [
+      42,
+      513,
+      1015,
+      600
+    ],
+    [
+      37,
+      607,
+      1050,
+      688
+    ],
+    [
+      26,
+      712,
+      1083,
+      798
+    ],
+    [
+      23,
+      821,
+      1079,
+      910
+    ]
+  ]
+}

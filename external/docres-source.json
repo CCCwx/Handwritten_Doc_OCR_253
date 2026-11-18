@@ -1,0 +1,8 @@
+{
+  "repository": "https://github.com/ZZZHANG-jx/DocRes",
+  "revision": "d3e3a18c7c7ad10e4615ca2eb6a10f83128d8560",
+  "snapshot_directory": "external/DocRes",
+  "license": "MIT",
+  "license_path": "external/DocRes/LICENSE",
+  "versioning": "Source files and upstream examples are included. Nested .git and Python caches are excluded."
+}

@@ -1,0 +1,134 @@
+{
+  "metrics": {
+    "sample_id": "writer1-p08-clear",
+    "page_id": "writer1-p08",
+    "kind": "clear",
+    "writer": "Qile Zhang",
+    "device_model": "iPhone 16 Pro",
+    "condition": "clear",
+    "edge": null,
+    "pen": "ink",
+    "split": "test",
+    "method": "gamma_095",
+    "elapsed_ms": 516.8057999981102,
+    "psnr_db": 20.269413839519665,
+    "ssim": 0.9130815863609314,
+    "cer": 0.020642201834862386,
+    "wer": 0.10843373493975904,
+    "pixel_metric_note": "Strictly aligned paired RGB, data_range=1",
+    "exact_match": false,
+    "char_errors": 9,
+    "char_count": 436,
+    "word_errors": 9,
+    "word_count": 83,
+    "raw_cer": 0.051111111111111114,
+    "raw_wer": 0.3132530120481928
+  },
+  "diagnostics": {
+    "stroke_width_px": 2.8284271247461903,
+    "stroke_samples": 27348,
+    "initial_mask_fraction": 0.08990533759124088,
+    "stroke_evidence_valid": true,
+    "config": {
+      "method": "stroke_aware",
+      "window": 31,
+      "smooth_sigma": 3.0,
+      "adaptive_window": true,
+      "protect_text": true,
+      "per_channel": true,
+      "stroke_multiplier": 6.0,
+      "sauvola_k": 0.15,
+      "gamma": 0.95,
+      "percentile": 95.0,
+      "epsilon": 0.0001,
+      "max_gain": 8.0
+    },
+    "window_px": 17,
+    "text_protection_used": true,
+    "per_channel_used": true,
+    "mask_fraction": 0.15578809306569344,
+    "paper_reference": [
+      0.49864518642425537,
+      0.49803924560546875,
+      0.468392550945282
+    ],
+    "gamma_used": 0.95,
+    "max_gain_before_cap": 21.07693099975586,
+    "max_gain_used": 8.0,
+    "clipped_fraction_before_output": 0.0,
+    "u": 0.20614755153656006,
+    "u_region": "input ROI excluding candidate text; estimated background luminance",
+    "warnings": [],
+    "interpolation": "nearest valid paper then closing and Gaussian"
+  },
+  "reference_lines": [
+    "A small garden stands behind the workshop near the river.",
+    "Fresh rain left several bright drops along the wooden fence.",
+    "Oliver carried a thin folder through the open side door.",
+    "The repair session begins at 8:40 and ends at 10:25.",
+    "There are 37 metal rings and 82 short wires in storage.",
+    "Look closely at the letters e, c, m, n, and r.",
+    "Each written sentence should remain complete from left to right.",
+    "After the meeting we returned every tool to its usual place."
+  ],
+  "predicted_lines": [
+    "A small garden stands behind the workshop near the river .",
+    "Fresh rain left several bright drops along the wooden fence .",
+    "Oliver carried a thin folder through the open side door .",
+    "The repair session begins at 8.40 and ends at 10.25 .",
+    "There are 37-metal rings and 8's short wires in storage .",
+    "book closely at the letters e.c.m. n. and.",
+    "Each written sentence should remain complete from life to right .",
+    "After the meeting we returned every tool to its usual place ."
+  ],
+  "line_boxes": [
+    [
+      89,
+      79,
+      1071,
+      155
+    ],
+    [
+      92,
+      156,
+      1156,
+      214
+    ],
+    [
+      93,
+      216,
+      1096,
+      270
+    ],
+    [
+      103,
+      272,
+      1081,
+      329
+    ],
+    [
+      103,
+      329,
+      1157,
+      386
+    ],
+    [
+      99,
+      390,
+      960,
+      444
+    ],
+    [
+      97,
+      443,
+      1217,
+      500
+    ],
+    [
+      84,
+      504,
+      1132,
+      559
+    ]
+  ]
+}

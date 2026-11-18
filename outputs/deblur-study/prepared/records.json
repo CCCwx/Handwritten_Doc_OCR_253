@@ -1,0 +1,1981 @@
+{
+  "records": [
+    {
+      "sample_id": "writer1-p01-clear",
+      "page_id": "writer1-p01",
+      "split": "tuning",
+      "source": "D:\\Handwritten_Doc_OCR_253\\data\\deblur_capture_pilot\\writer1-p01\\clear.jpg",
+      "source_sha256": "8d1d5901e3aecbeb50e09b6d8bf04394f61a60d87bf95aefda46dc808fc96420",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\prepared\\images\\writer1-p01-clear.png",
+      "kind": "clear",
+      "nominal_severity": 0,
+      "physical_severity_known": false,
+      "line_boxes": [
+        [
+          46,
+          24,
+          1058,
+          106
+        ],
+        [
+          32,
+          140,
+          1135,
+          221
+        ],
+        [
+          30,
+          244,
+          1054,
+          321
+        ],
+        [
+          25,
+          345,
+          1064,
+          422
+        ],
+        [
+          30,
+          431,
+          1004,
+          509
+        ],
+        [
+          24,
+          521,
+          1013,
+          605
+        ],
+        [
+          30,
+          632,
+          1034,
+          715
+        ],
+        [
+          36,
+          739,
+          1018,
+          820
+        ]
+      ],
+      "lines": [
+        "I placed my notebook beside the window this morning",
+        "the small letters should remain separate and easy to read.",
+        "A thin line can disappear when the camera moves.",
+        "the words modern and corner contain narrow stroke.",
+        "Please keep the spaces between every pair of words.",
+        "There are 12 books, 35 notes, and 68 loose pages.",
+        "Can a clear photograph preserve a faint pencil mark?",
+        "We will compare each result with the original page."
+      ],
+      "preparation": {
+        "rotation_ccw": 90,
+        "source_roi": [
+          0,
+          0,
+          2336,
+          2628
+        ],
+        "resize_width": 1280,
+        "deskew_ccw_degrees": 2.0,
+        "post_deskew_text_roi": [
+          39,
+          279,
+          1198,
+          1123
+        ],
+        "segmentation": {
+          "mode": "projection",
+          "detected_lines": 8,
+          "expected_lines_used": 8
+        }
+      },
+      "aligned": false
+    },
+    {
+      "sample_id": "writer1-p01-phone1-defocus-s1",
+      "page_id": "writer1-p01",
+      "split": "tuning",
+      "source": "D:\\Handwritten_Doc_OCR_253\\data\\deblur_capture_pilot\\writer1-p01\\defocus_s1.jpg",
+      "source_sha256": "15825b06ae492494496d6067934aaf6d0e9fdb1bb5e9f7be76bf6e2de90190c2",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\prepared\\images\\writer1-p01-phone1-defocus-s1.png",
+      "kind": "defocus",
+      "nominal_severity": 1,
+      "physical_severity_known": false,
+      "line_boxes": [
+        [
+          110,
+          24,
+          1200,
+          109
+        ],
+        [
+          0,
+          148,
+          1344,
+          232
+        ],
+        [
+          87,
+          260,
+          1344,
+          339
+        ],
+        [
+          0,
+          368,
+          1344,
+          448
+        ],
+        [
+          0,
+          462,
+          1344,
+          542
+        ],
+        [
+          76,
+          560,
+          1155,
+          647
+        ],
+        [
+          0,
+          682,
+          1344,
+          768
+        ],
+        [
+          84,
+          800,
+          1163,
+          885
+        ]
+      ],
+      "lines": [
+        "I placed my notebook beside the window this morning",
+        "the small letters should remain separate and easy to read.",
+        "A thin line can disappear when the camera moves.",
+        "the words modern and corner contain narrow stroke.",
+        "Please keep the spaces between every pair of words.",
+        "There are 12 books, 35 notes, and 68 loose pages.",
+        "Can a clear photograph preserve a faint pencil mark?",
+        "We will compare each result with the original page."
+      ],
+      "preparation": {
+        "rotation_ccw": 90,
+        "source_roi": [
+          0,
+          0,
+          2336,
+          2628
+        ],
+        "resize_width": 1280,
+        "deskew_ccw_degrees": 0.8,
+        "post_deskew_text_roi": [
+          0,
+          251,
+          1344,
+          1160
+        ],
+        "segmentation": {
+          "mode": "projection",
+          "detected_lines": 8,
+          "expected_lines_used": 8
+        }
+      },
+      "aligned": false
+    },
+    {
+      "sample_id": "writer1-p01-phone1-defocus-s2",
+      "page_id": "writer1-p01",
+      "split": "tuning",
+      "source": "D:\\Handwritten_Doc_OCR_253\\data\\deblur_capture_pilot\\writer1-p01\\defocus_s2.jpg",
+      "source_sha256": "35d7bb37522804110651cb60fdab1edb98ea9bfbbb951ad89c0071a3ad8528b9",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\prepared\\images\\writer1-p01-phone1-defocus-s2.png",
+      "kind": "defocus",
+      "nominal_severity": 2,
+      "physical_severity_known": false,
+      "line_boxes": [
+        [
+          96,
+          24,
+          1191,
+          110
+        ],
+        [
+          79,
+          149,
+          1344,
+          234
+        ],
+        [
+          0,
+          262,
+          1344,
+          342
+        ],
+        [
+          0,
+          371,
+          1344,
+          451
+        ],
+        [
+          0,
+          464,
+          1344,
+          547
+        ],
+        [
+          66,
+          563,
+          1344,
+          650
+        ],
+        [
+          68,
+          685,
+          1344,
+          772
+        ],
+        [
+          74,
+          802,
+          1344,
+          888
+        ]
+      ],
+      "lines": [
+        "I placed my notebook beside the window this morning",
+        "the small letters should remain separate and easy to read.",
+        "A thin line can disappear when the camera moves.",
+        "the words modern and corner contain narrow stroke.",
+        "Please keep the spaces between every pair of words.",
+        "There are 12 books, 35 notes, and 68 loose pages.",
+        "Can a clear photograph preserve a faint pencil mark?",
+        "We will compare each result with the original page."
+      ],
+      "preparation": {
+        "rotation_ccw": 90,
+        "source_roi": [
+          0,
+          0,
+          2336,
+          2628
+        ],
+        "resize_width": 1280,
+        "deskew_ccw_degrees": 1.0,
+        "post_deskew_text_roi": [
+          0,
+          227,
+          1344,
+          1139
+        ],
+        "segmentation": {
+          "mode": "projection",
+          "detected_lines": 8,
+          "expected_lines_used": 8
+        }
+      },
+      "aligned": false
+    },
+    {
+      "sample_id": "writer1-p01-phone1-defocus-s3",
+      "page_id": "writer1-p01",
+      "split": "tuning",
+      "source": "D:\\Handwritten_Doc_OCR_253\\data\\deblur_capture_pilot\\writer1-p01\\defocus_s3.jpg",
+      "source_sha256": "bf9880aca7d1b1305ef0516f2577b4e33f000d3e71045950c3b9856869636894",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\prepared\\images\\writer1-p01-phone1-defocus-s3.png",
+      "kind": "defocus",
+      "nominal_severity": 3,
+      "physical_severity_known": false,
+      "line_boxes": [
+        [
+          92,
+          24,
+          1344,
+          118
+        ],
+        [
+          0,
+          151,
+          1344,
+          244
+        ],
+        [
+          74,
+          266,
+          1344,
+          352
+        ],
+        [
+          70,
+          377,
+          1344,
+          462
+        ],
+        [
+          0,
+          467,
+          1344,
+          562
+        ],
+        [
+          0,
+          570,
+          1344,
+          661
+        ],
+        [
+          0,
+          690,
+          1344,
+          784
+        ],
+        [
+          0,
+          805,
+          1344,
+          895
+        ]
+      ],
+      "lines": [
+        "I placed my notebook beside the window this morning",
+        "the small letters should remain separate and easy to read.",
+        "A thin line can disappear when the camera moves.",
+        "the words modern and corner contain narrow stroke.",
+        "Please keep the spaces between every pair of words.",
+        "There are 12 books, 35 notes, and 68 loose pages.",
+        "Can a clear photograph preserve a faint pencil mark?",
+        "We will compare each result with the original page."
+      ],
+      "preparation": {
+        "rotation_ccw": 90,
+        "source_roi": [
+          0,
+          0,
+          2336,
+          2628
+        ],
+        "resize_width": 1280,
+        "deskew_ccw_degrees": 1.5,
+        "post_deskew_text_roi": [
+          0,
+          161,
+          1344,
+          1080
+        ],
+        "segmentation": {
+          "mode": "known_line_count_peak_fallback",
+          "detected_lines": 8,
+          "expected_lines_used": 8
+        }
+      },
+      "aligned": false
+    },
+    {
+      "sample_id": "writer1-p01-phone1-motion-s1",
+      "page_id": "writer1-p01",
+      "split": "tuning",
+      "source": "D:\\Handwritten_Doc_OCR_253\\data\\deblur_capture_pilot\\writer1-p01\\motion_s1.jpg",
+      "source_sha256": "7ca630ea60d14329deae43e368bf088001611f64e32e26cae7d23b2dd49171b5",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\prepared\\images\\writer1-p01-phone1-motion-s1.png",
+      "kind": "motion",
+      "nominal_severity": 1,
+      "physical_severity_known": false,
+      "line_boxes": [
+        [
+          0,
+          24,
+          1344,
+          110
+        ],
+        [
+          0,
+          136,
+          1344,
+          222
+        ],
+        [
+          94,
+          237,
+          1108,
+          319
+        ],
+        [
+          87,
+          336,
+          1117,
+          418
+        ],
+        [
+          42,
+          420,
+          1055,
+          504
+        ],
+        [
+          39,
+          508,
+          1063,
+          599
+        ],
+        [
+          42,
+          619,
+          1084,
+          711
+        ],
+        [
+          84,
+          727,
+          1067,
+          815
+        ]
+      ],
+      "lines": [
+        "I placed my notebook beside the window this morning",
+        "the small letters should remain separate and easy to read.",
+        "A thin line can disappear when the camera moves.",
+        "the words modern and corner contain narrow stroke.",
+        "Please keep the spaces between every pair of words.",
+        "There are 12 books, 35 notes, and 68 loose pages.",
+        "Can a clear photograph preserve a faint pencil mark?",
+        "We will compare each result with the original page."
+      ],
+      "preparation": {
+        "rotation_ccw": 90,
+        "source_roi": [
+          0,
+          0,
+          2336,
+          2628
+        ],
+        "resize_width": 1280,
+        "deskew_ccw_degrees": -0.9,
+        "post_deskew_text_roi": [
+          0,
+          328,
+          1344,
+          1167
+        ],
+        "segmentation": {
+          "mode": "known_line_count_peak_fallback",
+          "detected_lines": 8,
+          "expected_lines_used": 8
+        }
+      },
+      "aligned": false
+    },
+    {
+      "sample_id": "writer1-p01-phone1-motion-s2",
+      "page_id": "writer1-p01",
+      "split": "tuning",
+      "source": "D:\\Handwritten_Doc_OCR_253\\data\\deblur_capture_pilot\\writer1-p01\\motion_s2.jpg",
+      "source_sha256": "b3403183f11ed4002c217b9b14b6f6390c9888a0d14e0b60e124b2f98be4d255",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\prepared\\images\\writer1-p01-phone1-motion-s2.png",
+      "kind": "motion",
+      "nominal_severity": 2,
+      "physical_severity_known": false,
+      "line_boxes": [
+        [
+          81,
+          24,
+          1317,
+          115
+        ],
+        [
+          63,
+          135,
+          1149,
+          225
+        ],
+        [
+          67,
+          235,
+          1323,
+          321
+        ],
+        [
+          63,
+          334,
+          1087,
+          420
+        ],
+        [
+          24,
+          418,
+          1014,
+          506
+        ],
+        [
+          64,
+          507,
+          1020,
+          600
+        ],
+        [
+          70,
+          617,
+          1074,
+          714
+        ],
+        [
+          76,
+          725,
+          1036,
+          817
+        ]
+      ],
+      "lines": [
+        "I placed my notebook beside the window this morning",
+        "the small letters should remain separate and easy to read.",
+        "A thin line can disappear when the camera moves.",
+        "the words modern and corner contain narrow stroke.",
+        "Please keep the spaces between every pair of words.",
+        "There are 12 books, 35 notes, and 68 loose pages.",
+        "Can a clear photograph preserve a faint pencil mark?",
+        "We will compare each result with the original page."
+      ],
+      "preparation": {
+        "rotation_ccw": 90,
+        "source_roi": [
+          0,
+          0,
+          2336,
+          2628
+        ],
+        "resize_width": 1280,
+        "deskew_ccw_degrees": 1.9,
+        "post_deskew_text_roi": [
+          21,
+          338,
+          1344,
+          1179
+        ],
+        "segmentation": {
+          "mode": "known_line_count_peak_fallback",
+          "detected_lines": 8,
+          "expected_lines_used": 8
+        }
+      },
+      "aligned": false
+    },
+    {
+      "sample_id": "writer1-p01-phone1-motion-s3",
+      "page_id": "writer1-p01",
+      "split": "tuning",
+      "source": "D:\\Handwritten_Doc_OCR_253\\data\\deblur_capture_pilot\\writer1-p01\\motion_s3.jpg",
+      "source_sha256": "ee35097ad58e133e66a7d4b71827bc43a88e7f0917ad92f1f3ca5921629f3b88",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\prepared\\images\\writer1-p01-phone1-motion-s3.png",
+      "kind": "motion",
+      "nominal_severity": 3,
+      "physical_severity_known": false,
+      "line_boxes": [
+        [
+          118,
+          24,
+          1344,
+          110
+        ],
+        [
+          96,
+          135,
+          1344,
+          222
+        ],
+        [
+          0,
+          241,
+          1344,
+          322
+        ],
+        [
+          0,
+          339,
+          1344,
+          422
+        ],
+        [
+          0,
+          426,
+          1344,
+          509
+        ],
+        [
+          43,
+          521,
+          1094,
+          605
+        ],
+        [
+          0,
+          633,
+          1344,
+          719
+        ],
+        [
+          90,
+          742,
+          1105,
+          827
+        ]
+      ],
+      "lines": [
+        "I placed my notebook beside the window this morning",
+        "the small letters should remain separate and easy to read.",
+        "A thin line can disappear when the camera moves.",
+        "the words modern and corner contain narrow stroke.",
+        "Please keep the spaces between every pair of words.",
+        "There are 12 books, 35 notes, and 68 loose pages.",
+        "Can a clear photograph preserve a faint pencil mark?",
+        "We will compare each result with the original page."
+      ],
+      "preparation": {
+        "rotation_ccw": 90,
+        "source_roi": [
+          0,
+          0,
+          2336,
+          2628
+        ],
+        "resize_width": 1280,
+        "deskew_ccw_degrees": 0.2,
+        "post_deskew_text_roi": [
+          0,
+          379,
+          1344,
+          1230
+        ],
+        "segmentation": {
+          "mode": "projection",
+          "detected_lines": 8,
+          "expected_lines_used": 8
+        }
+      },
+      "aligned": false
+    },
+    {
+      "sample_id": "writer1-p02-clear",
+      "page_id": "writer1-p02",
+      "split": "tuning",
+      "source": "D:\\Handwritten_Doc_OCR_253\\data\\deblur_capture_pilot\\writer1-p02\\clear.jpg",
+      "source_sha256": "414c767a75eb7c76d27f4f15721f3a66f2caaa977516414afb1380e49bd49ef6",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\prepared\\images\\writer1-p02-clear.png",
+      "kind": "clear",
+      "nominal_severity": 0,
+      "physical_severity_known": false,
+      "line_boxes": [
+        [
+          30,
+          24,
+          1113,
+          112
+        ],
+        [
+          24,
+          116,
+          1080,
+          192
+        ],
+        [
+          31,
+          208,
+          1097,
+          286
+        ],
+        [
+          40,
+          300,
+          1122,
+          384
+        ],
+        [
+          39,
+          393,
+          1117,
+          472
+        ],
+        [
+          36,
+          511,
+          984,
+          589
+        ],
+        [
+          57,
+          604,
+          1051,
+          681
+        ],
+        [
+          55,
+          697,
+          1158,
+          780
+        ]
+      ],
+      "lines": [
+        "Today I wrote these sentences with a sharpened pencil",
+        "Some marks are light while other marks are darker.",
+        "The letters e and c have only a small differences.",
+        "A short gap may close when the image become blurred",
+        "My friend will bring a ruler, a pen and a notebook.",
+        "The meeting begins at 9:15 and ends at 10:30.",
+        "We need the exact words, including punctuation marks",
+        "Every photograph must show the same handwritten content."
+      ],
+      "preparation": {
+        "rotation_ccw": 90,
+        "source_roi": [
+          0,
+          0,
+          2336,
+          2628
+        ],
+        "resize_width": 1280,
+        "deskew_ccw_degrees": 1.5,
+        "post_deskew_text_roi": [
+          63,
+          289,
+          1245,
+          1093
+        ],
+        "segmentation": {
+          "mode": "projection",
+          "detected_lines": 8,
+          "expected_lines_used": 8
+        }
+      },
+      "aligned": false
+    },
+    {
+      "sample_id": "writer1-p02-phone1-defocus-s1",
+      "page_id": "writer1-p02",
+      "split": "tuning",
+      "source": "D:\\Handwritten_Doc_OCR_253\\data\\deblur_capture_pilot\\writer1-p02\\defocus_s1.jpg",
+      "source_sha256": "ba718460b74a89e844a06b2cce8e302c6772659921f737d5c704c4582cf30222",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\prepared\\images\\writer1-p02-phone1-defocus-s1.png",
+      "kind": "defocus",
+      "nominal_severity": 1,
+      "physical_severity_known": false,
+      "line_boxes": [
+        [
+          32,
+          24,
+          1146,
+          117
+        ],
+        [
+          26,
+          116,
+          1112,
+          199
+        ],
+        [
+          24,
+          207,
+          1132,
+          295
+        ],
+        [
+          39,
+          304,
+          1159,
+          396
+        ],
+        [
+          37,
+          401,
+          1154,
+          486
+        ],
+        [
+          33,
+          522,
+          1033,
+          608
+        ],
+        [
+          53,
+          618,
+          1096,
+          703
+        ],
+        [
+          51,
+          722,
+          1202,
+          807
+        ]
+      ],
+      "lines": [
+        "Today I wrote these sentences with a sharpened pencil",
+        "Some marks are light while other marks are darker.",
+        "The letters e and c have only a small differences.",
+        "A short gap may close when the image become blurred",
+        "My friend will bring a ruler, a pen and a notebook.",
+        "The meeting begins at 9:15 and ends at 10:30.",
+        "We need the exact words, including punctuation marks",
+        "Every photograph must show the same handwritten content."
+      ],
+      "preparation": {
+        "rotation_ccw": 90,
+        "source_roi": [
+          0,
+          0,
+          2336,
+          2628
+        ],
+        "resize_width": 1280,
+        "deskew_ccw_degrees": 2.7,
+        "post_deskew_text_roi": [
+          29,
+          395,
+          1255,
+          1226
+        ],
+        "segmentation": {
+          "mode": "known_line_count_peak_fallback",
+          "detected_lines": 8,
+          "expected_lines_used": 8
+        }
+      },
+      "aligned": false
+    },
+    {
+      "sample_id": "writer1-p02-phone1-defocus-s2",
+      "page_id": "writer1-p02",
+      "split": "tuning",
+      "source": "D:\\Handwritten_Doc_OCR_253\\data\\deblur_capture_pilot\\writer1-p02\\defocus_s2.jpg",
+      "source_sha256": "3b9402e5c00506699089215102fec80cc9045835e44dcb68dd8d42244a154f63",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\prepared\\images\\writer1-p02-phone1-defocus-s2.png",
+      "kind": "defocus",
+      "nominal_severity": 2,
+      "physical_severity_known": false,
+      "line_boxes": [
+        [
+          31,
+          24,
+          1142,
+          116
+        ],
+        [
+          26,
+          110,
+          1284,
+          199
+        ],
+        [
+          24,
+          205,
+          1271,
+          295
+        ],
+        [
+          39,
+          301,
+          1154,
+          397
+        ],
+        [
+          36,
+          398,
+          1136,
+          485
+        ],
+        [
+          34,
+          519,
+          1017,
+          606
+        ],
+        [
+          52,
+          616,
+          1098,
+          701
+        ],
+        [
+          51,
+          717,
+          1200,
+          804
+        ]
+      ],
+      "lines": [
+        "Today I wrote these sentences with a sharpened pencil",
+        "Some marks are light while other marks are darker.",
+        "The letters e and c have only a small differences.",
+        "A short gap may close when the image become blurred",
+        "My friend will bring a ruler, a pen and a notebook.",
+        "The meeting begins at 9:15 and ends at 10:30.",
+        "We need the exact words, including punctuation marks",
+        "Every photograph must show the same handwritten content."
+      ],
+      "preparation": {
+        "rotation_ccw": 90,
+        "source_roi": [
+          0,
+          0,
+          2336,
+          2628
+        ],
+        "resize_width": 1280,
+        "deskew_ccw_degrees": 2.6,
+        "post_deskew_text_roi": [
+          60,
+          387,
+          1344,
+          1215
+        ],
+        "segmentation": {
+          "mode": "known_line_count_peak_fallback",
+          "detected_lines": 8,
+          "expected_lines_used": 8
+        }
+      },
+      "aligned": false
+    },
+    {
+      "sample_id": "writer1-p02-phone1-defocus-s3",
+      "page_id": "writer1-p02",
+      "split": "tuning",
+      "source": "D:\\Handwritten_Doc_OCR_253\\data\\deblur_capture_pilot\\writer1-p02\\defocus_s3.jpg",
+      "source_sha256": "93f712b4ff9efa415b1beef795d4650488d9b1c45eccade524b1c86bd6da5944",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\prepared\\images\\writer1-p02-phone1-defocus-s3.png",
+      "kind": "defocus",
+      "nominal_severity": 3,
+      "physical_severity_known": false,
+      "line_boxes": [
+        [
+          48,
+          24,
+          1344,
+          123
+        ],
+        [
+          43,
+          117,
+          1344,
+          207
+        ],
+        [
+          43,
+          217,
+          1344,
+          307
+        ],
+        [
+          0,
+          313,
+          1344,
+          413
+        ],
+        [
+          56,
+          414,
+          1184,
+          502
+        ],
+        [
+          55,
+          537,
+          1061,
+          626
+        ],
+        [
+          73,
+          636,
+          1344,
+          723
+        ],
+        [
+          72,
+          739,
+          1246,
+          829
+        ]
+      ],
+      "lines": [
+        "Today I wrote these sentences with a sharpened pencil",
+        "Some marks are light while other marks are darker.",
+        "The letters e and c have only a small differences.",
+        "A short gap may close when the image become blurred",
+        "My friend will bring a ruler, a pen and a notebook.",
+        "The meeting begins at 9:15 and ends at 10:30.",
+        "We need the exact words, including punctuation marks",
+        "Every photograph must show the same handwritten content."
+      ],
+      "preparation": {
+        "rotation_ccw": 90,
+        "source_roi": [
+          0,
+          0,
+          2336,
+          2628
+        ],
+        "resize_width": 1280,
+        "deskew_ccw_degrees": 2.2,
+        "post_deskew_text_roi": [
+          0,
+          284,
+          1344,
+          1137
+        ],
+        "segmentation": {
+          "mode": "known_line_count_peak_fallback",
+          "detected_lines": 8,
+          "expected_lines_used": 8
+        }
+      },
+      "aligned": false
+    },
+    {
+      "sample_id": "writer1-p02-phone1-motion-s1",
+      "page_id": "writer1-p02",
+      "split": "tuning",
+      "source": "D:\\Handwritten_Doc_OCR_253\\data\\deblur_capture_pilot\\writer1-p02\\motion_s1.jpg",
+      "source_sha256": "60263e4170193b3bdede6f313f44cbdb489c0ab88f4ade9af755a05a8d7cf66c",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\prepared\\images\\writer1-p02-phone1-motion-s1.png",
+      "kind": "motion",
+      "nominal_severity": 1,
+      "physical_severity_known": false,
+      "line_boxes": [
+        [
+          30,
+          24,
+          1138,
+          110
+        ],
+        [
+          24,
+          114,
+          1096,
+          190
+        ],
+        [
+          30,
+          209,
+          1124,
+          284
+        ],
+        [
+          40,
+          302,
+          1150,
+          382
+        ],
+        [
+          38,
+          394,
+          1134,
+          472
+        ],
+        [
+          34,
+          513,
+          1006,
+          590
+        ],
+        [
+          55,
+          606,
+          1081,
+          685
+        ],
+        [
+          54,
+          705,
+          1190,
+          784
+        ]
+      ],
+      "lines": [
+        "Today I wrote these sentences with a sharpened pencil",
+        "Some marks are light while other marks are darker.",
+        "The letters e and c have only a small differences.",
+        "A short gap may close when the image become blurred",
+        "My friend will bring a ruler, a pen and a notebook.",
+        "The meeting begins at 9:15 and ends at 10:30.",
+        "We need the exact words, including punctuation marks",
+        "Every photograph must show the same handwritten content."
+      ],
+      "preparation": {
+        "rotation_ccw": 90,
+        "source_roi": [
+          0,
+          0,
+          2336,
+          2628
+        ],
+        "resize_width": 1280,
+        "deskew_ccw_degrees": 1.7,
+        "post_deskew_text_roi": [
+          62,
+          373,
+          1276,
+          1181
+        ],
+        "segmentation": {
+          "mode": "projection",
+          "detected_lines": 8,
+          "expected_lines_used": 8
+        }
+      },
+      "aligned": false
+    },
+    {
+      "sample_id": "writer1-p02-phone1-motion-s2",
+      "page_id": "writer1-p02",
+      "split": "tuning",
+      "source": "D:\\Handwritten_Doc_OCR_253\\data\\deblur_capture_pilot\\writer1-p02\\motion_s2.jpg",
+      "source_sha256": "eaa56f0019014197732ad6ea4be8b0d8181d7fd21e4683c9040808743e0a475d",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\prepared\\images\\writer1-p02-phone1-motion-s2.png",
+      "kind": "motion",
+      "nominal_severity": 2,
+      "physical_severity_known": false,
+      "line_boxes": [
+        [
+          105,
+          24,
+          1218,
+          113
+        ],
+        [
+          5,
+          107,
+          1344,
+          194
+        ],
+        [
+          97,
+          202,
+          1344,
+          288
+        ],
+        [
+          114,
+          293,
+          1238,
+          388
+        ],
+        [
+          112,
+          388,
+          1236,
+          475
+        ],
+        [
+          108,
+          508,
+          1101,
+          594
+        ],
+        [
+          128,
+          602,
+          1179,
+          687
+        ],
+        [
+          127,
+          701,
+          1293,
+          792
+        ]
+      ],
+      "lines": [
+        "Today I wrote these sentences with a sharpened pencil",
+        "Some marks are light while other marks are darker.",
+        "The letters e and c have only a small differences.",
+        "A short gap may close when the image become blurred",
+        "My friend will bring a ruler, a pen and a notebook.",
+        "The meeting begins at 9:15 and ends at 10:30.",
+        "We need the exact words, including punctuation marks",
+        "Every photograph must show the same handwritten content."
+      ],
+      "preparation": {
+        "rotation_ccw": 90,
+        "source_roi": [
+          0,
+          0,
+          2336,
+          2628
+        ],
+        "resize_width": 1280,
+        "deskew_ccw_degrees": 1.7,
+        "post_deskew_text_roi": [
+          0,
+          358,
+          1344,
+          1174
+        ],
+        "segmentation": {
+          "mode": "known_line_count_peak_fallback",
+          "detected_lines": 8,
+          "expected_lines_used": 8
+        }
+      },
+      "aligned": false
+    },
+    {
+      "sample_id": "writer1-p02-phone1-motion-s3",
+      "page_id": "writer1-p02",
+      "split": "tuning",
+      "source": "D:\\Handwritten_Doc_OCR_253\\data\\deblur_capture_pilot\\writer1-p02\\motion_s3.jpg",
+      "source_sha256": "b868fa12cc16f44e55aede06b376a06173e77972bda155de2bb773683ebf66b5",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\prepared\\images\\writer1-p02-phone1-motion-s3.png",
+      "kind": "motion",
+      "nominal_severity": 3,
+      "physical_severity_known": false,
+      "line_boxes": [
+        [
+          30,
+          24,
+          1079,
+          126
+        ],
+        [
+          26,
+          114,
+          1052,
+          204
+        ],
+        [
+          24,
+          197,
+          1089,
+          293
+        ],
+        [
+          41,
+          289,
+          1104,
+          386
+        ],
+        [
+          41,
+          378,
+          1105,
+          468
+        ],
+        [
+          39,
+          491,
+          999,
+          584
+        ],
+        [
+          59,
+          581,
+          1069,
+          675
+        ],
+        [
+          55,
+          677,
+          1181,
+          771
+        ]
+      ],
+      "lines": [
+        "Today I wrote these sentences with a sharpened pencil",
+        "Some marks are light while other marks are darker.",
+        "The letters e and c have only a small differences.",
+        "A short gap may close when the image become blurred",
+        "My friend will bring a ruler, a pen and a notebook.",
+        "The meeting begins at 9:15 and ends at 10:30.",
+        "We need the exact words, including punctuation marks",
+        "Every photograph must show the same handwritten content."
+      ],
+      "preparation": {
+        "rotation_ccw": 90,
+        "source_roi": [
+          0,
+          0,
+          2336,
+          2628
+        ],
+        "resize_width": 1280,
+        "deskew_ccw_degrees": 3.8,
+        "post_deskew_text_roi": [
+          27,
+          424,
+          1232,
+          1219
+        ],
+        "segmentation": {
+          "mode": "known_line_count_peak_fallback",
+          "detected_lines": 8,
+          "expected_lines_used": 8
+        }
+      },
+      "aligned": false
+    },
+    {
+      "sample_id": "writer1-p03-clear",
+      "page_id": "writer1-p03",
+      "split": "test",
+      "source": "D:\\Handwritten_Doc_OCR_253\\data\\deblur_capture_pilot\\writer1-p03\\clear.jpg",
+      "source_sha256": "02280996a8199b45d79d14cfebdaa8873bf4652e0ffdc3827e8b4434077ea5c2",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\prepared\\images\\writer1-p03-clear.png",
+      "kind": "clear",
+      "nominal_severity": 0,
+      "physical_severity_known": false,
+      "line_boxes": [
+        [
+          44,
+          24,
+          1177,
+          116
+        ],
+        [
+          33,
+          118,
+          952,
+          198
+        ],
+        [
+          38,
+          212,
+          1008,
+          299
+        ],
+        [
+          35,
+          315,
+          1088,
+          398
+        ],
+        [
+          31,
+          420,
+          1043,
+          501
+        ],
+        [
+          24,
+          506,
+          940,
+          592
+        ],
+        [
+          36,
+          618,
+          1121,
+          700
+        ],
+        [
+          27,
+          714,
+          1047,
+          798
+        ]
+      ],
+      "lines": [
+        "This page is reserved for the final test of the system.",
+        "Its photograph will not be used to choose parameters.",
+        "A camera can lose focus even when the paper is flat",
+        "Motion may merge two thin strokes into a wider shape",
+        "Read the words minimum, running, clear, and close",
+        "The sample numbers are 204, 517, 860 and 932.",
+        "Does the restored image make the sentence easier to read?",
+        "The measured errors will help us answer that question."
+      ],
+      "preparation": {
+        "rotation_ccw": 90,
+        "source_roi": [
+          0,
+          0,
+          2336,
+          2628
+        ],
+        "resize_width": 1280,
+        "deskew_ccw_degrees": 1.4,
+        "post_deskew_text_roi": [
+          64,
+          278,
+          1265,
+          1100
+        ],
+        "segmentation": {
+          "mode": "known_line_count_peak_fallback",
+          "detected_lines": 8,
+          "expected_lines_used": 8
+        }
+      },
+      "aligned": false
+    },
+    {
+      "sample_id": "writer1-p03-phone1-defocus-s1",
+      "page_id": "writer1-p03",
+      "split": "test",
+      "source": "D:\\Handwritten_Doc_OCR_253\\data\\deblur_capture_pilot\\writer1-p03\\defocus_s1.jpg",
+      "source_sha256": "1873315fde4ba6238dbb18d1451683b32b7cd7ca09232f0b8b2f3781fdb841c6",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\prepared\\images\\writer1-p03-phone1-defocus-s1.png",
+      "kind": "defocus",
+      "nominal_severity": 1,
+      "physical_severity_known": false,
+      "line_boxes": [
+        [
+          4,
+          24,
+          1344,
+          121
+        ],
+        [
+          0,
+          121,
+          1344,
+          208
+        ],
+        [
+          72,
+          217,
+          1344,
+          317
+        ],
+        [
+          0,
+          328,
+          1344,
+          420
+        ],
+        [
+          63,
+          439,
+          1142,
+          527
+        ],
+        [
+          55,
+          532,
+          1036,
+          621
+        ],
+        [
+          0,
+          651,
+          1344,
+          736
+        ],
+        [
+          0,
+          754,
+          1344,
+          841
+        ]
+      ],
+      "lines": [
+        "This page is reserved for the final test of the system.",
+        "Its photograph will not be used to choose parameters.",
+        "A camera can lose focus even when the paper is flat",
+        "Motion may merge two thin strokes into a wider shape",
+        "Read the words minimum, running, clear, and close",
+        "The sample numbers are 204, 517, 860 and 932.",
+        "Does the restored image make the sentence easier to read?",
+        "The measured errors will help us answer that question."
+      ],
+      "preparation": {
+        "rotation_ccw": 90,
+        "source_roi": [
+          0,
+          0,
+          2336,
+          2628
+        ],
+        "resize_width": 1280,
+        "deskew_ccw_degrees": 1.0,
+        "post_deskew_text_roi": [
+          0,
+          198,
+          1344,
+          1063
+        ],
+        "segmentation": {
+          "mode": "known_line_count_peak_fallback",
+          "detected_lines": 8,
+          "expected_lines_used": 8
+        }
+      },
+      "aligned": false
+    },
+    {
+      "sample_id": "writer1-p03-phone1-defocus-s2",
+      "page_id": "writer1-p03",
+      "split": "test",
+      "source": "D:\\Handwritten_Doc_OCR_253\\data\\deblur_capture_pilot\\writer1-p03\\defocus_s2.jpg",
+      "source_sha256": "da74e0f2447272e19daa4fc8f5b93b063eb712c730e960f538937473bffb34b0",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\prepared\\images\\writer1-p03-phone1-defocus-s2.png",
+      "kind": "defocus",
+      "nominal_severity": 2,
+      "physical_severity_known": false,
+      "line_boxes": [
+        [
+          0,
+          24,
+          1344,
+          116
+        ],
+        [
+          0,
+          124,
+          1344,
+          206
+        ],
+        [
+          0,
+          223,
+          1344,
+          314
+        ],
+        [
+          0,
+          338,
+          1344,
+          422
+        ],
+        [
+          0,
+          451,
+          1344,
+          534
+        ],
+        [
+          55,
+          544,
+          1048,
+          629
+        ],
+        [
+          0,
+          664,
+          1344,
+          747
+        ],
+        [
+          0,
+          770,
+          1344,
+          853
+        ]
+      ],
+      "lines": [
+        "This page is reserved for the final test of the system.",
+        "Its photograph will not be used to choose parameters.",
+        "A camera can lose focus even when the paper is flat",
+        "Motion may merge two thin strokes into a wider shape",
+        "Read the words minimum, running, clear, and close",
+        "The sample numbers are 204, 517, 860 and 932.",
+        "Does the restored image make the sentence easier to read?",
+        "The measured errors will help us answer that question."
+      ],
+      "preparation": {
+        "rotation_ccw": 90,
+        "source_roi": [
+          0,
+          0,
+          2336,
+          2628
+        ],
+        "resize_width": 1280,
+        "deskew_ccw_degrees": 0.6,
+        "post_deskew_text_roi": [
+          0,
+          208,
+          1344,
+          1085
+        ],
+        "segmentation": {
+          "mode": "projection",
+          "detected_lines": 8,
+          "expected_lines_used": 8
+        }
+      },
+      "aligned": false
+    },
+    {
+      "sample_id": "writer1-p03-phone1-defocus-s3",
+      "page_id": "writer1-p03",
+      "split": "test",
+      "source": "D:\\Handwritten_Doc_OCR_253\\data\\deblur_capture_pilot\\writer1-p03\\defocus_s3.jpg",
+      "source_sha256": "c1d0c3d7a7cf736d7d384a94a5affaf87a3abf9d81bd17fb1f0d77c32e44ad4b",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\prepared\\images\\writer1-p03-phone1-defocus-s3.png",
+      "kind": "defocus",
+      "nominal_severity": 3,
+      "physical_severity_known": false,
+      "line_boxes": [
+        [
+          0,
+          24,
+          1344,
+          124
+        ],
+        [
+          0,
+          119,
+          1344,
+          207
+        ],
+        [
+          0,
+          214,
+          1344,
+          313
+        ],
+        [
+          0,
+          323,
+          1344,
+          414
+        ],
+        [
+          0,
+          430,
+          1344,
+          521
+        ],
+        [
+          54,
+          522,
+          992,
+          615
+        ],
+        [
+          0,
+          640,
+          1344,
+          728
+        ],
+        [
+          0,
+          742,
+          1344,
+          831
+        ]
+      ],
+      "lines": [
+        "This page is reserved for the final test of the system.",
+        "Its photograph will not be used to choose parameters.",
+        "A camera can lose focus even when the paper is flat",
+        "Motion may merge two thin strokes into a wider shape",
+        "Read the words minimum, running, clear, and close",
+        "The sample numbers are 204, 517, 860 and 932.",
+        "Does the restored image make the sentence easier to read?",
+        "The measured errors will help us answer that question."
+      ],
+      "preparation": {
+        "rotation_ccw": 90,
+        "source_roi": [
+          0,
+          0,
+          2336,
+          2628
+        ],
+        "resize_width": 1280,
+        "deskew_ccw_degrees": 0.4,
+        "post_deskew_text_roi": [
+          0,
+          187,
+          1344,
+          1042
+        ],
+        "segmentation": {
+          "mode": "known_line_count_peak_fallback",
+          "detected_lines": 8,
+          "expected_lines_used": 8
+        }
+      },
+      "aligned": false
+    },
+    {
+      "sample_id": "writer1-p03-phone1-motion-s1",
+      "page_id": "writer1-p03",
+      "split": "test",
+      "source": "D:\\Handwritten_Doc_OCR_253\\data\\deblur_capture_pilot\\writer1-p03\\motion_s1.jpg",
+      "source_sha256": "bb48e80fb36c3d5868901d10ee167101fdef7f4f4417803485efdbdfabda5382",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\prepared\\images\\writer1-p03-phone1-motion-s1.png",
+      "kind": "motion",
+      "nominal_severity": 1,
+      "physical_severity_known": false,
+      "line_boxes": [
+        [
+          54,
+          24,
+          1203,
+          113
+        ],
+        [
+          41,
+          117,
+          978,
+          194
+        ],
+        [
+          45,
+          205,
+          1038,
+          292
+        ],
+        [
+          40,
+          309,
+          1125,
+          393
+        ],
+        [
+          34,
+          415,
+          1082,
+          496
+        ],
+        [
+          26,
+          503,
+          978,
+          587
+        ],
+        [
+          37,
+          618,
+          1170,
+          699
+        ],
+        [
+          24,
+          720,
+          1098,
+          799
+        ]
+      ],
+      "lines": [
+        "This page is reserved for the final test of the system.",
+        "Its photograph will not be used to choose parameters.",
+        "A camera can lose focus even when the paper is flat",
+        "Motion may merge two thin strokes into a wider shape",
+        "Read the words minimum, running, clear, and close",
+        "The sample numbers are 204, 517, 860 and 932.",
+        "Does the restored image make the sentence easier to read?",
+        "The measured errors will help us answer that question."
+      ],
+      "preparation": {
+        "rotation_ccw": 90,
+        "source_roi": [
+          0,
+          0,
+          2336,
+          2628
+        ],
+        "resize_width": 1280,
+        "deskew_ccw_degrees": 0.8,
+        "post_deskew_text_roi": [
+          32,
+          131,
+          1259,
+          954
+        ],
+        "segmentation": {
+          "mode": "projection",
+          "detected_lines": 8,
+          "expected_lines_used": 8
+        }
+      },
+      "aligned": false
+    },
+    {
+      "sample_id": "writer1-p03-phone1-motion-s2",
+      "page_id": "writer1-p03",
+      "split": "test",
+      "source": "D:\\Handwritten_Doc_OCR_253\\data\\deblur_capture_pilot\\writer1-p03\\motion_s2.jpg",
+      "source_sha256": "2db02be9fd8e1a866bd0bc50c2c67d074c5efb4c59ecea47a27eb25c2a5b87e3",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\prepared\\images\\writer1-p03-phone1-motion-s2.png",
+      "kind": "motion",
+      "nominal_severity": 2,
+      "physical_severity_known": false,
+      "line_boxes": [
+        [
+          61,
+          24,
+          1265,
+          121
+        ],
+        [
+          48,
+          122,
+          1052,
+          208
+        ],
+        [
+          52,
+          220,
+          1108,
+          315
+        ],
+        [
+          48,
+          330,
+          1202,
+          422
+        ],
+        [
+          41,
+          444,
+          1154,
+          533
+        ],
+        [
+          32,
+          539,
+          1048,
+          631
+        ],
+        [
+          0,
+          663,
+          1344,
+          751
+        ],
+        [
+          33,
+          772,
+          1167,
+          862
+        ]
+      ],
+      "lines": [
+        "This page is reserved for the final test of the system.",
+        "Its photograph will not be used to choose parameters.",
+        "A camera can lose focus even when the paper is flat",
+        "Motion may merge two thin strokes into a wider shape",
+        "Read the words minimum, running, clear, and close",
+        "The sample numbers are 204, 517, 860 and 932.",
+        "Does the restored image make the sentence easier to read?",
+        "The measured errors will help us answer that question."
+      ],
+      "preparation": {
+        "rotation_ccw": 90,
+        "source_roi": [
+          0,
+          0,
+          2336,
+          2628
+        ],
+        "resize_width": 1280,
+        "deskew_ccw_degrees": 1.3,
+        "post_deskew_text_roi": [
+          0,
+          197,
+          1344,
+          1083
+        ],
+        "segmentation": {
+          "mode": "known_line_count_peak_fallback",
+          "detected_lines": 8,
+          "expected_lines_used": 8
+        }
+      },
+      "aligned": false
+    },
+    {
+      "sample_id": "writer1-p03-phone1-motion-s3",
+      "page_id": "writer1-p03",
+      "split": "test",
+      "source": "D:\\Handwritten_Doc_OCR_253\\data\\deblur_capture_pilot\\writer1-p03\\motion_s3.jpg",
+      "source_sha256": "6028a6fbb71a49be6284a04deb365ee7ff54725491af23a7eead65b2d565d151",
+      "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\prepared\\images\\writer1-p03-phone1-motion-s3.png",
+      "kind": "motion",
+      "nominal_severity": 3,
+      "physical_severity_known": false,
+      "line_boxes": [
+        [
+          0,
+          24,
+          1344,
+          111
+        ],
+        [
+          0,
+          120,
+          1344,
+          200
+        ],
+        [
+          0,
+          214,
+          1344,
+          304
+        ],
+        [
+          0,
+          327,
+          1344,
+          410
+        ],
+        [
+          0,
+          437,
+          1344,
+          521
+        ],
+        [
+          49,
+          531,
+          1086,
+          615
+        ],
+        [
+          0,
+          653,
+          1344,
+          733
+        ],
+        [
+          0,
+          759,
+          1344,
+          839
+        ]
+      ],
+      "lines": [
+        "This page is reserved for the final test of the system.",
+        "Its photograph will not be used to choose parameters.",
+        "A camera can lose focus even when the paper is flat",
+        "Motion may merge two thin strokes into a wider shape",
+        "Read the words minimum, running, clear, and close",
+        "The sample numbers are 204, 517, 860 and 932.",
+        "Does the restored image make the sentence easier to read?",
+        "The measured errors will help us answer that question."
+      ],
+      "preparation": {
+        "rotation_ccw": 90,
+        "source_roi": [
+          0,
+          0,
+          2336,
+          2628
+        ],
+        "resize_width": 1280,
+        "deskew_ccw_degrees": 0.4,
+        "post_deskew_text_roi": [
+          0,
+          250,
+          1344,
+          1113
+        ],
+        "segmentation": {
+          "mode": "projection",
+          "detected_lines": 8,
+          "expected_lines_used": 8
+        }
+      },
+      "aligned": false
+    }
+  ],
+  "annotations": "D:\\Handwritten_Doc_OCR_253\\deblurring\\annotations\\pilot.json",
+  "annotation_note": "Visually reviewed text, distinct from unverified copy templates",
+  "evaluation": "Frozen input line boxes for all restoration methods; not end-to-end segmentation performance"
+}

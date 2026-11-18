@@ -1,0 +1,8 @@
+This page is reserved for the final test of the system.
+Its photographs will not be used to choose parameters.
+A camera can lose focus even when the paper is flat.
+Motion may merge two thin strokes into a wider shape.
+Read the words minimum, running, clear, and close.
+The sample numbers are 204, 517, 860, and 932.
+Does the restored image make the sentence easier to read?
+The measured errors will help us answer that question.

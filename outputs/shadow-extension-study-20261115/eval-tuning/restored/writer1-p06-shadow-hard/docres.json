@@ -1,0 +1,134 @@
+{
+  "metrics": {
+    "sample_id": "writer1-p06-shadow-hard",
+    "page_id": "writer1-p06",
+    "kind": "real_shadow",
+    "writer": "Qianli Ma",
+    "device_model": "HUAWEI LIO-AN00",
+    "condition": "shadow_hard",
+    "edge": "visible_boundary_with_finite_penumbra",
+    "pen": "ink",
+    "split": "tuning",
+    "method": "docres",
+    "elapsed_ms": 793.8317000007373,
+    "psnr_db": null,
+    "ssim": null,
+    "cer": 0.022675736961451247,
+    "wer": 0.05,
+    "pixel_metric_note": "Unaligned real photos; pixel metrics intentionally unavailable",
+    "char_errors": 10,
+    "char_count": 441,
+    "word_errors": 4,
+    "word_count": 80,
+    "raw_cer": 0.07982261640798226,
+    "raw_wer": 0.3875
+  },
+  "diagnostics": {
+    "architecture_revision": "d3e3a18c7c7ad10e4615ca2eb6a10f83128d8560",
+    "weights_sha256": "1d6a89d754fe1e58ffd1865eab0ef3f03344798d39197b2d9a77ce4fbc8c02fd",
+    "device": "cuda",
+    "dtype": "torch.float16",
+    "max_side": 1024,
+    "task": "deshadowing",
+    "prompt": "upstream 1024x1024 channel dilation 7 and median 21; whole image",
+    "source_note": "Existing community mirror; official OneDrive bytes not independently verified",
+    "memory_policy": "aspect-preserving downscale and illumination reconstruction; no tiling",
+    "input_shape": [
+      1058,
+      1280,
+      3
+    ],
+    "inference_shape": [
+      848,
+      1024
+    ],
+    "downscale_factor": 0.8,
+    "output_writeback": "FP32 to uint8; upstream FP16 may differ by 1 level"
+  },
+  "reference_lines": [
+    "The library opens early on Monday and closes",
+    "after sunset. I left a narrow notebook beside",
+    "the green reading lamp. Small letters need clear",
+    "spaces between their separate strokes. Our study",
+    "group will meet in room 218 at noon. Please bring",
+    "16 cards, 29 clips, and 43 paper sheets. Maria",
+    "wrote a short note near the bottom of the",
+    "page. A careful reader can distinguish modern",
+    "from corner and clear. Keep the original spelling",
+    "even when a sentence sounds unusual."
+  ],
+  "predicted_lines": [
+    "The library opens early on Monday and closes .",
+    "\" Error sunset . I left a narrow notebook beside",
+    "the green reading lamp . Small letters need clear .",
+    "\" spaces between their separate strokes . Our study",
+    "# group will meet in room 218 at noon . Please bring",
+    "# it cards , 29 chips , and 43 paper sheets . Mona",
+    "wrote a short note near the bottom of the",
+    "# page . A careful reader can distinguish modern",
+    "# from corner and clear . Keep the original spelling",
+    "even when a sentence sounds unusual ."
+  ],
+  "line_boxes": [
+    [
+      112,
+      70,
+      1230,
+      165
+    ],
+    [
+      81,
+      150,
+      1174,
+      206
+    ],
+    [
+      77,
+      206,
+      1219,
+      274
+    ],
+    [
+      75,
+      274,
+      1243,
+      344
+    ],
+    [
+      73,
+      344,
+      1239,
+      408
+    ],
+    [
+      71,
+      408,
+      1205,
+      468
+    ],
+    [
+      70,
+      468,
+      1197,
+      532
+    ],
+    [
+      68,
+      532,
+      1205,
+      596
+    ],
+    [
+      67,
+      596,
+      1268,
+      660
+    ],
+    [
+      58,
+      660,
+      1170,
+      735
+    ]
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "metrics": {
+    "sample_id": "writer1-p07-shadow-hard",
+    "page_id": "writer1-p07",
+    "kind": "real_shadow",
+    "writer": "Qianli Ma",
+    "device_model": "HUAWEI LIO-AN00",
+    "condition": "shadow_hard",
+    "edge": "visible_boundary_with_finite_penumbra",
+    "pen": "ink",
+    "split": "tuning",
+    "method": "no_adaptive_window",
+    "elapsed_ms": 816.0515999989002,
+    "psnr_db": null,
+    "ssim": null,
+    "cer": 0.07407407407407407,
+    "wer": 0.2222222222222222,
+    "pixel_metric_note": "Unaligned real photos; pixel metrics intentionally unavailable",
+    "char_errors": 34,
+    "char_count": 459,
+    "word_errors": 18,
+    "word_count": 81,
+    "raw_cer": 0.17894736842105263,
+    "raw_wer": 0.7654320987654321
+  },
+  "diagnostics": {
+    "stroke_width_px": 2.8284271247461903,
+    "stroke_samples": 37576,
+    "initial_mask_fraction": 0.08401391186200378,
+    "stroke_evidence_valid": true,
+    "config": {
+      "method": "stroke_aware",
+      "window": 31,
+      "smooth_sigma": 3.0,
+      "adaptive_window": false,
+      "protect_text": true,
+      "per_channel": true,
+      "stroke_multiplier": 6.0,
+      "sauvola_k": 0.15,
+      "gamma": 1.0,
+      "percentile": 95.0,
+      "epsilon": 0.0001,
+      "max_gain": 8.0
+    },
+    "window_px": 31,
+    "text_protection_used": true,
+    "per_channel_used": true,
+    "mask_fraction": 0.13926704276937618,
+    "paper_reference": [
+      0.9136568903923035,
+      0.9263254404067993,
+      0.9427849650382996
+    ],
+    "gamma_used": 1.0,
+    "max_gain_before_cap": 3.81449031829834,
+    "max_gain_used": 3.81449031829834,
+    "clipped_fraction_before_output": 0.0001521148393194707,
+    "u": 0.43545693159103394,
+    "u_region": "input ROI excluding candidate text; estimated background luminance",
+    "warnings": [],
+    "interpolation": "nearest valid paper then closing and Gaussian"
+  },
+  "reference_lines": [
+    "We checked the supply list before leaving the",
+    "quiet classroom. The first drawer contains rulers,",
+    "markers, folders, and spare clips. A narrow curve",
+    "may look different from a closed circle. Write",
+    "the words running, minimum, river, and little",
+    "with care. The total cost was 24.60 after a",
+    "discount of 3.15. Please record each delivery",
+    "beside its correct number and date. No item",
+    "should disappear when the light becomes less",
+    "even. The final count includes 18 blue lables",
+    "and 32 white labels."
+  ],
+  "predicted_lines": [
+    "I've checked the supply list , before leaving the I",
+    "quiet classroom . The first drawer contains rulers , I",
+    "\" marketers , folders , and spare clips . A narrow curve !",
+    "\" I may look different from a closed circle . Write . I",
+    "\" The words running , minimum , river , and little ... I",
+    "\" with care . The total cost was 24.60 after a. I",
+    "1 discount of 3.15 . Please record each delivery . I",
+    "\" I beside its correct number and date . No item ... I",
+    "# should disappear when the light becomes less . I",
+    "\" I even . The final court includes 18 blue tables . I",
+    "I and 32 white labels ."
+  ],
+  "line_boxes": [
+    [
+      90,
+      65,
+      1258,
+      146
+    ],
+    [
+      123,
+      146,
+      1261,
+      205
+    ],
+    [
+      42,
+      205,
+      1264,
+      266
+    ],
+    [
+      42,
+      266,
+      1268,
+      326
+    ],
+    [
+      41,
+      326,
+      1271,
+      388
+    ],
+    [
+      37,
+      388,
+      1273,
+      450
+    ],
+    [
+      35,
+      450,
+      1274,
+      510
+    ],
+    [
+      33,
+      510,
+      1274,
+      570
+    ],
+    [
+      30,
+      570,
+      1274,
+      632
+    ],
+    [
+      26,
+      632,
+      1274,
+      704
+    ],
+    [
+      26,
+      704,
+      760,
+      782
+    ]
+  ]
+}

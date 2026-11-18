@@ -7,6 +7,7 @@ import tempfile
 import numpy as np
 
 from framework.io import read_image, write_image
+from framework.provenance import source_revision
 
 
 def run_docres(image: np.ndarray, *, repo: str | None, python: str | None,
@@ -38,14 +39,7 @@ def run_docres(image: np.ndarray, *, repo: str | None, python: str | None,
         restored = read_image(expected, grayscale=image.ndim == 2)
     if restored.shape != image.shape:
         raise ValueError(f"DocRes changed shape from {image.shape} to {restored.shape}")
-    revision_hash = None
-    try:
-        revision = subprocess.run(["git", "-C", str(repository), "rev-parse", "HEAD"], capture_output=True,
-                                  text=True, check=False, timeout=10)
-        if revision.returncode == 0:
-            revision_hash = revision.stdout.strip()
-    except (OSError, subprocess.TimeoutExpired):
-        pass  # Missing git metadata must not invalidate an otherwise successful restoration.
+    revision_hash = source_revision(repository)
     return restored, {"backend": "official_docres_cli", "task": "deblurring", "repo": str(repository),
                       "revision": revision_hash,
                       "weights": str(checkpoint), "weights_bytes": checkpoint.stat().st_size,

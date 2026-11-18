@@ -1,0 +1,14 @@
+{
+  "cache_key": "5543e3f3a5d5dd1f5736bd5bb909bf2931ea07785070d57e89eb2a7cbe66ab4a",
+  "elapsed_ms": 1164.4041999970796,
+  "diagnostics": {
+    "architecture_revision": "d3e3a18c7c7ad10e4615ca2eb6a10f83128d8560",
+    "weights": "D:\\Handwritten_Doc_OCR_253\\weights\\docres\\docres.pkl",
+    "device": "cuda",
+    "dtype": "torch.float16",
+    "tile": 512,
+    "overlap": 64,
+    "prompt": "official CV_16S Sobel, abs, weighted x/y, BGR grayscale",
+    "note": "Tiled inference changes attention context relative to official full-frame inference"
+  }
+}

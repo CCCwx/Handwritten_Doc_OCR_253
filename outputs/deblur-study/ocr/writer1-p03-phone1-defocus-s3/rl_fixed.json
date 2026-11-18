@@ -1,0 +1,73 @@
+{
+  "cache_key": "8409147ff7d0108dd0bc7ae631b091cad514c09f3a5d5e602ed066d1d0cf5565",
+  "reference": [
+    "This page is reserved for the final test of the system.",
+    "Its photograph will not be used to choose parameters.",
+    "A camera can lose focus even when the paper is flat",
+    "Motion may merge two thin strokes into a wider shape",
+    "Read the words minimum, running, clear, and close",
+    "The sample numbers are 204, 517, 860 and 932.",
+    "Does the restored image make the sentence easier to read?",
+    "The measured errors will help us answer that question."
+  ],
+  "predictions": [
+    "In the years he announced that that it would be found in",
+    "\" It Was a photograph and the best issue to church a number of children .",
+    "With the return to the House of Representatives passed on May 1 1852 to",
+    "A few months were going through a number of members who are considered in the",
+    "\" It would be made into a number of successing a number of words about them .",
+    "Other people members who were very able into",
+    "\" It was too recorded very much in the summer course of which it is",
+    "Atherton pronounced a woman and truly an excuse that possesses"
+  ],
+  "line_boxes": [
+    [
+      0,
+      24,
+      1344,
+      124
+    ],
+    [
+      0,
+      119,
+      1344,
+      207
+    ],
+    [
+      0,
+      214,
+      1344,
+      313
+    ],
+    [
+      0,
+      323,
+      1344,
+      414
+    ],
+    [
+      0,
+      430,
+      1344,
+      521
+    ],
+    [
+      54,
+      522,
+      992,
+      615
+    ],
+    [
+      0,
+      640,
+      1344,
+      728
+    ],
+    [
+      0,
+      742,
+      1344,
+      831
+    ]
+  ]
+}

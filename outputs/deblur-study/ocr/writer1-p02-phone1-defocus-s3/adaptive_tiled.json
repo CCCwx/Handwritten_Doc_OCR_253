@@ -1,0 +1,73 @@
+{
+  "cache_key": "ab3ca7070aad1d4d4e257428fdb0cc234942bb7458f3bfabf4189a42ab774f00",
+  "reference": [
+    "Today I wrote these sentences with a sharpened pencil",
+    "Some marks are light while other marks are darker.",
+    "The letters e and c have only a small differences.",
+    "A short gap may close when the image become blurred",
+    "My friend will bring a ruler, a pen and a notebook.",
+    "The meeting begins at 9:15 and ends at 10:30.",
+    "We need the exact words, including punctuation marks",
+    "Every photograph must show the same handwritten content."
+  ],
+  "predictions": [
+    "Tableholder has been considered a dynamic point . It",
+    "When there are eight miles two miles or less than",
+    "When there was no evidence to the study in which a figure was",
+    "THE address was very clear than the same time though it",
+    "developed and bring a case on plan with a number",
+    "When meaning lawyers are questioned under the House .",
+    "While would be considered a military phenomenon until 1951",
+    "Happy photographs were when the same hardware came"
+  ],
+  "line_boxes": [
+    [
+      48,
+      24,
+      1344,
+      123
+    ],
+    [
+      43,
+      117,
+      1344,
+      207
+    ],
+    [
+      43,
+      217,
+      1344,
+      307
+    ],
+    [
+      0,
+      313,
+      1344,
+      413
+    ],
+    [
+      56,
+      414,
+      1184,
+      502
+    ],
+    [
+      55,
+      537,
+      1061,
+      626
+    ],
+    [
+      73,
+      636,
+      1344,
+      723
+    ],
+    [
+      72,
+      739,
+      1246,
+      829
+    ]
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "metrics": {
+    "sample_id": "writer1-p08-shadow-hard-dark",
+    "page_id": "writer1-p08",
+    "kind": "real_shadow",
+    "writer": "Qile Zhang",
+    "device_model": "iPhone 16 Pro",
+    "condition": "shadow_hard_dark",
+    "edge": "visible_boundary_with_finite_penumbra",
+    "pen": "ink",
+    "split": "test",
+    "method": "none",
+    "elapsed_ms": 0.0,
+    "psnr_db": null,
+    "ssim": null,
+    "cer": 0.04357798165137615,
+    "wer": 0.12048192771084337,
+    "pixel_metric_note": "Unaligned real photos; pixel metrics intentionally unavailable",
+    "char_errors": 19,
+    "char_count": 436,
+    "word_errors": 10,
+    "word_count": 83,
+    "raw_cer": 0.07111111111111111,
+    "raw_wer": 0.3253012048192771
+  },
+  "diagnostics": {},
+  "reference_lines": [
+    "A small garden stands behind the workshop near the river.",
+    "Fresh rain left several bright drops along the wooden fence.",
+    "Oliver carried a thin folder through the open side door.",
+    "The repair session begins at 8:40 and ends at 10:25.",
+    "There are 37 metal rings and 82 short wires in storage.",
+    "Look closely at the letters e, c, m, n, and r.",
+    "Each written sentence should remain complete from left to right.",
+    "After the meeting we returned every tool to its usual place."
+  ],
+  "predicted_lines": [
+    "A small garden stands behind the workshop near the river .",
+    "# this left several bright drops along the wooden fence .",
+    "Oliver carried a thin folder through the open side door .",
+    "The repair session begins at 8.40 and ends at 10.25 .",
+    "There are 37 mental rings and is short wives in storage .",
+    "Look closely at the letters e. c.m. n. and c.",
+    "Each written sentence should remain complete from life to right .",
+    "After the meeting we returned every task to its usual place ."
+  ],
+  "line_boxes": [
+    [
+      48,
+      95,
+      1013,
+      173
+    ],
+    [
+      48,
+      172,
+      1098,
+      227
+    ],
+    [
+      47,
+      230,
+      1041,
+      280
+    ],
+    [
+      56,
+      283,
+      1027,
+      333
+    ],
+    [
+      51,
+      335,
+      1104,
+      387
+    ],
+    [
+      45,
+      392,
+      907,
+      441
+    ],
+    [
+      40,
+      440,
+      1170,
+      496
+    ],
+    [
+      36,
+      498,
+      1085,
+      550
+    ]
+  ]
+}

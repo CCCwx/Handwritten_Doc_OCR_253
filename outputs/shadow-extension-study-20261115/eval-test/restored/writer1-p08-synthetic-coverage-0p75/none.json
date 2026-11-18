@@ -1,0 +1,98 @@
+{
+  "metrics": {
+    "sample_id": "writer1-p08-synthetic-coverage-0p75",
+    "page_id": "writer1-p08",
+    "kind": "synthetic",
+    "writer": "Qile Zhang",
+    "device_model": "iPhone 16 Pro",
+    "condition": "clear",
+    "edge": null,
+    "pen": "ink",
+    "split": "test",
+    "method": "none",
+    "elapsed_ms": 0.0,
+    "psnr_db": 15.15341996111491,
+    "ssim": 0.8089153170585632,
+    "cer": 0.03211009174311927,
+    "wer": 0.12048192771084337,
+    "pixel_metric_note": "Strictly aligned paired RGB, data_range=1",
+    "exact_match": false,
+    "char_errors": 14,
+    "char_count": 436,
+    "word_errors": 10,
+    "word_count": 83,
+    "raw_cer": 0.057777777777777775,
+    "raw_wer": 0.2891566265060241
+  },
+  "diagnostics": {},
+  "reference_lines": [
+    "A small garden stands behind the workshop near the river.",
+    "Fresh rain left several bright drops along the wooden fence.",
+    "Oliver carried a thin folder through the open side door.",
+    "The repair session begins at 8:40 and ends at 10:25.",
+    "There are 37 metal rings and 82 short wires in storage.",
+    "Look closely at the letters e, c, m, n, and r.",
+    "Each written sentence should remain complete from left to right.",
+    "After the meeting we returned every tool to its usual place."
+  ],
+  "predicted_lines": [
+    "A small garden stands behind the workshop near the river .",
+    "Fresh rain life several bright drops along the wooden fence .",
+    "Oliver carried a thin folder through the open side door .",
+    "The repair session begins at 8.30 and ends at 10.35 .",
+    "There are 37 metal rings and 8 short wires in storage .",
+    "Look closely at the letters ever , \" my , and ...",
+    "Each written sentence should remain complete from life to right .",
+    "After the meeting we returned every tool to its usual place ."
+  ],
+  "line_boxes": [
+    [
+      89,
+      79,
+      1071,
+      155
+    ],
+    [
+      92,
+      156,
+      1156,
+      214
+    ],
+    [
+      93,
+      216,
+      1096,
+      270
+    ],
+    [
+      103,
+      272,
+      1081,
+      329
+    ],
+    [
+      103,
+      329,
+      1157,
+      386
+    ],
+    [
+      99,
+      390,
+      960,
+      444
+    ],
+    [
+      97,
+      443,
+      1217,
+      500
+    ],
+    [
+      84,
+      504,
+      1132,
+      559
+    ]
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "metrics": {
+    "sample_id": "writer1-p02-shadow-s1",
+    "page_id": "writer1-p02",
+    "kind": "real_shadow",
+    "pen": "ink",
+    "split": "tuning",
+    "method": "none",
+    "elapsed_ms": 0.0,
+    "psnr_db": null,
+    "ssim": null,
+    "cer": 0.06015037593984962,
+    "wer": 0.16216216216216217,
+    "pixel_metric_note": "Unaligned real photos; pixel metrics intentionally unavailable",
+    "char_errors": 24,
+    "char_count": 399,
+    "word_errors": 12,
+    "word_count": 74,
+    "raw_cer": 0.08823529411764706,
+    "raw_wer": 0.3783783783783784
+  },
+  "diagnostics": {},
+  "reference_lines": [
+    "Today I wrote these sentences with a sharpened pencil",
+    "Some marks are light while other marks are darker.",
+    "The letters e and c have only a small differences.",
+    "A short gap may close when the image become blurred",
+    "My friend will bring a ruler, a pen and a notebook.",
+    "The meeting begins at 9:15 and ends at 10:30.",
+    "We need the exact words, including punctuation marks",
+    "Every photograph must show the same handwritten content."
+  ],
+  "predicted_lines": [
+    "Fifty I have three sentences with a sharpened panel",
+    "done make the night while other marks are darker .",
+    "the letters a and a have only a small differences",
+    "A short gap may close when the image became blurred",
+    "Mr. Friend will bring a ruler , a pen and a notebook .",
+    "The meeting begins at 9.15 and ends at 10.30 .",
+    "We need the exact words , including punctuation marks",
+    "Every photograph must show the same handwritten content ."
+  ],
+  "line_boxes": [
+    [
+      80,
+      135,
+      1071,
+      249
+    ],
+    [
+      84,
+      237,
+      1042,
+      314
+    ],
+    [
+      84,
+      320,
+      1060,
+      397
+    ],
+    [
+      87,
+      404,
+      1085,
+      485
+    ],
+    [
+      81,
+      486,
+      1081,
+      568
+    ],
+    [
+      83,
+      592,
+      960,
+      672
+    ],
+    [
+      75,
+      678,
+      1024,
+      758
+    ],
+    [
+      75,
+      769,
+      1126,
+      854
+    ]
+  ]
+}

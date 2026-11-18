@@ -1,0 +1,45 @@
+{
+  "split": "tuning",
+  "tuning_page_ids": [
+    "writer1-p01",
+    "writer1-p02"
+  ],
+  "samples_sha256": "32d30e866b37605cf6e35791e6ff2ba99fa0f4524c58c80f96635bd90ad243e8",
+  "adaptive_config": {
+    "method": "adaptive_rl",
+    "psf_kind": "auto",
+    "sigma": null,
+    "motion_length": 7.0,
+    "motion_angle": 0.0,
+    "auto_motion": false,
+    "motion_threshold": 0.17000000000000004,
+    "sigma_scale": 1.761678445692925,
+    "sigma_offset": -0.45211916857158574,
+    "tile_size": null,
+    "tile_overlap": 64,
+    "iterations": 35,
+    "balance": 0.01,
+    "tv_weight": 0.002,
+    "tolerance": 0.001,
+    "patience": 3,
+    "min_iterations": 5,
+    "iteration_table": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\tuning\\iteration_table_tv.json",
+    "docres_repo": null,
+    "docres_python": null,
+    "docres_weights": null,
+    "docres_timeout": 300.0
+  },
+  "fixed_sigma": 0.8,
+  "fixed_iterations": 20,
+  "wiener_balance": 0.001,
+  "unconstrained_adaptive_psnr_best": {
+    "family": "adaptive",
+    "tv_weight": 0.002,
+    "iterations": 35,
+    "score_psnr": 33.75127628290135
+  },
+  "classification_errors": 0,
+  "classification_total": 12,
+  "objective": "mean PSNR on one central text patch per synthetic tuning condition; all variants reported on held-out page",
+  "note": "Single author, two tuning pages; calibration is local to this pilot and prepared resolution"
+}

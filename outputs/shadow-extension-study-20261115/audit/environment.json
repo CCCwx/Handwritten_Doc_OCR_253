@@ -1,0 +1,13 @@
+{
+  "python": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+  "torch": "2.9.1+cu128",
+  "cuda_available": true,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "tests": "81 passed",
+  "tuning_objective": "Real tuning micro CER; tie-break WER, then synthetic PSNR",
+  "evaluation_method_count": 10,
+  "expected_tuning_outputs": 200,
+  "expected_test_outputs": 220,
+  "expected_evaluation_lines": 3860,
+  "raw_photo_hashes": 20
+}

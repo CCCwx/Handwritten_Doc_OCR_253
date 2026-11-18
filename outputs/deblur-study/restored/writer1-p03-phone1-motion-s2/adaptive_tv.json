@@ -1,0 +1,138 @@
+{
+  "cache_key": "910f1f9538fa49e035b3e97b5c5c1c877a6d741b8d3d5fa0c778a22d657091e8",
+  "elapsed_ms": 5574.355400000059,
+  "diagnostics": {
+    "config": {
+      "method": "adaptive_rl",
+      "psf_kind": "auto",
+      "sigma": null,
+      "motion_length": 7.0,
+      "motion_angle": 0.0,
+      "auto_motion": false,
+      "motion_threshold": 0.17000000000000004,
+      "sigma_scale": 1.761678445692925,
+      "sigma_offset": -0.45211916857158574,
+      "tile_size": null,
+      "tile_overlap": 64,
+      "iterations": 35,
+      "balance": 0.01,
+      "tv_weight": 0.002,
+      "tolerance": 0.001,
+      "patience": 3,
+      "min_iterations": 5,
+      "iteration_table": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\tuning\\iteration_table_tv.json",
+      "docres_repo": null,
+      "docres_python": null,
+      "docres_weights": null,
+      "docres_timeout": 300.0
+    },
+    "warnings": [
+      "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+    ],
+    "analysis": {
+      "laplacian_variance": 0.000886950715580874,
+      "model": "gaussian_edge_spread_heuristic",
+      "calibrated": false,
+      "warnings": [
+        "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+      ],
+      "sigma": 0.5757700157609826,
+      "edge_samples": 512,
+      "confidence": 1.0
+    },
+    "motion_analysis": {
+      "length": 17.0,
+      "angle": 10.0,
+      "spectral_score": 0.07530785351991653,
+      "score_above_median": 0.07536835968494415,
+      "patches": 32,
+      "warnings": [
+        "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+      ]
+    },
+    "selected_psf_kind": "gaussian",
+    "psf_source": "gaussian_edge_heuristic_with_configured_calibration",
+    "sigma": 0.5622024578708131,
+    "psf": [
+      [
+        1.5940367266225727e-06,
+        0.00018346606232696766,
+        0.0008924314747452901,
+        0.00018346606232696766,
+        1.5940367266225727e-06
+      ],
+      [
+        0.00018346606232696766,
+        0.021116073088906062,
+        0.1027146274823155,
+        0.021116073088906062,
+        0.00018346606232696766
+      ],
+      [
+        0.0008924314747452901,
+        0.1027146274823155,
+        0.4996333671706102,
+        0.1027146274823155,
+        0.0008924314747452901
+      ],
+      [
+        0.00018346606232696766,
+        0.021116073088906062,
+        0.1027146274823155,
+        0.021116073088906062,
+        0.00018346606232696766
+      ],
+      [
+        1.5940367266225727e-06,
+        0.00018346606232696766,
+        0.0008924314747452901,
+        0.00018346606232696766,
+        1.5940367266225727e-06
+      ]
+    ],
+    "iterations_run": 35,
+    "iteration_cap": 35,
+    "selected_iteration": 35,
+    "residual_mse": [
+      5.102494594988729e-05,
+      1.6419361594417304e-05,
+      9.33487990106765e-06,
+      7.4382477505673e-06,
+      5.959309529437907e-06,
+      5.615265959180041e-06,
+      5.012955429263641e-06,
+      5.039510288317307e-06,
+      4.6540134747664735e-06,
+      4.755123928477908e-06,
+      4.46805657919385e-06,
+      4.6199456737963825e-06,
+      4.376548834265778e-06,
+      4.531768044441744e-06,
+      4.3146620889045415e-06,
+      4.484693434733566e-06,
+      4.282637804194864e-06,
+      4.4478293661781344e-06,
+      4.255498289618025e-06,
+      4.427987729896649e-06,
+      4.242641593220813e-06,
+      4.40977773347675e-06,
+      4.228972667220241e-06,
+      4.400379776002236e-06,
+      4.223185747444503e-06,
+      4.389551355487452e-06,
+      4.215389639500604e-06,
+      4.385436532372525e-06,
+      4.212814705062595e-06,
+      4.378026090407403e-06,
+      4.20757227223008e-06,
+      4.376560588918878e-06,
+      4.206911907820412e-06,
+      4.37124066031916e-06,
+      4.203168007013029e-06
+    ],
+    "stop_reason": "max_iterations",
+    "tv_weight_used": 0.002,
+    "boundary": "reflect-pad, FFT on padded canvas, crop",
+    "clipping": "final [0,1]"
+  }
+}

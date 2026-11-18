@@ -1,0 +1,10 @@
+{
+  "method": "stroke_aware",
+  "adaptive_window": true,
+  "protect_text": true,
+  "per_channel": true,
+  "stroke_multiplier": 8.0,
+  "smooth_sigma": 3.0,
+  "gamma": 1.0,
+  "max_gain": 8.0
+}

@@ -1,0 +1,114 @@
+{
+  "metrics": {
+    "sample_id": "writer1-p02-shadow-s3",
+    "page_id": "writer1-p02",
+    "kind": "real_shadow",
+    "pen": "ink",
+    "split": "tuning",
+    "method": "docres",
+    "elapsed_ms": 794.110400000136,
+    "psnr_db": null,
+    "ssim": null,
+    "cer": 0.012531328320802004,
+    "wer": 0.04054054054054054,
+    "pixel_metric_note": "Unaligned real photos; pixel metrics intentionally unavailable",
+    "char_errors": 5,
+    "char_count": 399,
+    "word_errors": 3,
+    "word_count": 74,
+    "raw_cer": 0.03676470588235294,
+    "raw_wer": 0.25675675675675674
+  },
+  "diagnostics": {
+    "architecture_revision": "d3e3a18c7c7ad10e4615ca2eb6a10f83128d8560",
+    "weights_sha256": "1d6a89d754fe1e58ffd1865eab0ef3f03344798d39197b2d9a77ce4fbc8c02fd",
+    "device": "cuda",
+    "dtype": "torch.float16",
+    "max_side": 1024,
+    "task": "deshadowing",
+    "prompt": "upstream 1024x1024 channel dilation 7 and median 21; whole image",
+    "source_note": "Existing community mirror; official OneDrive bytes not independently verified",
+    "memory_policy": "aspect-preserving downscale and illumination reconstruction; no tiling",
+    "input_shape": [
+      1440,
+      1280,
+      3
+    ],
+    "inference_shape": [
+      1024,
+      912
+    ],
+    "downscale_factor": 0.7111111111111111,
+    "output_writeback": "FP32 to uint8; upstream FP16 may differ by 1 level"
+  },
+  "reference_lines": [
+    "Today I wrote these sentences with a sharpened pencil",
+    "Some marks are light while other marks are darker.",
+    "The letters e and c have only a small differences.",
+    "A short gap may close when the image become blurred",
+    "My friend will bring a ruler, a pen and a notebook.",
+    "The meeting begins at 9:15 and ends at 10:30.",
+    "We need the exact words, including punctuation marks",
+    "Every photograph must show the same handwritten content."
+  ],
+  "predicted_lines": [
+    "today I wrote these sentences with a sharpened pencil",
+    "Some marks are light while other marks are darker .",
+    "The letters e and c here only a small differences .",
+    "A smart gap may close when the image became blurred",
+    "My friend will bring a ruler , a pen and a notebook .",
+    "The meeting begins at 9.15 and ends at 10.30 .",
+    "We need the exact words , including punctuation marks",
+    "Every photograph must show the same handwritten content ."
+  ],
+  "line_boxes": [
+    [
+      52,
+      111,
+      1036,
+      199
+    ],
+    [
+      45,
+      194,
+      1006,
+      269
+    ],
+    [
+      50,
+      279,
+      1023,
+      354
+    ],
+    [
+      56,
+      365,
+      1047,
+      443
+    ],
+    [
+      53,
+      448,
+      1041,
+      525
+    ],
+    [
+      57,
+      556,
+      923,
+      631
+    ],
+    [
+      66,
+      642,
+      989,
+      717
+    ],
+    [
+      62,
+      731,
+      1084,
+      819
+    ]
+  ]
+}

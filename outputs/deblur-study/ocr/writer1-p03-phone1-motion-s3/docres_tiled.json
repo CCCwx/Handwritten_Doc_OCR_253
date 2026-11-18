@@ -1,0 +1,73 @@
+{
+  "cache_key": "5086d1d8255b5a797d1ede5295107f898ebd081da555e8b88fe7075327ee40c5",
+  "reference": [
+    "This page is reserved for the final test of the system.",
+    "Its photograph will not be used to choose parameters.",
+    "A camera can lose focus even when the paper is flat",
+    "Motion may merge two thin strokes into a wider shape",
+    "Read the words minimum, running, clear, and close",
+    "The sample numbers are 204, 517, 860 and 932.",
+    "Does the restored image make the sentence easier to read?",
+    "The measured errors will help us answer that question."
+  ],
+  "predictions": [
+    "\" MOOROORO is revealed for the final issue of 12 years . It",
+    "\" Mr. photograph will make cash to close pressure .",
+    "A camera can be found into a large range of 1",
+    "\" Medicare may merge the idea over 100.000s .",
+    "\" Read the words minimum , using it is",
+    "The sample numbers are 24,0002",
+    "Does the retired image was the same issue was",
+    "The measured errors will not be over -"
+  ],
+  "line_boxes": [
+    [
+      0,
+      24,
+      1344,
+      111
+    ],
+    [
+      0,
+      120,
+      1344,
+      200
+    ],
+    [
+      0,
+      214,
+      1344,
+      304
+    ],
+    [
+      0,
+      327,
+      1344,
+      410
+    ],
+    [
+      0,
+      437,
+      1344,
+      521
+    ],
+    [
+      49,
+      531,
+      1086,
+      615
+    ],
+    [
+      0,
+      653,
+      1344,
+      733
+    ],
+    [
+      0,
+      759,
+      1344,
+      839
+    ]
+  ]
+}

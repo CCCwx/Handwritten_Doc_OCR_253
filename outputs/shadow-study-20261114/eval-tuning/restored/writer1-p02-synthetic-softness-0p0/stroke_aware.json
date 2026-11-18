@@ -1,0 +1,130 @@
+{
+  "metrics": {
+    "sample_id": "writer1-p02-synthetic-softness-0p0",
+    "page_id": "writer1-p02",
+    "kind": "synthetic",
+    "pen": "ink",
+    "split": "tuning",
+    "method": "stroke_aware",
+    "elapsed_ms": 682.4032000004081,
+    "psnr_db": 17.488662328430554,
+    "ssim": 0.9227445125579834,
+    "cer": 0.03759398496240601,
+    "wer": 0.12162162162162163,
+    "pixel_metric_note": "Strictly aligned paired RGB, data_range=1",
+    "exact_match": false,
+    "char_errors": 15,
+    "char_count": 399,
+    "word_errors": 9,
+    "word_count": 74,
+    "raw_cer": 0.06862745098039216,
+    "raw_wer": 0.28378378378378377
+  },
+  "diagnostics": {
+    "stroke_width_px": 2.8284271247461903,
+    "stroke_samples": 26896,
+    "initial_mask_fraction": 0.04320366753472222,
+    "stroke_evidence_valid": true,
+    "config": {
+      "method": "stroke_aware",
+      "window": 31,
+      "smooth_sigma": 3.0,
+      "adaptive_window": true,
+      "protect_text": true,
+      "per_channel": true,
+      "stroke_multiplier": 10.0,
+      "sauvola_k": 0.15,
+      "gamma": 1.0,
+      "percentile": 95.0,
+      "epsilon": 0.0001,
+      "max_gain": 8.0
+    },
+    "window_px": 27,
+    "text_protection_used": true,
+    "per_channel_used": true,
+    "mask_fraction": 0.07139214409722222,
+    "paper_reference": [
+      0.5507197380065918,
+      0.6671531796455383,
+      0.7953413128852844
+    ],
+    "gamma_used": 1.0,
+    "max_gain_before_cap": 21.19793701171875,
+    "max_gain_used": 8.0,
+    "clipped_fraction_before_output": 1.808449074074074e-07,
+    "u": 0.46705442667007446,
+    "u_region": "input ROI excluding candidate text; estimated background luminance",
+    "warnings": [],
+    "interpolation": "nearest valid paper then closing and Gaussian"
+  },
+  "reference_lines": [
+    "Today I wrote these sentences with a sharpened pencil",
+    "Some marks are light while other marks are darker.",
+    "The letters e and c have only a small differences.",
+    "A short gap may close when the image become blurred",
+    "My friend will bring a ruler, a pen and a notebook.",
+    "The meeting begins at 9:15 and ends at 10:30.",
+    "We need the exact words, including punctuation marks",
+    "Every photograph must show the same handwritten content."
+  ],
+  "predicted_lines": [
+    "Today I wrote these sentences with a sharpened pencil",
+    "Some marks are light while other y marks are darker .",
+    "The letters e and a here only a small differences",
+    "A short gap may close when the image became blurred",
+    "My friend will bring a ruler for per cent a notebook .",
+    "# The meeting begins at 9.1, \" and ends at 10.30 .",
+    "We need the exact wordy , including punctuation marks",
+    "Every photograph must show the same handwritten content"
+  ],
+  "line_boxes": [
+    [
+      72,
+      262,
+      1154,
+      384
+    ],
+    [
+      64,
+      363,
+      1118,
+      455
+    ],
+    [
+      68,
+      455,
+      1133,
+      550
+    ],
+    [
+      75,
+      551,
+      1156,
+      649
+    ],
+    [
+      71,
+      639,
+      1148,
+      739
+    ],
+    [
+      0,
+      752,
+      1012,
+      856
+    ],
+    [
+      84,
+      851,
+      1077,
+      944
+    ],
+    [
+      79,
+      946,
+      1181,
+      1046
+    ]
+  ]
+}

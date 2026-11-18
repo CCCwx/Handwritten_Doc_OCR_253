@@ -8,7 +8,7 @@
 - 去模糊保持空间尺寸；几何模块可改变尺寸，届时必须通过 diagnostics 返回参考坐标映射和有效区域。
 - 算法不得原地修改输入。失败抛出异常，不静默当作成功，也不自动替换成另一方法。
 - `Pipeline([module1, module2, ...]).run(image)` 按传入顺序执行，返回最终图像及逐步结果。空列表作为恒等流程。
-- 后续 OCR、配准、路由和公共数据集评测仍待开发；本次只落地最小集成契约。
+- 公共 `framework.ocr` 已提供固定 TrOCR 与文本评分，`framework.metrics` 提供严格对齐像素指标，`framework.segmentation` 提供待检查的投影行框；路由和统一多模块评测仍待开发。
 
 ```python
 from framework import Pipeline

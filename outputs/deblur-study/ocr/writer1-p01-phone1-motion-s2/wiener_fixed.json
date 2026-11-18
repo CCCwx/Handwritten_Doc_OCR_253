@@ -1,0 +1,73 @@
+{
+  "cache_key": "d22f77fa28225192d6f5bf60ac5034ebe15142f945faa98ac0ce73190d1c8ecd",
+  "reference": [
+    "I placed my notebook beside the window this morning",
+    "the small letters should remain separate and easy to read.",
+    "A thin line can disappear when the camera moves.",
+    "the words modern and corner contain narrow stroke.",
+    "Please keep the spaces between every pair of words.",
+    "There are 12 books, 35 notes, and 68 loose pages.",
+    "Can a clear photograph preserve a faint pencil mark?",
+    "We will compare each result with the original page."
+  ],
+  "predictions": [
+    "A glazed way comeback towards the wireless class currency , 3 .",
+    "the small datsurey should remain expensive and will be cured",
+    "Mr. Nelson James was disappointment with a few common issues of 1 000",
+    "the words modern and causes concern success scene",
+    "# pleasure because the species discovered among parts of suicide",
+    "spheres and in America , are intense , and the lines from",
+    "case a clear photograph process a first period with a",
+    "\" We will recognise each points with the original design"
+  ],
+  "line_boxes": [
+    [
+      81,
+      24,
+      1317,
+      115
+    ],
+    [
+      63,
+      135,
+      1149,
+      225
+    ],
+    [
+      67,
+      235,
+      1323,
+      321
+    ],
+    [
+      63,
+      334,
+      1087,
+      420
+    ],
+    [
+      24,
+      418,
+      1014,
+      506
+    ],
+    [
+      64,
+      507,
+      1020,
+      600
+    ],
+    [
+      70,
+      617,
+      1074,
+      714
+    ],
+    [
+      76,
+      725,
+      1036,
+      817
+    ]
+  ]
+}

@@ -2,7 +2,9 @@
 
 依据：完整阅读 `Proposal(1).pdf`（5 页，含图 1、图 2 和参考文献）。
 
-当前状态：去模糊核心模块与三页先导实验已完成，包括 RL/Wiener/RL-TV、Gaussian/频谱运动估核、局部分块、实际 DocRes、固定 TrOCR 和真实/合成对照图文报告，见 [deblurring/RESULTS.md](deblurring/RESULTS.md)。本批 21 张实拍与 18 个合成条件，只有一个独立留出页面，不代表全量或跨作者验证；其余两个修复模块待实现。去模糊逐项状态以 [deblurring/TODO.md](deblurring/TODO.md) 为准。下列全项目要求未勾选时可能表示跨模块或全量数据仍待完成，不能因先导实验而一并打勾。
+2026-11-15 最新补充：去阴影另完成四页双作者手机扩展，14 张主实拍、28 张合成图、420 个结果，81 项检查通过；真实留出 CER 为原图 2.71%、固定窗口 2.05%、改进版 2.24%、DocRes 2.31%。两张独立测试页的作者/手机/环境共变，没有铅笔验证；与下述旧三页先导记录分别汇总。结果见 [shadow_removal/EXTENSION_RESULTS.md](shadow_removal/EXTENSION_RESULTS.md)，复现见 [EXTENSION_STUDY.md](shadow_removal/EXTENSION_STUDY.md)。
+
+当前状态：去模糊核心模块与三页先导实验已完成，包括 RL/Wiener/RL-TV、Gaussian/频谱运动估核、局部分块、实际 DocRes、固定 TrOCR 和真实/合成对照图文报告，见 [deblurring/RESULTS.md](deblurring/RESULTS.md)。去模糊本批 21 张实拍与 18 个合成条件，只有一个独立留出页面；去阴影已完成三页墨水笔先导实验（3 张参考、9 张相机阴影图、21 张合成阴影），真实留出页 CER 为原图 8.05%、固定窗口 1.15%、改进版 1.23%、DocRes 0.90%，见 [shadow_removal/RESULTS.md](shadow_removal/RESULTS.md)。两项先导实验均不代表全量、铅笔、跨作者或跨设备验证；几何模块待实现。去模糊逐项状态以 [deblurring/TODO.md](deblurring/TODO.md) 为准。下列全项目要求未勾选时可能表示跨模块或全量数据仍待完成，不能因先导实验而一并打勾。
 
 ## 1. 我们最终要做什么
 
@@ -93,6 +95,8 @@ G → S → B 是待验证的默认顺序，不是已证明的最佳顺序。各
 完成标准：能回答自适应策略是否比固定 RL 更有效，以及在什么模糊类型和强度下失效。
 
 ### 3.2 S：去阴影 — Wuxi Chen
+
+去阴影代码与三页墨水笔先导实验已完成，包括基础版、笔画保护、自适应窗口、实际 DocRes、合成阴影、调参页消融及冻结留出测试；真实硬边、铅笔、跨作者与更大规模验证仍待扩充。结果见 [shadow_removal/RESULTS.md](shadow_removal/RESULTS.md)，详细状态见 [shadow_removal/TODO.md](shadow_removal/TODO.md)，照片要求见 [COLLECTION.md](shadow_removal/COLLECTION.md)，验证证据见 [VALIDATION.md](shadow_removal/VALIDATION.md)。
 
 - [ ] 实现固定窗口闭运算 + Gaussian 平滑背景估计及带 epsilon 的背景归一化。
 - [ ] 用初步 Sauvola mask 和距离变换估计笔画宽度，结合页面尺度选择窗口。

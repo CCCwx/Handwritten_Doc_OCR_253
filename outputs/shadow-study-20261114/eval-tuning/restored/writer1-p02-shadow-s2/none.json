@@ -1,0 +1,93 @@
+{
+  "metrics": {
+    "sample_id": "writer1-p02-shadow-s2",
+    "page_id": "writer1-p02",
+    "kind": "real_shadow",
+    "pen": "ink",
+    "split": "tuning",
+    "method": "none",
+    "elapsed_ms": 0.0,
+    "psnr_db": null,
+    "ssim": null,
+    "cer": 0.20551378446115287,
+    "wer": 0.35135135135135137,
+    "pixel_metric_note": "Unaligned real photos; pixel metrics intentionally unavailable",
+    "char_errors": 82,
+    "char_count": 399,
+    "word_errors": 26,
+    "word_count": 74,
+    "raw_cer": 0.22794117647058823,
+    "raw_wer": 0.5135135135135135
+  },
+  "diagnostics": {},
+  "reference_lines": [
+    "Today I wrote these sentences with a sharpened pencil",
+    "Some marks are light while other marks are darker.",
+    "The letters e and c have only a small differences.",
+    "A short gap may close when the image become blurred",
+    "My friend will bring a ruler, a pen and a notebook.",
+    "The meeting begins at 9:15 and ends at 10:30.",
+    "We need the exact words, including punctuation marks",
+    "Every photograph must show the same handwritten content."
+  ],
+  "predicted_lines": [
+    "Today I would have numerous with a deepened man",
+    "Some marks are light white water marks are careful .",
+    "the letters a and a true way on small uniforms .",
+    "A start gap may close when the image became allowed",
+    "\" If read not bring a river , a person and a number .",
+    "The meeting begins at 9.15 and ends at 1,30 ,",
+    "We need the exact words , including punctuation nails",
+    "Every photograph most show the same handwritten content ."
+  ],
+  "line_boxes": [
+    [
+      90,
+      210,
+      1100,
+      323
+    ],
+    [
+      90,
+      310,
+      1070,
+      388
+    ],
+    [
+      90,
+      385,
+      1090,
+      468
+    ],
+    [
+      90,
+      470,
+      1110,
+      557
+    ],
+    [
+      80,
+      560,
+      1100,
+      638
+    ],
+    [
+      80,
+      660,
+      990,
+      744
+    ],
+    [
+      80,
+      750,
+      1050,
+      835
+    ],
+    [
+      70,
+      837,
+      1150,
+      940
+    ]
+  ]
+}

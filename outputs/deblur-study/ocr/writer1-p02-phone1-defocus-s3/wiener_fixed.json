@@ -1,0 +1,73 @@
+{
+  "cache_key": "86b760a4e8eb2096a0d7d72334414eea1aa5f9871a3e8754c9cce652028f0921",
+  "reference": [
+    "Today I wrote these sentences with a sharpened pencil",
+    "Some marks are light while other marks are darker.",
+    "The letters e and c have only a small differences.",
+    "A short gap may close when the image become blurred",
+    "My friend will bring a ruler, a pen and a notebook.",
+    "The meeting begins at 9:15 and ends at 10:30.",
+    "We need the exact words, including punctuation marks",
+    "Every photograph must show the same handwritten content."
+  ],
+  "predictions": [
+    "Madden attended three occasions and a proposed period . It",
+    "Although he would be made together with the first person ever than the",
+    "When it was not mentioned as a true story of several conferences it is",
+    "The New Zealand newspaper was established in 1891 and introduced in 1951",
+    "people found out being a small or part of a number",
+    "Other morning happens not yet and ends at least",
+    "What links here has multiple issues Please help improve it or discuss these issues on the talk page Learn how",
+    "Many photographs were able to have been able to"
+  ],
+  "line_boxes": [
+    [
+      48,
+      24,
+      1344,
+      123
+    ],
+    [
+      43,
+      117,
+      1344,
+      207
+    ],
+    [
+      43,
+      217,
+      1344,
+      307
+    ],
+    [
+      0,
+      313,
+      1344,
+      413
+    ],
+    [
+      56,
+      414,
+      1184,
+      502
+    ],
+    [
+      55,
+      537,
+      1061,
+      626
+    ],
+    [
+      73,
+      636,
+      1344,
+      723
+    ],
+    [
+      72,
+      739,
+      1246,
+      829
+    ]
+  ]
+}

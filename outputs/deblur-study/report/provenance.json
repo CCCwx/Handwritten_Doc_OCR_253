@@ -1,0 +1,125 @@
+{
+  "prepared": "9d5c2c2a03358f80bf75f32ec6c078040edefbd1cd2a4292678fa324bec15eda",
+  "samples": "32d30e866b37605cf6e35791e6ff2ba99fa0f4524c58c80f96635bd90ad243e8",
+  "parameters": "edeec9d72c604bf835feafab2e13f65d9e5a2ba2575821dc6fbc3dfd30613822",
+  "selection": {
+    "selection_split": "tuning",
+    "tuning_real_cer": {
+      "none": 0.4658333333333333,
+      "rl_fixed": 0.4395833333333333,
+      "wiener_fixed": 0.43,
+      "rl_tv_fixed": 0.43645833333333334,
+      "adaptive_fixed_psf": 0.44166666666666665,
+      "adaptive_no_tv": 0.386875,
+      "adaptive_no_stop": 0.39520833333333333,
+      "adaptive_tv": 0.39520833333333333,
+      "adaptive_tiled": 0.355625,
+      "docres_tiled": 0.228125
+    },
+    "parameters_sha256": "edeec9d72c604bf835feafab2e13f65d9e5a2ba2575821dc6fbc3dfd30613822",
+    "tuning_metrics_sha256": "b455e2a21ba7c2b5b24bf55133c732701cb7d0622797bcaa4b3b68ef27f39451",
+    "selected_classical": "adaptive_tiled",
+    "selected_overall": "docres_tiled",
+    "note": "Selection fixed before held-out metrics; all methods remain visible, including negative results"
+  },
+  "upstream_docres_commit": "d3e3a18c7c7ad10e4615ca2eb6a10f83128d8560",
+  "model_sources": {
+    "files": [
+      {
+        "repo": "microsoft/trocr-base-handwritten",
+        "revision": "eaacaf452b06415df8f10bb6fad3a4c11e609406",
+        "file": "config.json",
+        "sha256": "4c779f24e063c437c3dafd5b2e6c9f59f2fa2bd1dbb4ae6a30153bbbbf19e647",
+        "bytes": 4165,
+        "url": "https://huggingface.co/microsoft/trocr-base-handwritten/resolve/eaacaf452b06415df8f10bb6fad3a4c11e609406/config.json?download=true"
+      },
+      {
+        "repo": "microsoft/trocr-base-handwritten",
+        "revision": "eaacaf452b06415df8f10bb6fad3a4c11e609406",
+        "file": "generation_config.json",
+        "sha256": "41149cdcffec4d657f32dfcddd9b208037f01286c9e07945c724908c58ed0193",
+        "bytes": 190,
+        "url": "https://huggingface.co/microsoft/trocr-base-handwritten/resolve/eaacaf452b06415df8f10bb6fad3a4c11e609406/generation_config.json?download=true"
+      },
+      {
+        "repo": "microsoft/trocr-base-handwritten",
+        "revision": "eaacaf452b06415df8f10bb6fad3a4c11e609406",
+        "file": "merges.txt",
+        "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+        "bytes": 456318,
+        "url": "https://huggingface.co/microsoft/trocr-base-handwritten/resolve/eaacaf452b06415df8f10bb6fad3a4c11e609406/merges.txt?download=true"
+      },
+      {
+        "repo": "microsoft/trocr-base-handwritten",
+        "revision": "eaacaf452b06415df8f10bb6fad3a4c11e609406",
+        "file": "model.safetensors",
+        "sha256": "25a40cddc7e6120140a3d5b9e3dd3878a92ada7b4f312953ab22edc19c2a5acc",
+        "bytes": 1333384464,
+        "url": "https://huggingface.co/microsoft/trocr-base-handwritten/resolve/eaacaf452b06415df8f10bb6fad3a4c11e609406/model.safetensors?download=true"
+      },
+      {
+        "repo": "microsoft/trocr-base-handwritten",
+        "revision": "eaacaf452b06415df8f10bb6fad3a4c11e609406",
+        "file": "preprocessor_config.json",
+        "sha256": "2fcc0da9466ee00be0403b26027373039e032820ebac409e207b32e52e52119d",
+        "bytes": 224,
+        "url": "https://huggingface.co/microsoft/trocr-base-handwritten/resolve/eaacaf452b06415df8f10bb6fad3a4c11e609406/preprocessor_config.json?download=true"
+      },
+      {
+        "repo": "microsoft/trocr-base-handwritten",
+        "revision": "eaacaf452b06415df8f10bb6fad3a4c11e609406",
+        "file": "special_tokens_map.json",
+        "sha256": "c611b1f7d416eb001ee4f293d903ea8c88e703463f1d403f1866a0352743fd00",
+        "bytes": 772,
+        "url": "https://huggingface.co/microsoft/trocr-base-handwritten/resolve/eaacaf452b06415df8f10bb6fad3a4c11e609406/special_tokens_map.json?download=true"
+      },
+      {
+        "repo": "microsoft/trocr-base-handwritten",
+        "revision": "eaacaf452b06415df8f10bb6fad3a4c11e609406",
+        "file": "tokenizer_config.json",
+        "sha256": "5a1356884c6ae736a621841535264ba7c5bebd52f169258add2c48fcbb32d50a",
+        "bytes": 1118,
+        "url": "https://huggingface.co/microsoft/trocr-base-handwritten/resolve/eaacaf452b06415df8f10bb6fad3a4c11e609406/tokenizer_config.json?download=true"
+      },
+      {
+        "repo": "microsoft/trocr-base-handwritten",
+        "revision": "eaacaf452b06415df8f10bb6fad3a4c11e609406",
+        "file": "vocab.json",
+        "sha256": "06b4d46c8e752d410213d9548eb27a54db70fda0319b6271fb8d59dead5e1cab",
+        "bytes": 898822,
+        "url": "https://huggingface.co/microsoft/trocr-base-handwritten/resolve/eaacaf452b06415df8f10bb6fad3a4c11e609406/vocab.json?download=true"
+      },
+      {
+        "repo": "DaVinciCode/doctra-docres-main",
+        "revision": "1e63badacc1b20489c0c29b12437c98bda51b12e",
+        "file": "docres.pkl",
+        "sha256": "1d6a89d754fe1e58ffd1865eab0ef3f03344798d39197b2d9a77ce4fbc8c02fd",
+        "bytes": 183260711,
+        "url": "https://huggingface.co/DaVinciCode/doctra-docres-main/resolve/1e63badacc1b20489c0c29b12437c98bda51b12e/docres.pkl?download=true"
+      }
+    ],
+    "docres_provenance": "Community mirror states these are official weights; upstream OneDrive bytes not independently verified",
+    "image_data": "Inference runs locally; no captured images uploaded"
+  },
+  "source_hashes": {
+    "deblurring\\api.py": "9bd474f364d5e61b03dc3489b09f6f597bbbda6ee4a463bb70556c996cfe4a5f",
+    "deblurring\\cli.py": "bf416e6114b528ded9e97a1544908becf1b66c46c249ceceec1bcc090eca621e",
+    "deblurring\\collection.py": "f3c6db93c95067659dbabff34c8ba3a8f71057a2737957d08cb682f45fe3919d",
+    "deblurring\\docres.py": "da19231f2580d56d021cb1b6f49df601cdb0880237eb6d4ef174ec1758c9bfbc",
+    "deblurring\\estimation.py": "a0cbcfc3ae7cced3fa90dd4f1f466c9c1d64350bd90d6dab8ea7888fcff2e43c",
+    "deblurring\\experiments.py": "ab9fe42f456950967916f88ad4dc3b8f6e9c880a53e7d6d86c52dd5fc2e5bf15",
+    "deblurring\\models.py": "0340caef3bff0ddb6d2fca4f7faeec45ae5279f9e4e5c935504cef6cb67a56a1",
+    "deblurring\\preparation.py": "aac847a21da1c8a8153b1ab8d2f9696564c8955cb86a338ae697da7c5e362c7f",
+    "deblurring\\psf.py": "7677d7569ff28d2d783e7e8a3b60cf6971534ec27f53ffeeb35585e4cb29ae17",
+    "deblurring\\report.py": "4b820a45ffc46c141eae240ef81119560401c42be1396e5f481d62d6880a5236",
+    "deblurring\\setup_models.py": "74f32cae448494c01c3bfa5496ff903337025efaf8c786f82550f63357c8eb3d",
+    "deblurring\\smoke.py": "7e09dcb5c741bbd40400582fa74d19f6debc4de1610b74c4874afcc24010fbf1",
+    "deblurring\\solvers.py": "c97c4e1e213c0a9e1e35ee882f9628be69d4e70aac76b2f5c7e6e74df927d66e",
+    "deblurring\\study.py": "3c1a7be0f07dcb65b42980aec1ab8d338b8613481ee8d3a82257c07043c9e336",
+    "deblurring\\verify_model.py": "0dc484133027f34af654280fe50584a30327468684d6c14100a9f816705fa125",
+    "deblurring\\__init__.py": "c2c63c58ad92b6ac862bb4f57855693d438bb7ce7be95fb92f882b84a6cafa2c",
+    "deblurring\\__main__.py": "19f07de3d1765a6803d4332ab1e67346381236f7769f47640e73849922394790"
+  },
+  "capture_collection_sha256": "9f2f36887ac9579ecb371523c0f8794087826c1a8f67cd64e2806ed705b44171",
+  "annotations_sha256": "1469f4c1e8271e6665e189384b55bcc3876b984b1dbe3018eac931f463bf961b"
+}

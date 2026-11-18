@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "manifest_digest": "bf44290dabe269bf080ab60df29b82dd534a449c0a7b45b84bca2b8afe3026c8",
+  "config": {
+    "method": "stroke_aware",
+    "window": 31,
+    "smooth_sigma": 3.0,
+    "adaptive_window": true,
+    "protect_text": true,
+    "per_channel": true,
+    "stroke_multiplier": 10.0,
+    "sauvola_k": 0.15,
+    "gamma": 1.0,
+    "percentile": 95.0,
+    "epsilon": 0.0001,
+    "max_gain": 8.0
+  },
+  "search": [
+    {
+      "config": {
+        "method": "stroke_aware",
+        "window": 31,
+        "smooth_sigma": 1.5,
+        "adaptive_window": true,
+        "protect_text": true,
+        "per_channel": true,
+        "stroke_multiplier": 6.0,
+        "sauvola_k": 0.15,
+        "gamma": 1.0,
+        "percentile": 95.0,
+        "epsilon": 0.0001,
+        "max_gain": 8.0
+      },
+      "mean_psnr_db": 17.464806005509143
+    },
+    {
+      "config": {
+        "method": "stroke_aware",
+        "window": 31,
+        "smooth_sigma": 3.0,
+        "adaptive_window": true,
+        "protect_text": true,
+        "per_channel": true,
+        "stroke_multiplier": 6.0,
+        "sauvola_k": 0.15,
+        "gamma": 1.0,
+        "percentile": 95.0,
+        "epsilon": 0.0001,
+        "max_gain": 8.0
+      },
+      "mean_psnr_db": 17.487167367606283
+    },
+    {
+      "config": {
+        "method": "stroke_aware",
+        "window": 31,
+        "smooth_sigma": 1.5,
+        "adaptive_window": true,
+        "protect_text": true,
+        "per_channel": true,
+        "stroke_multiplier": 10.0,
+        "sauvola_k": 0.15,
+        "gamma": 1.0,
+        "percentile": 95.0,
+        "epsilon": 0.0001,
+        "max_gain": 8.0
+      },
+      "mean_psnr_db": 17.62859325923142
+    },
+    {
+      "config": {
+        "method": "stroke_aware",
+        "window": 31,
+        "smooth_sigma": 3.0,
+        "adaptive_window": true,
+        "protect_text": true,
+        "per_channel": true,
+        "stroke_multiplier": 10.0,
+        "sauvola_k": 0.15,
+        "gamma": 1.0,
+        "percentile": 95.0,
+        "epsilon": 0.0001,
+        "max_gain": 8.0
+      },
+      "mean_psnr_db": 17.64565356126936
+    }
+  ],
+  "selection": "Mean paired synthetic tuning PSNR only; not an OCR-selected winner",
+  "tuning_pages": [
+    "writer1-p01",
+    "writer1-p02"
+  ]
+}

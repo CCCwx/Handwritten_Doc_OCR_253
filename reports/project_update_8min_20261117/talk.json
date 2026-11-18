@@ -1,0 +1,58 @@
+[
+  {
+    "slide": 1,
+    "title": "Project title and team",
+    "speaker": "Charles Zhang",
+    "seconds": 20,
+    "script": "Hello, we are Team Modular Restoration: Qianli Ma, Wuxi Chen, and Charles Zhang. Our project studies document restoration for handwritten text recognition. Today we report our progress on blur and shadow removal."
+  },
+  {
+    "slide": 2,
+    "title": "Objective and evaluation metrics",
+    "speaker": "Charles Zhang",
+    "seconds": 65,
+    "script": "Our objective is to improve recognition of photographed handwriting by restoring the image before a fixed OCR model. We compare the original input, conventional baselines, our modified conventional methods, and pretrained DocRes. The diagram shows the evaluation path. Every method receives the same input and the same reviewed text-line boxes, and TrOCR keeps its weights and decoding settings fixed. Our main metrics are character error rate and word error rate. We sum editing errors across lines and divide by the reference counts, so lower values are better. PSNR and SSIM provide secondary image-quality measurements on aligned synthetic pairs. We do not report these pixel metrics for unregistered shadow photographs. Current results evaluate the modules separately. Testing the complete pipeline remains future work."
+  },
+  {
+    "slide": 3,
+    "title": "Artifact 1: Blur",
+    "speaker": "Qianli Ma",
+    "seconds": 75,
+    "script": "Blur comes from defocus or camera motion. In handwriting, it merges thin strokes and closes small gaps, which makes letters difficult to distinguish. The two crops show our clear reference and a defocused capture. Our conventional baselines are Richardson-Lucy, abbreviated RL, and Wiener deconvolution with a fixed Gaussian blur kernel. These approaches are sensitive to kernel mismatch and can amplify noise or produce ringing. Our modification estimates the blur type and kernel from the image, then combines RL with total-variation regularization and residual-based stopping. We also use overlapping tiles to handle local blur variation. We calibrate these choices on our own tuning pages. The AI comparison uses pretrained DocRes deblurring with overlapping tiles to fit memory. We do not fine-tune its weights. The key question is whether these changes reduce recognition errors, rather than simply making the page look sharper."
+  },
+  {
+    "slide": 4,
+    "title": "Artifact 2: Shadow",
+    "speaker": "Wuxi Chen",
+    "seconds": 75,
+    "script": "Shadows create uneven illumination across the page. Text inside a dark area loses contrast, while a sharp shadow boundary can look like an extra stroke. The photographs show a real shadow capture and the fixed-window correction. Our conventional method estimates the paper background using morphological closing and Gaussian smoothing, then normalizes the input against that background. A fixed window may fail when handwriting scale or the shadow boundary changes. Our proposed variant estimates stroke width to choose the window, masks and interpolates text before estimating the background, and applies channel-specific correction with a gain limit. We also compare pretrained DocRes deshadowing. We tune the camera pilot and phone extension separately, and freeze their parameters before testing. These modifications are hypotheses to test. We do not assume that stronger background correction will always preserve the handwriting or improve recognition."
+  },
+  {
+    "slide": 5,
+    "title": "Dataset",
+    "speaker": "Charles Zhang",
+    "seconds": 65,
+    "script": "We have collected seven unique handwritten pages. The original three pages support both the deblur pilot and the camera-shadow pilot, so we do not count them twice. Deblur includes twenty-one real photos and eighteen synthetic variants. The camera-shadow study includes twelve real photos and twenty-one synthetic variants. Four new pages extend the shadow study to phones, with fourteen main photos and twenty-eight synthetic variants. All variants of one page stay in the same tuning or test split. We use our data for parameter development and evaluation, without training the neural models. For existing datasets, we plan HCCD and IAM, but have no benchmark results yet. Further collection will add independent pages, writers, confirmed devices, pencil writing, and mixed artifacts."
+  },
+  {
+    "slide": 6,
+    "title": "Preliminary results: Blur",
+    "speaker": "Qianli Ma",
+    "seconds": 75,
+    "script": "These results use six real blurred photographs of one held-out page. The original character error rate is forty point zero seven percent. Fixed RL lowers it to thirty-seven point one one, and Wiener reaches thirty-five point nine two. Our tiled adaptive RL reaches thirty-two point one eight, improving on fixed RL by four point nine three percentage points. DocRes reaches twenty-one point seven two, the lowest error among the main methods. Word error rates show the same broad ordering in the table. However, the proposed components do not all help. Removing total-variation regularization gives a lower test CER than the full adaptive version, and early stopping gives the same score in this pilot. We retain the candidate chosen on tuning data, rather than selecting a new winner after testing. With only one independent test page, these results cannot establish broad generalization."
+  },
+  {
+    "slide": 7,
+    "title": "Preliminary results: Shadow",
+    "speaker": "Wuxi Chen",
+    "seconds": 75,
+    "script": "The main chart shows six shadow photographs from two held-out phone pages. Original CER is two point seven one percent. Fixed-window normalization lowers it to two point zero five. The full stroke-aware version reaches two point two four, and DocRes reaches two point three one. All improve the aggregate score, but our full adaptation does not beat the fixed baseline. The condition table explains the uneven benefit. For deep hard shadows, fixed normalization reduces CER from three point five two to zero point eight eight percent. For ordinary hard shadows, it increases CER from two point two zero to two point eight six. The earlier camera pilot also improves substantially after normalization, but its full adaptation still does not beat fixed window. We report the groups separately. These findings motivate better window transfer and a future policy that skips unnecessary preprocessing."
+  },
+  {
+    "slide": 8,
+    "title": "Next steps",
+    "speaker": "Charles Zhang",
+    "seconds": 30,
+    "script": "Next, we will evaluate existing datasets and collect more independent pages. We will revisit blur regularization and shadow-window transfer, then add geometry and test module combinations. All three members will rehearse together for eight minutes. We will confirm our presentation order, attend the full session, and upload by midnight on November twentieth. Thank you."
+  }
+]

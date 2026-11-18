@@ -1,0 +1,73 @@
+{
+  "cache_key": "7a39cfebe2e97acd67a4ea3e90cd7e4caf5c42b6ada846a7fa07b09155df052e",
+  "reference": [
+    "This page is reserved for the final test of the system.",
+    "Its photograph will not be used to choose parameters.",
+    "A camera can lose focus even when the paper is flat",
+    "Motion may merge two thin strokes into a wider shape",
+    "Read the words minimum, running, clear, and close",
+    "The sample numbers are 204, 517, 860 and 932.",
+    "Does the restored image make the sentence easier to read?",
+    "The measured errors will help us answer that question."
+  ],
+  "predictions": [
+    "This page is reserved for the final part of the system",
+    "Its photographs will not be used to choose phenomena .",
+    "A cameras can lose focus even when the purpose is that",
+    "Malticore may merge two three strikers into a wider stage",
+    "Read the words maximum , running , clear , and close",
+    "The sample numbers are only 1st. ) 1/00 and ,",
+    "Does the restored stage make the service error is well . \"",
+    "The assessed access will help us under that question"
+  ],
+  "line_boxes": [
+    [
+      61,
+      24,
+      1265,
+      121
+    ],
+    [
+      48,
+      122,
+      1052,
+      208
+    ],
+    [
+      52,
+      220,
+      1108,
+      315
+    ],
+    [
+      48,
+      330,
+      1202,
+      422
+    ],
+    [
+      41,
+      444,
+      1154,
+      533
+    ],
+    [
+      32,
+      539,
+      1048,
+      631
+    ],
+    [
+      0,
+      663,
+      1344,
+      751
+    ],
+    [
+      33,
+      772,
+      1167,
+      862
+    ]
+  ]
+}

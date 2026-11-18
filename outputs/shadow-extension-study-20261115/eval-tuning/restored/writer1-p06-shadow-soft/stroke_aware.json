@@ -1,0 +1,149 @@
+{
+  "metrics": {
+    "sample_id": "writer1-p06-shadow-soft",
+    "page_id": "writer1-p06",
+    "kind": "real_shadow",
+    "writer": "Qianli Ma",
+    "device_model": "HUAWEI LIO-AN00",
+    "condition": "shadow_soft",
+    "edge": "soft",
+    "pen": "ink",
+    "split": "tuning",
+    "method": "stroke_aware",
+    "elapsed_ms": 847.6832000014838,
+    "psnr_db": null,
+    "ssim": null,
+    "cer": 0.0022675736961451248,
+    "wer": 0.0125,
+    "pixel_metric_note": "Unaligned real photos; pixel metrics intentionally unavailable",
+    "char_errors": 1,
+    "char_count": 441,
+    "word_errors": 1,
+    "word_count": 80,
+    "raw_cer": 0.03325942350332594,
+    "raw_wer": 0.2625
+  },
+  "diagnostics": {
+    "stroke_width_px": 2.8284271247461903,
+    "stroke_samples": 40589,
+    "initial_mask_fraction": 0.08810033672022684,
+    "stroke_evidence_valid": true,
+    "config": {
+      "method": "stroke_aware",
+      "window": 31,
+      "smooth_sigma": 3.0,
+      "adaptive_window": true,
+      "protect_text": true,
+      "per_channel": true,
+      "stroke_multiplier": 6.0,
+      "sauvola_k": 0.15,
+      "gamma": 1.0,
+      "percentile": 95.0,
+      "epsilon": 0.0001,
+      "max_gain": 8.0
+    },
+    "window_px": 17,
+    "text_protection_used": true,
+    "per_channel_used": true,
+    "mask_fraction": 0.14691782844990547,
+    "paper_reference": [
+      0.8595352172851562,
+      0.7750162482261658,
+      0.6802441477775574
+    ],
+    "gamma_used": 1.0,
+    "max_gain_before_cap": 2.036497116088867,
+    "max_gain_used": 2.036497116088867,
+    "clipped_fraction_before_output": 0.0,
+    "u": 0.2190031260251999,
+    "u_region": "input ROI excluding candidate text; estimated background luminance",
+    "warnings": [],
+    "interpolation": "nearest valid paper then closing and Gaussian"
+  },
+  "reference_lines": [
+    "The library opens early on Monday and closes",
+    "after sunset. I left a narrow notebook beside",
+    "the green reading lamp. Small letters need clear",
+    "spaces between their separate strokes. Our study",
+    "group will meet in room 218 at noon. Please bring",
+    "16 cards, 29 clips, and 43 paper sheets. Maria",
+    "wrote a short note near the bottom of the",
+    "page. A careful reader can distinguish modern",
+    "from corner and clear. Keep the original spelling",
+    "even when a sentence sounds unusual."
+  ],
+  "predicted_lines": [
+    "The library opens early on Monday and closes",
+    "after sunset . I left a narrow notebook beside",
+    "the green reading lamp . Small letters need clear",
+    "spaces between their separate strokes Our study",
+    "group will meet in room 218 at noon . Please bring",
+    "16 cards , 29 chips , and 43 paper sheets . Maria \"",
+    "wrote a short note near the bottom of the",
+    "page . A careful reader can distinguish modern",
+    "from corner and clear . Keep the original spelling",
+    "even when a sentence sounds unusual . \""
+  ],
+  "line_boxes": [
+    [
+      57,
+      102,
+      1149,
+      194
+    ],
+    [
+      54,
+      196,
+      1138,
+      262
+    ],
+    [
+      54,
+      269,
+      1165,
+      330
+    ],
+    [
+      55,
+      338,
+      1202,
+      399
+    ],
+    [
+      29,
+      406,
+      1234,
+      464
+    ],
+    [
+      53,
+      466,
+      1192,
+      530
+    ],
+    [
+      46,
+      539,
+      1149,
+      598
+    ],
+    [
+      41,
+      608,
+      1156,
+      668
+    ],
+    [
+      40,
+      668,
+      1217,
+      736
+    ],
+    [
+      37,
+      736,
+      1242,
+      809
+    ]
+  ]
+}

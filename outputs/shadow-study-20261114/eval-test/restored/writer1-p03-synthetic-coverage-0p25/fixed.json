@@ -1,0 +1,126 @@
+{
+  "metrics": {
+    "sample_id": "writer1-p03-synthetic-coverage-0p25",
+    "page_id": "writer1-p03",
+    "kind": "synthetic",
+    "pen": "ink",
+    "split": "test",
+    "method": "fixed",
+    "elapsed_ms": 412.21279999990657,
+    "psnr_db": 17.124191691229278,
+    "ssim": 0.9401443600654602,
+    "cer": 0.014778325123152709,
+    "wer": 0.06493506493506493,
+    "pixel_metric_note": "Strictly aligned paired RGB, data_range=1",
+    "exact_match": false,
+    "char_errors": 6,
+    "char_count": 406,
+    "word_errors": 5,
+    "word_count": 77,
+    "raw_cer": 0.03125,
+    "raw_wer": 0.24675324675324675
+  },
+  "diagnostics": {
+    "stroke_width_px": 2.8284271247461903,
+    "stroke_samples": 21862,
+    "initial_mask_fraction": 0.033939344618055554,
+    "stroke_evidence_valid": true,
+    "config": {
+      "method": "fixed",
+      "window": 31,
+      "smooth_sigma": 3.0,
+      "adaptive_window": true,
+      "protect_text": true,
+      "per_channel": true,
+      "stroke_multiplier": 8.0,
+      "sauvola_k": 0.15,
+      "gamma": 1.0,
+      "percentile": 95.0,
+      "epsilon": 0.0001,
+      "max_gain": 8.0
+    },
+    "window_px": 31,
+    "text_protection_used": false,
+    "per_channel_used": false,
+    "mask_fraction": 0.033939344618055554,
+    "paper_reference": 0.6457706093788147,
+    "gamma_used": 1.0,
+    "max_gain_before_cap": 15.240446090698242,
+    "max_gain_used": 15.240446090698242,
+    "clipped_fraction_before_output": 3.2913773148148146e-05,
+    "u": 0.3508381247520447,
+    "u_region": "input ROI excluding candidate text; estimated background luminance",
+    "warnings": [],
+    "interpolation": "nearest valid paper then closing and Gaussian"
+  },
+  "reference_lines": [
+    "This page is reserved for the final test of the system.",
+    "Its photograph will not be used to choose parameters.",
+    "A camera can lose focus even when the paper is flat",
+    "Motion may merge two thin strokes into a wider shape",
+    "Read the words minimum, running, clear, and close",
+    "The sample numbers are 204, 517, 860 and 932.",
+    "Does the restored image make the sentence easier to read?",
+    "The measured errors will help us answer that question."
+  ],
+  "predicted_lines": [
+    "This page is reserved for the final test of the system .",
+    "Its photograph will not be used to choose parameters .",
+    "A camera can lose focus even when the paper is that",
+    "Motion may merge two thin strikes into a wider shape",
+    "Read the words minimum , running , clear , and close",
+    "The sample numbers are 204,157,860 and 932.",
+    "Does the restored image make the sentence easier to read ?",
+    "The measured errors will help us answer that question ."
+  ],
+  "line_boxes": [
+    [
+      86,
+      265,
+      1218,
+      363
+    ],
+    [
+      72,
+      356,
+      992,
+      449
+    ],
+    [
+      76,
+      446,
+      1045,
+      555
+    ],
+    [
+      70,
+      547,
+      1121,
+      650
+    ],
+    [
+      63,
+      653,
+      1075,
+      754
+    ],
+    [
+      55,
+      746,
+      970,
+      834
+    ],
+    [
+      64,
+      863,
+      1152,
+      943
+    ],
+    [
+      53,
+      957,
+      1061,
+      1041
+    ]
+  ]
+}

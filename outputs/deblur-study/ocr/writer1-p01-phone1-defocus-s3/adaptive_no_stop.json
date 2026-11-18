@@ -1,0 +1,73 @@
+{
+  "cache_key": "7ee61c9b1239b67f0bf4cbe2bb1a9159990fc7e1cdcdea732efcd474979d1c38",
+  "reference": [
+    "I placed my notebook beside the window this morning",
+    "the small letters should remain separate and easy to read.",
+    "A thin line can disappear when the camera moves.",
+    "the words modern and corner contain narrow stroke.",
+    "Please keep the spaces between every pair of words.",
+    "There are 12 books, 35 notes, and 68 loose pages.",
+    "Can a clear photograph preserve a faint pencil mark?",
+    "We will compare each result with the original page."
+  ],
+  "predictions": [
+    "12 March any moment found the number the morning . It",
+    "If there should be already someone expensive and may be used to",
+    "MR. Allen became one dangerous action to ensure since it",
+    "the most modern and seven women were once",
+    "The problems dropped the process to ensure every part of which it",
+    "a Republican man who should be an excuse , and the latter days ,",
+    "a little woman who believes perhaps people promised a church panel named that",
+    "a little man and happened among people and the supposed people of them"
+  ],
+  "line_boxes": [
+    [
+      92,
+      24,
+      1344,
+      118
+    ],
+    [
+      0,
+      151,
+      1344,
+      244
+    ],
+    [
+      74,
+      266,
+      1344,
+      352
+    ],
+    [
+      70,
+      377,
+      1344,
+      462
+    ],
+    [
+      0,
+      467,
+      1344,
+      562
+    ],
+    [
+      0,
+      570,
+      1344,
+      661
+    ],
+    [
+      0,
+      690,
+      1344,
+      784
+    ],
+    [
+      0,
+      805,
+      1344,
+      895
+    ]
+  ]
+}

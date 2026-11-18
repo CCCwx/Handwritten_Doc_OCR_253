@@ -1,0 +1,73 @@
+{
+  "cache_key": "13b6c924dbcdb1e4e77dba122744c6f4c15389ca20350513d3f07d9448be52e5",
+  "reference": [
+    "Today I wrote these sentences with a sharpened pencil",
+    "Some marks are light while other marks are darker.",
+    "The letters e and c have only a small differences.",
+    "A short gap may close when the image become blurred",
+    "My friend will bring a ruler, a pen and a notebook.",
+    "The meeting begins at 9:15 and ends at 10:30.",
+    "We need the exact words, including punctuation marks",
+    "Every photograph must show the same handwritten content."
+  ],
+  "predictions": [
+    "Today I have been received into a disputed person",
+    "Aband made an eight scale that would be done in",
+    "Arthur Robertson he said a true city in social significance .",
+    "MR replaced group away close into the same tenure thousand",
+    "supplutment and being a sister in turn with a number",
+    "When morning happens out your and ends at the time .",
+    "the round to ensure made , adding possession with",
+    "Bing photograph must then the same hardware course"
+  ],
+  "line_boxes": [
+    [
+      31,
+      24,
+      1142,
+      116
+    ],
+    [
+      26,
+      110,
+      1284,
+      199
+    ],
+    [
+      24,
+      205,
+      1271,
+      295
+    ],
+    [
+      39,
+      301,
+      1154,
+      397
+    ],
+    [
+      36,
+      398,
+      1136,
+      485
+    ],
+    [
+      34,
+      519,
+      1017,
+      606
+    ],
+    [
+      52,
+      616,
+      1098,
+      701
+    ],
+    [
+      51,
+      717,
+      1200,
+      804
+    ]
+  ]
+}

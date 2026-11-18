@@ -1,0 +1,73 @@
+{
+  "cache_key": "bbc7b6bf3156b5ddb61be3344e1b51877465f2b52a7c4b282d2e8b3a07634c7d",
+  "reference": [
+    "I placed my notebook beside the window this morning",
+    "the small letters should remain separate and easy to read.",
+    "A thin line can disappear when the camera moves.",
+    "the words modern and corner contain narrow stroke.",
+    "Please keep the spaces between every pair of words.",
+    "There are 12 books, 35 notes, and 68 loose pages.",
+    "Can a clear photograph preserve a faint pencil mark?",
+    "We will compare each result with the original page."
+  ],
+  "predictions": [
+    "12 Black way matched inside the window this morning",
+    "the small settlers should remain exposure and easy to end it",
+    "of Mr. Allen came on Singapore with a common sense . It",
+    "If the most modern and can be common success comes to",
+    "A plane keeps the prices because every pair of cards ...",
+    "There were no hooks , as notes , and it has been",
+    "can be clear photograph pressure a first panel event : It",
+    "We will compare each people with the original proper . It"
+  ],
+  "line_boxes": [
+    [
+      96,
+      24,
+      1191,
+      110
+    ],
+    [
+      79,
+      149,
+      1344,
+      234
+    ],
+    [
+      0,
+      262,
+      1344,
+      342
+    ],
+    [
+      0,
+      371,
+      1344,
+      451
+    ],
+    [
+      0,
+      464,
+      1344,
+      547
+    ],
+    [
+      66,
+      563,
+      1344,
+      650
+    ],
+    [
+      68,
+      685,
+      1344,
+      772
+    ],
+    [
+      74,
+      802,
+      1344,
+      888
+    ]
+  ]
+}

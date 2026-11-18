@@ -1,0 +1,93 @@
+{
+  "metrics": {
+    "sample_id": "writer1-p03-shadow-s2",
+    "page_id": "writer1-p03",
+    "kind": "real_shadow",
+    "pen": "ink",
+    "split": "test",
+    "method": "none",
+    "elapsed_ms": 0.0,
+    "psnr_db": null,
+    "ssim": null,
+    "cer": 0.04926108374384237,
+    "wer": 0.1038961038961039,
+    "pixel_metric_note": "Unaligned real photos; pixel metrics intentionally unavailable",
+    "char_errors": 20,
+    "char_count": 406,
+    "word_errors": 8,
+    "word_count": 77,
+    "raw_cer": 0.0673076923076923,
+    "raw_wer": 0.2857142857142857
+  },
+  "diagnostics": {},
+  "reference_lines": [
+    "This page is reserved for the final test of the system.",
+    "Its photograph will not be used to choose parameters.",
+    "A camera can lose focus even when the paper is flat",
+    "Motion may merge two thin strokes into a wider shape",
+    "Read the words minimum, running, clear, and close",
+    "The sample numbers are 204, 517, 860 and 932.",
+    "Does the restored image make the sentence easier to read?",
+    "The measured errors will help us answer that question."
+  ],
+  "predicted_lines": [
+    "This page is several for the final test of the system .",
+    "its photograph will not be used to choose parameters .",
+    "A camera can be found even when the paper is that",
+    "Motion may merge the three strokes into a wider shape",
+    "Read the words minimum , running clear , and close",
+    "The sample numbers are 204, 5.7,860 and 932.",
+    "Does the restored image make the sentence easier to read ?",
+    "The measured errors will help us answer that question ."
+  ],
+  "line_boxes": [
+    [
+      102,
+      108,
+      1264,
+      194
+    ],
+    [
+      88,
+      201,
+      1023,
+      279
+    ],
+    [
+      91,
+      295,
+      1082,
+      387
+    ],
+    [
+      85,
+      401,
+      1161,
+      489
+    ],
+    [
+      77,
+      508,
+      1112,
+      597
+    ],
+    [
+      83,
+      600,
+      1002,
+      681
+    ],
+    [
+      76,
+      714,
+      1192,
+      796
+    ],
+    [
+      74,
+      814,
+      1096,
+      898
+    ]
+  ]
+}

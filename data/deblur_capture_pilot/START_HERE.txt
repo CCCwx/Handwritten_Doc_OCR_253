@@ -1,0 +1,11 @@
+Pilot capture kit: 3 pages, 21 photos, one phone.
+Read deblurring/COLLECTION.md in the project for full instructions.
+1. Handwrite each copy_text.txt, preserving its eight line breaks.
+2. Page 2: pencil. Pages 1 and 3: pen.
+3. Capture clean.jpg, defocus_s1/s2/s3.jpg, motion_s1/s2/s3.jpg.
+4. Correct transcript.txt to match what you ACTUALLY wrote.
+5. Only after checking, set transcript_verified to true in collection.json.
+6. Run python -m deblurring.collection audit --root THIS_DIRECTORY.
+Photos remain unaligned; do not mark them aligned without registration.
+Names/extensions can be edited in collection.json. Do not just rename HEIC as JPG.
+Page 3 is test data: do not use it to tune restoration.

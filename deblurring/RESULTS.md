@@ -29,7 +29,7 @@ S1/S2/S3 是拍摄意图，保留原文件名，不假设物理强度单调。�
 
 Gaussian 查表两个分箱均选中 35，不能宣称分箱本身已有强度自适应收益。真实配准仅用于探索性附加指标，图中 PSNR/SSIM 取严格配对的合成数据。DocRes 为 512/64 分块；社区镜像权重的 snapshot 与 SHA-256 已记录，未与原始 OneDrive 独立核对。
 
-完整中文 HTML 报告由复现命令在本地生成，路径为仓库根目录 `outputs/deblur-study/report/REPORT.html`，含原始字迹预览，不默认加入 Git。远端可直接查看本页的汇总图表与下方 CSV。
+完整中文 HTML 报告位于仓库根目录 `outputs/deblur-study/report/REPORT.html`，包含原始字迹预览，现随私有研究归档分发。使用 Git LFS 下载相关图片后可离线查看；远端也可直接查看本页的汇总图表与下方 CSV。
 
 复现步骤见 [STUDY.md](STUDY.md)，方法与接口见 [README.md](README.md)。归档汇总表见 [pilot_summary.csv](results/pilot_summary.csv)。
 

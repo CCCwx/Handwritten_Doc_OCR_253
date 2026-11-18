@@ -1,0 +1,98 @@
+{
+  "metrics": {
+    "sample_id": "writer1-p09-clear",
+    "page_id": "writer1-p09",
+    "kind": "clear",
+    "writer": "Qile Zhang",
+    "device_model": "iPhone 16 Pro",
+    "condition": "clear",
+    "edge": null,
+    "pen": "ink",
+    "split": "test",
+    "method": "none",
+    "elapsed_ms": 0.0,
+    "psnr_db": null,
+    "ssim": 1.0,
+    "cer": 0.019027484143763214,
+    "wer": 0.03614457831325301,
+    "pixel_metric_note": "Strictly aligned paired RGB, data_range=1",
+    "exact_match": true,
+    "char_errors": 9,
+    "char_count": 473,
+    "word_errors": 3,
+    "word_count": 83,
+    "raw_cer": 0.043478260869565216,
+    "raw_wer": 0.25301204819277107
+  },
+  "diagnostics": {},
+  "reference_lines": [
+    "The morning train arrived beside a narrow covered platform.",
+    "Several travelers compared their notes before the next departure.",
+    "Emma placed a small camera inside the front pocket of her bag.",
+    "Our tickets show seats 206, 418 and 735 for this journey.",
+    "A round mark and an open curve can be easy to confuse.",
+    "The written route passes through Mill Road and Central Avenue.",
+    "Please leave enough room between neighboring words and numbers.",
+    "We reached the station at 12:35 and walked home before lunch."
+  ],
+  "predicted_lines": [
+    "The morning train arrived beside a narrow covered platform .",
+    "Several travelers compared their notes before the next departure .",
+    "Emma placed a small camera inside the front pocket of her bag .",
+    "Our tickets show seats reb. air and . Its for this journey .",
+    "A round mark and an open curve can be easy to confuse .",
+    "The written route passes through Mill Road and Central Avenue .",
+    "Please leave enough room between neighboring words and numbers .",
+    "We reached the station at 12.35 and walked home before lunch ."
+  ],
+  "line_boxes": [
+    [
+      98,
+      133,
+      1204,
+      225
+    ],
+    [
+      98,
+      213,
+      1179,
+      281
+    ],
+    [
+      98,
+      277,
+      1198,
+      337
+    ],
+    [
+      98,
+      337,
+      1121,
+      392
+    ],
+    [
+      98,
+      398,
+      1139,
+      451
+    ],
+    [
+      98,
+      454,
+      1214,
+      509
+    ],
+    [
+      98,
+      514,
+      1240,
+      566
+    ],
+    [
+      98,
+      572,
+      1205,
+      624
+    ]
+  ]
+}

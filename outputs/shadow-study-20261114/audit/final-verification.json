@@ -1,0 +1,20 @@
+{
+  "original_photos_unchanged": 12,
+  "clear_references_equal_deblur_sources": 3,
+  "manifest_matches_frozen": true,
+  "method_input_results": 242,
+  "line_predictions": 1936,
+  "all_metrics_recomputed_from_saved_predictions": true,
+  "same_frozen_line_boxes_per_input": true,
+  "real_pixel_metrics_excluded": true,
+  "offline_report_images_verified": 42,
+  "external_report_dependencies": [],
+  "test_pages": [
+    "writer1-p03"
+  ],
+  "existing_test_suite": "78 passed",
+  "browser_rendered": true,
+  "report_sha256": "fd16bf0aaebb9132edd3714e1cee3f5caae264e5f1904295ee45c094b1edacab",
+  "report_generator_sha256": "8452022c34af05e054e8d6399054c5871f39b3cf108633f0635dded3071793b7",
+  "report_source_note": "Reporting layout changed after inference; evaluation source snapshots preserved unchanged. Numerical restoration/OCR code was not changed."
+}

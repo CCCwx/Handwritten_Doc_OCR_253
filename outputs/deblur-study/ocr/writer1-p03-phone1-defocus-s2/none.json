@@ -1,0 +1,73 @@
+{
+  "cache_key": "4427bd42e65c7d456bb070de97164d4da48cb965e2cefab36f34c14e8afde8c8",
+  "reference": [
+    "This page is reserved for the final test of the system.",
+    "Its photograph will not be used to choose parameters.",
+    "A camera can lose focus even when the paper is flat",
+    "Motion may merge two thin strokes into a wider shape",
+    "Read the words minimum, running, clear, and close",
+    "The sample numbers are 204, 517, 860 and 932.",
+    "Does the restored image make the sentence easier to read?",
+    "The measured errors will help us answer that question."
+  ],
+  "predictions": [
+    "\" The pope is concerned for the final sort of the opinion to",
+    "This photograph will not be used to choose pressure .",
+    "ITA camera can have focus more than the power , the",
+    "A Million may recognise the state senators who a wider hope to",
+    "\" Read the world minimum , running clear , and clear ...",
+    "The sample numbers are soft-s. ) ,000 and # ... .",
+    "\" Does the revered image make the man ever to end !",
+    "\" If the measured series will help us more than previous"
+  ],
+  "line_boxes": [
+    [
+      0,
+      24,
+      1344,
+      116
+    ],
+    [
+      0,
+      124,
+      1344,
+      206
+    ],
+    [
+      0,
+      223,
+      1344,
+      314
+    ],
+    [
+      0,
+      338,
+      1344,
+      422
+    ],
+    [
+      0,
+      451,
+      1344,
+      534
+    ],
+    [
+      55,
+      544,
+      1048,
+      629
+    ],
+    [
+      0,
+      664,
+      1344,
+      747
+    ],
+    [
+      0,
+      770,
+      1344,
+      853
+    ]
+  ]
+}

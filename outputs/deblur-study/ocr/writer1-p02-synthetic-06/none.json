@@ -1,0 +1,73 @@
+{
+  "cache_key": "cd171516d0f7fcd378601642c2039b48229138d286968c1cdcf7614241591183",
+  "reference": [
+    "Today I wrote these sentences with a sharpened pencil",
+    "Some marks are light while other marks are darker.",
+    "The letters e and c have only a small differences.",
+    "A short gap may close when the image become blurred",
+    "My friend will bring a ruler, a pen and a notebook.",
+    "The meeting begins at 9:15 and ends at 10:30.",
+    "We need the exact words, including punctuation marks",
+    "Every photograph must show the same handwritten content."
+  ],
+  "predictions": [
+    "Today 2 would share sentences with a deepened parcel",
+    "than marks are higher white colour marks are cheap .",
+    "When happens a good a knee only on small differences",
+    "AN attack group may close when the image become classical",
+    "Map found all being a mass , as seen used in mainland .",
+    "the evening begins at pins and ends at 10,30 .",
+    "the word the exact needs , including presentations made",
+    "Energy photograph must show the same handwives . etc.000"
+  ],
+  "line_boxes": [
+    [
+      30,
+      24,
+      1113,
+      112
+    ],
+    [
+      24,
+      116,
+      1080,
+      192
+    ],
+    [
+      31,
+      208,
+      1097,
+      286
+    ],
+    [
+      40,
+      300,
+      1122,
+      384
+    ],
+    [
+      39,
+      393,
+      1117,
+      472
+    ],
+    [
+      36,
+      511,
+      984,
+      589
+    ],
+    [
+      57,
+      604,
+      1051,
+      681
+    ],
+    [
+      55,
+      697,
+      1158,
+      780
+    ]
+  ]
+}

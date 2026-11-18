@@ -1,0 +1,118 @@
+{
+  "cache_key": "294cdfa7be443fcc879974c1240717e5391d68c1cb67a72ca40c64a2e6c84651",
+  "elapsed_ms": 1257.6906999966013,
+  "diagnostics": {
+    "config": {
+      "method": "rl",
+      "psf_kind": "gaussian",
+      "sigma": null,
+      "motion_length": 7.0,
+      "motion_angle": 0.0,
+      "auto_motion": false,
+      "motion_threshold": 0.3,
+      "sigma_scale": 1.0,
+      "sigma_offset": 0.0,
+      "tile_size": null,
+      "tile_overlap": 64,
+      "iterations": 20,
+      "balance": 0.01,
+      "tv_weight": 0.005,
+      "tolerance": 0.001,
+      "patience": 3,
+      "min_iterations": 5,
+      "iteration_table": null,
+      "docres_repo": null,
+      "docres_python": null,
+      "docres_weights": null,
+      "docres_timeout": 300.0
+    },
+    "warnings": [],
+    "analysis": {
+      "laplacian_variance": 0.0012159542138735157,
+      "model": "gaussian_edge_spread_heuristic",
+      "calibrated": false,
+      "warnings": [
+        "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+      ],
+      "sigma": 0.5536383115946428,
+      "edge_samples": 512,
+      "confidence": 1.0
+    },
+    "selected_psf_kind": "gaussian",
+    "psf_source": "provided_kernel",
+    "sigma": null,
+    "psf": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.12735849056603774,
+        0.24842767295597482,
+        0.24842767295597484,
+        0.2484276729559749,
+        0.12735849056603774,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "iterations_run": 20,
+    "iteration_cap": 20,
+    "selected_iteration": 20,
+    "residual_mse": [],
+    "stop_reason": "fixed_iterations",
+    "tv_weight_used": 0.0,
+    "boundary": "reflect-pad, FFT on padded canvas, crop",
+    "clipping": "final [0,1]"
+  }
+}

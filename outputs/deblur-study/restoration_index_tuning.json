@@ -1,0 +1,1362 @@
+[
+  {
+    "sample_id": "writer1-p01-clear",
+    "method": "none",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-clear\\none.png"
+  },
+  {
+    "sample_id": "writer1-p01-clear",
+    "method": "rl_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-clear\\rl_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-clear",
+    "method": "wiener_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-clear\\wiener_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-clear",
+    "method": "rl_tv_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-clear\\rl_tv_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-clear",
+    "method": "adaptive_fixed_psf",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-clear\\adaptive_fixed_psf.png"
+  },
+  {
+    "sample_id": "writer1-p01-clear",
+    "method": "adaptive_no_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-clear\\adaptive_no_tv.png"
+  },
+  {
+    "sample_id": "writer1-p01-clear",
+    "method": "adaptive_no_stop",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-clear\\adaptive_no_stop.png"
+  },
+  {
+    "sample_id": "writer1-p01-clear",
+    "method": "adaptive_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-clear\\adaptive_tv.png"
+  },
+  {
+    "sample_id": "writer1-p01-clear",
+    "method": "adaptive_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-clear\\adaptive_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p01-clear",
+    "method": "docres_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-clear\\docres_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-01",
+    "method": "none",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-01\\none.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-01",
+    "method": "rl_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-01\\rl_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-01",
+    "method": "wiener_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-01\\wiener_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-01",
+    "method": "rl_tv_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-01\\rl_tv_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-01",
+    "method": "adaptive_fixed_psf",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-01\\adaptive_fixed_psf.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-01",
+    "method": "adaptive_no_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-01\\adaptive_no_tv.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-01",
+    "method": "adaptive_no_stop",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-01\\adaptive_no_stop.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-01",
+    "method": "adaptive_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-01\\adaptive_tv.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-01",
+    "method": "adaptive_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-01\\adaptive_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-01",
+    "method": "docres_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-01\\docres_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-01",
+    "method": "oracle_rl",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-01\\oracle_rl.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-02",
+    "method": "none",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-02\\none.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-02",
+    "method": "rl_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-02\\rl_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-02",
+    "method": "wiener_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-02\\wiener_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-02",
+    "method": "rl_tv_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-02\\rl_tv_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-02",
+    "method": "adaptive_fixed_psf",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-02\\adaptive_fixed_psf.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-02",
+    "method": "adaptive_no_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-02\\adaptive_no_tv.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-02",
+    "method": "adaptive_no_stop",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-02\\adaptive_no_stop.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-02",
+    "method": "adaptive_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-02\\adaptive_tv.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-02",
+    "method": "adaptive_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-02\\adaptive_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-02",
+    "method": "docres_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-02\\docres_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-02",
+    "method": "oracle_rl",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-02\\oracle_rl.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-03",
+    "method": "none",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-03\\none.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-03",
+    "method": "rl_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-03\\rl_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-03",
+    "method": "wiener_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-03\\wiener_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-03",
+    "method": "rl_tv_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-03\\rl_tv_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-03",
+    "method": "adaptive_fixed_psf",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-03\\adaptive_fixed_psf.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-03",
+    "method": "adaptive_no_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-03\\adaptive_no_tv.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-03",
+    "method": "adaptive_no_stop",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-03\\adaptive_no_stop.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-03",
+    "method": "adaptive_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-03\\adaptive_tv.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-03",
+    "method": "adaptive_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-03\\adaptive_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-03",
+    "method": "docres_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-03\\docres_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-03",
+    "method": "oracle_rl",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-03\\oracle_rl.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-04",
+    "method": "none",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-04\\none.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-04",
+    "method": "rl_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-04\\rl_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-04",
+    "method": "wiener_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-04\\wiener_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-04",
+    "method": "rl_tv_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-04\\rl_tv_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-04",
+    "method": "adaptive_fixed_psf",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-04\\adaptive_fixed_psf.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-04",
+    "method": "adaptive_no_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-04\\adaptive_no_tv.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-04",
+    "method": "adaptive_no_stop",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-04\\adaptive_no_stop.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-04",
+    "method": "adaptive_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-04\\adaptive_tv.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-04",
+    "method": "adaptive_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-04\\adaptive_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-04",
+    "method": "docres_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-04\\docres_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-04",
+    "method": "oracle_rl",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-04\\oracle_rl.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-05",
+    "method": "none",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-05\\none.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-05",
+    "method": "rl_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-05\\rl_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-05",
+    "method": "wiener_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-05\\wiener_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-05",
+    "method": "rl_tv_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-05\\rl_tv_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-05",
+    "method": "adaptive_fixed_psf",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-05\\adaptive_fixed_psf.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-05",
+    "method": "adaptive_no_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-05\\adaptive_no_tv.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-05",
+    "method": "adaptive_no_stop",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-05\\adaptive_no_stop.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-05",
+    "method": "adaptive_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-05\\adaptive_tv.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-05",
+    "method": "adaptive_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-05\\adaptive_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-05",
+    "method": "docres_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-05\\docres_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-05",
+    "method": "oracle_rl",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-05\\oracle_rl.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-06",
+    "method": "none",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-06\\none.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-06",
+    "method": "rl_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-06\\rl_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-06",
+    "method": "wiener_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-06\\wiener_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-06",
+    "method": "rl_tv_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-06\\rl_tv_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-06",
+    "method": "adaptive_fixed_psf",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-06\\adaptive_fixed_psf.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-06",
+    "method": "adaptive_no_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-06\\adaptive_no_tv.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-06",
+    "method": "adaptive_no_stop",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-06\\adaptive_no_stop.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-06",
+    "method": "adaptive_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-06\\adaptive_tv.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-06",
+    "method": "adaptive_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-06\\adaptive_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-06",
+    "method": "docres_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-06\\docres_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p01-synthetic-06",
+    "method": "oracle_rl",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-synthetic-06\\oracle_rl.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-defocus-s1",
+    "method": "none",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-defocus-s1\\none.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-defocus-s1",
+    "method": "rl_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-defocus-s1\\rl_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-defocus-s1",
+    "method": "wiener_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-defocus-s1\\wiener_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-defocus-s1",
+    "method": "rl_tv_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-defocus-s1\\rl_tv_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-defocus-s1",
+    "method": "adaptive_fixed_psf",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-defocus-s1\\adaptive_fixed_psf.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-defocus-s1",
+    "method": "adaptive_no_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-defocus-s1\\adaptive_no_tv.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-defocus-s1",
+    "method": "adaptive_no_stop",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-defocus-s1\\adaptive_no_stop.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-defocus-s1",
+    "method": "adaptive_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-defocus-s1\\adaptive_tv.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-defocus-s1",
+    "method": "adaptive_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-defocus-s1\\adaptive_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-defocus-s1",
+    "method": "docres_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-defocus-s1\\docres_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-defocus-s2",
+    "method": "none",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-defocus-s2\\none.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-defocus-s2",
+    "method": "rl_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-defocus-s2\\rl_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-defocus-s2",
+    "method": "wiener_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-defocus-s2\\wiener_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-defocus-s2",
+    "method": "rl_tv_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-defocus-s2\\rl_tv_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-defocus-s2",
+    "method": "adaptive_fixed_psf",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-defocus-s2\\adaptive_fixed_psf.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-defocus-s2",
+    "method": "adaptive_no_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-defocus-s2\\adaptive_no_tv.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-defocus-s2",
+    "method": "adaptive_no_stop",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-defocus-s2\\adaptive_no_stop.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-defocus-s2",
+    "method": "adaptive_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-defocus-s2\\adaptive_tv.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-defocus-s2",
+    "method": "adaptive_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-defocus-s2\\adaptive_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-defocus-s2",
+    "method": "docres_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-defocus-s2\\docres_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-defocus-s3",
+    "method": "none",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-defocus-s3\\none.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-defocus-s3",
+    "method": "rl_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-defocus-s3\\rl_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-defocus-s3",
+    "method": "wiener_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-defocus-s3\\wiener_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-defocus-s3",
+    "method": "rl_tv_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-defocus-s3\\rl_tv_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-defocus-s3",
+    "method": "adaptive_fixed_psf",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-defocus-s3\\adaptive_fixed_psf.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-defocus-s3",
+    "method": "adaptive_no_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-defocus-s3\\adaptive_no_tv.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-defocus-s3",
+    "method": "adaptive_no_stop",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-defocus-s3\\adaptive_no_stop.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-defocus-s3",
+    "method": "adaptive_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-defocus-s3\\adaptive_tv.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-defocus-s3",
+    "method": "adaptive_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-defocus-s3\\adaptive_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-defocus-s3",
+    "method": "docres_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-defocus-s3\\docres_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-motion-s1",
+    "method": "none",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-motion-s1\\none.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-motion-s1",
+    "method": "rl_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-motion-s1\\rl_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-motion-s1",
+    "method": "wiener_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-motion-s1\\wiener_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-motion-s1",
+    "method": "rl_tv_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-motion-s1\\rl_tv_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-motion-s1",
+    "method": "adaptive_fixed_psf",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-motion-s1\\adaptive_fixed_psf.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-motion-s1",
+    "method": "adaptive_no_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-motion-s1\\adaptive_no_tv.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-motion-s1",
+    "method": "adaptive_no_stop",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-motion-s1\\adaptive_no_stop.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-motion-s1",
+    "method": "adaptive_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-motion-s1\\adaptive_tv.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-motion-s1",
+    "method": "adaptive_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-motion-s1\\adaptive_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-motion-s1",
+    "method": "docres_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-motion-s1\\docres_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-motion-s2",
+    "method": "none",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-motion-s2\\none.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-motion-s2",
+    "method": "rl_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-motion-s2\\rl_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-motion-s2",
+    "method": "wiener_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-motion-s2\\wiener_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-motion-s2",
+    "method": "rl_tv_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-motion-s2\\rl_tv_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-motion-s2",
+    "method": "adaptive_fixed_psf",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-motion-s2\\adaptive_fixed_psf.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-motion-s2",
+    "method": "adaptive_no_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-motion-s2\\adaptive_no_tv.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-motion-s2",
+    "method": "adaptive_no_stop",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-motion-s2\\adaptive_no_stop.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-motion-s2",
+    "method": "adaptive_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-motion-s2\\adaptive_tv.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-motion-s2",
+    "method": "adaptive_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-motion-s2\\adaptive_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-motion-s2",
+    "method": "docres_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-motion-s2\\docres_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-motion-s3",
+    "method": "none",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-motion-s3\\none.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-motion-s3",
+    "method": "rl_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-motion-s3\\rl_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-motion-s3",
+    "method": "wiener_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-motion-s3\\wiener_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-motion-s3",
+    "method": "rl_tv_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-motion-s3\\rl_tv_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-motion-s3",
+    "method": "adaptive_fixed_psf",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-motion-s3\\adaptive_fixed_psf.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-motion-s3",
+    "method": "adaptive_no_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-motion-s3\\adaptive_no_tv.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-motion-s3",
+    "method": "adaptive_no_stop",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-motion-s3\\adaptive_no_stop.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-motion-s3",
+    "method": "adaptive_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-motion-s3\\adaptive_tv.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-motion-s3",
+    "method": "adaptive_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-motion-s3\\adaptive_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p01-phone1-motion-s3",
+    "method": "docres_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p01-phone1-motion-s3\\docres_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p02-clear",
+    "method": "none",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-clear\\none.png"
+  },
+  {
+    "sample_id": "writer1-p02-clear",
+    "method": "rl_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-clear\\rl_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-clear",
+    "method": "wiener_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-clear\\wiener_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-clear",
+    "method": "rl_tv_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-clear\\rl_tv_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-clear",
+    "method": "adaptive_fixed_psf",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-clear\\adaptive_fixed_psf.png"
+  },
+  {
+    "sample_id": "writer1-p02-clear",
+    "method": "adaptive_no_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-clear\\adaptive_no_tv.png"
+  },
+  {
+    "sample_id": "writer1-p02-clear",
+    "method": "adaptive_no_stop",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-clear\\adaptive_no_stop.png"
+  },
+  {
+    "sample_id": "writer1-p02-clear",
+    "method": "adaptive_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-clear\\adaptive_tv.png"
+  },
+  {
+    "sample_id": "writer1-p02-clear",
+    "method": "adaptive_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-clear\\adaptive_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p02-clear",
+    "method": "docres_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-clear\\docres_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-01",
+    "method": "none",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-01\\none.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-01",
+    "method": "rl_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-01\\rl_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-01",
+    "method": "wiener_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-01\\wiener_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-01",
+    "method": "rl_tv_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-01\\rl_tv_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-01",
+    "method": "adaptive_fixed_psf",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-01\\adaptive_fixed_psf.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-01",
+    "method": "adaptive_no_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-01\\adaptive_no_tv.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-01",
+    "method": "adaptive_no_stop",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-01\\adaptive_no_stop.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-01",
+    "method": "adaptive_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-01\\adaptive_tv.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-01",
+    "method": "adaptive_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-01\\adaptive_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-01",
+    "method": "docres_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-01\\docres_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-01",
+    "method": "oracle_rl",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-01\\oracle_rl.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-02",
+    "method": "none",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-02\\none.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-02",
+    "method": "rl_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-02\\rl_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-02",
+    "method": "wiener_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-02\\wiener_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-02",
+    "method": "rl_tv_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-02\\rl_tv_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-02",
+    "method": "adaptive_fixed_psf",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-02\\adaptive_fixed_psf.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-02",
+    "method": "adaptive_no_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-02\\adaptive_no_tv.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-02",
+    "method": "adaptive_no_stop",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-02\\adaptive_no_stop.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-02",
+    "method": "adaptive_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-02\\adaptive_tv.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-02",
+    "method": "adaptive_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-02\\adaptive_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-02",
+    "method": "docres_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-02\\docres_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-02",
+    "method": "oracle_rl",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-02\\oracle_rl.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-03",
+    "method": "none",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-03\\none.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-03",
+    "method": "rl_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-03\\rl_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-03",
+    "method": "wiener_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-03\\wiener_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-03",
+    "method": "rl_tv_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-03\\rl_tv_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-03",
+    "method": "adaptive_fixed_psf",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-03\\adaptive_fixed_psf.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-03",
+    "method": "adaptive_no_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-03\\adaptive_no_tv.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-03",
+    "method": "adaptive_no_stop",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-03\\adaptive_no_stop.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-03",
+    "method": "adaptive_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-03\\adaptive_tv.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-03",
+    "method": "adaptive_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-03\\adaptive_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-03",
+    "method": "docres_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-03\\docres_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-03",
+    "method": "oracle_rl",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-03\\oracle_rl.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-04",
+    "method": "none",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-04\\none.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-04",
+    "method": "rl_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-04\\rl_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-04",
+    "method": "wiener_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-04\\wiener_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-04",
+    "method": "rl_tv_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-04\\rl_tv_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-04",
+    "method": "adaptive_fixed_psf",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-04\\adaptive_fixed_psf.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-04",
+    "method": "adaptive_no_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-04\\adaptive_no_tv.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-04",
+    "method": "adaptive_no_stop",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-04\\adaptive_no_stop.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-04",
+    "method": "adaptive_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-04\\adaptive_tv.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-04",
+    "method": "adaptive_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-04\\adaptive_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-04",
+    "method": "docres_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-04\\docres_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-04",
+    "method": "oracle_rl",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-04\\oracle_rl.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-05",
+    "method": "none",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-05\\none.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-05",
+    "method": "rl_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-05\\rl_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-05",
+    "method": "wiener_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-05\\wiener_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-05",
+    "method": "rl_tv_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-05\\rl_tv_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-05",
+    "method": "adaptive_fixed_psf",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-05\\adaptive_fixed_psf.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-05",
+    "method": "adaptive_no_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-05\\adaptive_no_tv.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-05",
+    "method": "adaptive_no_stop",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-05\\adaptive_no_stop.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-05",
+    "method": "adaptive_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-05\\adaptive_tv.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-05",
+    "method": "adaptive_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-05\\adaptive_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-05",
+    "method": "docres_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-05\\docres_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-05",
+    "method": "oracle_rl",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-05\\oracle_rl.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-06",
+    "method": "none",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-06\\none.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-06",
+    "method": "rl_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-06\\rl_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-06",
+    "method": "wiener_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-06\\wiener_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-06",
+    "method": "rl_tv_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-06\\rl_tv_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-06",
+    "method": "adaptive_fixed_psf",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-06\\adaptive_fixed_psf.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-06",
+    "method": "adaptive_no_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-06\\adaptive_no_tv.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-06",
+    "method": "adaptive_no_stop",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-06\\adaptive_no_stop.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-06",
+    "method": "adaptive_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-06\\adaptive_tv.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-06",
+    "method": "adaptive_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-06\\adaptive_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-06",
+    "method": "docres_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-06\\docres_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p02-synthetic-06",
+    "method": "oracle_rl",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-synthetic-06\\oracle_rl.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-defocus-s1",
+    "method": "none",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-defocus-s1\\none.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-defocus-s1",
+    "method": "rl_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-defocus-s1\\rl_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-defocus-s1",
+    "method": "wiener_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-defocus-s1\\wiener_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-defocus-s1",
+    "method": "rl_tv_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-defocus-s1\\rl_tv_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-defocus-s1",
+    "method": "adaptive_fixed_psf",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-defocus-s1\\adaptive_fixed_psf.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-defocus-s1",
+    "method": "adaptive_no_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-defocus-s1\\adaptive_no_tv.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-defocus-s1",
+    "method": "adaptive_no_stop",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-defocus-s1\\adaptive_no_stop.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-defocus-s1",
+    "method": "adaptive_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-defocus-s1\\adaptive_tv.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-defocus-s1",
+    "method": "adaptive_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-defocus-s1\\adaptive_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-defocus-s1",
+    "method": "docres_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-defocus-s1\\docres_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-defocus-s2",
+    "method": "none",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-defocus-s2\\none.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-defocus-s2",
+    "method": "rl_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-defocus-s2\\rl_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-defocus-s2",
+    "method": "wiener_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-defocus-s2\\wiener_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-defocus-s2",
+    "method": "rl_tv_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-defocus-s2\\rl_tv_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-defocus-s2",
+    "method": "adaptive_fixed_psf",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-defocus-s2\\adaptive_fixed_psf.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-defocus-s2",
+    "method": "adaptive_no_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-defocus-s2\\adaptive_no_tv.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-defocus-s2",
+    "method": "adaptive_no_stop",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-defocus-s2\\adaptive_no_stop.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-defocus-s2",
+    "method": "adaptive_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-defocus-s2\\adaptive_tv.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-defocus-s2",
+    "method": "adaptive_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-defocus-s2\\adaptive_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-defocus-s2",
+    "method": "docres_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-defocus-s2\\docres_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-defocus-s3",
+    "method": "none",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-defocus-s3\\none.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-defocus-s3",
+    "method": "rl_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-defocus-s3\\rl_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-defocus-s3",
+    "method": "wiener_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-defocus-s3\\wiener_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-defocus-s3",
+    "method": "rl_tv_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-defocus-s3\\rl_tv_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-defocus-s3",
+    "method": "adaptive_fixed_psf",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-defocus-s3\\adaptive_fixed_psf.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-defocus-s3",
+    "method": "adaptive_no_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-defocus-s3\\adaptive_no_tv.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-defocus-s3",
+    "method": "adaptive_no_stop",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-defocus-s3\\adaptive_no_stop.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-defocus-s3",
+    "method": "adaptive_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-defocus-s3\\adaptive_tv.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-defocus-s3",
+    "method": "adaptive_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-defocus-s3\\adaptive_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-defocus-s3",
+    "method": "docres_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-defocus-s3\\docres_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-motion-s1",
+    "method": "none",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-motion-s1\\none.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-motion-s1",
+    "method": "rl_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-motion-s1\\rl_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-motion-s1",
+    "method": "wiener_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-motion-s1\\wiener_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-motion-s1",
+    "method": "rl_tv_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-motion-s1\\rl_tv_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-motion-s1",
+    "method": "adaptive_fixed_psf",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-motion-s1\\adaptive_fixed_psf.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-motion-s1",
+    "method": "adaptive_no_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-motion-s1\\adaptive_no_tv.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-motion-s1",
+    "method": "adaptive_no_stop",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-motion-s1\\adaptive_no_stop.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-motion-s1",
+    "method": "adaptive_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-motion-s1\\adaptive_tv.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-motion-s1",
+    "method": "adaptive_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-motion-s1\\adaptive_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-motion-s1",
+    "method": "docres_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-motion-s1\\docres_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-motion-s2",
+    "method": "none",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-motion-s2\\none.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-motion-s2",
+    "method": "rl_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-motion-s2\\rl_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-motion-s2",
+    "method": "wiener_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-motion-s2\\wiener_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-motion-s2",
+    "method": "rl_tv_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-motion-s2\\rl_tv_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-motion-s2",
+    "method": "adaptive_fixed_psf",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-motion-s2\\adaptive_fixed_psf.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-motion-s2",
+    "method": "adaptive_no_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-motion-s2\\adaptive_no_tv.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-motion-s2",
+    "method": "adaptive_no_stop",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-motion-s2\\adaptive_no_stop.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-motion-s2",
+    "method": "adaptive_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-motion-s2\\adaptive_tv.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-motion-s2",
+    "method": "adaptive_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-motion-s2\\adaptive_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-motion-s2",
+    "method": "docres_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-motion-s2\\docres_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-motion-s3",
+    "method": "none",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-motion-s3\\none.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-motion-s3",
+    "method": "rl_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-motion-s3\\rl_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-motion-s3",
+    "method": "wiener_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-motion-s3\\wiener_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-motion-s3",
+    "method": "rl_tv_fixed",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-motion-s3\\rl_tv_fixed.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-motion-s3",
+    "method": "adaptive_fixed_psf",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-motion-s3\\adaptive_fixed_psf.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-motion-s3",
+    "method": "adaptive_no_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-motion-s3\\adaptive_no_tv.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-motion-s3",
+    "method": "adaptive_no_stop",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-motion-s3\\adaptive_no_stop.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-motion-s3",
+    "method": "adaptive_tv",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-motion-s3\\adaptive_tv.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-motion-s3",
+    "method": "adaptive_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-motion-s3\\adaptive_tiled.png"
+  },
+  {
+    "sample_id": "writer1-p02-phone1-motion-s3",
+    "method": "docres_tiled",
+    "path": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\restored\\writer1-p02-phone1-motion-s3\\docres_tiled.png"
+  }
+]

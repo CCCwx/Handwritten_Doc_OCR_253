@@ -1,0 +1,73 @@
+{
+  "cache_key": "1f9e74a2ea4a3224a7d3410591ba725d103d2f0d841f56f04b615b5a4883e706",
+  "reference": [
+    "This page is reserved for the final test of the system.",
+    "Its photograph will not be used to choose parameters.",
+    "A camera can lose focus even when the paper is flat",
+    "Motion may merge two thin strokes into a wider shape",
+    "Read the words minimum, running, clear, and close",
+    "The sample numbers are 204, 517, 860 and 932.",
+    "Does the restored image make the sentence easier to read?",
+    "The measured errors will help us answer that question."
+  ],
+  "predictions": [
+    "In the stage he appeared for the final round of the final . It",
+    "\" It was the struggle and due to much to church presence .",
+    "ITV. 2000s and the first issue was designed in the 1960s . It",
+    "\" It appears very always that there makes them a clear day . It is",
+    "\" It should also provide a maximum journey of the word that it is",
+    "The people makes an exception of the",
+    "\" I should be prepared through much to be more than it",
+    "a little command was not able to have the process of"
+  ],
+  "line_boxes": [
+    [
+      0,
+      24,
+      1344,
+      124
+    ],
+    [
+      0,
+      119,
+      1344,
+      207
+    ],
+    [
+      0,
+      214,
+      1344,
+      313
+    ],
+    [
+      0,
+      323,
+      1344,
+      414
+    ],
+    [
+      0,
+      430,
+      1344,
+      521
+    ],
+    [
+      54,
+      522,
+      992,
+      615
+    ],
+    [
+      0,
+      640,
+      1344,
+      728
+    ],
+    [
+      0,
+      742,
+      1344,
+      831
+    ]
+  ]
+}

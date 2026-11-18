@@ -1,0 +1,168 @@
+{
+  "cache_key": "e0c29b0a60dab070103f4ea2f6a54b825a8660329e359f6fce3a1c7502c32b02",
+  "elapsed_ms": 3263.5179000062635,
+  "diagnostics": {
+    "config": {
+      "method": "adaptive_rl",
+      "psf_kind": "auto",
+      "sigma": null,
+      "motion_length": 7.0,
+      "motion_angle": 0.0,
+      "auto_motion": false,
+      "motion_threshold": 0.17000000000000004,
+      "sigma_scale": 1.761678445692925,
+      "sigma_offset": -0.45211916857158574,
+      "tile_size": null,
+      "tile_overlap": 64,
+      "iterations": 35,
+      "balance": 0.01,
+      "tv_weight": 0,
+      "tolerance": 0.001,
+      "patience": 3,
+      "min_iterations": 5,
+      "iteration_table": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\tuning\\iteration_table_no_tv.json",
+      "docres_repo": null,
+      "docres_python": null,
+      "docres_weights": null,
+      "docres_timeout": 300.0
+    },
+    "warnings": [
+      "No tuned iteration table: using configured iteration cap and residual stopping"
+    ],
+    "analysis": {
+      "laplacian_variance": 0.001327646223435718,
+      "model": "gaussian_edge_spread_heuristic",
+      "calibrated": false,
+      "warnings": [
+        "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+      ],
+      "sigma": 0.5964431486344725,
+      "edge_samples": 512,
+      "confidence": 1.0
+    },
+    "motion_analysis": {
+      "length": 5.0,
+      "angle": 0.0,
+      "spectral_score": 0.17939116060733795,
+      "score_above_median": 0.17966938018798828,
+      "patches": 32,
+      "warnings": [
+        "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+      ]
+    },
+    "selected_psf_kind": "motion",
+    "motion_length": 5.0,
+    "motion_angle": 0.0,
+    "psf_source": "spectral_motion_estimate",
+    "sigma": null,
+    "psf": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.12735849056603774,
+        0.24842767295597482,
+        0.24842767295597484,
+        0.2484276729559749,
+        0.12735849056603774,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "iterations_run": 35,
+    "iteration_cap": 35,
+    "selected_iteration": 35,
+    "residual_mse": [
+      0.000275778626480809,
+      0.00010283544181903166,
+      5.481018180780076e-05,
+      3.519174107465346e-05,
+      2.5227204558153352e-05,
+      1.94054695153724e-05,
+      1.5663731755878292e-05,
+      1.3089814543837803e-05,
+      1.1227802216199518e-05,
+      9.827656468048103e-06,
+      8.742026569551445e-06,
+      7.879006092730677e-06,
+      7.178592420604861e-06,
+      6.600117242403732e-06,
+      6.115140998026812e-06,
+      5.703240576695126e-06,
+      5.349410281741533e-06,
+      5.042402671897416e-06,
+      4.77363789013533e-06,
+      4.536468146159397e-06,
+      4.325670411658739e-06,
+      4.137089435129584e-06,
+      3.967381969840968e-06,
+      3.813830505977093e-06,
+      3.674205588852323e-06,
+      3.5466626551584392e-06,
+      3.429663759203332e-06,
+      3.3219174937420357e-06,
+      3.2223323805545035e-06,
+      3.1299803509817643e-06,
+      3.0440678681145092e-06,
+      2.963912896093362e-06,
+      2.8889263865784983e-06,
+      2.818597286480749e-06,
+      2.7524803138509674e-06
+    ],
+    "stop_reason": "max_iterations",
+    "tv_weight_used": 0,
+    "boundary": "reflect-pad, FFT on padded canvas, crop",
+    "clipping": "final [0,1]"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "dataset": "4 clear + 10 real shadow; 4 pages; 2 writers and 2 phone domains; source hashes saved",
+  "split": {
+    "tuning": [
+      "writer1-p06",
+      "writer1-p07"
+    ],
+    "test": [
+      "writer1-p08",
+      "writer1-p09"
+    ]
+  },
+  "exclusions": "p06/p07 dark image provenance unknown; older p08/p09 shadow variants not primary",
+  "tuning": "4 candidate full configurations, stroke multiplier {6,10}, sigma {1.5,3}; minimize real tuning micro CER, then WER, then paired synthetic PSNR. Fixed baseline is window31,sigma3. Gamma1 in primary; .95 ablation only. No test-based selection.",
+  "methods": [
+    "none",
+    "fixed",
+    "adaptive_only",
+    "adaptive_mask",
+    "no_adaptive_window",
+    "no_mask",
+    "no_color",
+    "gamma_095",
+    "stroke_aware",
+    "docres"
+  ],
+  "test_policy": "All predeclared methods evaluated after frozen config; core four primary, remaining six diagnostic ablations. No post-test parameter/box changes.",
+  "ocr": "Fixed TrOCR local weights, greedy, batch8, max_new_tokens96; no training. Reviewed source-only rectangular line crops shared by methods; not automatic segmentation result.",
+  "pixel_metrics": "Synthetic only for restored/paired PSNR and SSIM; real unregistered N/A. Seven one-factor conditions per clean page, 28 total.",
+  "docres": "Existing prompt/weights; FP16 CUDA, longest side1024, aspect-preserving illumination reconstruction.",
+  "limitations": "Writer, phone, paper and environment covary with split. Ruled paper, holes, some perspective/edge/focus differences; no isolated device-effect claim, no pencil validation."
+}

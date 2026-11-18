@@ -1,0 +1,73 @@
+{
+  "cache_key": "5bab77b5ef87c66fcdd976f852fa184418e1f1097021e6c968a6f24e45170cff",
+  "reference": [
+    "I placed my notebook beside the window this morning",
+    "the small letters should remain separate and easy to read.",
+    "A thin line can disappear when the camera moves.",
+    "the words modern and corner contain narrow stroke.",
+    "Please keep the spaces between every pair of words.",
+    "There are 12 books, 35 notes, and 68 loose pages.",
+    "Can a clear photograph preserve a faint pencil mark?",
+    "We will compare each result with the original page."
+  ],
+  "predictions": [
+    "Mr. Harold very mentioned towards the residence there necessary",
+    "If there should be already someone expensive and only be used to",
+    "MR. Allen became the dangerous centre to ensure over 1 000",
+    "the most modern and seven women were once",
+    "The problems dropped the process to ensure every part of which it",
+    "a Republican man who should be more more good to know that it",
+    "a little woman who should be a photographer person who should not be",
+    "a little man and dangerous people who will be composed except that"
+  ],
+  "line_boxes": [
+    [
+      92,
+      24,
+      1344,
+      118
+    ],
+    [
+      0,
+      151,
+      1344,
+      244
+    ],
+    [
+      74,
+      266,
+      1344,
+      352
+    ],
+    [
+      70,
+      377,
+      1344,
+      462
+    ],
+    [
+      0,
+      467,
+      1344,
+      562
+    ],
+    [
+      0,
+      570,
+      1344,
+      661
+    ],
+    [
+      0,
+      690,
+      1344,
+      784
+    ],
+    [
+      0,
+      805,
+      1344,
+      895
+    ]
+  ]
+}

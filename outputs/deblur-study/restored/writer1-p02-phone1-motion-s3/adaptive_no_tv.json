@@ -1,0 +1,138 @@
+{
+  "cache_key": "dadd5779f666352c3961685c61873ea3efed2936ee4fab5ce65b0c2697e92b15",
+  "elapsed_ms": 3454.4982999941567,
+  "diagnostics": {
+    "config": {
+      "method": "adaptive_rl",
+      "psf_kind": "auto",
+      "sigma": null,
+      "motion_length": 7.0,
+      "motion_angle": 0.0,
+      "auto_motion": false,
+      "motion_threshold": 0.17000000000000004,
+      "sigma_scale": 1.761678445692925,
+      "sigma_offset": -0.45211916857158574,
+      "tile_size": null,
+      "tile_overlap": 64,
+      "iterations": 35,
+      "balance": 0.01,
+      "tv_weight": 0,
+      "tolerance": 0.001,
+      "patience": 3,
+      "min_iterations": 5,
+      "iteration_table": "D:\\Handwritten_Doc_OCR_253\\outputs\\deblur-study\\tuning\\iteration_table_no_tv.json",
+      "docres_repo": null,
+      "docres_python": null,
+      "docres_weights": null,
+      "docres_timeout": 300.0
+    },
+    "warnings": [
+      "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+    ],
+    "analysis": {
+      "laplacian_variance": 0.0006409547013833795,
+      "model": "gaussian_edge_spread_heuristic",
+      "calibrated": false,
+      "warnings": [
+        "Gaussian-only heuristic; validate on tuning pages. Does not identify motion blur."
+      ],
+      "sigma": 0.5702166559006181,
+      "edge_samples": 512,
+      "confidence": 1.0
+    },
+    "motion_analysis": {
+      "length": 13.0,
+      "angle": 170.0,
+      "spectral_score": 0.07808490842580795,
+      "score_above_median": 0.07860874384641647,
+      "patches": 32,
+      "warnings": [
+        "Coarse line-PSF spectral fit; mixed or spatially varying blur may not match"
+      ]
+    },
+    "selected_psf_kind": "gaussian",
+    "psf_source": "gaussian_edge_heuristic_with_configured_calibration",
+    "sigma": 0.5524192235036327,
+    "psf": [
+      [
+        1.0484308553934426e-06,
+        0.00014297018087846392,
+        0.0007358919026896787,
+        0.00014297018087846392,
+        1.0484308553934426e-06
+      ],
+      [
+        0.00014297018087846392,
+        0.01949625243788728,
+        0.10035053613054727,
+        0.01949625243788728,
+        0.00014297018087846392
+      ],
+      [
+        0.0007358919026896787,
+        0.10035053613054727,
+        0.5165213229450539,
+        0.10035053613054727,
+        0.0007358919026896787
+      ],
+      [
+        0.00014297018087846392,
+        0.01949625243788728,
+        0.10035053613054727,
+        0.01949625243788728,
+        0.00014297018087846392
+      ],
+      [
+        1.0484308553934426e-06,
+        0.00014297018087846392,
+        0.0007358919026896787,
+        0.00014297018087846392,
+        1.0484308553934426e-06
+      ]
+    ],
+    "iterations_run": 35,
+    "iteration_cap": 35,
+    "selected_iteration": 35,
+    "residual_mse": [
+      3.279249042223179e-05,
+      8.919668823784843e-06,
+      4.2091565819249085e-06,
+      2.4763950791484596e-06,
+      1.625667828248025e-06,
+      1.138719960013625e-06,
+      8.332885087812648e-07,
+      6.297421566698564e-07,
+      4.880140874116175e-07,
+      3.8592365503891796e-07,
+      3.10333902784656e-07,
+      2.5306403045381926e-07,
+      2.088163143367901e-07,
+      1.7404876376616273e-07,
+      1.46328356563862e-07,
+      1.2394400204727224e-07,
+      1.0566687096295299e-07,
+      9.059767856896448e-08,
+      7.806695387067592e-08,
+      6.756848545337747e-08,
+      5.871403306590678e-08,
+      5.120195529582281e-08,
+      4.479511515919937e-08,
+      3.9305077879680464e-08,
+      3.4580644195121176e-08,
+      3.049941576087165e-08,
+      2.6961511078442576e-08,
+      2.3884827137297975e-08,
+      2.1201426190128585e-08,
+      1.8854751409724672e-08,
+      1.6797460170196103e-08,
+      1.4989722522360184e-08,
+      1.3397873633836398e-08,
+      1.1993338150610383e-08,
+      1.0751765340107729e-08
+    ],
+    "stop_reason": "max_iterations",
+    "tv_weight_used": 0,
+    "boundary": "reflect-pad, FFT on padded canvas, crop",
+    "clipping": "final [0,1]"
+  }
+}

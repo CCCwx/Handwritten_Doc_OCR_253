@@ -5,8 +5,20 @@ __pycache__/
 *.egg-info/
 build/
 dist/
-outputs/
-data/
-weights/
-external/
 .tmp/
+.chart-data-*/
+
+# Keep local Git metadata, credentials and workstation configuration private.
+**/.git/
+.agents/
+.codex/
+.aws/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+id_rsa
+id_ed25519

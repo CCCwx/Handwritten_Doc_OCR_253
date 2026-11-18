@@ -1,0 +1,27 @@
+{
+  "module": "shadow_removal",
+  "method": "docres_deshadow",
+  "input": "D:\\Handwritten_Doc_OCR_253\\outputs\\shadow-development-smoke\\hard.png",
+  "elapsed_ms": 2733.8338999998086,
+  "diagnostics": {
+    "architecture_revision": "d3e3a18c7c7ad10e4615ca2eb6a10f83128d8560",
+    "weights_sha256": "1d6a89d754fe1e58ffd1865eab0ef3f03344798d39197b2d9a77ce4fbc8c02fd",
+    "device": "cuda",
+    "dtype": "torch.float16",
+    "max_side": 256,
+    "task": "deshadowing",
+    "prompt": "upstream 1024x1024 channel dilation 7 and median 21; whole image",
+    "source_note": "Existing community mirror; official OneDrive bytes not independently verified",
+    "memory_policy": "aspect-preserving downscale and illumination reconstruction; no tiling",
+    "input_shape": [
+      844,
+      1159
+    ],
+    "inference_shape": [
+      192,
+      256
+    ],
+    "downscale_factor": 0.22088006902502158,
+    "output_writeback": "FP32 to uint8; upstream FP16 may differ by 1 level"
+  }
+}
