@@ -1,0 +1,34 @@
+{
+  "study": "fixed_V7_Geometry_unseen_physical_pages_existing_shadow_extension",
+  "role": "New to Geometry real-page validation; S has already used/evaluated these pages. Not a fully blind G/S/B test.",
+  "primary_comparison": [
+    "raw",
+    "g"
+  ],
+  "secondary_fixed_branches": [
+    "gs",
+    "gb",
+    "gsb",
+    "gbs"
+  ],
+  "selection": "All 14 real main inputs in the original extension collection, including 4 clear references and 10 shadows; 4 physical pages, 2 author/device groups. Keep original exclusions and superseded versions excluded.",
+  "historical_shadow_roles": {
+    "p06_p07": "S tuning (6 inputs)",
+    "p08_p09": "S original test already scored (8 inputs)"
+  },
+  "data": {
+    "new_photos": 0,
+    "source_commit": "00ddab3dcbc5f4144f8b0bc9ed605deda9c4484b",
+    "download_scope": "14 original main real photos plus original collection/transcripts; no weights, no clone/pull, no excluded old photos"
+  },
+  "freeze": "All 54 numerical sources byte-identical to V7; no tuning, correction, best-branch selection, manual crop/line guides or GT-conditioned routing after seeing results.",
+  "pixel_preparation": "EXIF transpose, RGB, full original frame resized bicubic to maximum side 1280 (rounded dimensions); no legacy source crop, color normalization, native line resampling or synthesized distortion.",
+  "geometry": "New H per input from frozen GeometryModule(default confidence_guided config; aspect_ratio=None), not from old H or manual corners. Its skimage preview warp is discarded; actual G uses unchanged combination_study dense sampler. Skips stay scored.",
+  "geometry_map_estimation_timer": "GeometryModule.run_with_artifacts wall time includes detection, H/canvas setup, its discarded skimage preview warp and diagnostic overlay; not pure detector latency.",
+  "extraction": "Unchanged V7 extract_final on each final rounded RGB8 processed page; independent automatic detection, graph-ownership isolation, conservative whitening and safe gutter slices. Expected count/text never enter algorithm.",
+  "metrics": "Primary whole-page normalized CER/WER joins all refs and all automatic detections in unchanged reading order, including extras/empty/failed outputs. Uncapped. Report all14, clear4, shadow10, per-page, historical S roles and conditions separately. Different captures of a page are correlated.",
+  "diagnostics": "Detected/usable row counts and count errors only until independent visual audit; correct count is not proof of line recall or ink preservation. No manual pixel GT, PSNR or SSIM claims.",
+  "ocr": "Unchanged fixed local TrOCR8files, original recognizer, float32 CPU4, greedy, batch8, max_new_tokens96; exact RGB-key cache only. No OCR feedback used to alter V7.",
+  "timing": "Separate map-estimation (including discarded preview), actual cached-prefix render/restoration, joint extraction, full recognition call and its internal decode/cache/scoring timer. No fabricated per-image decode or whole-system latency.",
+  "limits": "Different text/handwriting/paper/background and real shadow shifts, not new controlled medium/strong perspective or independent writer isolation; physical dimensions unknown, so ratio=None. Already-seen S pages and small 4-page sample limit conclusions."
+}

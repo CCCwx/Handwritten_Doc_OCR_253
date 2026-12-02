@@ -1,0 +1,14 @@
+{
+  "method": "stroke_aware",
+  "window": 31,
+  "smooth_sigma": 3.0,
+  "adaptive_window": true,
+  "protect_text": true,
+  "per_channel": true,
+  "stroke_multiplier": 6.0,
+  "sauvola_k": 0.15,
+  "gamma": 1.0,
+  "percentile": 95.0,
+  "epsilon": 0.0001,
+  "max_gain": 8.0
+}

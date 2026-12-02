@@ -1,0 +1,137 @@
+{
+  "selection_before_new_OCR": true,
+  "same_source_display_window_per_pair": true,
+  "no_contrast_or_ink_edits": true,
+  "resizing": "display-only LANCZOS, identical pair scale",
+  "figure_sha256": "dfd139e3399629b38314e794243d2895c7a6c25c4954d2a4a12ebe84cf615bbe",
+  "cases": [
+    {
+      "self_contained_old_crop": "source-crops/old/g/charles-g03-tilt-strong/line-01.png",
+      "sample_id": "charles-g03-tilt-strong",
+      "method": "g",
+      "row_index": 0,
+      "QA_only_display_window": [
+        90,
+        52,
+        450,
+        143
+      ],
+      "old_crop": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v2-region-20261128/evaluation/g/charles-g03-tilt-strong/line-01.png",
+      "new_crop": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v3-curve-20261129/evaluation/g/charles-g03-tilt-strong/line-01.png",
+      "old_sha256": "c2b80309a84d19f1d99eecd5f21bd6f4927c6bcd7cb443e88747a7a63ae31831",
+      "new_sha256": "7ba11f8b859567d0e70ec4a310a7bfe7c87d5934138da321f56b05ec76672271"
+    },
+    {
+      "self_contained_old_crop": "source-crops/old/g/charles-g03-tilt-strong/line-02.png",
+      "sample_id": "charles-g03-tilt-strong",
+      "method": "g",
+      "row_index": 1,
+      "QA_only_display_window": [
+        90,
+        103,
+        450,
+        194
+      ],
+      "old_crop": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v2-region-20261128/evaluation/g/charles-g03-tilt-strong/line-02.png",
+      "new_crop": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v3-curve-20261129/evaluation/g/charles-g03-tilt-strong/line-02.png",
+      "old_sha256": "c0a0cd04a48f364e1474dcf944fda1755311c2ab6f058644d59680eb2fc0bbf7",
+      "new_sha256": "8559b9a44dceb52cadfaa1144de5a9afa7aa7f1c4f0a874ca2a4f9315968aa64"
+    },
+    {
+      "self_contained_old_crop": "source-crops/old/g/charles-g03-tilt-strong/line-03.png",
+      "sample_id": "charles-g03-tilt-strong",
+      "method": "g",
+      "row_index": 2,
+      "QA_only_display_window": [
+        90,
+        150,
+        450,
+        242
+      ],
+      "old_crop": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v2-region-20261128/evaluation/g/charles-g03-tilt-strong/line-03.png",
+      "new_crop": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v3-curve-20261129/evaluation/g/charles-g03-tilt-strong/line-03.png",
+      "old_sha256": "4a2997293c10e12d7c6426c89bdadc6ad52f190e541026e5821ba403abf53357",
+      "new_sha256": "104ccea42a1d8f6c295dd79cc8acc27ab93f96e64aa87b1614455b0f711f3a2b"
+    },
+    {
+      "self_contained_old_crop": "source-crops/old/g/charles-g03-tilt-strong/line-04.png",
+      "sample_id": "charles-g03-tilt-strong",
+      "method": "g",
+      "row_index": 3,
+      "QA_only_display_window": [
+        90,
+        197,
+        450,
+        257
+      ],
+      "old_crop": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v2-region-20261128/evaluation/g/charles-g03-tilt-strong/line-04.png",
+      "new_crop": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v3-curve-20261129/evaluation/g/charles-g03-tilt-strong/line-04.png",
+      "old_sha256": "555dfa18ebc0c585d0352fdd03d99aee1f5588090c11c5baf1f9dada2d405b43",
+      "new_sha256": "ea7710dc80e23dfd9b88b7d2663eb408de96d2ceac5541d7b303f908a13c4c86"
+    },
+    {
+      "self_contained_old_crop": "source-crops/old/g/charles-g03-tilt-strong/line-05.png",
+      "sample_id": "charles-g03-tilt-strong",
+      "method": "g",
+      "row_index": 4,
+      "QA_only_display_window": [
+        90,
+        234,
+        450,
+        300
+      ],
+      "old_crop": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v2-region-20261128/evaluation/g/charles-g03-tilt-strong/line-05.png",
+      "new_crop": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v3-curve-20261129/evaluation/g/charles-g03-tilt-strong/line-05.png",
+      "old_sha256": "8a678e3726541e999c1cb76a981d8e386027d8c86e060cba9c8425192ae73901",
+      "new_sha256": "f91938a2d5b7811ed1fd56932a895b16e67672332c779f70646456307fdebfa1"
+    },
+    {
+      "self_contained_old_crop": "source-crops/old/gsb/charles-g03-tilt-strong/line-01.png",
+      "sample_id": "charles-g03-tilt-strong",
+      "method": "gsb",
+      "row_index": 0,
+      "QA_only_display_window": [
+        90,
+        52,
+        450,
+        143
+      ],
+      "old_crop": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v2-region-20261128/evaluation/gsb/charles-g03-tilt-strong/line-01.png",
+      "new_crop": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v3-curve-20261129/evaluation/gsb/charles-g03-tilt-strong/line-01.png",
+      "old_sha256": "222085ff759f4e4aa403ec7e2e530189994dc09033992b1c6b8db39b94e668a5",
+      "new_sha256": "7b6e5a2a04c74773f6fa1664b0bc67ad1c2250b84c8c56448e9b1e4c87b566e0"
+    },
+    {
+      "self_contained_old_crop": "source-crops/old/gb/charles-g02-tilt-medium/line-03.png",
+      "sample_id": "charles-g02-tilt-medium",
+      "method": "gb",
+      "row_index": 2,
+      "QA_only_display_window": [
+        10,
+        97,
+        370,
+        185
+      ],
+      "old_crop": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v2-region-20261128/evaluation/gb/charles-g02-tilt-medium/line-03.png",
+      "new_crop": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v3-curve-20261129/evaluation/gb/charles-g02-tilt-medium/line-03.png",
+      "old_sha256": "6b1bf2ccc9360e3bf9d3c986306ae59e50a7d54f9a83043607267a7f59b59c90",
+      "new_sha256": "38c5df6d69b03d05e69b75a21dcf1a5130eb7a91a55f70827910090323da9c86"
+    },
+    {
+      "self_contained_old_crop": "source-crops/old/gsb/charles-g02-tilt-medium/line-03.png",
+      "sample_id": "charles-g02-tilt-medium",
+      "method": "gsb",
+      "row_index": 2,
+      "QA_only_display_window": [
+        10,
+        97,
+        370,
+        165
+      ],
+      "old_crop": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v2-region-20261128/evaluation/gsb/charles-g02-tilt-medium/line-03.png",
+      "new_crop": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v3-curve-20261129/evaluation/gsb/charles-g02-tilt-medium/line-03.png",
+      "old_sha256": "f7d39b532078fd28522d83f1f06a50d225f353616730ef5ad567512f8ea8b1ab",
+      "new_sha256": "4701c5a1a4d555fdee0db7dd6af758947320e1f807e1c04dfdc3713052f3e543"
+    }
+  ]
+}

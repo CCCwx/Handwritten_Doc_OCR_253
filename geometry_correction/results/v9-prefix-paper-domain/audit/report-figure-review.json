@@ -1,0 +1,45 @@
+{
+  "status": "passed",
+  "checked_utc": "2026-12-01T19:25:32.161765+00:00",
+  "reviewer": "root",
+  "report_sha256": "2113930c9c2d6345472190cc35f487321b807a945166bab976ef595577e4236c",
+  "figures": [
+    {
+      "path": "figures/01-legacy_real11-cer.png",
+      "sha256": "f69b4c06ff4c3c523ed01bb35a5b7ef73824fd3846c4a202ea0d509cb32c5987"
+    },
+    {
+      "path": "figures/02-extension_real14-cer.png",
+      "sha256": "4c80355ee671c21acd213c4f074dc4be95edbb8e57e6e2773b2c4ecd6cb9fd0c"
+    },
+    {
+      "path": "figures/03-mixed3-cer.png",
+      "sha256": "db97bd8d5bdea29767630b0f868b3c1ec092a20a2a073fc602c55630ee234a2e"
+    },
+    {
+      "path": "figures/04-p09-prefix.png",
+      "sha256": "df6561ee69bb8439ab694bae1067f0330fe642810e488ed31b3dfa253fcc2324"
+    },
+    {
+      "path": "figures/05-S-full-proposals.png",
+      "sha256": "573e284af8125982f74dced0db245e55d89775219bc90acdd37004dbd63375d3"
+    },
+    {
+      "path": "figures/06-S-all-current-crops.png",
+      "sha256": "5f4b6f9d48758a3f89788144b64bbd1be307f692a2faf68b4d5fd65d4d9f6636"
+    },
+    {
+      "path": "figures/07-old-I-deep-guards.png",
+      "sha256": "4a4a9ea9dbc565a48ad94de628e20cd04f5e8dea39e1c028e9572d072bd04144"
+    }
+  ],
+  "all_seven_actual_images_viewed": true,
+  "browser_render_checked": false,
+  "notes": [
+    "All three charts visibly separate development cohorts and match saved normalized CER, including mixed G/GB regressions. Labels and legends are visible.",
+    "p09 soft Raw first-crop comparison visibly restores The; full-width input context is separate from automatic crops.",
+    "Full proposal frames show p08 clear GS 9 to 8 and p09 clear GBS 11 to 8 without hiding lower frame. Both complete current crop sequences contain eight numbered body rows; holes and some peripheral clutter remain visible.",
+    "Old I and dark-page first/last guards are shown as actual before/after crops. p09 deep hole/clutter remains visible.",
+    "Image inspection does not establish pixel-level ink ground truth or generalization."
+  ]
+}

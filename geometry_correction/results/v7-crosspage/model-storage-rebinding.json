@@ -1,0 +1,33 @@
+{
+  "created_utc": "2026-11-30T06:45:50.993580+00:00",
+  "original_model_path": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/weights/trocr",
+  "actual_model_path": "/private/tmp/ece253-crosspage-v7-local-model",
+  "changed_fields": [
+    "ocr.path"
+  ],
+  "original_historical_run_sha256": "70e72fe2bdec19e8929e2fd5ed8e198251160e39b369f5e4732ca46c2ba42c00",
+  "rebound_historical_run_sha256": "462b0ac78907df6384d066bab19213d10d5279bf56bdca86e6b43a8d217648f4",
+  "model_files_sha256": {
+    "config.json": "4c779f24e063c437c3dafd5b2e6c9f59f2fa2bd1dbb4ae6a30153bbbbf19e647",
+    "generation_config.json": "41149cdcffec4d657f32dfcddd9b208037f01286c9e07945c724908c58ed0193",
+    "merges.txt": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+    "model.safetensors": "25a40cddc7e6120140a3d5b9e3dd3878a92ada7b4f312953ab22edc19c2a5acc",
+    "preprocessor_config.json": "2fcc0da9466ee00be0403b26027373039e032820ebac409e207b32e52e52119d",
+    "special_tokens_map.json": "c611b1f7d416eb001ee4f293d903ea8c88e703463f1d403f1866a0352743fd00",
+    "tokenizer_config.json": "5a1356884c6ae736a621841535264ba7c5bebd52f169258add2c48fcbb32d50a",
+    "vocab.json": "06b4d46c8e752d410213d9548eb27a54db70fda0319b6271fb8d59dead5e1cab"
+  },
+  "actual_file_read_paths": {
+    "config.json": "/private/tmp/ece253-crosspage-v7-local-model/config.json",
+    "generation_config.json": "/private/tmp/ece253-crosspage-v7-local-model/generation_config.json",
+    "merges.txt": "/private/tmp/ece253-crosspage-v7-local-model/merges.txt",
+    "model.safetensors": "/private/tmp/ece253-raw-prefix-model-storage-d1nsvtjw/model.safetensors",
+    "preprocessor_config.json": "/private/tmp/ece253-crosspage-v7-local-model/preprocessor_config.json",
+    "special_tokens_map.json": "/private/tmp/ece253-crosspage-v7-local-model/special_tokens_map.json",
+    "tokenizer_config.json": "/private/tmp/ece253-crosspage-v7-local-model/tokenizer_config.json",
+    "vocab.json": "/private/tmp/ece253-crosspage-v7-local-model/vocab.json"
+  },
+  "historical_cache_sha256": "2890c4ed54fc5091c3c84ddeabd50f3de33f0b94bde43d11f9ee7ee2b837238a",
+  "reason": "Byte-identical local storage replaces an I/O-blocked dataless read; no weight/code/decoder/GT/crop change. Actual model path is reported, not disguised.",
+  "recovery_receipt_sha256": "6f9590390e53ef8f742f3b75a6a2446b0185f3ddc4a79f697000206fec5ba826"
+}

@@ -1,0 +1,4376 @@
+{
+  "record_deltas": [
+    {
+      "sample_id": "charles-g01-clear",
+      "method": "raw",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g01-clear",
+      "method": "g",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g01-clear",
+      "method": "gs",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g01-clear",
+      "method": "gb",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g01-clear",
+      "method": "gsb",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g01-clear",
+      "method": "gbs",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g01-front",
+      "method": "raw",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g01-front",
+      "method": "g",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g01-front",
+      "method": "gs",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g01-front",
+      "method": "gb",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g01-front",
+      "method": "gsb",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g01-front",
+      "method": "gbs",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium",
+      "method": "raw",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium",
+      "method": "g",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium",
+      "method": "gs",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium",
+      "method": "gb",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium",
+      "method": "gsb",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium",
+      "method": "gbs",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g01-tilt-strong",
+      "method": "raw",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g01-tilt-strong",
+      "method": "g",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g01-tilt-strong",
+      "method": "gs",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g01-tilt-strong",
+      "method": "gb",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g01-tilt-strong",
+      "method": "gsb",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g01-tilt-strong",
+      "method": "gbs",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g02-clear",
+      "method": "raw",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g02-clear",
+      "method": "g",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g02-clear",
+      "method": "gs",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g02-clear",
+      "method": "gb",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g02-clear",
+      "method": "gsb",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g02-clear",
+      "method": "gbs",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g02-front",
+      "method": "raw",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g02-front",
+      "method": "g",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g02-front",
+      "method": "gs",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g02-front",
+      "method": "gb",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g02-front",
+      "method": "gsb",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g02-front",
+      "method": "gbs",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium",
+      "method": "raw",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium",
+      "method": "g",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium",
+      "method": "gs",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium",
+      "method": "gb",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium",
+      "method": "gsb",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium",
+      "method": "gbs",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g03-clear",
+      "method": "raw",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g03-clear",
+      "method": "g",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g03-clear",
+      "method": "gs",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g03-clear",
+      "method": "gb",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g03-clear",
+      "method": "gsb",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g03-clear",
+      "method": "gbs",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g03-front",
+      "method": "raw",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g03-front",
+      "method": "g",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g03-front",
+      "method": "gs",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g03-front",
+      "method": "gb",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g03-front",
+      "method": "gsb",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g03-front",
+      "method": "gbs",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium",
+      "method": "raw",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium",
+      "method": "g",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium",
+      "method": "gs",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium",
+      "method": "gb",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium",
+      "method": "gsb",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium",
+      "method": "gbs",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g03-tilt-strong",
+      "method": "raw",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g03-tilt-strong",
+      "method": "g",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g03-tilt-strong",
+      "method": "gs",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g03-tilt-strong",
+      "method": "gb",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g03-tilt-strong",
+      "method": "gsb",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g03-tilt-strong",
+      "method": "gbs",
+      "cohort": "legacy_real11",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium-added-mixed",
+      "method": "raw",
+      "cohort": "mixed3",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium-added-mixed",
+      "method": "g",
+      "cohort": "mixed3",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium-added-mixed",
+      "method": "gs",
+      "cohort": "mixed3",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium-added-mixed",
+      "method": "gb",
+      "cohort": "mixed3",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium-added-mixed",
+      "method": "gsb",
+      "cohort": "mixed3",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium-added-mixed",
+      "method": "gbs",
+      "cohort": "mixed3",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium-added-mixed",
+      "method": "raw",
+      "cohort": "mixed3",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium-added-mixed",
+      "method": "g",
+      "cohort": "mixed3",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium-added-mixed",
+      "method": "gs",
+      "cohort": "mixed3",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium-added-mixed",
+      "method": "gb",
+      "cohort": "mixed3",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium-added-mixed",
+      "method": "gsb",
+      "cohort": "mixed3",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium-added-mixed",
+      "method": "gbs",
+      "cohort": "mixed3",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium-added-mixed",
+      "method": "raw",
+      "cohort": "mixed3",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium-added-mixed",
+      "method": "g",
+      "cohort": "mixed3",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium-added-mixed",
+      "method": "gs",
+      "cohort": "mixed3",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium-added-mixed",
+      "method": "gb",
+      "cohort": "mixed3",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium-added-mixed",
+      "method": "gsb",
+      "cohort": "mixed3",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium-added-mixed",
+      "method": "gbs",
+      "cohort": "mixed3",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p06-clear",
+      "method": "raw",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p06-clear",
+      "method": "g",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p06-clear",
+      "method": "gs",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p06-clear",
+      "method": "gb",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p06-clear",
+      "method": "gsb",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p06-clear",
+      "method": "gbs",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p06-shadow-soft",
+      "method": "raw",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p06-shadow-soft",
+      "method": "g",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p06-shadow-soft",
+      "method": "gs",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p06-shadow-soft",
+      "method": "gb",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p06-shadow-soft",
+      "method": "gsb",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p06-shadow-soft",
+      "method": "gbs",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p06-shadow-hard",
+      "method": "raw",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p06-shadow-hard",
+      "method": "g",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p06-shadow-hard",
+      "method": "gs",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p06-shadow-hard",
+      "method": "gb",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p06-shadow-hard",
+      "method": "gsb",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p06-shadow-hard",
+      "method": "gbs",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p07-clear",
+      "method": "raw",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p07-clear",
+      "method": "g",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p07-clear",
+      "method": "gs",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p07-clear",
+      "method": "gb",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p07-clear",
+      "method": "gsb",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p07-clear",
+      "method": "gbs",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p07-shadow-soft",
+      "method": "raw",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p07-shadow-soft",
+      "method": "g",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p07-shadow-soft",
+      "method": "gs",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p07-shadow-soft",
+      "method": "gb",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p07-shadow-soft",
+      "method": "gsb",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p07-shadow-soft",
+      "method": "gbs",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p07-shadow-hard",
+      "method": "raw",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p07-shadow-hard",
+      "method": "g",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p07-shadow-hard",
+      "method": "gs",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p07-shadow-hard",
+      "method": "gb",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p07-shadow-hard",
+      "method": "gsb",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p07-shadow-hard",
+      "method": "gbs",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p08-clear",
+      "method": "raw",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p08-clear",
+      "method": "g",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p08-clear",
+      "method": "gs",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p08-clear",
+      "method": "gb",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p08-clear",
+      "method": "gsb",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p08-clear",
+      "method": "gbs",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p08-shadow-soft",
+      "method": "raw",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p08-shadow-soft",
+      "method": "g",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p08-shadow-soft",
+      "method": "gs",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p08-shadow-soft",
+      "method": "gb",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p08-shadow-soft",
+      "method": "gsb",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p08-shadow-soft",
+      "method": "gbs",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": true,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p08-shadow-hard",
+      "method": "raw",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p08-shadow-hard",
+      "method": "g",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p08-shadow-hard",
+      "method": "gs",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p08-shadow-hard",
+      "method": "gb",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p08-shadow-hard",
+      "method": "gsb",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p08-shadow-hard",
+      "method": "gbs",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p08-shadow-hard-dark",
+      "method": "raw",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p08-shadow-hard-dark",
+      "method": "g",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p08-shadow-hard-dark",
+      "method": "gs",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p08-shadow-hard-dark",
+      "method": "gb",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p08-shadow-hard-dark",
+      "method": "gsb",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p08-shadow-hard-dark",
+      "method": "gbs",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p09-clear",
+      "method": "raw",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p09-clear",
+      "method": "g",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p09-clear",
+      "method": "gs",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p09-clear",
+      "method": "gb",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p09-clear",
+      "method": "gsb",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p09-clear",
+      "method": "gbs",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p09-shadow-soft",
+      "method": "raw",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p09-shadow-soft",
+      "method": "g",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p09-shadow-soft",
+      "method": "gs",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": -44,
+        "word_errors": -8,
+        "cer": -0.09166666666666666,
+        "wer": -0.09638554216867469,
+        "raw_cer": -0.08775510204081631,
+        "raw_wer": -0.08433734939759041,
+        "detected_line_count": -1,
+        "usable_crop_count": -1
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": true,
+      "prediction_changed": true
+    },
+    {
+      "sample_id": "writer1-p09-shadow-soft",
+      "method": "gb",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p09-shadow-soft",
+      "method": "gsb",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p09-shadow-soft",
+      "method": "gbs",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": -6,
+        "word_errors": -1,
+        "cer": -0.012499999999999997,
+        "wer": -0.012048192771084348,
+        "raw_cer": -0.004081632653061232,
+        "raw_wer": 0.0,
+        "detected_line_count": -1,
+        "usable_crop_count": -1
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": true,
+      "prediction_changed": true
+    },
+    {
+      "sample_id": "writer1-p09-shadow-hard",
+      "method": "raw",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p09-shadow-hard",
+      "method": "g",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p09-shadow-hard",
+      "method": "gs",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p09-shadow-hard",
+      "method": "gb",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p09-shadow-hard",
+      "method": "gsb",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p09-shadow-hard",
+      "method": "gbs",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p09-shadow-hard-dark",
+      "method": "raw",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p09-shadow-hard-dark",
+      "method": "g",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p09-shadow-hard-dark",
+      "method": "gs",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p09-shadow-hard-dark",
+      "method": "gb",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p09-shadow-hard-dark",
+      "method": "gsb",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    },
+    {
+      "sample_id": "writer1-p09-shadow-hard-dark",
+      "method": "gbs",
+      "cohort": "extension_real14",
+      "delta": {
+        "char_errors": 0,
+        "word_errors": 0,
+        "cer": 0.0,
+        "wer": 0.0,
+        "raw_cer": 0.0,
+        "raw_wer": 0.0,
+        "detected_line_count": 0,
+        "usable_crop_count": 0
+      },
+      "primary_regression": false,
+      "raw_metric_regression": false,
+      "crop_keys_changed": false,
+      "prediction_changed": false
+    }
+  ],
+  "role": "Seven-page development regression; three main cohorts never pooled",
+  "summary": [
+    {
+      "subset": "legacy_real11",
+      "method": "raw",
+      "before": {
+        "char_errors": 125,
+        "char_count": 4044,
+        "word_errors": 54,
+        "word_count": 726,
+        "cer": 0.030909990108803166,
+        "wer": 0.0743801652892562
+      },
+      "after": {
+        "char_errors": 125,
+        "char_count": 4044,
+        "word_errors": 54,
+        "word_count": 726,
+        "cer": 0.030909990108803166,
+        "wer": 0.0743801652892562
+      },
+      "reference_rows": 92,
+      "before_rows": 92,
+      "after_rows": 92,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 11,
+      "worse": 0
+    },
+    {
+      "subset": "legacy_real11",
+      "method": "g",
+      "before": {
+        "char_errors": 37,
+        "char_count": 4044,
+        "word_errors": 22,
+        "word_count": 726,
+        "cer": 0.009149357072205737,
+        "wer": 0.030303030303030304
+      },
+      "after": {
+        "char_errors": 37,
+        "char_count": 4044,
+        "word_errors": 22,
+        "word_count": 726,
+        "cer": 0.009149357072205737,
+        "wer": 0.030303030303030304
+      },
+      "reference_rows": 92,
+      "before_rows": 92,
+      "after_rows": 92,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 11,
+      "worse": 0
+    },
+    {
+      "subset": "legacy_real11",
+      "method": "gs",
+      "before": {
+        "char_errors": 34,
+        "char_count": 4044,
+        "word_errors": 23,
+        "word_count": 726,
+        "cer": 0.008407517309594461,
+        "wer": 0.03168044077134986
+      },
+      "after": {
+        "char_errors": 34,
+        "char_count": 4044,
+        "word_errors": 23,
+        "word_count": 726,
+        "cer": 0.008407517309594461,
+        "wer": 0.03168044077134986
+      },
+      "reference_rows": 92,
+      "before_rows": 92,
+      "after_rows": 92,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 11,
+      "worse": 0
+    },
+    {
+      "subset": "legacy_real11",
+      "method": "gb",
+      "before": {
+        "char_errors": 38,
+        "char_count": 4044,
+        "word_errors": 24,
+        "word_count": 726,
+        "cer": 0.009396636993076163,
+        "wer": 0.03305785123966942
+      },
+      "after": {
+        "char_errors": 38,
+        "char_count": 4044,
+        "word_errors": 24,
+        "word_count": 726,
+        "cer": 0.009396636993076163,
+        "wer": 0.03305785123966942
+      },
+      "reference_rows": 92,
+      "before_rows": 92,
+      "after_rows": 92,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 11,
+      "worse": 0
+    },
+    {
+      "subset": "legacy_real11",
+      "method": "gsb",
+      "before": {
+        "char_errors": 39,
+        "char_count": 4044,
+        "word_errors": 23,
+        "word_count": 726,
+        "cer": 0.009643916913946587,
+        "wer": 0.03168044077134986
+      },
+      "after": {
+        "char_errors": 39,
+        "char_count": 4044,
+        "word_errors": 23,
+        "word_count": 726,
+        "cer": 0.009643916913946587,
+        "wer": 0.03168044077134986
+      },
+      "reference_rows": 92,
+      "before_rows": 92,
+      "after_rows": 92,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 11,
+      "worse": 0
+    },
+    {
+      "subset": "legacy_real11",
+      "method": "gbs",
+      "before": {
+        "char_errors": 39,
+        "char_count": 4044,
+        "word_errors": 23,
+        "word_count": 726,
+        "cer": 0.009643916913946587,
+        "wer": 0.03168044077134986
+      },
+      "after": {
+        "char_errors": 39,
+        "char_count": 4044,
+        "word_errors": 23,
+        "word_count": 726,
+        "cer": 0.009643916913946587,
+        "wer": 0.03168044077134986
+      },
+      "reference_rows": 92,
+      "before_rows": 92,
+      "after_rows": 92,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 11,
+      "worse": 0
+    },
+    {
+      "subset": "extension_real14",
+      "method": "raw",
+      "before": {
+        "char_errors": 169,
+        "char_count": 6449,
+        "word_errors": 81,
+        "word_count": 1147,
+        "cer": 0.026205613273375717,
+        "wer": 0.07061900610287707
+      },
+      "after": {
+        "char_errors": 169,
+        "char_count": 6449,
+        "word_errors": 81,
+        "word_count": 1147,
+        "cer": 0.026205613273375717,
+        "wer": 0.07061900610287707
+      },
+      "reference_rows": 127,
+      "before_rows": 127,
+      "after_rows": 127,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 14,
+      "worse": 0
+    },
+    {
+      "subset": "extension_real14",
+      "method": "g",
+      "before": {
+        "char_errors": 169,
+        "char_count": 6449,
+        "word_errors": 81,
+        "word_count": 1147,
+        "cer": 0.026205613273375717,
+        "wer": 0.07061900610287707
+      },
+      "after": {
+        "char_errors": 169,
+        "char_count": 6449,
+        "word_errors": 81,
+        "word_count": 1147,
+        "cer": 0.026205613273375717,
+        "wer": 0.07061900610287707
+      },
+      "reference_rows": 127,
+      "before_rows": 127,
+      "after_rows": 127,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 14,
+      "worse": 0
+    },
+    {
+      "subset": "extension_real14",
+      "method": "gs",
+      "before": {
+        "char_errors": 189,
+        "char_count": 6449,
+        "word_errors": 85,
+        "word_count": 1147,
+        "cer": 0.029306869282059233,
+        "wer": 0.07410636442894507
+      },
+      "after": {
+        "char_errors": 145,
+        "char_count": 6449,
+        "word_errors": 77,
+        "word_count": 1147,
+        "cer": 0.0224841060629555,
+        "wer": 0.06713164777680906
+      },
+      "reference_rows": 127,
+      "before_rows": 129,
+      "after_rows": 128,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 1,
+      "same": 13,
+      "worse": 0
+    },
+    {
+      "subset": "extension_real14",
+      "method": "gb",
+      "before": {
+        "char_errors": 146,
+        "char_count": 6449,
+        "word_errors": 74,
+        "word_count": 1147,
+        "cer": 0.022639168863389673,
+        "wer": 0.06451612903225806
+      },
+      "after": {
+        "char_errors": 146,
+        "char_count": 6449,
+        "word_errors": 74,
+        "word_count": 1147,
+        "cer": 0.022639168863389673,
+        "wer": 0.06451612903225806
+      },
+      "reference_rows": 127,
+      "before_rows": 127,
+      "after_rows": 127,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 14,
+      "worse": 0
+    },
+    {
+      "subset": "extension_real14",
+      "method": "gsb",
+      "before": {
+        "char_errors": 117,
+        "char_count": 6449,
+        "word_errors": 68,
+        "word_count": 1147,
+        "cer": 0.018142347650798574,
+        "wer": 0.05928509154315606
+      },
+      "after": {
+        "char_errors": 117,
+        "char_count": 6449,
+        "word_errors": 68,
+        "word_count": 1147,
+        "cer": 0.018142347650798574,
+        "wer": 0.05928509154315606
+      },
+      "reference_rows": 127,
+      "before_rows": 127,
+      "after_rows": 127,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 14,
+      "worse": 0
+    },
+    {
+      "subset": "extension_real14",
+      "method": "gbs",
+      "before": {
+        "char_errors": 365,
+        "char_count": 6449,
+        "word_errors": 114,
+        "word_count": 1147,
+        "cer": 0.05659792215847418,
+        "wer": 0.0993897122929381
+      },
+      "after": {
+        "char_errors": 359,
+        "char_count": 6449,
+        "word_errors": 113,
+        "word_count": 1147,
+        "cer": 0.055667545355869125,
+        "wer": 0.0985178727114211
+      },
+      "reference_rows": 127,
+      "before_rows": 132,
+      "after_rows": 131,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 1,
+      "same": 13,
+      "worse": 0
+    },
+    {
+      "subset": "mixed3",
+      "method": "raw",
+      "before": {
+        "char_errors": 737,
+        "char_count": 1103,
+        "word_errors": 166,
+        "word_count": 199,
+        "cer": 0.6681776971894833,
+        "wer": 0.8341708542713567
+      },
+      "after": {
+        "char_errors": 737,
+        "char_count": 1103,
+        "word_errors": 166,
+        "word_count": 199,
+        "cer": 0.6681776971894833,
+        "wer": 0.8341708542713567
+      },
+      "reference_rows": 25,
+      "before_rows": 20,
+      "after_rows": 20,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 3,
+      "worse": 0
+    },
+    {
+      "subset": "mixed3",
+      "method": "g",
+      "before": {
+        "char_errors": 681,
+        "char_count": 1103,
+        "word_errors": 161,
+        "word_count": 199,
+        "cer": 0.6174070716228468,
+        "wer": 0.8090452261306532
+      },
+      "after": {
+        "char_errors": 681,
+        "char_count": 1103,
+        "word_errors": 161,
+        "word_count": 199,
+        "cer": 0.6174070716228468,
+        "wer": 0.8090452261306532
+      },
+      "reference_rows": 25,
+      "before_rows": 25,
+      "after_rows": 25,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 3,
+      "worse": 0
+    },
+    {
+      "subset": "mixed3",
+      "method": "gs",
+      "before": {
+        "char_errors": 176,
+        "char_count": 1103,
+        "word_errors": 51,
+        "word_count": 199,
+        "cer": 0.15956482320942883,
+        "wer": 0.2562814070351759
+      },
+      "after": {
+        "char_errors": 176,
+        "char_count": 1103,
+        "word_errors": 51,
+        "word_count": 199,
+        "cer": 0.15956482320942883,
+        "wer": 0.2562814070351759
+      },
+      "reference_rows": 25,
+      "before_rows": 25,
+      "after_rows": 25,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 3,
+      "worse": 0
+    },
+    {
+      "subset": "mixed3",
+      "method": "gb",
+      "before": {
+        "char_errors": 343,
+        "char_count": 1103,
+        "word_errors": 89,
+        "word_count": 199,
+        "cer": 0.3109700815956482,
+        "wer": 0.4472361809045226
+      },
+      "after": {
+        "char_errors": 343,
+        "char_count": 1103,
+        "word_errors": 89,
+        "word_count": 199,
+        "cer": 0.3109700815956482,
+        "wer": 0.4472361809045226
+      },
+      "reference_rows": 25,
+      "before_rows": 25,
+      "after_rows": 25,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 3,
+      "worse": 0
+    },
+    {
+      "subset": "mixed3",
+      "method": "gsb",
+      "before": {
+        "char_errors": 147,
+        "char_count": 1103,
+        "word_errors": 45,
+        "word_count": 199,
+        "cer": 0.13327289211242066,
+        "wer": 0.22613065326633167
+      },
+      "after": {
+        "char_errors": 147,
+        "char_count": 1103,
+        "word_errors": 45,
+        "word_count": 199,
+        "cer": 0.13327289211242066,
+        "wer": 0.22613065326633167
+      },
+      "reference_rows": 25,
+      "before_rows": 25,
+      "after_rows": 25,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 3,
+      "worse": 0
+    },
+    {
+      "subset": "mixed3",
+      "method": "gbs",
+      "before": {
+        "char_errors": 150,
+        "char_count": 1103,
+        "word_errors": 45,
+        "word_count": 199,
+        "cer": 0.1359927470534905,
+        "wer": 0.22613065326633167
+      },
+      "after": {
+        "char_errors": 150,
+        "char_count": 1103,
+        "word_errors": 45,
+        "word_count": 199,
+        "cer": 0.1359927470534905,
+        "wer": 0.22613065326633167
+      },
+      "reference_rows": 25,
+      "before_rows": 25,
+      "after_rows": 25,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 3,
+      "worse": 0
+    },
+    {
+      "subset": "legacy_five_tilts",
+      "method": "raw",
+      "before": {
+        "char_errors": 113,
+        "char_count": 1838,
+        "word_errors": 44,
+        "word_count": 328,
+        "cer": 0.06147986942328618,
+        "wer": 0.13414634146341464
+      },
+      "after": {
+        "char_errors": 113,
+        "char_count": 1838,
+        "word_errors": 44,
+        "word_count": 328,
+        "cer": 0.06147986942328618,
+        "wer": 0.13414634146341464
+      },
+      "reference_rows": 42,
+      "before_rows": 42,
+      "after_rows": 42,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 5,
+      "worse": 0
+    },
+    {
+      "subset": "legacy_five_tilts",
+      "method": "g",
+      "before": {
+        "char_errors": 22,
+        "char_count": 1838,
+        "word_errors": 10,
+        "word_count": 328,
+        "cer": 0.011969532100108813,
+        "wer": 0.03048780487804878
+      },
+      "after": {
+        "char_errors": 22,
+        "char_count": 1838,
+        "word_errors": 10,
+        "word_count": 328,
+        "cer": 0.011969532100108813,
+        "wer": 0.03048780487804878
+      },
+      "reference_rows": 42,
+      "before_rows": 42,
+      "after_rows": 42,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 5,
+      "worse": 0
+    },
+    {
+      "subset": "legacy_five_tilts",
+      "method": "gs",
+      "before": {
+        "char_errors": 17,
+        "char_count": 1838,
+        "word_errors": 11,
+        "word_count": 328,
+        "cer": 0.009249183895538629,
+        "wer": 0.03353658536585366
+      },
+      "after": {
+        "char_errors": 17,
+        "char_count": 1838,
+        "word_errors": 11,
+        "word_count": 328,
+        "cer": 0.009249183895538629,
+        "wer": 0.03353658536585366
+      },
+      "reference_rows": 42,
+      "before_rows": 42,
+      "after_rows": 42,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 5,
+      "worse": 0
+    },
+    {
+      "subset": "legacy_five_tilts",
+      "method": "gb",
+      "before": {
+        "char_errors": 21,
+        "char_count": 1838,
+        "word_errors": 11,
+        "word_count": 328,
+        "cer": 0.011425462459194777,
+        "wer": 0.03353658536585366
+      },
+      "after": {
+        "char_errors": 21,
+        "char_count": 1838,
+        "word_errors": 11,
+        "word_count": 328,
+        "cer": 0.011425462459194777,
+        "wer": 0.03353658536585366
+      },
+      "reference_rows": 42,
+      "before_rows": 42,
+      "after_rows": 42,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 5,
+      "worse": 0
+    },
+    {
+      "subset": "legacy_five_tilts",
+      "method": "gsb",
+      "before": {
+        "char_errors": 24,
+        "char_count": 1838,
+        "word_errors": 13,
+        "word_count": 328,
+        "cer": 0.013057671381936888,
+        "wer": 0.039634146341463415
+      },
+      "after": {
+        "char_errors": 24,
+        "char_count": 1838,
+        "word_errors": 13,
+        "word_count": 328,
+        "cer": 0.013057671381936888,
+        "wer": 0.039634146341463415
+      },
+      "reference_rows": 42,
+      "before_rows": 42,
+      "after_rows": 42,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 5,
+      "worse": 0
+    },
+    {
+      "subset": "legacy_five_tilts",
+      "method": "gbs",
+      "before": {
+        "char_errors": 21,
+        "char_count": 1838,
+        "word_errors": 12,
+        "word_count": 328,
+        "cer": 0.011425462459194777,
+        "wer": 0.036585365853658534
+      },
+      "after": {
+        "char_errors": 21,
+        "char_count": 1838,
+        "word_errors": 12,
+        "word_count": 328,
+        "cer": 0.011425462459194777,
+        "wer": 0.036585365853658534
+      },
+      "reference_rows": 42,
+      "before_rows": 42,
+      "after_rows": 42,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 5,
+      "worse": 0
+    },
+    {
+      "subset": "legacy_medium3",
+      "method": "raw",
+      "before": {
+        "char_errors": 63,
+        "char_count": 1103,
+        "word_errors": 25,
+        "word_count": 199,
+        "cer": 0.057116953762466005,
+        "wer": 0.12562814070351758
+      },
+      "after": {
+        "char_errors": 63,
+        "char_count": 1103,
+        "word_errors": 25,
+        "word_count": 199,
+        "cer": 0.057116953762466005,
+        "wer": 0.12562814070351758
+      },
+      "reference_rows": 25,
+      "before_rows": 25,
+      "after_rows": 25,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 3,
+      "worse": 0
+    },
+    {
+      "subset": "legacy_medium3",
+      "method": "g",
+      "before": {
+        "char_errors": 5,
+        "char_count": 1103,
+        "word_errors": 4,
+        "word_count": 199,
+        "cer": 0.004533091568449683,
+        "wer": 0.020100502512562814
+      },
+      "after": {
+        "char_errors": 5,
+        "char_count": 1103,
+        "word_errors": 4,
+        "word_count": 199,
+        "cer": 0.004533091568449683,
+        "wer": 0.020100502512562814
+      },
+      "reference_rows": 25,
+      "before_rows": 25,
+      "after_rows": 25,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 3,
+      "worse": 0
+    },
+    {
+      "subset": "legacy_medium3",
+      "method": "gs",
+      "before": {
+        "char_errors": 8,
+        "char_count": 1103,
+        "word_errors": 6,
+        "word_count": 199,
+        "cer": 0.007252946509519492,
+        "wer": 0.03015075376884422
+      },
+      "after": {
+        "char_errors": 8,
+        "char_count": 1103,
+        "word_errors": 6,
+        "word_count": 199,
+        "cer": 0.007252946509519492,
+        "wer": 0.03015075376884422
+      },
+      "reference_rows": 25,
+      "before_rows": 25,
+      "after_rows": 25,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 3,
+      "worse": 0
+    },
+    {
+      "subset": "legacy_medium3",
+      "method": "gb",
+      "before": {
+        "char_errors": 5,
+        "char_count": 1103,
+        "word_errors": 4,
+        "word_count": 199,
+        "cer": 0.004533091568449683,
+        "wer": 0.020100502512562814
+      },
+      "after": {
+        "char_errors": 5,
+        "char_count": 1103,
+        "word_errors": 4,
+        "word_count": 199,
+        "cer": 0.004533091568449683,
+        "wer": 0.020100502512562814
+      },
+      "reference_rows": 25,
+      "before_rows": 25,
+      "after_rows": 25,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 3,
+      "worse": 0
+    },
+    {
+      "subset": "legacy_medium3",
+      "method": "gsb",
+      "before": {
+        "char_errors": 11,
+        "char_count": 1103,
+        "word_errors": 7,
+        "word_count": 199,
+        "cer": 0.009972801450589302,
+        "wer": 0.035175879396984924
+      },
+      "after": {
+        "char_errors": 11,
+        "char_count": 1103,
+        "word_errors": 7,
+        "word_count": 199,
+        "cer": 0.009972801450589302,
+        "wer": 0.035175879396984924
+      },
+      "reference_rows": 25,
+      "before_rows": 25,
+      "after_rows": 25,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 3,
+      "worse": 0
+    },
+    {
+      "subset": "legacy_medium3",
+      "method": "gbs",
+      "before": {
+        "char_errors": 13,
+        "char_count": 1103,
+        "word_errors": 8,
+        "word_count": 199,
+        "cer": 0.011786038077969175,
+        "wer": 0.04020100502512563
+      },
+      "after": {
+        "char_errors": 13,
+        "char_count": 1103,
+        "word_errors": 8,
+        "word_count": 199,
+        "cer": 0.011786038077969175,
+        "wer": 0.04020100502512563
+      },
+      "reference_rows": 25,
+      "before_rows": 25,
+      "after_rows": 25,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 3,
+      "worse": 0
+    },
+    {
+      "subset": "extension_clear4",
+      "method": "raw",
+      "before": {
+        "char_errors": 21,
+        "char_count": 1842,
+        "word_errors": 13,
+        "word_count": 327,
+        "cer": 0.011400651465798045,
+        "wer": 0.039755351681957186
+      },
+      "after": {
+        "char_errors": 21,
+        "char_count": 1842,
+        "word_errors": 13,
+        "word_count": 327,
+        "cer": 0.011400651465798045,
+        "wer": 0.039755351681957186
+      },
+      "reference_rows": 37,
+      "before_rows": 37,
+      "after_rows": 37,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 4,
+      "worse": 0
+    },
+    {
+      "subset": "extension_clear4",
+      "method": "g",
+      "before": {
+        "char_errors": 21,
+        "char_count": 1842,
+        "word_errors": 13,
+        "word_count": 327,
+        "cer": 0.011400651465798045,
+        "wer": 0.039755351681957186
+      },
+      "after": {
+        "char_errors": 21,
+        "char_count": 1842,
+        "word_errors": 13,
+        "word_count": 327,
+        "cer": 0.011400651465798045,
+        "wer": 0.039755351681957186
+      },
+      "reference_rows": 37,
+      "before_rows": 37,
+      "after_rows": 37,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 4,
+      "worse": 0
+    },
+    {
+      "subset": "extension_clear4",
+      "method": "gs",
+      "before": {
+        "char_errors": 23,
+        "char_count": 1842,
+        "word_errors": 14,
+        "word_count": 327,
+        "cer": 0.01248642779587405,
+        "wer": 0.04281345565749235
+      },
+      "after": {
+        "char_errors": 23,
+        "char_count": 1842,
+        "word_errors": 14,
+        "word_count": 327,
+        "cer": 0.01248642779587405,
+        "wer": 0.04281345565749235
+      },
+      "reference_rows": 37,
+      "before_rows": 37,
+      "after_rows": 37,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 4,
+      "worse": 0
+    },
+    {
+      "subset": "extension_clear4",
+      "method": "gb",
+      "before": {
+        "char_errors": 17,
+        "char_count": 1842,
+        "word_errors": 12,
+        "word_count": 327,
+        "cer": 0.009229098805646038,
+        "wer": 0.03669724770642202
+      },
+      "after": {
+        "char_errors": 17,
+        "char_count": 1842,
+        "word_errors": 12,
+        "word_count": 327,
+        "cer": 0.009229098805646038,
+        "wer": 0.03669724770642202
+      },
+      "reference_rows": 37,
+      "before_rows": 37,
+      "after_rows": 37,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 4,
+      "worse": 0
+    },
+    {
+      "subset": "extension_clear4",
+      "method": "gsb",
+      "before": {
+        "char_errors": 28,
+        "char_count": 1842,
+        "word_errors": 16,
+        "word_count": 327,
+        "cer": 0.01520086862106406,
+        "wer": 0.04892966360856269
+      },
+      "after": {
+        "char_errors": 28,
+        "char_count": 1842,
+        "word_errors": 16,
+        "word_count": 327,
+        "cer": 0.01520086862106406,
+        "wer": 0.04892966360856269
+      },
+      "reference_rows": 37,
+      "before_rows": 37,
+      "after_rows": 37,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 4,
+      "worse": 0
+    },
+    {
+      "subset": "extension_clear4",
+      "method": "gbs",
+      "before": {
+        "char_errors": 50,
+        "char_count": 1842,
+        "word_errors": 22,
+        "word_count": 327,
+        "cer": 0.02714440825190011,
+        "wer": 0.0672782874617737
+      },
+      "after": {
+        "char_errors": 50,
+        "char_count": 1842,
+        "word_errors": 22,
+        "word_count": 327,
+        "cer": 0.02714440825190011,
+        "wer": 0.0672782874617737
+      },
+      "reference_rows": 37,
+      "before_rows": 38,
+      "after_rows": 38,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 4,
+      "worse": 0
+    },
+    {
+      "subset": "extension_shadow10",
+      "method": "raw",
+      "before": {
+        "char_errors": 148,
+        "char_count": 4607,
+        "word_errors": 68,
+        "word_count": 820,
+        "cer": 0.032125027132624266,
+        "wer": 0.08292682926829269
+      },
+      "after": {
+        "char_errors": 148,
+        "char_count": 4607,
+        "word_errors": 68,
+        "word_count": 820,
+        "cer": 0.032125027132624266,
+        "wer": 0.08292682926829269
+      },
+      "reference_rows": 90,
+      "before_rows": 90,
+      "after_rows": 90,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 10,
+      "worse": 0
+    },
+    {
+      "subset": "extension_shadow10",
+      "method": "g",
+      "before": {
+        "char_errors": 148,
+        "char_count": 4607,
+        "word_errors": 68,
+        "word_count": 820,
+        "cer": 0.032125027132624266,
+        "wer": 0.08292682926829269
+      },
+      "after": {
+        "char_errors": 148,
+        "char_count": 4607,
+        "word_errors": 68,
+        "word_count": 820,
+        "cer": 0.032125027132624266,
+        "wer": 0.08292682926829269
+      },
+      "reference_rows": 90,
+      "before_rows": 90,
+      "after_rows": 90,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 10,
+      "worse": 0
+    },
+    {
+      "subset": "extension_shadow10",
+      "method": "gs",
+      "before": {
+        "char_errors": 166,
+        "char_count": 4607,
+        "word_errors": 71,
+        "word_count": 820,
+        "cer": 0.03603212502713263,
+        "wer": 0.08658536585365853
+      },
+      "after": {
+        "char_errors": 122,
+        "char_count": 4607,
+        "word_errors": 63,
+        "word_count": 820,
+        "cer": 0.026481441285001087,
+        "wer": 0.07682926829268293
+      },
+      "reference_rows": 90,
+      "before_rows": 92,
+      "after_rows": 91,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 1,
+      "same": 9,
+      "worse": 0
+    },
+    {
+      "subset": "extension_shadow10",
+      "method": "gb",
+      "before": {
+        "char_errors": 129,
+        "char_count": 4607,
+        "word_errors": 62,
+        "word_count": 820,
+        "cer": 0.028000868243976556,
+        "wer": 0.07560975609756097
+      },
+      "after": {
+        "char_errors": 129,
+        "char_count": 4607,
+        "word_errors": 62,
+        "word_count": 820,
+        "cer": 0.028000868243976556,
+        "wer": 0.07560975609756097
+      },
+      "reference_rows": 90,
+      "before_rows": 90,
+      "after_rows": 90,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 10,
+      "worse": 0
+    },
+    {
+      "subset": "extension_shadow10",
+      "method": "gsb",
+      "before": {
+        "char_errors": 89,
+        "char_count": 4607,
+        "word_errors": 52,
+        "word_count": 820,
+        "cer": 0.01931842847840243,
+        "wer": 0.06341463414634146
+      },
+      "after": {
+        "char_errors": 89,
+        "char_count": 4607,
+        "word_errors": 52,
+        "word_count": 820,
+        "cer": 0.01931842847840243,
+        "wer": 0.06341463414634146
+      },
+      "reference_rows": 90,
+      "before_rows": 90,
+      "after_rows": 90,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 0,
+      "same": 10,
+      "worse": 0
+    },
+    {
+      "subset": "extension_shadow10",
+      "method": "gbs",
+      "before": {
+        "char_errors": 315,
+        "char_count": 4607,
+        "word_errors": 92,
+        "word_count": 820,
+        "cer": 0.06837421315389625,
+        "wer": 0.11219512195121951
+      },
+      "after": {
+        "char_errors": 309,
+        "char_count": 4607,
+        "word_errors": 91,
+        "word_count": 820,
+        "cer": 0.06707184718906013,
+        "wer": 0.11097560975609756
+      },
+      "reference_rows": 90,
+      "before_rows": 94,
+      "after_rows": 93,
+      "before_failures": 0,
+      "after_failures": 0,
+      "better": 1,
+      "same": 9,
+      "worse": 0
+    }
+  ],
+  "report_source_sha256": "950f2f86dbfa106f65952f607ffdd28a8840db70df965be06acb982ef3b34d54"
+}

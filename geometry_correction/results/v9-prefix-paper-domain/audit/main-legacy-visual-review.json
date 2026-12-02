@@ -1,0 +1,3307 @@
+{
+  "created_utc": "2026-12-01T06:08:41.995907+00:00",
+  "complete_legacy84": true,
+  "previously_verified_unchanged_record_files_reused": 19,
+  "available_legacy_records": 84,
+  "unchanged_record_sequences": [
+    {
+      "sample_id": "charles-g01-clear",
+      "method": "g",
+      "record_sha256": "13fa3777d49799d11d154e86d4f2baff5b318005a1867aa5d1831fa8ff2d1f28",
+      "crop_count": 9
+    },
+    {
+      "sample_id": "charles-g01-front",
+      "method": "g",
+      "record_sha256": "2a90cfb8f4e4c7bbdff965f0780ab58f6f2cbe4f13f3e0590c9bfff1dd5b29f8",
+      "crop_count": 9
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium",
+      "method": "g",
+      "record_sha256": "161ee68c8556731c5a2a4e90b5f3e48609ab80a2de556e29c381177188d7498b",
+      "crop_count": 9
+    },
+    {
+      "sample_id": "charles-g01-tilt-strong",
+      "method": "g",
+      "record_sha256": "8be37cac9a98ee9d1b1ec6452000c11dbda9cadaa7da58872eae2ca8891e50ef",
+      "crop_count": 9
+    },
+    {
+      "sample_id": "charles-g02-clear",
+      "method": "g",
+      "record_sha256": "77f4e9ee562961acac10c38d2224d066ac213a778f373d936d77ad241c427dcd",
+      "crop_count": 8
+    },
+    {
+      "sample_id": "charles-g02-front",
+      "method": "g",
+      "record_sha256": "8072db7e84efde49a7b954531a553adfd2cf157605deaffe52f6f21d48835ed8",
+      "crop_count": 8
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium",
+      "method": "g",
+      "record_sha256": "6d8a63bd771e01c224d5a531e0b8da7b8eb987622d82b1caf14eecdaeef75db5",
+      "crop_count": 8
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium-added-mixed",
+      "method": "g",
+      "record_sha256": "20b61f63551215137610765751948b0a96d5ef97690342906198a7647fc01ab5",
+      "crop_count": 8
+    },
+    {
+      "sample_id": "charles-g03-tilt-strong",
+      "method": "g",
+      "record_sha256": "fb3a08409ace53a1a2adfd085b894685757a2a9e86e274535362f973f01e09e7",
+      "crop_count": 8
+    },
+    {
+      "sample_id": "charles-g01-clear",
+      "method": "gb",
+      "record_sha256": "bc2258fa15fe5affea0f41bdb60b15ace0e3d5e86913d750c4ce051dcef8d444",
+      "crop_count": 9
+    },
+    {
+      "sample_id": "charles-g01-front",
+      "method": "gb",
+      "record_sha256": "dea8d6b3e56c30d672fadf3887ce809be152236ea34f1e6d21aa13e1efb8cbb9",
+      "crop_count": 9
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium",
+      "method": "gb",
+      "record_sha256": "d30ae38d465cb978e357786cd4944a9330396b493e457e9939dadd194c1e7fd3",
+      "crop_count": 9
+    },
+    {
+      "sample_id": "charles-g01-tilt-strong",
+      "method": "gb",
+      "record_sha256": "f17804e3d83bc484de7533a69f17f6899d86736f319df098253e5778e6055fbc",
+      "crop_count": 9
+    },
+    {
+      "sample_id": "charles-g02-clear",
+      "method": "gb",
+      "record_sha256": "db99e60fec437189e51e37f13e806b9fd6d351bd8409034e6dde42220473dfac",
+      "crop_count": 8
+    },
+    {
+      "sample_id": "charles-g02-front",
+      "method": "gb",
+      "record_sha256": "f836c364d4824dbfaca2d1650580f790209fa20263ce09f1abcb8cc63f88690a",
+      "crop_count": 8
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium",
+      "method": "gb",
+      "record_sha256": "61c319e60164ef381229434f2951cea4baa35458ec35ff10ee0e88647e34fdbf",
+      "crop_count": 8
+    },
+    {
+      "sample_id": "charles-g01-clear",
+      "method": "gbs",
+      "record_sha256": "4d769f2a9c748d75912eeadad3847d9ec4071c1e86c3dd1289db6217aaaabab1",
+      "crop_count": 9
+    },
+    {
+      "sample_id": "charles-g01-front",
+      "method": "gbs",
+      "record_sha256": "ac6d26b91631d7b50c7cf5becf53acecd71f4b79325d435ae6e7fe6f85593b27",
+      "crop_count": 9
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium",
+      "method": "gbs",
+      "record_sha256": "8e9b2fd776b34f120a4d396b34ec62f4f93e56683673f4c820b897b9d9d2c301",
+      "crop_count": 9
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium-added-mixed",
+      "method": "gbs",
+      "record_sha256": "35d2f7a66c7c154a774aa854bf13ecacb8385057db31c2d338bcc4ecdce4a3d6",
+      "crop_count": 9
+    },
+    {
+      "sample_id": "charles-g01-tilt-strong",
+      "method": "gbs",
+      "record_sha256": "cf59eeb5da77a7e94ec2a8d4e958943f63083241a95c77aefe29f437deae4f6f",
+      "crop_count": 9
+    },
+    {
+      "sample_id": "charles-g02-clear",
+      "method": "gbs",
+      "record_sha256": "c09c6e84cf3b4137d41b4784e12bb8286e65b45747153ec10bfe9376e591d74b",
+      "crop_count": 8
+    },
+    {
+      "sample_id": "charles-g02-front",
+      "method": "gbs",
+      "record_sha256": "f0b693185807d3b7f1e8aa2eca8ce374c91e07f7858d4a296793aaae1463b8cb",
+      "crop_count": 8
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium",
+      "method": "gbs",
+      "record_sha256": "120de7e59d1fe2d8ab2f838365b10270b288f40cfdc21e6b3e05d1079cabb26e",
+      "crop_count": 8
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium-added-mixed",
+      "method": "gbs",
+      "record_sha256": "22c8a6671af06f102cbde6f0942d6c0a152b9292cb165536bbfb98b06a7e8638",
+      "crop_count": 8
+    },
+    {
+      "sample_id": "charles-g03-clear",
+      "method": "gbs",
+      "record_sha256": "39e9a517537fa08a93a35c60bb7e1b2d6f850b233eef8187c4ca59abd6b8a523",
+      "crop_count": 8
+    },
+    {
+      "sample_id": "charles-g03-front",
+      "method": "gbs",
+      "record_sha256": "d36dd405238e0bd7838c26f7c937886c436312a0e73accc951ea3d442e1beb71",
+      "crop_count": 8
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium-added-mixed",
+      "method": "gbs",
+      "record_sha256": "5835866039718852a4f98a2df9623658f09579986e3492daf153e6c62750d1fb",
+      "crop_count": 8
+    },
+    {
+      "sample_id": "charles-g01-clear",
+      "method": "gs",
+      "record_sha256": "f0e9af1f42e90690b9b49cd9bb4ba1d03d3eee17777dad3ffe688342fc261673",
+      "crop_count": 9
+    },
+    {
+      "sample_id": "charles-g01-front",
+      "method": "gs",
+      "record_sha256": "ded4d09f15ed4d384fbf34eb58e956da46914bc7d7289d9c5d42e2c286cf7f60",
+      "crop_count": 9
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium",
+      "method": "gs",
+      "record_sha256": "5ddef49728002f877a144c45cac7e787bf4cc7afa48a348242936a1642151252",
+      "crop_count": 9
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium-added-mixed",
+      "method": "gs",
+      "record_sha256": "9d80bb513fe8dfd278ae9b5057e70e8da46cca14278d35e40707409779e9ed3a",
+      "crop_count": 9
+    },
+    {
+      "sample_id": "charles-g01-tilt-strong",
+      "method": "gs",
+      "record_sha256": "4528a2232c57366b6ffbaa558365ea555c3e2410835e914e186cce48ec17c090",
+      "crop_count": 9
+    },
+    {
+      "sample_id": "charles-g02-clear",
+      "method": "gs",
+      "record_sha256": "4621d51ad6e8c306ed55f1a7b41ef2aa0e7ef8d17d633df2f8d60f2be02c37b0",
+      "crop_count": 8
+    },
+    {
+      "sample_id": "charles-g02-front",
+      "method": "gs",
+      "record_sha256": "052e1dbafc44d492ec73d199af95ac5a368d64d9c6d278304c5bfd13b2742723",
+      "crop_count": 8
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium",
+      "method": "gs",
+      "record_sha256": "3e7baba34842a257bcb9f6cb09ed76d2bbda91e2773530a20dfd761cff88ab23",
+      "crop_count": 8
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium-added-mixed",
+      "method": "gs",
+      "record_sha256": "6f3e89f1fa2f22b6ae944a70cec9bdd5ffe7df19704b6fe6b6e597773d352c35",
+      "crop_count": 8
+    },
+    {
+      "sample_id": "charles-g03-clear",
+      "method": "gs",
+      "record_sha256": "b26d163f0fca66eaf0a72d4357c250673634caa27016016492dbf3dd76ca36f6",
+      "crop_count": 8
+    },
+    {
+      "sample_id": "charles-g03-front",
+      "method": "gs",
+      "record_sha256": "7fef28e35caf4615b743943599e0c365888e787c68e08c29342c8498950d1e1d",
+      "crop_count": 8
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium",
+      "method": "gs",
+      "record_sha256": "e64dcc28f1e60f25c8f32fc3886d6cb0076c8398cbe94b3c7251b95069bbe3fb",
+      "crop_count": 8
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium-added-mixed",
+      "method": "gs",
+      "record_sha256": "e3b5f96b250e79fa58705a819f4bf293b8110beb653c55514925c31b072e6d05",
+      "crop_count": 8
+    },
+    {
+      "sample_id": "charles-g03-tilt-strong",
+      "method": "gs",
+      "record_sha256": "bd46a49c84c05bd57ab55c3b0fcc76b7e9f797c7a287b6aa40b6f2788519c83d",
+      "crop_count": 8
+    },
+    {
+      "sample_id": "charles-g01-clear",
+      "method": "gsb",
+      "record_sha256": "cd3a2693c2e8354e8390d502ac4835e022499b641d9c34a4901a53853501f82b",
+      "crop_count": 9
+    },
+    {
+      "sample_id": "charles-g01-front",
+      "method": "gsb",
+      "record_sha256": "6da0208dadf6b40d3fc95a8d33c8caaeadc915e2dccf63fbd520df111a047a0a",
+      "crop_count": 9
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium",
+      "method": "gsb",
+      "record_sha256": "480581aaea4a3c73f75b01865f8571d6f94bd409e1975f88563ddb3b3942b030",
+      "crop_count": 9
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium-added-mixed",
+      "method": "gsb",
+      "record_sha256": "b7936e80494e52c9063a5cfd53a245104298081c0c39fee2097e0bdd07a72b3e",
+      "crop_count": 9
+    },
+    {
+      "sample_id": "charles-g01-tilt-strong",
+      "method": "gsb",
+      "record_sha256": "e27e993189ae1529bbad52b759a57459847e2f5143033c7b897f8eea9af5b32f",
+      "crop_count": 9
+    },
+    {
+      "sample_id": "charles-g02-clear",
+      "method": "gsb",
+      "record_sha256": "d5104d06d25255502bec1160e5423b5b63a770d143e2f076baf5918d05c83464",
+      "crop_count": 8
+    },
+    {
+      "sample_id": "charles-g02-front",
+      "method": "gsb",
+      "record_sha256": "db428d65cdcd62ef3102408226e9a48358e7fa2cc2d8cf6c771f710b4425cb80",
+      "crop_count": 8
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium-added-mixed",
+      "method": "gsb",
+      "record_sha256": "05c9f5f18dcce9dbd095edabec0ae24db86f1415f123004ad3249efa3e32decc",
+      "crop_count": 8
+    },
+    {
+      "sample_id": "charles-g03-clear",
+      "method": "gsb",
+      "record_sha256": "3d38b50c102916816ba617eec78cde0dbaa6750d91e0cf8e6ff93a19cc088be4",
+      "crop_count": 8
+    },
+    {
+      "sample_id": "charles-g03-front",
+      "method": "gsb",
+      "record_sha256": "055de34de4aba903281804c0008e69d4e7fc75a2e1fd6f403f925d92d116a3f3",
+      "crop_count": 8
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium",
+      "method": "gsb",
+      "record_sha256": "0e32a7599e220edac494c530541a94ef4e04b90524e34160df64d2f6f2cf9d25",
+      "crop_count": 8
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium-added-mixed",
+      "method": "gsb",
+      "record_sha256": "a17ea8e65ad5f7021aa1aa57d6da18218968dd160769223b02d8186b391aadc9",
+      "crop_count": 8
+    },
+    {
+      "sample_id": "charles-g01-clear",
+      "method": "raw",
+      "record_sha256": "c20144b88afb5e58331486566daa5cee7a73530f4c27e0d02728fc038ba64206",
+      "crop_count": 9
+    },
+    {
+      "sample_id": "charles-g01-front",
+      "method": "raw",
+      "record_sha256": "e156acf186791abca00804e8f59c7ca1fcecb4d3312889288f01d07d25ed690d",
+      "crop_count": 9
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium",
+      "method": "raw",
+      "record_sha256": "e4b410fea45849acbfd22cacc951ff5d9e8406084a67d25b0eda984d8587b8d6",
+      "crop_count": 9
+    },
+    {
+      "sample_id": "charles-g01-tilt-strong",
+      "method": "raw",
+      "record_sha256": "7aacb821ad73a09abd325f42a71eaa3c17aee49530899cbb9b0593a17d4df7a5",
+      "crop_count": 9
+    },
+    {
+      "sample_id": "charles-g02-clear",
+      "method": "raw",
+      "record_sha256": "e3ffe4043255d096f2f72237635387e30afc009f488f7bdcbff8cf630f3811c9",
+      "crop_count": 8
+    },
+    {
+      "sample_id": "charles-g02-front",
+      "method": "raw",
+      "record_sha256": "e2ca3741b859bee548fba1e8a3bde55620003d3a831599edc05cd916300b37c3",
+      "crop_count": 8
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium",
+      "method": "raw",
+      "record_sha256": "b80b05886b429a94af085aa18e7ffa736defb6c7d123cf8efb8fda837acb001a",
+      "crop_count": 8
+    }
+  ],
+  "changed_records": [
+    {
+      "sample_id": "charles-g01-tilt-medium-added-mixed",
+      "method": "g",
+      "cohort": "mixed3",
+      "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/evaluation/g/charles-g01-tilt-medium-added-mixed/record.json",
+      "record_sha256": "d9231dc67a54f77ffe83c4bd437319d542a621c743390728607507b3ac6b3b20",
+      "before_crop_count": 9,
+      "after_crop_count": 9,
+      "changed_indices": [
+        2,
+        3,
+        4,
+        7
+      ],
+      "actual_crop_png_sha256": {
+        "evaluation/g/charles-g01-tilt-medium-added-mixed/line-01.png": "5e4facea7a90444397ebd87d640b88a01f8f6035c1aec8d3a96b70063f808d3d",
+        "evaluation/g/charles-g01-tilt-medium-added-mixed/line-02.png": "de54020bd94cab8a4c2789a96de5a02ec185dbc85edd93d54884714d61358a61",
+        "evaluation/g/charles-g01-tilt-medium-added-mixed/line-03.png": "d2951f9c714a44be16c214dc7d88255982be5c690d45f4eca6814fcb8edb0fec",
+        "evaluation/g/charles-g01-tilt-medium-added-mixed/line-04.png": "51b90da151efba0a8a387a28165bb406f06e2aea58a0bb57ce86dbb4818296a9",
+        "evaluation/g/charles-g01-tilt-medium-added-mixed/line-05.png": "2255d707fe1cfc1c3c40a52e91e1551dbfac973f68ced98440023d19d775ca3a",
+        "evaluation/g/charles-g01-tilt-medium-added-mixed/line-06.png": "ada9ad58d2adff2e263cfd33e683eb6bd0ad35f1b1413a152041bdcfecb694a9",
+        "evaluation/g/charles-g01-tilt-medium-added-mixed/line-07.png": "cf6389c19df177d53c2a3aaeec94d4b1f2322a670f7cfc69450ef417ab147f1e",
+        "evaluation/g/charles-g01-tilt-medium-added-mixed/line-08.png": "5077c3f573ee00880bdc047ac54263e5b84c67ef37993071f56f5e6c3c184ce0",
+        "evaluation/g/charles-g01-tilt-medium-added-mixed/line-09.png": "c33810bb02c32e129d81ff716d6cf53e48c9bc54b044f7c04348fba028006942"
+      },
+      "contact_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/main-legacy-contacts/charles-g01-tilt-medium-added-mixed-g.png",
+      "contact_sha256": "db7688a8749fe67569f54a2dd11be6cee4f9f23261b1e4cca6b265d6a6e28931",
+      "retained_source_pixel_checks": [
+        {
+          "line_index": 0,
+          "nonwhite_retained_source_pixels": 48754,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            70,
+            188,
+            993,
+            287
+          ]
+        },
+        {
+          "line_index": 1,
+          "nonwhite_retained_source_pixels": 45582,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            66,
+            240,
+            996,
+            333
+          ]
+        },
+        {
+          "line_index": 2,
+          "nonwhite_retained_source_pixels": 46418,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            24,
+            297,
+            1008,
+            374
+          ]
+        },
+        {
+          "line_index": 3,
+          "nonwhite_retained_source_pixels": 44890,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            25,
+            342,
+            951,
+            424
+          ]
+        },
+        {
+          "line_index": 4,
+          "nonwhite_retained_source_pixels": 46563,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            27,
+            390,
+            953,
+            480
+          ]
+        },
+        {
+          "line_index": 5,
+          "nonwhite_retained_source_pixels": 48344,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            26,
+            438,
+            984,
+            525
+          ]
+        },
+        {
+          "line_index": 6,
+          "nonwhite_retained_source_pixels": 45060,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            27,
+            494,
+            944,
+            574
+          ]
+        },
+        {
+          "line_index": 7,
+          "nonwhite_retained_source_pixels": 43604,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            26,
+            538,
+            976,
+            616
+          ]
+        },
+        {
+          "line_index": 8,
+          "nonwhite_retained_source_pixels": 34813,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            70,
+            586,
+            760,
+            659
+          ]
+        }
+      ],
+      "paper_status": "full_frame_fallback",
+      "paper_kind": null,
+      "status": "ok",
+      "cleanup_removed_pixels": 0,
+      "cleanup_trimmed_lines": 0,
+      "visually_reviewed": true,
+      "visual_verdict": "Dark mixed-page G/GB native row contacts retain nine visible row bodies; some right extents grow, blur/shadow remains, no new visible cross-row text borrowing.",
+      "reviewed_contact_sha256": "db7688a8749fe67569f54a2dd11be6cee4f9f23261b1e4cca6b265d6a6e28931"
+    },
+    {
+      "sample_id": "charles-g03-clear",
+      "method": "g",
+      "cohort": "legacy_real11",
+      "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/evaluation/g/charles-g03-clear/record.json",
+      "record_sha256": "e4406245cf6e9a91939ccc0ffa824d864034dbb2017a64b619e7b0c99e4e778c",
+      "before_crop_count": 8,
+      "after_crop_count": 8,
+      "changed_indices": [
+        0,
+        1,
+        2
+      ],
+      "actual_crop_png_sha256": {
+        "evaluation/g/charles-g03-clear/line-01.png": "87b94d5aa648d203bdf4d1d06b8b29baa9f4a6a3d58f901922d0946d6496b402",
+        "evaluation/g/charles-g03-clear/line-02.png": "daa17372c34c8b81361623f5c0d9fc97e56ad6e765c8d6af324ff017cddb8a4b",
+        "evaluation/g/charles-g03-clear/line-03.png": "454fe12b99b6f701ece56d8fa993683f023b9f017b27799ddf9ff195ad67e1b7",
+        "evaluation/g/charles-g03-clear/line-04.png": "5b06d6fb09cf2b32fe2dac02c94bfdbacf3e17f9d2966d41b2a80ad020e53d52",
+        "evaluation/g/charles-g03-clear/line-05.png": "0c3f4826f17192638b39a8e9cf4bc8f221a3a62460151aec764eac4f3732b52e",
+        "evaluation/g/charles-g03-clear/line-06.png": "566ecf0781a5410c8a8122438e6ec2e96c06ae2b6f5309b8d2058b27042c9172",
+        "evaluation/g/charles-g03-clear/line-07.png": "5a5dd972ab912e047f410ff508b848bf85e0e24503b1ce07be37292cc7caa20c",
+        "evaluation/g/charles-g03-clear/line-08.png": "5b4ad68a240b032b6c89d53785c6cbbfb56e978179154da4d8e1924a9ec6ce4e"
+      },
+      "contact_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/main-legacy-contacts/charles-g03-clear-g.png",
+      "contact_sha256": "23cee957cf4f5f3ca70d7d8532c2133f28c5a2cbc20da3549568527fa1a4dc0f",
+      "retained_source_pixel_checks": [
+        {
+          "line_index": 0,
+          "nonwhite_retained_source_pixels": 22864,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            141,
+            130,
+            646,
+            193
+          ]
+        },
+        {
+          "line_index": 1,
+          "nonwhite_retained_source_pixels": 19301,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            141,
+            173,
+            630,
+            234
+          ]
+        },
+        {
+          "line_index": 2,
+          "nonwhite_retained_source_pixels": 20091,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            142,
+            216,
+            657,
+            270
+          ]
+        },
+        {
+          "line_index": 3,
+          "nonwhite_retained_source_pixels": 17688,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            144,
+            256,
+            653,
+            297
+          ]
+        },
+        {
+          "line_index": 4,
+          "nonwhite_retained_source_pixels": 22839,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            146,
+            299,
+            701,
+            347
+          ]
+        },
+        {
+          "line_index": 5,
+          "nonwhite_retained_source_pixels": 24128,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            147,
+            339,
+            733,
+            387
+          ]
+        },
+        {
+          "line_index": 6,
+          "nonwhite_retained_source_pixels": 19950,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            154,
+            382,
+            680,
+            425
+          ]
+        },
+        {
+          "line_index": 7,
+          "nonwhite_retained_source_pixels": 21596,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            156,
+            421,
+            656,
+            468
+          ]
+        }
+      ],
+      "paper_status": "paper_supported",
+      "paper_kind": "raster_domain",
+      "status": "ok",
+      "cleanup_removed_pixels": 0,
+      "cleanup_trimmed_lines": 0,
+      "visually_reviewed": true,
+      "visual_verdict": "All eight current body rows retain visible first/last words, including On/We/One/Another/A; old holes/corrections remain; changed edges or white margins are not proof of OCR invariance.",
+      "reviewed_contact_sha256": "23cee957cf4f5f3ca70d7d8532c2133f28c5a2cbc20da3549568527fa1a4dc0f"
+    },
+    {
+      "sample_id": "charles-g03-front",
+      "method": "g",
+      "cohort": "legacy_real11",
+      "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/evaluation/g/charles-g03-front/record.json",
+      "record_sha256": "f862d774bee2df868648b42874d2f9fef8c18bd2bfe0fc76bbf0762ded6f65d9",
+      "before_crop_count": 8,
+      "after_crop_count": 8,
+      "changed_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "actual_crop_png_sha256": {
+        "evaluation/g/charles-g03-front/line-01.png": "6f185a842b68ef15e476e0c36eb3e6d8042f5a24aa9df122e1f823f014cd30d9",
+        "evaluation/g/charles-g03-front/line-02.png": "966e07b2a75c6e582d2732501f3b89cd07fd5d778e8b1dae7a20c282a763b20a",
+        "evaluation/g/charles-g03-front/line-03.png": "fcc71f8c4539378f090c5785564ac123ebcb36b9ab3f3b8f1fd422b24523a26f",
+        "evaluation/g/charles-g03-front/line-04.png": "9e22caa319095ff65453cd78f1cfb723d15dad8438531c44384737ba8a276911",
+        "evaluation/g/charles-g03-front/line-05.png": "1bf767ad49bdc6537f5902703f41830271f0707b59ed120bc708a6cd08f3f691",
+        "evaluation/g/charles-g03-front/line-06.png": "6f5b64a15f35178645c56a30e3dc9d4da0854f2084caacf381e66ad837779f80",
+        "evaluation/g/charles-g03-front/line-07.png": "e77a66e1832218f0f9bf76b61eee42928eda74bb1a580b693c1dfc2ac575e455",
+        "evaluation/g/charles-g03-front/line-08.png": "74d16d00b6a94c5259fe3648c6f014d6c7429ae5032b226791e0237292185bbf"
+      },
+      "contact_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/main-legacy-contacts/charles-g03-front-g.png",
+      "contact_sha256": "cb3e353fb4fa5fcf85d4bdad4204ee4a908126dca16192779ae0de745b0e6e51",
+      "retained_source_pixel_checks": [
+        {
+          "line_index": 0,
+          "nonwhite_retained_source_pixels": 24847,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            138,
+            157,
+            659,
+            225
+          ]
+        },
+        {
+          "line_index": 1,
+          "nonwhite_retained_source_pixels": 20961,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            139,
+            202,
+            648,
+            267
+          ]
+        },
+        {
+          "line_index": 2,
+          "nonwhite_retained_source_pixels": 21902,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            141,
+            246,
+            683,
+            305
+          ]
+        },
+        {
+          "line_index": 3,
+          "nonwhite_retained_source_pixels": 19859,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            142,
+            288,
+            677,
+            333
+          ]
+        },
+        {
+          "line_index": 4,
+          "nonwhite_retained_source_pixels": 24976,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            144,
+            333,
+            723,
+            384
+          ]
+        },
+        {
+          "line_index": 5,
+          "nonwhite_retained_source_pixels": 25816,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            145,
+            375,
+            755,
+            427
+          ]
+        },
+        {
+          "line_index": 6,
+          "nonwhite_retained_source_pixels": 22122,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            148,
+            420,
+            704,
+            465
+          ]
+        },
+        {
+          "line_index": 7,
+          "nonwhite_retained_source_pixels": 23588,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            148,
+            460,
+            681,
+            511
+          ]
+        }
+      ],
+      "paper_status": "paper_supported",
+      "paper_kind": "raster_domain",
+      "status": "ok",
+      "cleanup_removed_pixels": 0,
+      "cleanup_trimmed_lines": 0,
+      "visually_reviewed": true,
+      "visual_verdict": "All eight current body rows retain visible first/last words, including On/We/One/Another/A; old holes/corrections remain; changed edges or white margins are not proof of OCR invariance.",
+      "reviewed_contact_sha256": "cb3e353fb4fa5fcf85d4bdad4204ee4a908126dca16192779ae0de745b0e6e51"
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium",
+      "method": "g",
+      "cohort": "legacy_real11",
+      "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/evaluation/g/charles-g03-tilt-medium/record.json",
+      "record_sha256": "51bbb4d28fb2c521a90114063476e51291d0d48baa2c8d4f640fd5c64d2bddac",
+      "before_crop_count": 8,
+      "after_crop_count": 8,
+      "changed_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "actual_crop_png_sha256": {
+        "evaluation/g/charles-g03-tilt-medium/line-01.png": "e7443bfc905ba362109fbeac4859202ca82174258a5a2ea263c3fa1dd02bdec0",
+        "evaluation/g/charles-g03-tilt-medium/line-02.png": "6da7098b8fec41840946923d47cf0bcf457d35fad6a3e6bf974c1703863a4ff3",
+        "evaluation/g/charles-g03-tilt-medium/line-03.png": "f7b17b83436a6ee1af3207342e030ad11b8eb14bfa339f23997e266325304b2e",
+        "evaluation/g/charles-g03-tilt-medium/line-04.png": "89a6b5951a25b8c0f4ea53245df8a6aac11369aa462f45307a69ad1196f489eb",
+        "evaluation/g/charles-g03-tilt-medium/line-05.png": "6150eb5c3db0e63aa6ef973449b0754f1e77efdc83f48755f1532c0e30a1ace0",
+        "evaluation/g/charles-g03-tilt-medium/line-06.png": "4ee2982aeece55e40a784b824af91832fa1d1178e2a88339c68f52f6fc6acdba",
+        "evaluation/g/charles-g03-tilt-medium/line-07.png": "44769546c20d77d1be89d4156f6123540fcda2bffd392bba1d883d4cc5c302e1",
+        "evaluation/g/charles-g03-tilt-medium/line-08.png": "6d938b2e96e29c010e80fb73cf820b275a9658ad1fe999983561a691771db853"
+      },
+      "contact_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/main-legacy-contacts/charles-g03-tilt-medium-g.png",
+      "contact_sha256": "0f031a397bfd2f324800df72b29d472c6142ac9b9d5a416c988016c23bd4bb14",
+      "retained_source_pixel_checks": [
+        {
+          "line_index": 0,
+          "nonwhite_retained_source_pixels": 33330,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            69,
+            77,
+            666,
+            145
+          ]
+        },
+        {
+          "line_index": 1,
+          "nonwhite_retained_source_pixels": 27383,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            69,
+            130,
+            645,
+            190
+          ]
+        },
+        {
+          "line_index": 2,
+          "nonwhite_retained_source_pixels": 27332,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            69,
+            170,
+            687,
+            228
+          ]
+        },
+        {
+          "line_index": 3,
+          "nonwhite_retained_source_pixels": 27895,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            72,
+            225,
+            683,
+            276
+          ]
+        },
+        {
+          "line_index": 4,
+          "nonwhite_retained_source_pixels": 31092,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            79,
+            260,
+            734,
+            325
+          ]
+        },
+        {
+          "line_index": 5,
+          "nonwhite_retained_source_pixels": 34349,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            77,
+            308,
+            775,
+            385
+          ]
+        },
+        {
+          "line_index": 6,
+          "nonwhite_retained_source_pixels": 28663,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            91,
+            352,
+            716,
+            432
+          ]
+        },
+        {
+          "line_index": 7,
+          "nonwhite_retained_source_pixels": 27650,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            88,
+            403,
+            686,
+            475
+          ]
+        }
+      ],
+      "paper_status": "full_frame_fallback",
+      "paper_kind": null,
+      "status": "ok",
+      "cleanup_removed_pixels": 0,
+      "cleanup_trimmed_lines": 0,
+      "visually_reviewed": true,
+      "visual_verdict": "All eight current body rows retain visible first/last words, including On/We/One/Another/A; old holes/corrections remain; changed edges or white margins are not proof of OCR invariance.",
+      "reviewed_contact_sha256": "0f031a397bfd2f324800df72b29d472c6142ac9b9d5a416c988016c23bd4bb14"
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium-added-mixed",
+      "method": "g",
+      "cohort": "mixed3",
+      "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/evaluation/g/charles-g03-tilt-medium-added-mixed/record.json",
+      "record_sha256": "c8d2ca0c942dae093c532f7c8efa0558af763c6c1ab81f0c080e285a5ab57914",
+      "before_crop_count": 8,
+      "after_crop_count": 8,
+      "changed_indices": [
+        0,
+        1,
+        2
+      ],
+      "actual_crop_png_sha256": {
+        "evaluation/g/charles-g03-tilt-medium-added-mixed/line-01.png": "c1b200b0c9e1cd55fff967cc2f57f1a02ebb78321770b320f2d0cc86ddb8c6b9",
+        "evaluation/g/charles-g03-tilt-medium-added-mixed/line-02.png": "648d82a2d2ac67e7414919b3b650db95766d2045750c6f96713c76d32b23d5c3",
+        "evaluation/g/charles-g03-tilt-medium-added-mixed/line-03.png": "26f1ccc9cdf2c5f240ff3bcd86e9b65a534ae18267faa3127cfc101dd00001bb",
+        "evaluation/g/charles-g03-tilt-medium-added-mixed/line-04.png": "edfaed1aab8f9dfe613441055c7cfcec59a25f04855633111cd73b87b5a37954",
+        "evaluation/g/charles-g03-tilt-medium-added-mixed/line-05.png": "e971efb4b0720a1b628e30fa31e421d447da09b62906cd4ebb9992286b208929",
+        "evaluation/g/charles-g03-tilt-medium-added-mixed/line-06.png": "9e137995245c8dfeb62522d8bc53d566865073a927b537255ce49787e8999010",
+        "evaluation/g/charles-g03-tilt-medium-added-mixed/line-07.png": "7147d46939a5d1ce75712e8cee6dd7b1618261745d40a9f447f8f932ab0b08dd",
+        "evaluation/g/charles-g03-tilt-medium-added-mixed/line-08.png": "c5fb7942c9e766f8f3bc8feacc54cd8df44a5bdb9c1b193e6431f56529ad3dd3"
+      },
+      "contact_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/main-legacy-contacts/charles-g03-tilt-medium-added-mixed-g.png",
+      "contact_sha256": "d10fdd2acbf90020a42f5b7f5acdf37314563c9e6501cb4f2cd98358762acf93",
+      "retained_source_pixel_checks": [
+        {
+          "line_index": 0,
+          "nonwhite_retained_source_pixels": 33419,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            73,
+            76,
+            666,
+            145
+          ]
+        },
+        {
+          "line_index": 1,
+          "nonwhite_retained_source_pixels": 27379,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            72,
+            131,
+            644,
+            191
+          ]
+        },
+        {
+          "line_index": 2,
+          "nonwhite_retained_source_pixels": 27315,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            74,
+            170,
+            688,
+            228
+          ]
+        },
+        {
+          "line_index": 3,
+          "nonwhite_retained_source_pixels": 27391,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            77,
+            225,
+            682,
+            276
+          ]
+        },
+        {
+          "line_index": 4,
+          "nonwhite_retained_source_pixels": 31031,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            78,
+            259,
+            736,
+            325
+          ]
+        },
+        {
+          "line_index": 5,
+          "nonwhite_retained_source_pixels": 34266,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            81,
+            306,
+            776,
+            385
+          ]
+        },
+        {
+          "line_index": 6,
+          "nonwhite_retained_source_pixels": 28583,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            91,
+            351,
+            718,
+            432
+          ]
+        },
+        {
+          "line_index": 7,
+          "nonwhite_retained_source_pixels": 28347,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            87,
+            403,
+            688,
+            475
+          ]
+        }
+      ],
+      "paper_status": "full_frame_fallback",
+      "paper_kind": null,
+      "status": "ok",
+      "cleanup_removed_pixels": 0,
+      "cleanup_trimmed_lines": 0,
+      "visually_reviewed": true,
+      "visual_verdict": "Dark mixed-page first On/We/One prefixes are more complete; all eight row bodies retained. Blur, hole/correction marks persist; no newly observed cross-row word borrowing or truncation.",
+      "reviewed_contact_sha256": "d10fdd2acbf90020a42f5b7f5acdf37314563c9e6501cb4f2cd98358762acf93"
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium-added-mixed",
+      "method": "gb",
+      "cohort": "mixed3",
+      "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/evaluation/gb/charles-g01-tilt-medium-added-mixed/record.json",
+      "record_sha256": "018612875efd6507873bdc6f5dba9b8fba494a88c5b66445df20331647ad8b8c",
+      "before_crop_count": 9,
+      "after_crop_count": 9,
+      "changed_indices": [
+        7
+      ],
+      "actual_crop_png_sha256": {
+        "evaluation/gb/charles-g01-tilt-medium-added-mixed/line-01.png": "090ffe938b9a89298539ac07f6afde883ba0af25983410cc4f4eea6ee2cc4d5d",
+        "evaluation/gb/charles-g01-tilt-medium-added-mixed/line-02.png": "60059289a099a8275f034415b9acfd57ac56e4bfa3739096412830dae68dbe0f",
+        "evaluation/gb/charles-g01-tilt-medium-added-mixed/line-03.png": "4ab15754279d1592925bb415598c9497274fda14b7da2c567418e4f4dfe36e33",
+        "evaluation/gb/charles-g01-tilt-medium-added-mixed/line-04.png": "7de200a79ca6013efd79bcdbb94b84bd820eaa2c75b1e062162fc5b5ac069b53",
+        "evaluation/gb/charles-g01-tilt-medium-added-mixed/line-05.png": "12a51552d18c4eccd29bd7515d5867257bc1a1e8dd116d6c9ce4e1e0d5103ee6",
+        "evaluation/gb/charles-g01-tilt-medium-added-mixed/line-06.png": "f0b8e6d650082e46c8c8d664c2942730f04c74b608f5fa0337305cbb60fcb3c3",
+        "evaluation/gb/charles-g01-tilt-medium-added-mixed/line-07.png": "069a2dc07afe5abb0921b88680af24663713fd9ba04f6335070adc6c5fdeebc6",
+        "evaluation/gb/charles-g01-tilt-medium-added-mixed/line-08.png": "6e0bafffd6a5f1b671c7c5140fb8bd118842ee7e6e805dc8707dc037ed8db72b",
+        "evaluation/gb/charles-g01-tilt-medium-added-mixed/line-09.png": "6d3900db40d3ebf74a2637fe5d9bddc31ad596f404966259924e775e16f56ca7"
+      },
+      "contact_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/main-legacy-contacts/charles-g01-tilt-medium-added-mixed-gb.png",
+      "contact_sha256": "2838c4ed9e3b33d9259c6829adc09f81f055439db8b7846ccce21db8534bc11e",
+      "retained_source_pixel_checks": [
+        {
+          "line_index": 0,
+          "nonwhite_retained_source_pixels": 48918,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            70,
+            188,
+            994,
+            287
+          ]
+        },
+        {
+          "line_index": 1,
+          "nonwhite_retained_source_pixels": 45375,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            72,
+            240,
+            996,
+            333
+          ]
+        },
+        {
+          "line_index": 2,
+          "nonwhite_retained_source_pixels": 47661,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            0,
+            297,
+            1008,
+            374
+          ]
+        },
+        {
+          "line_index": 3,
+          "nonwhite_retained_source_pixels": 44986,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            25,
+            341,
+            951,
+            424
+          ]
+        },
+        {
+          "line_index": 4,
+          "nonwhite_retained_source_pixels": 46731,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            76,
+            391,
+            1009,
+            480
+          ]
+        },
+        {
+          "line_index": 5,
+          "nonwhite_retained_source_pixels": 48224,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            26,
+            442,
+            983,
+            525
+          ]
+        },
+        {
+          "line_index": 6,
+          "nonwhite_retained_source_pixels": 43328,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            68,
+            494,
+            957,
+            574
+          ]
+        },
+        {
+          "line_index": 7,
+          "nonwhite_retained_source_pixels": 42005,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            26,
+            539,
+            934,
+            615
+          ]
+        },
+        {
+          "line_index": 8,
+          "nonwhite_retained_source_pixels": 30095,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            70,
+            587,
+            662,
+            657
+          ]
+        }
+      ],
+      "paper_status": "full_frame_fallback",
+      "paper_kind": null,
+      "status": "ok",
+      "cleanup_removed_pixels": 0,
+      "cleanup_trimmed_lines": 0,
+      "visually_reviewed": true,
+      "visual_verdict": "Dark mixed-page G/GB native row contacts retain nine visible row bodies; some right extents grow, blur/shadow remains, no new visible cross-row text borrowing.",
+      "reviewed_contact_sha256": "2838c4ed9e3b33d9259c6829adc09f81f055439db8b7846ccce21db8534bc11e"
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium-added-mixed",
+      "method": "gb",
+      "cohort": "mixed3",
+      "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/evaluation/gb/charles-g02-tilt-medium-added-mixed/record.json",
+      "record_sha256": "3c237c1af919ccc30a9a9ad90edbe0491cc36799297c8d51b28ef193edf79cc1",
+      "before_crop_count": 8,
+      "after_crop_count": 8,
+      "changed_indices": [
+        5
+      ],
+      "actual_crop_png_sha256": {
+        "evaluation/gb/charles-g02-tilt-medium-added-mixed/line-01.png": "661bbeeb2540199ee972cbea2f4196718b9d0bd706979eb27a34dfc09fdc126d",
+        "evaluation/gb/charles-g02-tilt-medium-added-mixed/line-02.png": "c4560a8059abd79b922cb406ff0fc7c748db4d4c54b7166963e8d2b663631000",
+        "evaluation/gb/charles-g02-tilt-medium-added-mixed/line-03.png": "606d980f842ee1827849860c93c7d0848bc1cd508faa0057a69bdb6fe3f9e44c",
+        "evaluation/gb/charles-g02-tilt-medium-added-mixed/line-04.png": "4bf6205ef4439cbccae4672e302ead718a8a2bcedf63d124fc7b51b2e2303d2c",
+        "evaluation/gb/charles-g02-tilt-medium-added-mixed/line-05.png": "7c38ee0b2e83c876fbd3cf6c2d0f1d3dd24ee0db44323775177ea523c9133a0d",
+        "evaluation/gb/charles-g02-tilt-medium-added-mixed/line-06.png": "722bdddc51615e5f040ed4fda73eac36140b9c354dba8443e6a44024668552a0",
+        "evaluation/gb/charles-g02-tilt-medium-added-mixed/line-07.png": "d2e737f6e4c50d526a43d0033c8926aecd4431835102ee8c08bd22c263f37d93",
+        "evaluation/gb/charles-g02-tilt-medium-added-mixed/line-08.png": "ac70d3096c67f6b53ccdf5ab449cf6c41522b74994fad3d0da6f866676ce0215"
+      },
+      "contact_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/main-legacy-contacts/charles-g02-tilt-medium-added-mixed-gb.png",
+      "contact_sha256": "512b4e3356946ef9600eab50e55c8214e0b619964ee305e89d85f6058d1131e6",
+      "retained_source_pixel_checks": [
+        {
+          "line_index": 0,
+          "nonwhite_retained_source_pixels": 31508,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            20,
+            6,
+            583,
+            69
+          ]
+        },
+        {
+          "line_index": 1,
+          "nonwhite_retained_source_pixels": 25934,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            20,
+            56,
+            570,
+            116
+          ]
+        },
+        {
+          "line_index": 2,
+          "nonwhite_retained_source_pixels": 25102,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            18,
+            98,
+            566,
+            158
+          ]
+        },
+        {
+          "line_index": 3,
+          "nonwhite_retained_source_pixels": 26861,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            21,
+            152,
+            555,
+            211
+          ]
+        },
+        {
+          "line_index": 4,
+          "nonwhite_retained_source_pixels": 34997,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            22,
+            206,
+            664,
+            267
+          ]
+        },
+        {
+          "line_index": 5,
+          "nonwhite_retained_source_pixels": 39632,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            0,
+            245,
+            607,
+            339
+          ]
+        },
+        {
+          "line_index": 6,
+          "nonwhite_retained_source_pixels": 25118,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            30,
+            325,
+            594,
+            373
+          ]
+        },
+        {
+          "line_index": 7,
+          "nonwhite_retained_source_pixels": 31605,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            0,
+            379,
+            627,
+            434
+          ]
+        }
+      ],
+      "paper_status": "full_frame_fallback",
+      "paper_kind": null,
+      "status": "ok",
+      "cleanup_removed_pixels": 0,
+      "cleanup_trimmed_lines": 0,
+      "visually_reviewed": true,
+      "visual_verdict": "Line6 My friend gains paper/fold margin and larger source bbox, old blur persists; no visible body-word loss. Added background may still affect OCR and is retained.",
+      "reviewed_contact_sha256": "512b4e3356946ef9600eab50e55c8214e0b619964ee305e89d85f6058d1131e6"
+    },
+    {
+      "sample_id": "charles-g03-clear",
+      "method": "gb",
+      "cohort": "legacy_real11",
+      "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/evaluation/gb/charles-g03-clear/record.json",
+      "record_sha256": "511b6f81db56c5c6c7b4d11460642db6417448b5488999c40f34975da185e1c0",
+      "before_crop_count": 8,
+      "after_crop_count": 8,
+      "changed_indices": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "actual_crop_png_sha256": {
+        "evaluation/gb/charles-g03-clear/line-01.png": "10ae4a0e7cac549e8f74f5e22afe63d3a7b869643120a4d4caf064affac4aaef",
+        "evaluation/gb/charles-g03-clear/line-02.png": "cf837d3c8595fa309264526010629408ab02fc5968e1dd18deda70732200c78b",
+        "evaluation/gb/charles-g03-clear/line-03.png": "c4299bef3d1cd0733bd4a82afd5959239a9d6d9206eaf69cdd0e4c2b287cd742",
+        "evaluation/gb/charles-g03-clear/line-04.png": "e8395253cbe24925661ee3f1275eda57802a2d8ee0d68e6d4ecdd390cf8bd138",
+        "evaluation/gb/charles-g03-clear/line-05.png": "a24e7d8db11c3f73573c38d6804efc89fa96c63b5de9847a485449613159a84e",
+        "evaluation/gb/charles-g03-clear/line-06.png": "c935c98befbeb90608398335dd23e3e0335eed94c0948b5955349b48fd23cb5f",
+        "evaluation/gb/charles-g03-clear/line-07.png": "c266f1ab7b3325ee178e1548e2aa5c91a3a0e99e3a0193946ea5ddffc4fb885a",
+        "evaluation/gb/charles-g03-clear/line-08.png": "0cb7c2321ae0a88fc8abb14f374341001948eea22f6a3b52c8d785859b80db5a"
+      },
+      "contact_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/main-legacy-contacts/charles-g03-clear-gb.png",
+      "contact_sha256": "d5485e70e1409cc1166478bb2b5b6683b8289d275ce9c8341d580a6b73cb01ef",
+      "retained_source_pixel_checks": [
+        {
+          "line_index": 0,
+          "nonwhite_retained_source_pixels": 22864,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            141,
+            130,
+            646,
+            193
+          ]
+        },
+        {
+          "line_index": 1,
+          "nonwhite_retained_source_pixels": 19301,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            141,
+            173,
+            630,
+            234
+          ]
+        },
+        {
+          "line_index": 2,
+          "nonwhite_retained_source_pixels": 20091,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            142,
+            216,
+            657,
+            270
+          ]
+        },
+        {
+          "line_index": 3,
+          "nonwhite_retained_source_pixels": 17688,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            144,
+            256,
+            653,
+            297
+          ]
+        },
+        {
+          "line_index": 4,
+          "nonwhite_retained_source_pixels": 22839,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            146,
+            299,
+            701,
+            347
+          ]
+        },
+        {
+          "line_index": 5,
+          "nonwhite_retained_source_pixels": 24128,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            147,
+            339,
+            733,
+            387
+          ]
+        },
+        {
+          "line_index": 6,
+          "nonwhite_retained_source_pixels": 19950,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            155,
+            382,
+            680,
+            425
+          ]
+        },
+        {
+          "line_index": 7,
+          "nonwhite_retained_source_pixels": 21596,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            156,
+            421,
+            656,
+            468
+          ]
+        }
+      ],
+      "paper_status": "paper_supported",
+      "paper_kind": "raster_domain",
+      "status": "ok",
+      "cleanup_removed_pixels": 0,
+      "cleanup_trimmed_lines": 0,
+      "visually_reviewed": true,
+      "visual_verdict": "All eight current body rows retain visible first/last words, including On/We/One/Another/A; old holes/corrections remain; changed edges or white margins are not proof of OCR invariance.",
+      "reviewed_contact_sha256": "d5485e70e1409cc1166478bb2b5b6683b8289d275ce9c8341d580a6b73cb01ef"
+    },
+    {
+      "sample_id": "charles-g03-front",
+      "method": "gb",
+      "cohort": "legacy_real11",
+      "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/evaluation/gb/charles-g03-front/record.json",
+      "record_sha256": "9865bd0a176895ab341e5aa87000209438fecb607ef96714aba33ff9ba53b9f1",
+      "before_crop_count": 8,
+      "after_crop_count": 8,
+      "changed_indices": [
+        1,
+        2,
+        3
+      ],
+      "actual_crop_png_sha256": {
+        "evaluation/gb/charles-g03-front/line-01.png": "7d8f27d404ebaeff941ddf6ab58f6202af52742a8d1c819a1580d8f96bb14fc9",
+        "evaluation/gb/charles-g03-front/line-02.png": "f57b01034393c81a6a9c7e0e8582c709d35d21a32ff8b7aa530a08df4328dd8b",
+        "evaluation/gb/charles-g03-front/line-03.png": "e1c7e0ef9b8093d170f00bf59cd728564c2bee12ae4eb13683b205a7160e487b",
+        "evaluation/gb/charles-g03-front/line-04.png": "d9accc3f3cad54292a1aa27ba8b7feae6eb44a718962d8ec3a92e98d1f64537c",
+        "evaluation/gb/charles-g03-front/line-05.png": "b706842b7148ac591c0e15f2094057aa40d4af5c67a41697f619a7a856108a73",
+        "evaluation/gb/charles-g03-front/line-06.png": "150e66b6e0e8fbcf380850eda474e725212f286bfcb34f6105751d63a3c9f26e",
+        "evaluation/gb/charles-g03-front/line-07.png": "3c9afabb2f82cb6997234d2bd6199ec10b525c648e1453bc9664ab706eed77ef",
+        "evaluation/gb/charles-g03-front/line-08.png": "f4a2609ce25e28ed2a50bd81fa3fc8d996d5b6ee9a0ef3776259c8d7699c5d7e"
+      },
+      "contact_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/main-legacy-contacts/charles-g03-front-gb.png",
+      "contact_sha256": "36b48dcd23e76c47028f2003655f903eed81660a7568a09b6054b268219b3666",
+      "retained_source_pixel_checks": [
+        {
+          "line_index": 0,
+          "nonwhite_retained_source_pixels": 24847,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            138,
+            157,
+            659,
+            225
+          ]
+        },
+        {
+          "line_index": 1,
+          "nonwhite_retained_source_pixels": 20961,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            139,
+            202,
+            648,
+            267
+          ]
+        },
+        {
+          "line_index": 2,
+          "nonwhite_retained_source_pixels": 21863,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            141,
+            246,
+            683,
+            305
+          ]
+        },
+        {
+          "line_index": 3,
+          "nonwhite_retained_source_pixels": 19859,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            142,
+            288,
+            677,
+            333
+          ]
+        },
+        {
+          "line_index": 4,
+          "nonwhite_retained_source_pixels": 24986,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            144,
+            333,
+            723,
+            384
+          ]
+        },
+        {
+          "line_index": 5,
+          "nonwhite_retained_source_pixels": 25816,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            145,
+            375,
+            755,
+            427
+          ]
+        },
+        {
+          "line_index": 6,
+          "nonwhite_retained_source_pixels": 22122,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            148,
+            420,
+            704,
+            465
+          ]
+        },
+        {
+          "line_index": 7,
+          "nonwhite_retained_source_pixels": 23588,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            148,
+            460,
+            681,
+            511
+          ]
+        }
+      ],
+      "paper_status": "paper_supported",
+      "paper_kind": "raster_domain",
+      "status": "ok",
+      "cleanup_removed_pixels": 0,
+      "cleanup_trimmed_lines": 0,
+      "visually_reviewed": true,
+      "visual_verdict": "All eight current body rows retain visible first/last words, including On/We/One/Another/A; old holes/corrections remain; changed edges or white margins are not proof of OCR invariance.",
+      "reviewed_contact_sha256": "36b48dcd23e76c47028f2003655f903eed81660a7568a09b6054b268219b3666"
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium",
+      "method": "gb",
+      "cohort": "legacy_real11",
+      "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/evaluation/gb/charles-g03-tilt-medium/record.json",
+      "record_sha256": "c70d6c581dd68c719d8b5e02066285fb053bf76ac4967e3a37d7c90d1611d923",
+      "before_crop_count": 8,
+      "after_crop_count": 8,
+      "changed_indices": [
+        0,
+        1,
+        5,
+        6,
+        7
+      ],
+      "actual_crop_png_sha256": {
+        "evaluation/gb/charles-g03-tilt-medium/line-01.png": "f523c21b2e1e687572ce1791a16bd6f74aafd0041f11576ea12911a6240bb47d",
+        "evaluation/gb/charles-g03-tilt-medium/line-02.png": "634aa3fc4a8ff602e13cdb85dd3953c1f9298b81061eb1f24e7d2e361d543b9b",
+        "evaluation/gb/charles-g03-tilt-medium/line-03.png": "dfdacdfef51404e548dec35191cc5ad256801b520dc2bf7e9742c3c390a2edf7",
+        "evaluation/gb/charles-g03-tilt-medium/line-04.png": "2ab11fc173477854d96c6ad6c41125c68e07e2db56062b328db38a40d90ab9be",
+        "evaluation/gb/charles-g03-tilt-medium/line-05.png": "d1c16cd9c55f475fed1fd29e53f8b711c9402084bbbc8ea1d0db42f5d01a2be8",
+        "evaluation/gb/charles-g03-tilt-medium/line-06.png": "127f7553d0d3aa6793184cf6d619c764400e2a1c5d450851e85c5945973a6ff3",
+        "evaluation/gb/charles-g03-tilt-medium/line-07.png": "20d30d28e6e8a9b2a29fb21b2b4551737726459d0cf6c8e71ac9cca3a819d845",
+        "evaluation/gb/charles-g03-tilt-medium/line-08.png": "669bf658ef852da29591c4b2a9f4f86e80193b9f7e43d077bc26fb7958b50673"
+      },
+      "contact_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/main-legacy-contacts/charles-g03-tilt-medium-gb.png",
+      "contact_sha256": "9dfeb580a02a938ff4cff86971c007eef83d073fee63e8d878f8d8350d49ec07",
+      "retained_source_pixel_checks": [
+        {
+          "line_index": 0,
+          "nonwhite_retained_source_pixels": 33330,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            69,
+            77,
+            666,
+            145
+          ]
+        },
+        {
+          "line_index": 1,
+          "nonwhite_retained_source_pixels": 27382,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            69,
+            130,
+            645,
+            190
+          ]
+        },
+        {
+          "line_index": 2,
+          "nonwhite_retained_source_pixels": 27333,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            69,
+            170,
+            687,
+            228
+          ]
+        },
+        {
+          "line_index": 3,
+          "nonwhite_retained_source_pixels": 27895,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            72,
+            225,
+            683,
+            276
+          ]
+        },
+        {
+          "line_index": 4,
+          "nonwhite_retained_source_pixels": 31067,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            79,
+            260,
+            734,
+            325
+          ]
+        },
+        {
+          "line_index": 5,
+          "nonwhite_retained_source_pixels": 34030,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            82,
+            308,
+            775,
+            385
+          ]
+        },
+        {
+          "line_index": 6,
+          "nonwhite_retained_source_pixels": 28615,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            92,
+            352,
+            716,
+            432
+          ]
+        },
+        {
+          "line_index": 7,
+          "nonwhite_retained_source_pixels": 27735,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            88,
+            403,
+            686,
+            475
+          ]
+        }
+      ],
+      "paper_status": "full_frame_fallback",
+      "paper_kind": null,
+      "status": "ok",
+      "cleanup_removed_pixels": 0,
+      "cleanup_trimmed_lines": 0,
+      "visually_reviewed": true,
+      "visual_verdict": "All eight current body rows retain visible first/last words, including On/We/One/Another/A; old holes/corrections remain; changed edges or white margins are not proof of OCR invariance.",
+      "reviewed_contact_sha256": "9dfeb580a02a938ff4cff86971c007eef83d073fee63e8d878f8d8350d49ec07"
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium-added-mixed",
+      "method": "gb",
+      "cohort": "mixed3",
+      "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/evaluation/gb/charles-g03-tilt-medium-added-mixed/record.json",
+      "record_sha256": "851e221237cb0c6f07783c35a3790acfa68eca6eaadad86aca703838b9304869",
+      "before_crop_count": 8,
+      "after_crop_count": 8,
+      "changed_indices": [
+        0,
+        1,
+        2
+      ],
+      "actual_crop_png_sha256": {
+        "evaluation/gb/charles-g03-tilt-medium-added-mixed/line-01.png": "91aaabd64795145842a3e761e1001c635b420eb0261c8bc7b0032919a87824c2",
+        "evaluation/gb/charles-g03-tilt-medium-added-mixed/line-02.png": "7f1cda231ea836eba3cb588ac85aa99961dd74857d78785dd676e7984a1bc21b",
+        "evaluation/gb/charles-g03-tilt-medium-added-mixed/line-03.png": "472ae2d1e5cbfe41372948fabd20408cd05d5774d2d80e3a9760670453d40151",
+        "evaluation/gb/charles-g03-tilt-medium-added-mixed/line-04.png": "88b1583061130721579cdd6839dd9c0afc0fe54d1009154583bcc3848af1d00e",
+        "evaluation/gb/charles-g03-tilt-medium-added-mixed/line-05.png": "0aea987898536c81e7acb8335c7431c2d19d6381f68113055799270ad5af4999",
+        "evaluation/gb/charles-g03-tilt-medium-added-mixed/line-06.png": "af65b8bd6be038becdb8c526a32c90272c0f36cd2320eb34f1553c31005e0137",
+        "evaluation/gb/charles-g03-tilt-medium-added-mixed/line-07.png": "a71fc7255a05f5d4b3983cfa3b4fbd8089eee4697c4d8e13339ba90396e7b651",
+        "evaluation/gb/charles-g03-tilt-medium-added-mixed/line-08.png": "41c2b57d0b25e5c2ee24cd097a98995d17ed6aef063bf32d1682b226a2bf32e7"
+      },
+      "contact_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/main-legacy-contacts/charles-g03-tilt-medium-added-mixed-gb.png",
+      "contact_sha256": "7366d38ebd1b9692c282251b033387300a53a5cd5630a23a36540469dbd5ad7d",
+      "retained_source_pixel_checks": [
+        {
+          "line_index": 0,
+          "nonwhite_retained_source_pixels": 33315,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            73,
+            77,
+            667,
+            145
+          ]
+        },
+        {
+          "line_index": 1,
+          "nonwhite_retained_source_pixels": 27385,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            72,
+            130,
+            645,
+            191
+          ]
+        },
+        {
+          "line_index": 2,
+          "nonwhite_retained_source_pixels": 27407,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            72,
+            170,
+            688,
+            228
+          ]
+        },
+        {
+          "line_index": 3,
+          "nonwhite_retained_source_pixels": 27737,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            72,
+            225,
+            684,
+            276
+          ]
+        },
+        {
+          "line_index": 4,
+          "nonwhite_retained_source_pixels": 31026,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            79,
+            260,
+            735,
+            325
+          ]
+        },
+        {
+          "line_index": 5,
+          "nonwhite_retained_source_pixels": 34069,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            82,
+            307,
+            774,
+            385
+          ]
+        },
+        {
+          "line_index": 6,
+          "nonwhite_retained_source_pixels": 28912,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            91,
+            351,
+            717,
+            433
+          ]
+        },
+        {
+          "line_index": 7,
+          "nonwhite_retained_source_pixels": 27491,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            88,
+            403,
+            686,
+            475
+          ]
+        }
+      ],
+      "paper_status": "full_frame_fallback",
+      "paper_kind": null,
+      "status": "ok",
+      "cleanup_removed_pixels": 0,
+      "cleanup_trimmed_lines": 0,
+      "visually_reviewed": true,
+      "visual_verdict": "Dark mixed-page first On/We/One prefixes are more complete; all eight row bodies retained. Blur, hole/correction marks persist; no newly observed cross-row word borrowing or truncation.",
+      "reviewed_contact_sha256": "7366d38ebd1b9692c282251b033387300a53a5cd5630a23a36540469dbd5ad7d"
+    },
+    {
+      "sample_id": "charles-g03-tilt-strong",
+      "method": "gb",
+      "cohort": "legacy_real11",
+      "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/evaluation/gb/charles-g03-tilt-strong/record.json",
+      "record_sha256": "de6d826ccd2f4a600b33690284cdddd21cd865cc11b3ab0b2681d871d73b1072",
+      "before_crop_count": 8,
+      "after_crop_count": 8,
+      "changed_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "actual_crop_png_sha256": {
+        "evaluation/gb/charles-g03-tilt-strong/line-01.png": "36623f55adde9852976f18def18d8d8bbde68aef6ee33c4c25b91e2c8892f5ab",
+        "evaluation/gb/charles-g03-tilt-strong/line-02.png": "c2d55278ec679c3b9e4ab2a9d424d5bb577a06979fbeeb2d9681406fd882e30f",
+        "evaluation/gb/charles-g03-tilt-strong/line-03.png": "e843051d162fc9b442e6556f9955ab8d6bfbe7858d23f54259b93b61c7766b15",
+        "evaluation/gb/charles-g03-tilt-strong/line-04.png": "439f5db332c1b8e519da440cfad076a638006ae5aec73822ce7521b91f43c476",
+        "evaluation/gb/charles-g03-tilt-strong/line-05.png": "967cee479097b401816c02b63912a7bed2eae61ef3f8958d54fe84792858f362",
+        "evaluation/gb/charles-g03-tilt-strong/line-06.png": "61fe90a12a64771b6a0c9871abbe250e1d26bb2cc8c11af5ea4652db5a5591ad",
+        "evaluation/gb/charles-g03-tilt-strong/line-07.png": "2f6d484337e44c0775269770317b4cbd30da6af3099d70330a2b630bb6314032",
+        "evaluation/gb/charles-g03-tilt-strong/line-08.png": "23538c68f8e90673bfc6adfceb466fdc09c0e8e064ff8ee582ff04acdeb9d7a5"
+      },
+      "contact_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/main-legacy-contacts/charles-g03-tilt-strong-gb.png",
+      "contact_sha256": "d90d6340d5f64a1d9d1aa389cb3ac4d59ac7904685da4e5ee115ca6af3eeeca5",
+      "retained_source_pixel_checks": [
+        {
+          "line_index": 0,
+          "nonwhite_retained_source_pixels": 40984,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            102,
+            54,
+            880,
+            135
+          ]
+        },
+        {
+          "line_index": 1,
+          "nonwhite_retained_source_pixels": 32410,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            99,
+            104,
+            832,
+            177
+          ]
+        },
+        {
+          "line_index": 2,
+          "nonwhite_retained_source_pixels": 32918,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            100,
+            153,
+            909,
+            210
+          ]
+        },
+        {
+          "line_index": 3,
+          "nonwhite_retained_source_pixels": 34019,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            103,
+            200,
+            903,
+            255
+          ]
+        },
+        {
+          "line_index": 4,
+          "nonwhite_retained_source_pixels": 36970,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            104,
+            236,
+            972,
+            298
+          ]
+        },
+        {
+          "line_index": 5,
+          "nonwhite_retained_source_pixels": 39598,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            107,
+            279,
+            1027,
+            352
+          ]
+        },
+        {
+          "line_index": 6,
+          "nonwhite_retained_source_pixels": 33980,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            119,
+            317,
+            948,
+            395
+          ]
+        },
+        {
+          "line_index": 7,
+          "nonwhite_retained_source_pixels": 33159,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            114,
+            364,
+            907,
+            434
+          ]
+        }
+      ],
+      "paper_status": "full_frame_fallback",
+      "paper_kind": null,
+      "status": "ok",
+      "cleanup_removed_pixels": 0,
+      "cleanup_trimmed_lines": 0,
+      "visually_reviewed": true,
+      "visual_verdict": "All eight current body rows retain visible first/last words, including On/We/One/Another/A; old holes/corrections remain; changed edges or white margins are not proof of OCR invariance.",
+      "reviewed_contact_sha256": "d90d6340d5f64a1d9d1aa389cb3ac4d59ac7904685da4e5ee115ca6af3eeeca5"
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium",
+      "method": "gbs",
+      "cohort": "legacy_real11",
+      "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/evaluation/gbs/charles-g03-tilt-medium/record.json",
+      "record_sha256": "25e850118d84422ac35a71c1894445f01688154995df34c37275cbbbdf15c663",
+      "before_crop_count": 8,
+      "after_crop_count": 8,
+      "changed_indices": [
+        0,
+        1,
+        4,
+        5,
+        7
+      ],
+      "actual_crop_png_sha256": {
+        "evaluation/gbs/charles-g03-tilt-medium/line-01.png": "b2d7f8f37315af3c368ce9b018bf2eec92ee0c8bb70a50daebf0b6ad04e27f36",
+        "evaluation/gbs/charles-g03-tilt-medium/line-02.png": "512733f098a820597eee6c1916f7e4e90f22e65174ac83438592a4ed513a6ab2",
+        "evaluation/gbs/charles-g03-tilt-medium/line-03.png": "ec2fab62d6438f4fb96234257999c8cbf6f9113d8abc321748b4acfc7b1b854f",
+        "evaluation/gbs/charles-g03-tilt-medium/line-04.png": "85c0b19b61bb0a147d89b8b002dd1e675801bd110f418aa0b0e6241f1476614a",
+        "evaluation/gbs/charles-g03-tilt-medium/line-05.png": "95066e9f0cc200ee216ac9ba942a43a8ae890cc23aaff270aa9aa8a15ac2a337",
+        "evaluation/gbs/charles-g03-tilt-medium/line-06.png": "fb439406fda8a8d62686566910cfce3d541213af58539b3fee319b9679e5da68",
+        "evaluation/gbs/charles-g03-tilt-medium/line-07.png": "ec5ccdcaaa3c73cea11d7b34c803de30675de02c7cd042c2898999faf063db29",
+        "evaluation/gbs/charles-g03-tilt-medium/line-08.png": "5fa4f5bd5bf1226e61fd376b032222d1f413ee68e21589fa0349620913f8d7b1"
+      },
+      "contact_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/main-legacy-contacts/charles-g03-tilt-medium-gbs.png",
+      "contact_sha256": "244971c2db2baf9949ecff9b23b61102e36f342efecb1d4ec94b1a87e463929c",
+      "retained_source_pixel_checks": [
+        {
+          "line_index": 0,
+          "nonwhite_retained_source_pixels": 33142,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            70,
+            77,
+            666,
+            145
+          ]
+        },
+        {
+          "line_index": 1,
+          "nonwhite_retained_source_pixels": 27294,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            69,
+            131,
+            645,
+            190
+          ]
+        },
+        {
+          "line_index": 2,
+          "nonwhite_retained_source_pixels": 27395,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            69,
+            170,
+            688,
+            228
+          ]
+        },
+        {
+          "line_index": 3,
+          "nonwhite_retained_source_pixels": 27937,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            77,
+            225,
+            694,
+            276
+          ]
+        },
+        {
+          "line_index": 4,
+          "nonwhite_retained_source_pixels": 31115,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            79,
+            260,
+            735,
+            325
+          ]
+        },
+        {
+          "line_index": 5,
+          "nonwhite_retained_source_pixels": 33895,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            82,
+            308,
+            775,
+            384
+          ]
+        },
+        {
+          "line_index": 6,
+          "nonwhite_retained_source_pixels": 28913,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            91,
+            352,
+            716,
+            432
+          ]
+        },
+        {
+          "line_index": 7,
+          "nonwhite_retained_source_pixels": 27711,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            88,
+            403,
+            686,
+            475
+          ]
+        }
+      ],
+      "paper_status": "full_frame_fallback",
+      "paper_kind": null,
+      "status": "ok",
+      "cleanup_removed_pixels": 0,
+      "cleanup_trimmed_lines": 0,
+      "visually_reviewed": true,
+      "visual_verdict": "All eight current body rows retain visible first/last words, including On/We/One/Another/A; old holes/corrections remain; changed edges or white margins are not proof of OCR invariance.",
+      "reviewed_contact_sha256": "244971c2db2baf9949ecff9b23b61102e36f342efecb1d4ec94b1a87e463929c"
+    },
+    {
+      "sample_id": "charles-g03-tilt-strong",
+      "method": "gbs",
+      "cohort": "legacy_real11",
+      "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/evaluation/gbs/charles-g03-tilt-strong/record.json",
+      "record_sha256": "f33164cec0aca161cf402136cd2b24af53ef2f852ef85177337048e520e8f3d2",
+      "before_crop_count": 8,
+      "after_crop_count": 8,
+      "changed_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "actual_crop_png_sha256": {
+        "evaluation/gbs/charles-g03-tilt-strong/line-01.png": "da30cb897dc6010c9c6dc50d769cf288b908b331856c399892df6a119d89aa4f",
+        "evaluation/gbs/charles-g03-tilt-strong/line-02.png": "56bcadebb2e8e36d08343cd73e99cf86995000d09cb5d55e24497fd5a8c91476",
+        "evaluation/gbs/charles-g03-tilt-strong/line-03.png": "d34c09c2e2f02a657059782043b55738120523a0ee2a1af58ea0c6cfc962f52f",
+        "evaluation/gbs/charles-g03-tilt-strong/line-04.png": "0c427beae6e82b55add5e015dbcb0d928e26cead5c6b9c766b0a9db354b005d3",
+        "evaluation/gbs/charles-g03-tilt-strong/line-05.png": "4fc03663b268a1e1ce17c577b5f2d981313de2ed0f82028a5828a9f6c340495d",
+        "evaluation/gbs/charles-g03-tilt-strong/line-06.png": "8746c38a44e0772332eef24da2e077d80afedf5dc66f43b2f85c214be1639d3b",
+        "evaluation/gbs/charles-g03-tilt-strong/line-07.png": "80565ddbd7a187368f9d19a82de7098f7711d2ceb1491a72f06defe005834ab1",
+        "evaluation/gbs/charles-g03-tilt-strong/line-08.png": "bc6ffe0d482e59dbd6888d0f3058de9b3b538cb5322b0a94ee7089c7a61b2d17"
+      },
+      "contact_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/main-legacy-contacts/charles-g03-tilt-strong-gbs.png",
+      "contact_sha256": "1737ce55f344f718c6b78cf290d88f19e57fb7fac2e658cebeb63d5c9abbd3ad",
+      "retained_source_pixel_checks": [
+        {
+          "line_index": 0,
+          "nonwhite_retained_source_pixels": 40603,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            102,
+            54,
+            876,
+            135
+          ]
+        },
+        {
+          "line_index": 1,
+          "nonwhite_retained_source_pixels": 32195,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            99,
+            104,
+            832,
+            177
+          ]
+        },
+        {
+          "line_index": 2,
+          "nonwhite_retained_source_pixels": 33448,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            100,
+            153,
+            909,
+            210
+          ]
+        },
+        {
+          "line_index": 3,
+          "nonwhite_retained_source_pixels": 34143,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            103,
+            200,
+            903,
+            255
+          ]
+        },
+        {
+          "line_index": 4,
+          "nonwhite_retained_source_pixels": 37468,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            104,
+            235,
+            972,
+            298
+          ]
+        },
+        {
+          "line_index": 5,
+          "nonwhite_retained_source_pixels": 39983,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            107,
+            279,
+            1027,
+            352
+          ]
+        },
+        {
+          "line_index": 6,
+          "nonwhite_retained_source_pixels": 33768,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            119,
+            317,
+            946,
+            395
+          ]
+        },
+        {
+          "line_index": 7,
+          "nonwhite_retained_source_pixels": 33435,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            113,
+            364,
+            907,
+            434
+          ]
+        }
+      ],
+      "paper_status": "full_frame_fallback",
+      "paper_kind": null,
+      "status": "ok",
+      "cleanup_removed_pixels": 0,
+      "cleanup_trimmed_lines": 0,
+      "visually_reviewed": true,
+      "visual_verdict": "All eight current body rows retain visible first/last words, including On/We/One/Another/A; old holes/corrections remain; changed edges or white margins are not proof of OCR invariance.",
+      "reviewed_contact_sha256": "1737ce55f344f718c6b78cf290d88f19e57fb7fac2e658cebeb63d5c9abbd3ad"
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium",
+      "method": "gsb",
+      "cohort": "legacy_real11",
+      "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/evaluation/gsb/charles-g02-tilt-medium/record.json",
+      "record_sha256": "9d76afde315f2c5c2f06d561971c63b44bc3ebb9799300751b0438c011e61f32",
+      "before_crop_count": 8,
+      "after_crop_count": 8,
+      "changed_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "actual_crop_png_sha256": {
+        "evaluation/gsb/charles-g02-tilt-medium/line-01.png": "d2819daaad2c266e25c243e406b7f3e6991bbf83e2dbbf0785aa0bb368813d11",
+        "evaluation/gsb/charles-g02-tilt-medium/line-02.png": "f85af7f4529ced502e8e9ccb41bf269edb17fdd6a20c613fd4e78294efa41efa",
+        "evaluation/gsb/charles-g02-tilt-medium/line-03.png": "30519a46d54d01bc5d336da8b2d532a19788c06135e2b4c376ef1466ba39878e",
+        "evaluation/gsb/charles-g02-tilt-medium/line-04.png": "b47f10fffac5bb0735aea38e37ef88f93d96bee00bc871656d4f7c2bd37e85dc",
+        "evaluation/gsb/charles-g02-tilt-medium/line-05.png": "13c5898dbf1d14b347ae744f2e5878c2783579bf2ea1ab7c812e2564ed065ba0",
+        "evaluation/gsb/charles-g02-tilt-medium/line-06.png": "9cca908a3a56b2be125b35fa666b689091248a147cbef03d92596c3a7c461bde",
+        "evaluation/gsb/charles-g02-tilt-medium/line-07.png": "af9fdce1c6418003ebe040e7f10fd08ec4fd9478b391565e85197128ee959c95",
+        "evaluation/gsb/charles-g02-tilt-medium/line-08.png": "c9475dda6091ee9aa3484555f44bd954a4e3669a095a8c7795a38be442846322"
+      },
+      "contact_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/main-legacy-contacts/charles-g02-tilt-medium-gsb.png",
+      "contact_sha256": "c1a4d3faa9576593d6ca80d58f1d923d1198412c00c4f05353edba2676693713",
+      "retained_source_pixel_checks": [
+        {
+          "line_index": 0,
+          "nonwhite_retained_source_pixels": 31044,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            20,
+            7,
+            583,
+            67
+          ]
+        },
+        {
+          "line_index": 1,
+          "nonwhite_retained_source_pixels": 26319,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            21,
+            57,
+            571,
+            115
+          ]
+        },
+        {
+          "line_index": 2,
+          "nonwhite_retained_source_pixels": 27503,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            0,
+            99,
+            580,
+            168
+          ]
+        },
+        {
+          "line_index": 3,
+          "nonwhite_retained_source_pixels": 28112,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            0,
+            152,
+            568,
+            210
+          ]
+        },
+        {
+          "line_index": 4,
+          "nonwhite_retained_source_pixels": 35894,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            0,
+            207,
+            673,
+            266
+          ]
+        },
+        {
+          "line_index": 5,
+          "nonwhite_retained_source_pixels": 38003,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            0,
+            242,
+            606,
+            340
+          ]
+        },
+        {
+          "line_index": 6,
+          "nonwhite_retained_source_pixels": 28946,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            0,
+            325,
+            593,
+            378
+          ]
+        },
+        {
+          "line_index": 7,
+          "nonwhite_retained_source_pixels": 30359,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            33,
+            379,
+            617,
+            431
+          ]
+        }
+      ],
+      "paper_status": "full_frame_fallback",
+      "paper_kind": null,
+      "status": "ok",
+      "cleanup_removed_pixels": 0,
+      "cleanup_trimmed_lines": 0,
+      "visually_reviewed": true,
+      "visual_verdict": "I and A words remain; line3 adds a small paper/fold margin left of Three. Background/margin may affect OCR; no newly observed word truncation.",
+      "reviewed_contact_sha256": "c1a4d3faa9576593d6ca80d58f1d923d1198412c00c4f05353edba2676693713"
+    },
+    {
+      "sample_id": "charles-g03-tilt-strong",
+      "method": "gsb",
+      "cohort": "legacy_real11",
+      "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/evaluation/gsb/charles-g03-tilt-strong/record.json",
+      "record_sha256": "167c2b779413eeb494d37acf7e07992391fd583b32b30cc8841d8d0b50b1085d",
+      "before_crop_count": 8,
+      "after_crop_count": 8,
+      "changed_indices": [
+        0,
+        1,
+        2
+      ],
+      "actual_crop_png_sha256": {
+        "evaluation/gsb/charles-g03-tilt-strong/line-01.png": "8a9f2330778e793f3c639071f35a08d4f1c4d3a12707db1b3dbe12546b4dea9a",
+        "evaluation/gsb/charles-g03-tilt-strong/line-02.png": "d74c8f8997fdec1622d0d13c568199ba99167d7fd84e4f95b6f459d2b381137f",
+        "evaluation/gsb/charles-g03-tilt-strong/line-03.png": "e73e9d4759f9da4379fc8c49a7207d16fcf999f174713a5b3b13a80709d7c923",
+        "evaluation/gsb/charles-g03-tilt-strong/line-04.png": "5833fa0b30c5bff91dce7dc3298bcd504b6018c3f0834831b62ac71770492509",
+        "evaluation/gsb/charles-g03-tilt-strong/line-05.png": "0a8b0e1a2bcad931342ed82b43c8dadf333c2b40c919160cc3efeedda7bdb9cf",
+        "evaluation/gsb/charles-g03-tilt-strong/line-06.png": "a8ff0531cc20f8191038ee90e292e8d48f7d115b7c4cde2004419088b778d641",
+        "evaluation/gsb/charles-g03-tilt-strong/line-07.png": "21216a25d6eef1b6d953e49e2b9eacfb2c38057abf3c77f5e133ace7ee0bbdcb",
+        "evaluation/gsb/charles-g03-tilt-strong/line-08.png": "467043119f0777ac4262087a8a7ab73d4112c61de0d5a2271bec91040aa11366"
+      },
+      "contact_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/main-legacy-contacts/charles-g03-tilt-strong-gsb.png",
+      "contact_sha256": "a003b2d49a475e0cf30d447d504472ba4b2b70fef43fa84113fd8032fa3d7909",
+      "retained_source_pixel_checks": [
+        {
+          "line_index": 0,
+          "nonwhite_retained_source_pixels": 40499,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            102,
+            54,
+            876,
+            135
+          ]
+        },
+        {
+          "line_index": 1,
+          "nonwhite_retained_source_pixels": 33141,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            99,
+            104,
+            852,
+            177
+          ]
+        },
+        {
+          "line_index": 2,
+          "nonwhite_retained_source_pixels": 32492,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            100,
+            153,
+            909,
+            209
+          ]
+        },
+        {
+          "line_index": 3,
+          "nonwhite_retained_source_pixels": 34666,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            103,
+            200,
+            903,
+            255
+          ]
+        },
+        {
+          "line_index": 4,
+          "nonwhite_retained_source_pixels": 37089,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            104,
+            236,
+            972,
+            298
+          ]
+        },
+        {
+          "line_index": 5,
+          "nonwhite_retained_source_pixels": 39705,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            107,
+            279,
+            1027,
+            352
+          ]
+        },
+        {
+          "line_index": 6,
+          "nonwhite_retained_source_pixels": 34051,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            119,
+            317,
+            948,
+            395
+          ]
+        },
+        {
+          "line_index": 7,
+          "nonwhite_retained_source_pixels": 33453,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            114,
+            364,
+            907,
+            434
+          ]
+        }
+      ],
+      "paper_status": "full_frame_fallback",
+      "paper_kind": null,
+      "status": "ok",
+      "cleanup_removed_pixels": 0,
+      "cleanup_trimmed_lines": 0,
+      "visually_reviewed": true,
+      "visual_verdict": "All eight current body rows retain visible first/last words, including On/We/One/Another/A; old holes/corrections remain; changed edges or white margins are not proof of OCR invariance.",
+      "reviewed_contact_sha256": "a003b2d49a475e0cf30d447d504472ba4b2b70fef43fa84113fd8032fa3d7909"
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium-added-mixed",
+      "method": "raw",
+      "cohort": "mixed3",
+      "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/evaluation/raw/charles-g01-tilt-medium-added-mixed/record.json",
+      "record_sha256": "129d2d909062ccae2f1c7a16468a87d29c552e6b016dbc69f103b83951045508",
+      "before_crop_count": 4,
+      "after_crop_count": 4,
+      "changed_indices": [
+        0,
+        1,
+        3
+      ],
+      "actual_crop_png_sha256": {
+        "evaluation/raw/charles-g01-tilt-medium-added-mixed/line-01.png": "0a663f7c4103acf42c5f386e2cd262ff612f8a18a4399c462f553fbfd30dbdbe",
+        "evaluation/raw/charles-g01-tilt-medium-added-mixed/line-02.png": "f978fb9bc2754b35d3556c68ca81ada8aea8723a3409a8cda56fa61cb7f19908",
+        "evaluation/raw/charles-g01-tilt-medium-added-mixed/line-03.png": "3d7a600b2994446e858b40490e3247ab38fd1cd47038970874121473221b97b6",
+        "evaluation/raw/charles-g01-tilt-medium-added-mixed/line-04.png": "7cd7195631314539e7f050513a29f837d6d6c3a4941c659db5d9f89945803f38"
+      },
+      "contact_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/main-legacy-contacts/charles-g01-tilt-medium-added-mixed-raw.png",
+      "contact_sha256": "245adea563d37bcac371410262085cee602ae26a388705b398f3961fbaa07062",
+      "retained_source_pixel_checks": [
+        {
+          "line_index": 0,
+          "nonwhite_retained_source_pixels": 21915,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            533,
+            274,
+            793,
+            362
+          ]
+        },
+        {
+          "line_index": 1,
+          "nonwhite_retained_source_pixels": 17202,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            513,
+            361,
+            789,
+            429
+          ]
+        },
+        {
+          "line_index": 2,
+          "nonwhite_retained_source_pixels": 7752,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            521,
+            421,
+            766,
+            460
+          ]
+        },
+        {
+          "line_index": 3,
+          "nonwhite_retained_source_pixels": 7338,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            513,
+            451,
+            763,
+            485
+          ]
+        }
+      ],
+      "paper_status": "paper_supported",
+      "paper_kind": null,
+      "status": "ok",
+      "cleanup_removed_pixels": 0,
+      "cleanup_trimmed_lines": 0,
+      "visually_reviewed": true,
+      "visual_verdict": "Existing severe cropped-tail/multiple-row fragments persist; current widths grow in some slots, no new fabricated ink or new row observed.",
+      "reviewed_contact_sha256": "245adea563d37bcac371410262085cee602ae26a388705b398f3961fbaa07062"
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium-added-mixed",
+      "method": "raw",
+      "cohort": "mixed3",
+      "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/evaluation/raw/charles-g02-tilt-medium-added-mixed/record.json",
+      "record_sha256": "c6ab063dbaf0a166ae7b4eb502807d39ac5e68dc3210286ac4b7c7204d015d51",
+      "before_crop_count": 8,
+      "after_crop_count": 8,
+      "changed_indices": [
+        3
+      ],
+      "actual_crop_png_sha256": {
+        "evaluation/raw/charles-g02-tilt-medium-added-mixed/line-01.png": "815bea0668117c6bfa5ce1331d7c9d639fd75ae502f08352e0fb7277dad02817",
+        "evaluation/raw/charles-g02-tilt-medium-added-mixed/line-02.png": "089e697631a7b928453902c9de267b79b6dec00243074592145f63fbf0e74417",
+        "evaluation/raw/charles-g02-tilt-medium-added-mixed/line-03.png": "d2ea1be3c4fc05b4b4d4302d94e55ce8a13bba3b26a0376a86c957724115da8e",
+        "evaluation/raw/charles-g02-tilt-medium-added-mixed/line-04.png": "3f615af8b91b1770edcc1718ca9dba8c224cadd7c6da15edc73a586dfad09805",
+        "evaluation/raw/charles-g02-tilt-medium-added-mixed/line-05.png": "10bf48702eb7d2a8935f5705f36b0bf91cef1f45109feccf5cdcf9d02a9e84f5",
+        "evaluation/raw/charles-g02-tilt-medium-added-mixed/line-06.png": "4af1fc4d8ca71ec5b5fa973df3c9db5d3bef22d98761f446f55433b2684ff5a7",
+        "evaluation/raw/charles-g02-tilt-medium-added-mixed/line-07.png": "43decea2a619d4b0c9141d3c777d5234230d4efb8b9dadb382a9ff200a59d2d5",
+        "evaluation/raw/charles-g02-tilt-medium-added-mixed/line-08.png": "c2444a8c99d569aef7492745c72ee5ed71ef899ea81ae60e3926bd6bf7360464"
+      },
+      "contact_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/main-legacy-contacts/charles-g02-tilt-medium-added-mixed-raw.png",
+      "contact_sha256": "491a447f06130635317976363a2fe7270e6bfd8f4f0f29dc78f2dad2ab3b8268",
+      "retained_source_pixel_checks": [
+        {
+          "line_index": 0,
+          "nonwhite_retained_source_pixels": 12946,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            196,
+            352,
+            788,
+            389
+          ]
+        },
+        {
+          "line_index": 1,
+          "nonwhite_retained_source_pixels": 12264,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            214,
+            378,
+            793,
+            411
+          ]
+        },
+        {
+          "line_index": 2,
+          "nonwhite_retained_source_pixels": 12213,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            194,
+            395,
+            797,
+            428
+          ]
+        },
+        {
+          "line_index": 3,
+          "nonwhite_retained_source_pixels": 6693,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            187,
+            423,
+            478,
+            446
+          ]
+        },
+        {
+          "line_index": 4,
+          "nonwhite_retained_source_pixels": 9341,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            144,
+            447,
+            539,
+            474
+          ]
+        },
+        {
+          "line_index": 5,
+          "nonwhite_retained_source_pixels": 7613,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            177,
+            476,
+            508,
+            500
+          ]
+        },
+        {
+          "line_index": 6,
+          "nonwhite_retained_source_pixels": 8150,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            175,
+            503,
+            501,
+            528
+          ]
+        },
+        {
+          "line_index": 7,
+          "nonwhite_retained_source_pixels": 9751,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            173,
+            531,
+            517,
+            560
+          ]
+        }
+      ],
+      "paper_status": "paper_supported",
+      "paper_kind": null,
+      "status": "ok",
+      "cleanup_removed_pixels": 1593,
+      "cleanup_trimmed_lines": 2,
+      "visually_reviewed": true,
+      "visual_verdict": "Old blur/shadow remains, current row4 recovers more left word material; all eight rows retain observed existing bodies, no new extra row.",
+      "reviewed_contact_sha256": "491a447f06130635317976363a2fe7270e6bfd8f4f0f29dc78f2dad2ab3b8268"
+    },
+    {
+      "sample_id": "charles-g03-clear",
+      "method": "raw",
+      "cohort": "legacy_real11",
+      "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/evaluation/raw/charles-g03-clear/record.json",
+      "record_sha256": "66838a581c4057adf64ea58f24c308850312c9d5e6efc3211cacb5ec3e8375a8",
+      "before_crop_count": 8,
+      "after_crop_count": 8,
+      "changed_indices": [
+        0,
+        1,
+        2
+      ],
+      "actual_crop_png_sha256": {
+        "evaluation/raw/charles-g03-clear/line-01.png": "87b94d5aa648d203bdf4d1d06b8b29baa9f4a6a3d58f901922d0946d6496b402",
+        "evaluation/raw/charles-g03-clear/line-02.png": "daa17372c34c8b81361623f5c0d9fc97e56ad6e765c8d6af324ff017cddb8a4b",
+        "evaluation/raw/charles-g03-clear/line-03.png": "454fe12b99b6f701ece56d8fa993683f023b9f017b27799ddf9ff195ad67e1b7",
+        "evaluation/raw/charles-g03-clear/line-04.png": "5b06d6fb09cf2b32fe2dac02c94bfdbacf3e17f9d2966d41b2a80ad020e53d52",
+        "evaluation/raw/charles-g03-clear/line-05.png": "0c3f4826f17192638b39a8e9cf4bc8f221a3a62460151aec764eac4f3732b52e",
+        "evaluation/raw/charles-g03-clear/line-06.png": "566ecf0781a5410c8a8122438e6ec2e96c06ae2b6f5309b8d2058b27042c9172",
+        "evaluation/raw/charles-g03-clear/line-07.png": "5a5dd972ab912e047f410ff508b848bf85e0e24503b1ce07be37292cc7caa20c",
+        "evaluation/raw/charles-g03-clear/line-08.png": "5b4ad68a240b032b6c89d53785c6cbbfb56e978179154da4d8e1924a9ec6ce4e"
+      },
+      "contact_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/main-legacy-contacts/charles-g03-clear-raw.png",
+      "contact_sha256": "08f94f9f67bb3416d158f9a2d545329f0a7aa5bf214e2a9293070ed2686b7e33",
+      "retained_source_pixel_checks": [
+        {
+          "line_index": 0,
+          "nonwhite_retained_source_pixels": 22864,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            141,
+            130,
+            646,
+            193
+          ]
+        },
+        {
+          "line_index": 1,
+          "nonwhite_retained_source_pixels": 19301,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            141,
+            173,
+            630,
+            234
+          ]
+        },
+        {
+          "line_index": 2,
+          "nonwhite_retained_source_pixels": 20091,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            142,
+            216,
+            657,
+            270
+          ]
+        },
+        {
+          "line_index": 3,
+          "nonwhite_retained_source_pixels": 17688,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            144,
+            256,
+            653,
+            297
+          ]
+        },
+        {
+          "line_index": 4,
+          "nonwhite_retained_source_pixels": 22839,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            146,
+            299,
+            701,
+            347
+          ]
+        },
+        {
+          "line_index": 5,
+          "nonwhite_retained_source_pixels": 24128,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            147,
+            339,
+            733,
+            387
+          ]
+        },
+        {
+          "line_index": 6,
+          "nonwhite_retained_source_pixels": 19950,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            154,
+            382,
+            680,
+            425
+          ]
+        },
+        {
+          "line_index": 7,
+          "nonwhite_retained_source_pixels": 21596,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            156,
+            421,
+            656,
+            468
+          ]
+        }
+      ],
+      "paper_status": "paper_supported",
+      "paper_kind": "raster_domain",
+      "status": "ok",
+      "cleanup_removed_pixels": 0,
+      "cleanup_trimmed_lines": 0,
+      "visually_reviewed": true,
+      "visual_verdict": "All eight current body rows retain visible first/last words, including On/We/One/Another/A; old holes/corrections remain; changed edges or white margins are not proof of OCR invariance.",
+      "reviewed_contact_sha256": "08f94f9f67bb3416d158f9a2d545329f0a7aa5bf214e2a9293070ed2686b7e33"
+    },
+    {
+      "sample_id": "charles-g03-front",
+      "method": "raw",
+      "cohort": "legacy_real11",
+      "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/evaluation/raw/charles-g03-front/record.json",
+      "record_sha256": "36fe2818fd75cc4383ee5d7d508e86b1bb87e41b84a6e2d4375f2ed0179f44bc",
+      "before_crop_count": 8,
+      "after_crop_count": 8,
+      "changed_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "actual_crop_png_sha256": {
+        "evaluation/raw/charles-g03-front/line-01.png": "6f185a842b68ef15e476e0c36eb3e6d8042f5a24aa9df122e1f823f014cd30d9",
+        "evaluation/raw/charles-g03-front/line-02.png": "966e07b2a75c6e582d2732501f3b89cd07fd5d778e8b1dae7a20c282a763b20a",
+        "evaluation/raw/charles-g03-front/line-03.png": "fcc71f8c4539378f090c5785564ac123ebcb36b9ab3f3b8f1fd422b24523a26f",
+        "evaluation/raw/charles-g03-front/line-04.png": "9e22caa319095ff65453cd78f1cfb723d15dad8438531c44384737ba8a276911",
+        "evaluation/raw/charles-g03-front/line-05.png": "1bf767ad49bdc6537f5902703f41830271f0707b59ed120bc708a6cd08f3f691",
+        "evaluation/raw/charles-g03-front/line-06.png": "6f5b64a15f35178645c56a30e3dc9d4da0854f2084caacf381e66ad837779f80",
+        "evaluation/raw/charles-g03-front/line-07.png": "e77a66e1832218f0f9bf76b61eee42928eda74bb1a580b693c1dfc2ac575e455",
+        "evaluation/raw/charles-g03-front/line-08.png": "74d16d00b6a94c5259fe3648c6f014d6c7429ae5032b226791e0237292185bbf"
+      },
+      "contact_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/main-legacy-contacts/charles-g03-front-raw.png",
+      "contact_sha256": "df7af5040bbf96c7e95f765fca7e4bd7be270ab159e1515f6ff46c3cbb10408a",
+      "retained_source_pixel_checks": [
+        {
+          "line_index": 0,
+          "nonwhite_retained_source_pixels": 24847,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            138,
+            157,
+            659,
+            225
+          ]
+        },
+        {
+          "line_index": 1,
+          "nonwhite_retained_source_pixels": 20961,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            139,
+            202,
+            648,
+            267
+          ]
+        },
+        {
+          "line_index": 2,
+          "nonwhite_retained_source_pixels": 21902,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            141,
+            246,
+            683,
+            305
+          ]
+        },
+        {
+          "line_index": 3,
+          "nonwhite_retained_source_pixels": 19859,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            142,
+            288,
+            677,
+            333
+          ]
+        },
+        {
+          "line_index": 4,
+          "nonwhite_retained_source_pixels": 24976,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            144,
+            333,
+            723,
+            384
+          ]
+        },
+        {
+          "line_index": 5,
+          "nonwhite_retained_source_pixels": 25816,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            145,
+            375,
+            755,
+            427
+          ]
+        },
+        {
+          "line_index": 6,
+          "nonwhite_retained_source_pixels": 22122,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            148,
+            420,
+            704,
+            465
+          ]
+        },
+        {
+          "line_index": 7,
+          "nonwhite_retained_source_pixels": 23588,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            148,
+            460,
+            681,
+            511
+          ]
+        }
+      ],
+      "paper_status": "paper_supported",
+      "paper_kind": "raster_domain",
+      "status": "ok",
+      "cleanup_removed_pixels": 0,
+      "cleanup_trimmed_lines": 0,
+      "visually_reviewed": true,
+      "visual_verdict": "All eight current body rows retain visible first/last words, including On/We/One/Another/A; old holes/corrections remain; changed edges or white margins are not proof of OCR invariance.",
+      "reviewed_contact_sha256": "df7af5040bbf96c7e95f765fca7e4bd7be270ab159e1515f6ff46c3cbb10408a"
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium",
+      "method": "raw",
+      "cohort": "legacy_real11",
+      "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/evaluation/raw/charles-g03-tilt-medium/record.json",
+      "record_sha256": "4b0353be73b85a1800b7a4e8f5765967834f5f186272f0bb52459f92b4ff2c66",
+      "before_crop_count": 8,
+      "after_crop_count": 8,
+      "changed_indices": [
+        0,
+        1,
+        2
+      ],
+      "actual_crop_png_sha256": {
+        "evaluation/raw/charles-g03-tilt-medium/line-01.png": "e416e4b6eeff15393b32d79da7d4a6633eb61766315f91dd849c13256cbdd041",
+        "evaluation/raw/charles-g03-tilt-medium/line-02.png": "3c35519cf948ffe9f396dd617e0cd0e35524ac809499c21d9ff8f52b8fd65071",
+        "evaluation/raw/charles-g03-tilt-medium/line-03.png": "c2833f6603e9194438f00c26ddec374c77a0692696e1e800be27ddf8888a22b8",
+        "evaluation/raw/charles-g03-tilt-medium/line-04.png": "507831ad01021d549d8c162f3d066c3c7da1c2bdc644cf7d408634cd69bdb28c",
+        "evaluation/raw/charles-g03-tilt-medium/line-05.png": "1f283b53b2fe4f12c3e5fa309186279d1e1f6edfc631854b8eb02a36f5f23c79",
+        "evaluation/raw/charles-g03-tilt-medium/line-06.png": "22c5e3b9a6cb536fc65b2b29aa5f231a20d3ed4ec47916100185b50f0b0d2b8e",
+        "evaluation/raw/charles-g03-tilt-medium/line-07.png": "822d0660e3c7a1d657563737ccc7a0de5f35dbda32a4d5903992ceb6748a0c50",
+        "evaluation/raw/charles-g03-tilt-medium/line-08.png": "793b1b900fed9add61940000dead04268f921720b583a4b05a66676f46e2728f"
+      },
+      "contact_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/main-legacy-contacts/charles-g03-tilt-medium-raw.png",
+      "contact_sha256": "085f5e2ab1e9e3bf18ed392ed8c6b9bcb1fe9d239be62e1a8cca6f5d100c6e3f",
+      "retained_source_pixel_checks": [
+        {
+          "line_index": 0,
+          "nonwhite_retained_source_pixels": 13075,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            196,
+            142,
+            601,
+            198
+          ]
+        },
+        {
+          "line_index": 1,
+          "nonwhite_retained_source_pixels": 11121,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            194,
+            174,
+            588,
+            227
+          ]
+        },
+        {
+          "line_index": 2,
+          "nonwhite_retained_source_pixels": 12345,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            192,
+            205,
+            618,
+            252
+          ]
+        },
+        {
+          "line_index": 3,
+          "nonwhite_retained_source_pixels": 11386,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            190,
+            235,
+            617,
+            272
+          ]
+        },
+        {
+          "line_index": 4,
+          "nonwhite_retained_source_pixels": 15115,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            188,
+            268,
+            654,
+            309
+          ]
+        },
+        {
+          "line_index": 5,
+          "nonwhite_retained_source_pixels": 15321,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            182,
+            300,
+            685,
+            338
+          ]
+        },
+        {
+          "line_index": 6,
+          "nonwhite_retained_source_pixels": 14125,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            190,
+            334,
+            646,
+            370
+          ]
+        },
+        {
+          "line_index": 7,
+          "nonwhite_retained_source_pixels": 14439,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            184,
+            365,
+            627,
+            400
+          ]
+        }
+      ],
+      "paper_status": "paper_supported",
+      "paper_kind": null,
+      "status": "ok",
+      "cleanup_removed_pixels": 0,
+      "cleanup_trimmed_lines": 0,
+      "visually_reviewed": true,
+      "visual_verdict": "Raw row prefixes and word tails remain visible; original slanted paper/holes persist, no new visible crop loss.",
+      "reviewed_contact_sha256": "085f5e2ab1e9e3bf18ed392ed8c6b9bcb1fe9d239be62e1a8cca6f5d100c6e3f"
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium-added-mixed",
+      "method": "raw",
+      "cohort": "mixed3",
+      "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/evaluation/raw/charles-g03-tilt-medium-added-mixed/record.json",
+      "record_sha256": "918d9eb75a14c90eac6f95aa742c30a5e72dec48c0a9b0f1004c10a817767b69",
+      "before_crop_count": 8,
+      "after_crop_count": 8,
+      "changed_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "actual_crop_png_sha256": {
+        "evaluation/raw/charles-g03-tilt-medium-added-mixed/line-01.png": "89b5ad0761de12b140e2d8963d6ce29054c06d8d04fff0dbf003a729ebc2cbd1",
+        "evaluation/raw/charles-g03-tilt-medium-added-mixed/line-02.png": "2d7edc56935223729742991ca7a3a78b738c78f79a200e446bea4cf999b79409",
+        "evaluation/raw/charles-g03-tilt-medium-added-mixed/line-03.png": "69c1f3beb48782f288e33f0d3cef45f9a8f558ff09072e7f5ab3ac5351fe4b32",
+        "evaluation/raw/charles-g03-tilt-medium-added-mixed/line-04.png": "3ff42ade7a4acef8f981db9461ea960377173cc798be9a9375ab3b6563e19104",
+        "evaluation/raw/charles-g03-tilt-medium-added-mixed/line-05.png": "f3f584c0ba2ed885653810e1084f42aa606b64a2d200a2d9b98d8cba05823dcc",
+        "evaluation/raw/charles-g03-tilt-medium-added-mixed/line-06.png": "7f4a92fa031b9bc9962ecc7747a1a48b35f93da7279f004fd4eb903897e21dae",
+        "evaluation/raw/charles-g03-tilt-medium-added-mixed/line-07.png": "da4879c43aaf350539bbc20c5685d1f56cb8c15e15ae790db002908cafd88450",
+        "evaluation/raw/charles-g03-tilt-medium-added-mixed/line-08.png": "cb1d16395b78ad69cb254f2435e51e76e11b426244fd246ee1438f66a6ed235f"
+      },
+      "contact_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/main-legacy-contacts/charles-g03-tilt-medium-added-mixed-raw.png",
+      "contact_sha256": "50e0a98add972c9f14a301978593173e502a982b8052647f37ee32d7fad2f2e5",
+      "retained_source_pixel_checks": [
+        {
+          "line_index": 0,
+          "nonwhite_retained_source_pixels": 13030,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            198,
+            143,
+            601,
+            198
+          ]
+        },
+        {
+          "line_index": 1,
+          "nonwhite_retained_source_pixels": 11142,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            193,
+            174,
+            588,
+            227
+          ]
+        },
+        {
+          "line_index": 2,
+          "nonwhite_retained_source_pixels": 12480,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            191,
+            204,
+            619,
+            253
+          ]
+        },
+        {
+          "line_index": 3,
+          "nonwhite_retained_source_pixels": 11364,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            190,
+            235,
+            618,
+            272
+          ]
+        },
+        {
+          "line_index": 4,
+          "nonwhite_retained_source_pixels": 15422,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            187,
+            268,
+            655,
+            309
+          ]
+        },
+        {
+          "line_index": 5,
+          "nonwhite_retained_source_pixels": 14822,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            186,
+            301,
+            685,
+            338
+          ]
+        },
+        {
+          "line_index": 6,
+          "nonwhite_retained_source_pixels": 14211,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            189,
+            333,
+            647,
+            370
+          ]
+        },
+        {
+          "line_index": 7,
+          "nonwhite_retained_source_pixels": 14944,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            183,
+            365,
+            628,
+            401
+          ]
+        }
+      ],
+      "paper_status": "paper_supported",
+      "paper_kind": null,
+      "status": "ok",
+      "cleanup_removed_pixels": 0,
+      "cleanup_trimmed_lines": 0,
+      "visually_reviewed": true,
+      "visual_verdict": "Dark mixed-page first On/We/One prefixes are more complete; all eight row bodies retained. Blur, hole/correction marks persist; no newly observed cross-row word borrowing or truncation.",
+      "reviewed_contact_sha256": "50e0a98add972c9f14a301978593173e502a982b8052647f37ee32d7fad2f2e5"
+    },
+    {
+      "sample_id": "charles-g03-tilt-strong",
+      "method": "raw",
+      "cohort": "legacy_real11",
+      "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/evaluation/raw/charles-g03-tilt-strong/record.json",
+      "record_sha256": "9a50bc5d69419a117c8867ece55aa1b34dbd0835ecbcb8f5249e4b6bf119932b",
+      "before_crop_count": 8,
+      "after_crop_count": 8,
+      "changed_indices": [
+        4
+      ],
+      "actual_crop_png_sha256": {
+        "evaluation/raw/charles-g03-tilt-strong/line-01.png": "aa99c8d822f0fc0b9d3af445355da0825f8cb182fad1fce84724cad69f13ade6",
+        "evaluation/raw/charles-g03-tilt-strong/line-02.png": "bc241b0849be9a7034973e22cd1cdcb0c811fcaf4748ba4e45aa390603b6bac8",
+        "evaluation/raw/charles-g03-tilt-strong/line-03.png": "f2444af415eecdd4031fea46d2335b355e3d6821371ec03de15acd99a4cd853c",
+        "evaluation/raw/charles-g03-tilt-strong/line-04.png": "3d3dcd40759af3aad69cc147cc09bb6e1f8c7a67c98c8b416eb71e31db3ca116",
+        "evaluation/raw/charles-g03-tilt-strong/line-05.png": "7dcd02d65dd4aa88ddb4a59d67b50bb3f7babe688cb0011ce22017af9fd76109",
+        "evaluation/raw/charles-g03-tilt-strong/line-06.png": "8c48c64c090063f814e648dfb9ca9552e9265524867848b294d41fdef6f49f08",
+        "evaluation/raw/charles-g03-tilt-strong/line-07.png": "946b5ccda952b57c3380499bcbedd41bb73e5e342df3ece2e129a762f9541848",
+        "evaluation/raw/charles-g03-tilt-strong/line-08.png": "a37a8c4305885b83c2c25e479574c181888c063061456bf34a149589610f81a5"
+      },
+      "contact_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/main-legacy-contacts/charles-g03-tilt-strong-raw.png",
+      "contact_sha256": "541d03fbcedc599b1052fb57b267ec74e587f208fb76b3e1a62c4bb4c8fcdf91",
+      "retained_source_pixel_checks": [
+        {
+          "line_index": 0,
+          "nonwhite_retained_source_pixels": 3799,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            271,
+            477,
+            571,
+            501
+          ]
+        },
+        {
+          "line_index": 1,
+          "nonwhite_retained_source_pixels": 3174,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            267,
+            493,
+            562,
+            513
+          ]
+        },
+        {
+          "line_index": 2,
+          "nonwhite_retained_source_pixels": 3493,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            240,
+            504,
+            584,
+            522
+          ]
+        },
+        {
+          "line_index": 3,
+          "nonwhite_retained_source_pixels": 3583,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            225,
+            513,
+            584,
+            531
+          ]
+        },
+        {
+          "line_index": 4,
+          "nonwhite_retained_source_pixels": 3845,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            291,
+            527,
+            611,
+            545
+          ]
+        },
+        {
+          "line_index": 5,
+          "nonwhite_retained_source_pixels": 4789,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            252,
+            540,
+            633,
+            558
+          ]
+        },
+        {
+          "line_index": 6,
+          "nonwhite_retained_source_pixels": 4031,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            287,
+            553,
+            603,
+            571
+          ]
+        },
+        {
+          "line_index": 7,
+          "nonwhite_retained_source_pixels": 5430,
+          "all_retained_values_equal_same_source_RGB": true,
+          "ocr_source_bbox_xyxy": [
+            241,
+            566,
+            595,
+            588
+          ]
+        }
+      ],
+      "paper_status": "paper_supported",
+      "paper_kind": null,
+      "status": "ok",
+      "cleanup_removed_pixels": 305,
+      "cleanup_trimmed_lines": 0,
+      "visually_reviewed": true,
+      "visual_verdict": "Old strong-perspective raw prefix clipping and hole fragments remain; only row5 key changes, no newly observed cut in native contact.",
+      "reviewed_contact_sha256": "541d03fbcedc599b1052fb57b267ec74e587f208fb76b3e1a62c4bb4c8fcdf91"
+    }
+  ],
+  "current_55_numerical_sources_sha256": {
+    "framework/io.py": "c88572c4ca404b3e90f6bb6198f6e72422c7838a68e4186d974e4c24cb439615",
+    "framework/ocr.py": "f90a0ea5958b064fc18f06a77e5a28926209809ea6d5aa971d2b8480135e56dd",
+    "framework/pipeline.py": "e8c6d3c35811bf50ab597f81a2ba262b247628b7b408fd4aeb212c74a5f40529",
+    "framework/contracts.py": "a16521b4eb745a5297c6e4f28fa11e74657caa468c597f415299e3baf5f18741",
+    "framework/combination_study.py": "2261b2d337bdf88207fd59b2fa314408d1e2e3971c05b9d92b5b2ceaaf1ff458",
+    "shadow_removal/synthetic.py": "af6c0ebf6b659984481762ccfe1ec448f5bd83b5c561776a2e84de15fee5e607",
+    "shadow_removal/verify_model.py": "e8393db92b405a793649dc4e00203850a526fdd64b8fc6aceeb073276678682f",
+    "shadow_removal/docres.py": "e0e788c02978ed1180438ba08293789b91fabb064661708f98f8635fd37d43c7",
+    "shadow_removal/__init__.py": "a4eb5867bf71457894b9e83490e6601b5f4782ee38acc41fc15c5f03be9b15ad",
+    "shadow_removal/api.py": "dd1a2448753185332f6071420eda033cc20506ddcea54cc3f90342aeb2d22dde",
+    "shadow_removal/cli.py": "2cc3a56b298cf0d2e7be9c5a45d379d89dcb8a6ba361e8289727ff2caaa09506",
+    "shadow_removal/collection.py": "80fc520be32adf858e2963a668b9941c77de05a82b4e8c709b7b8f4d4c177bd7",
+    "shadow_removal/__main__.py": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+    "shadow_removal/study.py": "9c1dd9a98748d09849e2787060c166d41c4025fe4cf97ed426b6ff5155e906d6",
+    "shadow_removal/smoke.py": "95a17abc074e5462b575390adab9e16c0d65dbcadcc33ee7ebb9ea54db3f78fb",
+    "geometry_correction/text_region.py": "27b5ac9a258e11e200caa8915fca49b7c025634d95d11e361d30f56a016a32ea",
+    "geometry_correction/transforms.py": "eed80239b7b558d41ec5135aeacd1ce1aabf24974060e2d1c1b051ff7a074e6d",
+    "geometry_correction/detection.py": "5581c1ee13783533d03d39053d387864ae55cd453ac0eb56179d77b5c1dd9d98",
+    "geometry_correction/line_extent.py": "79b51919fd381fefa1e31f99b86d8fcc5ef037b2572fe079ac7e73b5792efa96",
+    "geometry_correction/connected_lines.py": "c157476b808e9064bd22cb3f500abf1d6a998c9670482a4cf15ced732791fc85",
+    "geometry_correction/row_cleanup.py": "52eb56c520bab137c856bf99a606b58d183bdebfc050c769a2cc4209cb10d4d5",
+    "geometry_correction/line_study.py": "bc237e390fc2e359c371fe4e55560d26d4187512dbea14d38f227929cbaa41b3",
+    "geometry_correction/docres_study.py": "edc19f950fa26e7965aec0edc0845c206f2fe07a54c3f648bf73e1cdf365ccaf",
+    "geometry_correction/regions.py": "26d57ba4afcdd70c8b4538514ca1225605e42fa92b450ba3368cbb45260aa457",
+    "geometry_correction/curved_lines.py": "32a705117292e32d85d2a4ea79bec19bda39e3cfe2dd0cebd453f70155d0ea7f",
+    "geometry_correction/docres_geometry.py": "785b9d4357d6d940f5d9a0fd50d1892f2f7cbe5a354acc60e06442ba83c213ee",
+    "geometry_correction/__init__.py": "1cae4706687412aec3863eaaef03b13be84ebbf1be83808327ff30ff5485748c",
+    "geometry_correction/api.py": "df8b7f0c2efff97095704c98eddc1be7acb2ce4f5c514c0afc74f98cd420f058",
+    "geometry_correction/cli.py": "ce0dc6fb993c3bb0afad013960231d43f0aef228cd6f9be3f695e7ebb8f08556",
+    "geometry_correction/paper_domain.py": "e2cc279648bf7ca9eae923391c2b43f4b99262a8d7ac47af1789b72d2dc0fc5a",
+    "geometry_correction/line_matching.py": "f5c76acfdad878f50f7bcf9c6dece561b9dff5f2b476280770bb3aa53916ab0d",
+    "geometry_correction/line_extraction.py": "f7076b4a549337d953c334c5527255756513f699cc0de64920a5ec46993067be",
+    "geometry_correction/automatic_lines_v3.py": "68168aae7bdd5cc08e9357693edfa7373a520d80398ad2e9388c55ae66340427",
+    "geometry_correction/__main__.py": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+    "geometry_correction/automatic_lines.py": "d77dc85a16474f05a8100b29e2dfc1f88faec50a8f00e7d00c641d70b6cfc95a",
+    "geometry_correction/automatic_lines_v2.py": "6eb2e08ce83a87d94419536799d24440edcf4ea3f673fc1bef8b02cbc4d27a5c",
+    "geometry_correction/study.py": "5a166ffe605a8da311bbe3266832f4d44b71ae4f851b6973e83ab21adea410de",
+    "geometry_correction/line_sampling.py": "36f9c81130ed5555893877bcd793b4d1dd142f0fe3d4500b00b6398d308a5ef8",
+    "geometry_correction/dense_sampling.py": "5cdde50dfe2d115409df886ee8d6015d1796b80d2ccb068edf0a428af603742c",
+    "deblurring/verify_model.py": "60475a2723da9a9f7edb932191f7e00940f08c2e3455733a0e32df660430da67",
+    "deblurring/models.py": "2145931a38cf149ee5f9664d37d27b555b422d3819a7b30f2cafed56ee95a342",
+    "deblurring/docres.py": "57e67ca9dbe4745ce96485870ad52b58da8a9b4f46420341a7a5945b4e4ca4e4",
+    "deblurring/estimation.py": "9ec57263200ee3ed4934d47c2f9f078e8a2e11bb06815973fa72399baf280ceb",
+    "deblurring/__init__.py": "fec65107bd58adb42883ee642a0a0e03097d85b7b7b615d59c3452f3a5d64a80",
+    "deblurring/psf.py": "e1b2001c2c4b65593dba8977e821bb990976dd7a11f10e719ccca0b6819939f2",
+    "deblurring/solvers.py": "16dfbfe74e55285a9fb110261e4f1ffee9aedc1b066d7212f5f2aed0c7fe649d",
+    "deblurring/api.py": "4db52bd177d87d1cf691c4787142cdf9c1f3bc08d663888d98db3da133b8c008",
+    "deblurring/experiments.py": "4b69f008d8b9462dc28ca917c8581b1a0b7dfe2cf0fe67ab77ccb2165908434a",
+    "deblurring/cli.py": "e8009d9db9a8b4d7a8f92db3535eed67b4807592ff63424684a1987dc82e0562",
+    "deblurring/collection.py": "6e2b26ecc4a87ae3729ecbd92824af94fefcab3a9a00ee9297b5041a4ccda0ae",
+    "deblurring/setup_models.py": "8c114962432e0512300d2b2e074f2ea658a37ebc5cb4b93e54dbfd80c774b285",
+    "deblurring/__main__.py": "3129adff95e0f38b87ab34cddfc27082c7892bcaec267ff5d40f160fdf55b44a",
+    "deblurring/preparation.py": "ba56d31e9b540ee5e7e6fb097aea1147a864ceed0a1a87617cc161bd1c9cc289",
+    "deblurring/study.py": "5cd6bdadd1fb96bf92bd80cef0f6d1b352d384d1ea4f4774e18755e708ca1d19",
+    "deblurring/smoke.py": "717368c11c0808821f4cb08efe87221e358df5c77fe911b3054cca371e8f142b"
+  },
+  "source_binding_mode": "Current repository numerical files used by formal runner; formal frozen copy payload identities checked by main freeze/POST, avoiding dataless placeholder reads here",
+  "all_sources_match_current_repo_before_and_after": true,
+  "no_OCR_or_new_detection": true,
+  "source_pixel_identity_is_not_ink_completeness": true,
+  "note": "Visual verdicts are added separately after actual inspection; only changed RGB-key sequences need review.",
+  "status": "passed_pre_OCR_actual_image_review",
+  "completed_utc": "2026-12-01T06:09:47.910857+00:00",
+  "freeze_blocking": false,
+  "actual_contact_images_viewed": 23,
+  "actual_crop_pairs_in_changed_records": 182,
+  "same_count_for_each_changed_record": true,
+  "changed_record_cohorts": {
+    "mixed3": 8,
+    "legacy_real11": 15
+  },
+  "unchanged_sequences_not_repeatedly_viewed": true,
+  "focus_checks": {
+    "g02_front_I_and_A_all_six_sequences_identical_V8": true,
+    "g01_strong_all_six_sequences_identical_V8": true,
+    "g03_strong_changed_GB_GSB_GBS_actual_prefixes_reviewed": true,
+    "g03_raw_strong_old_clipping_and_holes_retained": true,
+    "all_changed_dark_semi_actual_contacts_reviewed": true
+  },
+  "remaining_or_new_issues_retained": [
+    "Original g01 semi Raw still has only four severely clipped tail/multiple-row fragment crops; no claim mixed blur/shadow is solved.",
+    "Old g03 Raw strong-perspective prefix clipping, hole fragments and neighboring bits remain.",
+    "New g02-medium GSB line3 and g02 semi GB line6 include additional paper/fold margins; possible OCR interference is retained for final scoring.",
+    "Old g03 in-line holes and corrections remain.",
+    "Retained-source RGB identity is only execution consistency, not annotated ink completeness or absence of semantic background."
+  ],
+  "source_binding_pending_formal_metadata": "Current 55 implementation SHA map is bound; parent formal freeze/POST compares actual copied source payloads when prepare completes, avoiding intermittent dataless snapshot reads during this review.",
+  "io_recovery_note": "Own read-only review processes were interrupted on cloud-placeholder reads and resumed without dropping cases; no main prepare, source, numerical result or model call was modified."
+}

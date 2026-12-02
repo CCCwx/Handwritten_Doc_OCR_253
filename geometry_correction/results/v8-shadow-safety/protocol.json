@@ -1,0 +1,54 @@
+{
+  "study": "V8 shadow-boundary and local-contrast line safety repair",
+  "declared_utc": "2026-11-30T23:51:34.151602+00:00",
+  "data_role": "All7 existing physical pages are development/regression data; no fresh blind or writer-independent claim",
+  "new_photos": 0,
+  "new_weight_downloads": 0,
+  "methods": [
+    "raw",
+    "g",
+    "gs",
+    "gb",
+    "gsb",
+    "gbs"
+  ],
+  "main_cohorts": {
+    "legacy_real11": {
+      "captures": 11,
+      "physical_pages": 3,
+      "chars": 4044,
+      "words": 726,
+      "reference_lines": 92
+    },
+    "extension_real14": {
+      "captures": 14,
+      "physical_pages": 4,
+      "chars": 6449,
+      "words": 1147,
+      "reference_lines": 127
+    },
+    "mixed3": {
+      "captures": 3,
+      "physical_pages": 3,
+      "chars": 1103,
+      "words": 199,
+      "reference_lines": 25,
+      "same_physical_pages_as_legacy": true
+    }
+  },
+  "primary_reporting": "Separate all three cohorts; no pooled168 CER, no best-branch or expected-count routing",
+  "before_sources": "Exact54 V7 bytes captured before edits in work/geometry-crosspage-v8/before-source; original two parent studies remain immutable",
+  "geometry": "Fresh image-only default confidence_guided H on25 real prepared images; old3semi inherit new checked real medium parent H exactly as prior protocol",
+  "restoration": "Exact prepared RGB inputs and strict H/outputshape plus dense-sampler/SB code/config equality permit byte-reuse; H changes force actual new dense G/S/B computation for affected five G branches; raw may reuse. ALL168 extraction rerun.",
+  "pixels": "Same whole-frame1280 direct-output protocol. Detector-only local contrast/structural masks do not alter RGB. No native/body ROI sampling, OCR text patch or manual guides.",
+  "development": "Prior V7 OCR findings are known. New changes are developed using source/image diagnostics and synthetic tests; no new V8 OCR used for policy selection. Candidate and crops freeze before one final fixed recognition call.",
+  "scoring": "Join complete refs and all automatic predictions in reading order; normalize exactly as fixed recognizer metrics; uncapped full CER/WER. Include zero rows, extras, unavailable crops, module failures and isolate-bbox fallback. Row count is diagnostic, not line localization/ink truth.",
+  "recognizer": "Same fixed8fileTrOCR, float32 CPU4, greedy num_beams1/do_sampleFalse, batch8/max_new_tokens96; exact RGB shape/bytes cache from all3579 immutable prior keys",
+  "storage": "Previously verified ordinary local model, Torch2.9.1 and TF4.57.6 same-byte mirrors; actual paths and versions recorded. No model/processor instantiated by import-only preflight.",
+  "timing": "New map timer includes discarded preview warp; unchanged restoration times inherited, changed-H prefix clocks fresh; extraction timer joint detection/isolation/cleanup/overlays; OCR loop includes IO/cache/scoring; no total latency claims from reused stages",
+  "limits": [
+    "Independent boundary veto only catches compact strokes crossing multiple credible chains, not all detached words/single-row/whitespace cuts.",
+    "Local contrast floor and structural assumptions remain; extremely faint text and unusual page layouts can still fail.",
+    "All7 pages are now development data; subsequent tuning needs a separately described future evaluation."
+  ]
+}

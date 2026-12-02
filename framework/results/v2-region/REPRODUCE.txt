@@ -1,0 +1,42 @@
+Body-region and row-extent revision, 2026-11-28
+
+Repo: /Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253
+New study: /Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v2-region-20261128
+Parent immutable restoration: /Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-study-20261128
+
+The new study is an extraction revision on 3 seen pages. Reuse all84 parent
+processed float arrays, PNGs and stage diagnostics unchanged, then redetect
+and isolate every branch, even old no_lines cases. No G/S/B parameter changes,
+new photos, weight downloads, installs or training. Original detector remains
+available to historical geometry studies. Frozen-source snapshots give exact
+numerical versions; future source changes require a new output folder.
+
+For a fresh replay copy inputs/, configs/, synthetic/, manifest.json,
+config-provenance.json, input-review.json and baseline-results.json into an
+UNUSED absolute study folder. Copy the parent's evaluation/run.json as
+historical-run.json and evaluation/ocr-cache.json as historical-ocr-cache.json.
+Do not point the runner at an existing evaluation directory.
+
+From repo root:
+.venv/bin/python -m framework.combination_study --study NEW --reuse-restoration-from PARENT --prepare-only
+.venv/bin/python -m framework.combination_region_report --study NEW --contacts-only
+
+Inspect all84 actual proposals/crops and freeze numerical sources, input/
+config/model hashes, image QA and crop lineage BEFORE new OCR. No transcript,
+expected count, OCR or file-name rules may select proposals or parameters.
+Then:
+.venv/bin/python -m framework.combination_study --study NEW --resume
+.venv/bin/python -m framework.combination_region_report --study NEW
+
+Fixed local TrOCR is CPU4threads, greedy, batch8, max_new_tokens96. Cache reuse
+requires exactly identical RGB bytes/shape,8 model files, recognizer source and
+settings. New extraction time is measured separately; stage timings are copied
+historical restoration times, not actual rerun or end-to-end latency.
+
+Keep all references and predictions in reading order. Empty/false rows and
+regressions stay in full-page CER/WER, uncapped. Report all11 real captures
+(4044chars/726words), five tilts (1838/328), three medium (1103/199) and added
+mixed3 (1103/199) separately; subsets overlap and the latter are semi-synthetic.
+There is no new independent heldout page or clean pixel GT. Old V5 native G
+2.00% cannot be mixed with these prepared-grid scores. Old/new extraction
+comparison uses identical restored pixels, not a new restoration algorithm.

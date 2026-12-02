@@ -1,0 +1,34 @@
+{
+  "status": "completed",
+  "completed_utc": "2026-11-30T03:49:23.059488+00:00",
+  "temp_study": "/private/tmp/ece253-ocr-safe-inference-20261129-b5qrjvaa",
+  "original_study": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v6-ocr-safe-20261129",
+  "mirror_before_sha256": "4d54f3c2c168d6de27be5a36fadf07554e96c8c1eb14302c7664d6cd369d0c32",
+  "command": [
+    ".venv/bin/python",
+    "-m",
+    "framework.combination_study",
+    "--study",
+    "/private/tmp/ece253-ocr-safe-inference-20261129-b5qrjvaa",
+    "--model",
+    "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/weights/trocr",
+    "--resume"
+  ],
+  "execution_env": {
+    "PYTHONPATH": "/private/tmp/ece253-transformers-identical-y02hocnv/site-packages",
+    "OPENBLAS_NUM_THREADS": "4",
+    "OMP_NUM_THREADS": "4"
+  },
+  "copied_output_sha256": {
+    "run.json": "db8001f4a13add1db1d8f826f63f0b98a4c828b7848758979f98f5fac2062984",
+    "ocr-cache.json": "48b4e9ca6364070baf6ac6013f1de6af868fd80d198b3e96c0daa4a00d1f5734",
+    "results.json": "3685d8d930f9e5290e3cff9542a7285977b9fb8202606d6b68a423e7e5757d19"
+  },
+  "log_sha256": "e605034d4f1dbbab7f4af53d2f5185611f7013dd064dec66f5bf52aeaa250893",
+  "process_exit_code": 0,
+  "invocation_new_unique": 7,
+  "cumulative_new_unique": 7,
+  "decode_loop_seconds_this_invocation": 3.3266671667806804,
+  "timing_scope": "Actual single invocation decoding loop; excludes model load/mirror/extraction/GSB; not full experiment latency",
+  "process_starts": 1
+}

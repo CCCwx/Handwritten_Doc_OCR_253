@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "scope": "Report display-only smoke fixture: completed V9 bytes supplied as BOTH sides. These are not V10 predictions/results or a V10 experiment.",
+  "no_OCR_or_pipeline_calls": true,
+  "figure_count": 7,
+  "all7PNG_CRC_passed": true,
+  "nonfigure_table_metric_prediction_AST_unchanged": true,
+  "evidence_files": 40,
+  "all_saved_evidence_encoded_SHA_checked": true,
+  "report_sha256": "950f2f86dbfa106f65952f607ffdd28a8840db70df965be06acb982ef3b34d54",
+  "figures": {
+    "01-legacy_real11-cer.png": "9d31f8afbe30014fdc1a61b5da23846e6d365077a9f4f06f0fd5d57a1a5d7d6f",
+    "02-extension_real14-cer.png": "fedb6c59624fc728c88f49cfd810ae34e7a8223c18fa98b1343699071676138b",
+    "03-mixed3-cer.png": "2ed0ebafc43a77318bbb90a0c9671387818d54cb33fe5128e7b744aaef56bc54",
+    "04-p09-soft-paper-edge.png": "8fccc13cda9a8e5f31d41b686ceedb7394c59e76140ae635d5bf4b244c03ff50",
+    "05-S-full-proposals.png": "449795f812bbe797f8e5554b442a772dc2d52174c1c650ec3e34f63ffbdd5893",
+    "06-S-all-current-crops.png": "f12d4eec282211fcc51df5ef3bfb6835179cff573c4e26d588c8676c85d92810",
+    "07-old-I-deep-guards-p09-holes.png": "87754036452d6bf08ae0ed24b7e27afe430ad58067ee6ab19cde403537848820"
+  }
+}

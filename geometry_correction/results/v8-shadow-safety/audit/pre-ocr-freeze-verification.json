@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "checked_utc": "2026-12-01T00:11:36.115834+00:00",
+  "phase": "pre_OCR",
+  "records": 168,
+  "physical_pages": 7,
+  "actual_crops": 1479,
+  "statuses": {
+    "ok": 168
+  },
+  "freeze_sha256": "dd64ab6238687541381b00273f6ca17dfc7216c1b975fbb88521a65bc23d5ffe",
+  "runner_sha256": "753c3fe958a831a1d1293d87b60e97dc8f83ecb0e53fcc51eff16927780a616a",
+  "no_model_constructed_or_predictions": true
+}

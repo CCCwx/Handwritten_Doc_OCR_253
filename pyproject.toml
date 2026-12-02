@@ -25,12 +25,14 @@ research = [
 [project.scripts]
 deblur = "deblurring.cli:main"
 deshadow = "shadow_removal.cli:main"
+rectify = "geometry_correction.cli:main"
 
 [tool.setuptools.packages.find]
-include = ["framework*", "deblurring*", "shadow_removal*"]
+include = ["framework*", "deblurring*", "shadow_removal*", "geometry_correction*"]
 
 [tool.pytest.ini_options]
-testpaths = ["deblurring/tests", "framework/tests", "shadow_removal/tests"]
+testpaths = ["deblurring/tests", "framework/tests", "shadow_removal/tests", "geometry_correction/tests"]
 
 [tool.setuptools.package-data]
 shadow_removal = ["configs/*.json"]
+geometry_correction = ["configs/*.json"]

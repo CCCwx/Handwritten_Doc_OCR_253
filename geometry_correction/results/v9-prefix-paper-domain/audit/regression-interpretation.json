@@ -1,0 +1,483 @@
+{
+  "written_utc": "2026-12-01T19:26:32.728476+00:00",
+  "source_results_sha256": "fe6e1369a3afe2dfb290bd72ce3c062b5399f5a0e801a4e8ef6275fe4a2ff0e9",
+  "primary_regressions": [
+    {
+      "sample_id": "charles-g01-tilt-medium-added-mixed",
+      "method": "raw",
+      "cohort": "mixed3",
+      "char_delta": 2,
+      "word_delta": -1,
+      "interpretation": "Severely blurred semi-synthetic input; crop dimensions/blank margins changed while line count stayed fixed. Actual saved contacts show blurred source wording retained where visible, but this is not ink GT. Predicted English content changes substantially. A crop-scale/recognizer response is plausible, not isolated by an ablation; do not claim stochastic OCR or prove no subtle pixel loss. Specifically, both V8/V9 four crops still contain multi-line right-tail fragments; new first/second crops are wider (236->260 and 241->276px), not newly shortened. This remains a severe automatic-line failure.",
+      "image_evidence": [
+        {
+          "kind": "legacy_pre_OCR_actual_crops",
+          "contact": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/main-legacy-contacts/charles-g01-tilt-medium-added-mixed-raw.png",
+          "contact_sha256": "245adea563d37bcac371410262085cee602ae26a388705b398f3961fbaa07062",
+          "observations": [
+            {
+              "line_index": 0,
+              "nonwhite_retained_source_pixels": 21915,
+              "all_retained_values_equal_same_source_RGB": true,
+              "ocr_source_bbox_xyxy": [
+                533,
+                274,
+                793,
+                362
+              ]
+            },
+            {
+              "line_index": 1,
+              "nonwhite_retained_source_pixels": 17202,
+              "all_retained_values_equal_same_source_RGB": true,
+              "ocr_source_bbox_xyxy": [
+                513,
+                361,
+                789,
+                429
+              ]
+            },
+            {
+              "line_index": 2,
+              "nonwhite_retained_source_pixels": 7752,
+              "all_retained_values_equal_same_source_RGB": true,
+              "ocr_source_bbox_xyxy": [
+                521,
+                421,
+                766,
+                460
+              ]
+            },
+            {
+              "line_index": 3,
+              "nonwhite_retained_source_pixels": 7338,
+              "all_retained_values_equal_same_source_RGB": true,
+              "ocr_source_bbox_xyxy": [
+                513,
+                451,
+                763,
+                485
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium-added-mixed",
+      "method": "g",
+      "cohort": "mixed3",
+      "char_delta": 17,
+      "word_delta": 4,
+      "interpretation": "Severely blurred semi-synthetic input; crop dimensions/blank margins changed while line count stayed fixed. Actual saved contacts show blurred source wording retained where visible, but this is not ink GT. Predicted English content changes substantially. A crop-scale/recognizer response is plausible, not isolated by an ablation; do not claim stochastic OCR or prove no subtle pixel loss.",
+      "image_evidence": [
+        {
+          "kind": "legacy_pre_OCR_actual_crops",
+          "contact": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/main-legacy-contacts/charles-g01-tilt-medium-added-mixed-g.png",
+          "contact_sha256": "db7688a8749fe67569f54a2dd11be6cee4f9f23261b1e4cca6b265d6a6e28931",
+          "observations": [
+            {
+              "line_index": 0,
+              "nonwhite_retained_source_pixels": 48754,
+              "all_retained_values_equal_same_source_RGB": true,
+              "ocr_source_bbox_xyxy": [
+                70,
+                188,
+                993,
+                287
+              ]
+            },
+            {
+              "line_index": 1,
+              "nonwhite_retained_source_pixels": 45582,
+              "all_retained_values_equal_same_source_RGB": true,
+              "ocr_source_bbox_xyxy": [
+                66,
+                240,
+                996,
+                333
+              ]
+            },
+            {
+              "line_index": 2,
+              "nonwhite_retained_source_pixels": 46418,
+              "all_retained_values_equal_same_source_RGB": true,
+              "ocr_source_bbox_xyxy": [
+                24,
+                297,
+                1008,
+                374
+              ]
+            },
+            {
+              "line_index": 3,
+              "nonwhite_retained_source_pixels": 44890,
+              "all_retained_values_equal_same_source_RGB": true,
+              "ocr_source_bbox_xyxy": [
+                25,
+                342,
+                951,
+                424
+              ]
+            },
+            {
+              "line_index": 4,
+              "nonwhite_retained_source_pixels": 46563,
+              "all_retained_values_equal_same_source_RGB": true,
+              "ocr_source_bbox_xyxy": [
+                27,
+                390,
+                953,
+                480
+              ]
+            },
+            {
+              "line_index": 5,
+              "nonwhite_retained_source_pixels": 48344,
+              "all_retained_values_equal_same_source_RGB": true,
+              "ocr_source_bbox_xyxy": [
+                26,
+                438,
+                984,
+                525
+              ]
+            },
+            {
+              "line_index": 6,
+              "nonwhite_retained_source_pixels": 45060,
+              "all_retained_values_equal_same_source_RGB": true,
+              "ocr_source_bbox_xyxy": [
+                27,
+                494,
+                944,
+                574
+              ]
+            },
+            {
+              "line_index": 7,
+              "nonwhite_retained_source_pixels": 43604,
+              "all_retained_values_equal_same_source_RGB": true,
+              "ocr_source_bbox_xyxy": [
+                26,
+                538,
+                976,
+                616
+              ]
+            },
+            {
+              "line_index": 8,
+              "nonwhite_retained_source_pixels": 34813,
+              "all_retained_values_equal_same_source_RGB": true,
+              "ocr_source_bbox_xyxy": [
+                70,
+                586,
+                760,
+                659
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium-added-mixed",
+      "method": "raw",
+      "cohort": "mixed3",
+      "char_delta": -2,
+      "word_delta": 1,
+      "interpretation": "Severely blurred semi-synthetic input; crop dimensions/blank margins changed while line count stayed fixed. Actual saved contacts show blurred source wording retained where visible, but this is not ink GT. Predicted English content changes substantially. A crop-scale/recognizer response is plausible, not isolated by an ablation; do not claim stochastic OCR or prove no subtle pixel loss. The changed fourth crop grows from245x19 to291x23, with blurred left-word evidence added; CER improves2 while WER worsens1, so neither metric alone describes this case.",
+      "image_evidence": [
+        {
+          "kind": "legacy_pre_OCR_actual_crops",
+          "contact": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/main-legacy-contacts/charles-g02-tilt-medium-added-mixed-raw.png",
+          "contact_sha256": "491a447f06130635317976363a2fe7270e6bfd8f4f0f29dc78f2dad2ab3b8268",
+          "observations": [
+            {
+              "line_index": 0,
+              "nonwhite_retained_source_pixels": 12946,
+              "all_retained_values_equal_same_source_RGB": true,
+              "ocr_source_bbox_xyxy": [
+                196,
+                352,
+                788,
+                389
+              ]
+            },
+            {
+              "line_index": 1,
+              "nonwhite_retained_source_pixels": 12264,
+              "all_retained_values_equal_same_source_RGB": true,
+              "ocr_source_bbox_xyxy": [
+                214,
+                378,
+                793,
+                411
+              ]
+            },
+            {
+              "line_index": 2,
+              "nonwhite_retained_source_pixels": 12213,
+              "all_retained_values_equal_same_source_RGB": true,
+              "ocr_source_bbox_xyxy": [
+                194,
+                395,
+                797,
+                428
+              ]
+            },
+            {
+              "line_index": 3,
+              "nonwhite_retained_source_pixels": 6693,
+              "all_retained_values_equal_same_source_RGB": true,
+              "ocr_source_bbox_xyxy": [
+                187,
+                423,
+                478,
+                446
+              ]
+            },
+            {
+              "line_index": 4,
+              "nonwhite_retained_source_pixels": 9341,
+              "all_retained_values_equal_same_source_RGB": true,
+              "ocr_source_bbox_xyxy": [
+                144,
+                447,
+                539,
+                474
+              ]
+            },
+            {
+              "line_index": 5,
+              "nonwhite_retained_source_pixels": 7613,
+              "all_retained_values_equal_same_source_RGB": true,
+              "ocr_source_bbox_xyxy": [
+                177,
+                476,
+                508,
+                500
+              ]
+            },
+            {
+              "line_index": 6,
+              "nonwhite_retained_source_pixels": 8150,
+              "all_retained_values_equal_same_source_RGB": true,
+              "ocr_source_bbox_xyxy": [
+                175,
+                503,
+                501,
+                528
+              ]
+            },
+            {
+              "line_index": 7,
+              "nonwhite_retained_source_pixels": 9751,
+              "all_retained_values_equal_same_source_RGB": true,
+              "ocr_source_bbox_xyxy": [
+                173,
+                531,
+                517,
+                560
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium-added-mixed",
+      "method": "gb",
+      "cohort": "mixed3",
+      "char_delta": 8,
+      "word_delta": 1,
+      "interpretation": "Severely blurred semi-synthetic input; crop dimensions/blank margins changed while line count stayed fixed. Actual saved contacts show blurred source wording retained where visible, but this is not ink GT. Predicted English content changes substantially. A crop-scale/recognizer response is plausible, not isolated by an ablation; do not claim stochastic OCR or prove no subtle pixel loss.",
+      "image_evidence": [
+        {
+          "kind": "legacy_pre_OCR_actual_crops",
+          "contact": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/main-legacy-contacts/charles-g02-tilt-medium-added-mixed-gb.png",
+          "contact_sha256": "512b4e3356946ef9600eab50e55c8214e0b619964ee305e89d85f6058d1131e6",
+          "observations": [
+            {
+              "line_index": 0,
+              "nonwhite_retained_source_pixels": 31508,
+              "all_retained_values_equal_same_source_RGB": true,
+              "ocr_source_bbox_xyxy": [
+                20,
+                6,
+                583,
+                69
+              ]
+            },
+            {
+              "line_index": 1,
+              "nonwhite_retained_source_pixels": 25934,
+              "all_retained_values_equal_same_source_RGB": true,
+              "ocr_source_bbox_xyxy": [
+                20,
+                56,
+                570,
+                116
+              ]
+            },
+            {
+              "line_index": 2,
+              "nonwhite_retained_source_pixels": 25102,
+              "all_retained_values_equal_same_source_RGB": true,
+              "ocr_source_bbox_xyxy": [
+                18,
+                98,
+                566,
+                158
+              ]
+            },
+            {
+              "line_index": 3,
+              "nonwhite_retained_source_pixels": 26861,
+              "all_retained_values_equal_same_source_RGB": true,
+              "ocr_source_bbox_xyxy": [
+                21,
+                152,
+                555,
+                211
+              ]
+            },
+            {
+              "line_index": 4,
+              "nonwhite_retained_source_pixels": 34997,
+              "all_retained_values_equal_same_source_RGB": true,
+              "ocr_source_bbox_xyxy": [
+                22,
+                206,
+                664,
+                267
+              ]
+            },
+            {
+              "line_index": 5,
+              "nonwhite_retained_source_pixels": 39632,
+              "all_retained_values_equal_same_source_RGB": true,
+              "ocr_source_bbox_xyxy": [
+                0,
+                245,
+                607,
+                339
+              ]
+            },
+            {
+              "line_index": 6,
+              "nonwhite_retained_source_pixels": 25118,
+              "all_retained_values_equal_same_source_RGB": true,
+              "ocr_source_bbox_xyxy": [
+                30,
+                325,
+                594,
+                373
+              ]
+            },
+            {
+              "line_index": 7,
+              "nonwhite_retained_source_pixels": 31605,
+              "all_retained_values_equal_same_source_RGB": true,
+              "ocr_source_bbox_xyxy": [
+                0,
+                379,
+                627,
+                434
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "writer1-p08-clear",
+      "method": "gbs",
+      "cohort": "extension_real14",
+      "char_delta": 9,
+      "word_delta": 2,
+      "interpretation": "GBS still has nine crops including a wordless paper/hole ninth crop and large blank within last body crop. First A is corrected, but other body predictions worsen (e.g. after the marriage...) and extra text appears; net +9 chars/+2 words. The entire regression cannot be assigned solely to the extra false crop.",
+      "image_evidence": [
+        {
+          "kind": "extension_pre_OCR_actual_crops",
+          "contact": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/main-extension-visual/writer1-p08-clear-page-02.png",
+          "contact_sha256": "e7681c34dda9ca7953cd7f726ca19297e2df5d0dee81f08f170e1aa731a4dbbb",
+          "group_methods": [
+            "gbs"
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "writer1-p08-shadow-hard-dark",
+      "method": "raw",
+      "cohort": "extension_real14",
+      "char_delta": 2,
+      "word_delta": 1,
+      "interpretation": "Raw and G are the same image/control here, hence the same regression duplicated across two declared branches. Actual new and V8 line2 both retain Fresh rain... but fixed OCR emits different wrong leading phrases; +2 chars/+1 word. No newly missing Fresh glyph is visible; specific cause was not isolated.",
+      "image_evidence": [
+        {
+          "kind": "extension_pre_OCR_actual_crops",
+          "contact": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/main-extension-visual/writer1-p08-shadow-hard-dark-page-01.png",
+          "contact_sha256": "c07dad123424ab4267b4f08161ebe03ce63ae23e0e04cd7073508845aec38383",
+          "group_methods": [
+            "raw",
+            "g"
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "writer1-p08-shadow-hard-dark",
+      "method": "g",
+      "cohort": "extension_real14",
+      "char_delta": 2,
+      "word_delta": 1,
+      "interpretation": "Raw and G are the same image/control here, hence the same regression duplicated across two declared branches. Actual new and V8 line2 both retain Fresh rain... but fixed OCR emits different wrong leading phrases; +2 chars/+1 word. No newly missing Fresh glyph is visible; specific cause was not isolated.",
+      "image_evidence": [
+        {
+          "kind": "extension_pre_OCR_actual_crops",
+          "contact": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/main-extension-visual/writer1-p08-shadow-hard-dark-page-01.png",
+          "contact_sha256": "c07dad123424ab4267b4f08161ebe03ce63ae23e0e04cd7073508845aec38383",
+          "group_methods": [
+            "raw",
+            "g"
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "writer1-p09-shadow-soft",
+      "method": "gs",
+      "cohort": "extension_real14",
+      "char_delta": 13,
+      "word_delta": 5,
+      "interpretation": "GS keeps nine crops: wordless top paper/table crop plus eight body rows. Top false crop changes from THE COOPERATIONAL REPORT to THE BITS repeated seven times, adding five predicted words; Several body glyphs remain visible despite peripheral hole/table fragments and prefix MR. Whole-row background failure remains and explains the extra false-text channel; no new The/Several crop loss was seen.",
+      "image_evidence": [
+        {
+          "kind": "extension_pre_OCR_actual_crops",
+          "contact": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/main-extension-visual/writer1-p09-shadow-soft-page-01.png",
+          "contact_sha256": "df99a0886525226e1d7a9af5ee9cf16a349f427b5988c99d84adfd4304570a36",
+          "group_methods": [
+            "gs"
+          ]
+        }
+      ]
+    }
+  ],
+  "raw_only_regression_interpretation": "12 records worsen raw CER/WER while normalized primary edit counts do not worsen. Most differences are punctuation/case, but some include different wrong normalized text whose error counts cancel; do not claim all twelve are formatting-only. Full actual prediction diffs remain in paired-analysis.json.",
+  "personally_viewed_images": {
+    "/private/tmp/ece253-v9-final-study/evaluation/gs/writer1-p09-shadow-soft/line-01.png": "efc37b056fa02a0b0e8c73ef3d9a2d92f672ef4f3407577fe011aba3a67b4be0",
+    "/private/tmp/ece253-v9-final-study/evaluation/gs/writer1-p09-shadow-soft/line-03.png": "95dc1507b4d0ef63b4d0148350e716d901d0f0b2afb3a959a4673053026398a4",
+    "/private/tmp/ece253-v9-final-study/evaluation/gbs/writer1-p08-clear/line-08.png": "c589f6439400d2c407314c1ed7e08536c9b9e8c711e9f5cc4330287c31b813b3",
+    "/private/tmp/ece253-v9-final-study/evaluation/gbs/writer1-p08-clear/line-09.png": "7b1769124554306d91e03fa08a70f970fddaafce9c27c8797a86023ba5b1a193",
+    "/private/tmp/ece253-v9-final-study/evaluation/raw/writer1-p08-shadow-hard-dark/line-02.png": "025502c4fd55b77b2ccb095069a360320a124a36078d58f94114f435cabb71e4",
+    "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p08-shadow-hard-dark/line-02.png": "0112c028493a4d4508c627613696d130ec86425924d4384753d5989e990de835",
+    "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/main-legacy-contacts/charles-g01-tilt-medium-added-mixed-g.png": "db7688a8749fe67569f54a2dd11be6cee4f9f23261b1e4cca6b265d6a6e28931",
+    "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/main-legacy-contacts/charles-g02-tilt-medium-added-mixed-gb.png": "512b4e3356946ef9600eab50e55c8214e0b619964ee305e89d85f6058d1131e6",
+    "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/main-legacy-contacts/charles-g01-tilt-medium-added-mixed-raw.png": "245adea563d37bcac371410262085cee602ae26a388705b398f3961fbaa07062",
+    "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/main-legacy-contacts/charles-g02-tilt-medium-added-mixed-raw.png": "491a447f06130635317976363a2fe7270e6bfd8f4f0f29dc78f2dad2ab3b8268"
+  },
+  "no_OCR_or_algorithm_calls": true,
+  "source_edits": false,
+  "causal_limit": "Image observations and error-location evidence are distinguished from untested crop-scale causal hypotheses; no retuning after results."
+}

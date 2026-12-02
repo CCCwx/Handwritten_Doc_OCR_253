@@ -1,0 +1,265 @@
+{
+  "source_viewports_and_display_scale_equal": true,
+  "gray_hatched_out_of_crop_not_fabricated_white_pixels": true,
+  "selection_after_development_before_final_evaluation": true,
+  "figure_sha256": "df2d36a0244e161b85ca47f80c14fdc8406cfa1aa2fdece86335a93230b07c7a",
+  "entries": [
+    {
+      "sample_id": "charles-g03-front",
+      "method": "gs",
+      "row_index": 0,
+      "source_viewport_xyxy": [
+        0,
+        139,
+        300,
+        225
+      ],
+      "versions": [
+        {
+          "version": "V4",
+          "bbox_xyxy": [
+            0,
+            139,
+            661,
+            225
+          ],
+          "shape": [
+            86,
+            661,
+            3
+          ],
+          "self_contained_crop": "figures/source-crops-margin/V4/gs/charles-g03-front/line-01.png",
+          "sha256": "801fbbcee277ed532724167224d4904154cb8b56003df07315679a6ef987ef40",
+          "display_scale": 1.686046511627907
+        },
+        {
+          "version": "V5",
+          "bbox_xyxy": [
+            0,
+            139,
+            661,
+            225
+          ],
+          "shape": [
+            86,
+            661,
+            3
+          ],
+          "self_contained_crop": "figures/source-crops-margin/V5/gs/charles-g03-front/line-01.png",
+          "sha256": "bd44751833755248f3c881e8db730fafe585de408bca76ba2d7537a9180df469",
+          "display_scale": 1.686046511627907
+        },
+        {
+          "version": "V6",
+          "bbox_xyxy": [
+            140,
+            139,
+            661,
+            225
+          ],
+          "shape": [
+            86,
+            521,
+            3
+          ],
+          "self_contained_crop": "figures/source-crops-margin/V6/gs/charles-g03-front/line-01.png",
+          "sha256": "617024a19cdc7c97f623b887cfc87114c8a1d84588cc1441462ceb9d21238e0e",
+          "display_scale": 1.686046511627907
+        }
+      ]
+    },
+    {
+      "sample_id": "charles-g03-front",
+      "method": "gs",
+      "row_index": 4,
+      "source_viewport_xyxy": [
+        0,
+        316,
+        300,
+        396
+      ],
+      "versions": [
+        {
+          "version": "V4",
+          "bbox_xyxy": [
+            0,
+            316,
+            723,
+            396
+          ],
+          "shape": [
+            80,
+            723,
+            3
+          ],
+          "self_contained_crop": "figures/source-crops-margin/V4/gs/charles-g03-front/line-05.png",
+          "sha256": "4035e2ab138ebcda053ae8967bf566afbf4ae1cd840c30a652fb609031eef95b",
+          "display_scale": 1.8125
+        },
+        {
+          "version": "V5",
+          "bbox_xyxy": [
+            0,
+            316,
+            723,
+            396
+          ],
+          "shape": [
+            80,
+            723,
+            3
+          ],
+          "self_contained_crop": "figures/source-crops-margin/V5/gs/charles-g03-front/line-05.png",
+          "sha256": "c4cc5ee9de52b5fd77d284b95ef8813e281de61534129ff008d4a9aeff9cb271",
+          "display_scale": 1.8125
+        },
+        {
+          "version": "V6",
+          "bbox_xyxy": [
+            141,
+            316,
+            723,
+            396
+          ],
+          "shape": [
+            80,
+            582,
+            3
+          ],
+          "self_contained_crop": "figures/source-crops-margin/V6/gs/charles-g03-front/line-05.png",
+          "sha256": "2efd158e207f94519ab8eb0e35a0d928deff9004509c79d6332b176d42c0a14d",
+          "display_scale": 1.8125
+        }
+      ]
+    },
+    {
+      "sample_id": "charles-g03-front",
+      "method": "gs",
+      "row_index": 7,
+      "source_viewport_xyxy": [
+        0,
+        445,
+        300,
+        520
+      ],
+      "versions": [
+        {
+          "version": "V4",
+          "bbox_xyxy": [
+            0,
+            445,
+            682,
+            520
+          ],
+          "shape": [
+            75,
+            682,
+            3
+          ],
+          "self_contained_crop": "figures/source-crops-margin/V4/gs/charles-g03-front/line-08.png",
+          "sha256": "3ef0ef54ab327c8e838f039e23703c9ef191d585c033592c1578a3b661175c44",
+          "display_scale": 1.9333333333333333
+        },
+        {
+          "version": "V5",
+          "bbox_xyxy": [
+            0,
+            445,
+            682,
+            520
+          ],
+          "shape": [
+            75,
+            682,
+            3
+          ],
+          "self_contained_crop": "figures/source-crops-margin/V5/gs/charles-g03-front/line-08.png",
+          "sha256": "2fe56962b322599517e706f6bfa9dcffcf4487e41f88e895134cdeea131318cf",
+          "display_scale": 1.9333333333333333
+        },
+        {
+          "version": "V6",
+          "bbox_xyxy": [
+            146,
+            445,
+            682,
+            520
+          ],
+          "shape": [
+            75,
+            536,
+            3
+          ],
+          "self_contained_crop": "figures/source-crops-margin/V6/gs/charles-g03-front/line-08.png",
+          "sha256": "21092194633f99125864ef445812602061d539f483e9ffdfdd5636b424832b4d",
+          "display_scale": 1.9333333333333333
+        }
+      ]
+    },
+    {
+      "sample_id": "charles-g02-front",
+      "method": "raw",
+      "row_index": 4,
+      "source_viewport_xyxy": [
+        0,
+        275,
+        250,
+        322
+      ],
+      "versions": [
+        {
+          "version": "V4",
+          "bbox_xyxy": [
+            16,
+            275,
+            577,
+            322
+          ],
+          "shape": [
+            47,
+            561,
+            3
+          ],
+          "self_contained_crop": "figures/source-crops-margin/V4/raw/charles-g02-front/line-05.png",
+          "sha256": "12ff85190738afab72a7480fba20116af2e3b80ff13166f7c8e3be6f63b4b69f",
+          "display_scale": 2.7
+        },
+        {
+          "version": "V5",
+          "bbox_xyxy": [
+            16,
+            275,
+            577,
+            322
+          ],
+          "shape": [
+            47,
+            561,
+            3
+          ],
+          "self_contained_crop": "figures/source-crops-margin/V5/raw/charles-g02-front/line-05.png",
+          "sha256": "25887865cb7f0c3df0d8eea341f05132eb3e29043a8564df49bcc1b25cb8d252",
+          "display_scale": 2.7
+        },
+        {
+          "version": "V6",
+          "bbox_xyxy": [
+            16,
+            275,
+            577,
+            322
+          ],
+          "shape": [
+            47,
+            561,
+            3
+          ],
+          "self_contained_crop": "figures/source-crops-margin/V6/raw/charles-g02-front/line-05.png",
+          "sha256": "25887865cb7f0c3df0d8eea341f05132eb3e29043a8564df49bcc1b25cb8d252",
+          "display_scale": 2.7
+        }
+      ]
+    }
+  ],
+  "no_OCR_executed_by_QA": true
+}

@@ -1,0 +1,32 @@
+V6: OCR-informed, confirmed-margin source-slice study (existing data only)
+
+Study: /Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v6-ocr-safe-20261129
+Repository: /Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253
+Work: /Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/pipeline-v6-ocr-safe
+
+The primary baseline is V5 cleanrows; V4 ownership is a secondary baseline. V1 remains the logical restoration parent. Inputs, complete references, configs, model files, recognizer settings and the original 3069-entry V5 cache remain fixed. The main evaluation has 84 records/648 detection slots/24 separate group-method summaries. Real and semi-synthetic groups are separate; all three physical pages have been used for development.
+
+Development and final evaluation are distinct:
+- diagnostic-experiment froze five arms on all four V5-changed method/capture records (including V4/V5 controls), then recognized 21 new unique RGB crops relative to the immutable3069 seed. The precommitted paper-white/hole-paper-color candidate failed to remove the observed GS regression and is retained.
+- diagnostic2-experiment froze two additional arms on the already-seen GS failure, then recognized 14 new unique RGB crops. Exact-mask background fill failed; confirmed nontext margin source slicing was chosen after seeing these scores.
+- Across the two diagnostic invocations, 35 new unique inputs were decoded. Their complete plans, source hashes, input PNGs, prediction caches, failures/candidate results, execution receipts and logs are archived under replay/development and bound by development-ledger.json. These selected-case records do not enter the final 84-record denominators. This is explicitly OCR-informed development, not blind validation or proof of generalization.
+- The final run starts again from the exact original3069 cache, without seeding diagnostic-added entries. Newly needed final crop predictions are decoded again, and identical final/diagnostic RGB keys are compared for consistency. Diagnostic versus final new-inference counts and loop durations must be reported separately.
+
+The final operation retains safe V5 whitening, then conditionally slices a declared left margin from confirmed-hole rows using image-derived evidence and conservative prefix/split protection. Detection guides/count/order and base isolation remain fixed. The output source bbox and width may change; every output must equal the declared rectangular subarray of its V5-whitened base. No additional image warp/interpolation or text generation is used. The fixed TrOCR processor still resizes inputs: narrower crops change the relative size of text presented to that processor. This is not the same crop/sampling condition as V5.
+
+Preparation sequence, from the repository root (replace STUDY with the absolute study path above):
+1. Keep the completed V1/V4/V5 studies and fixed original model directory; do not overwrite old outputs. Current model directory is /Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/weights/trocr.
+2. Use the final numerical source version recorded by evaluation/run.json (once prepared), or its exact evaluation/frozen-source copy, not an earlier failed development candidate. To make a fresh repeat, stage a separate new destination and update the independent audit's study path; never rerun --prepare-only over a completed study.
+3. Prepare all six branches with exact restoration reuse:
+   .venv/bin/python -m framework.combination_study --study STUDY --reuse-restoration-from /Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-study-20261128 --prepare-only
+4. Run the full repository test suite appropriate to the frozen source version. Review all changed frame/crop contacts and retain unchanged-image SHA coverage. Independently verify restoration identities, complete references/slots, declared slice/RGB replay, original models/configs and all diagnostic evidence before recognition. The final pre-check must report absent final OCR results/cache/model metadata even though separate developmental OCR results deliberately already exist.
+5. Freeze the final source/config/input/artifact map, image QA, diagnostic ledger and all candidate histories before final recognition. The final source was chosen using diagnostic OCR; do not describe this freeze as evidence that OCR never participated in development.
+6. Build a full byte-identical local execution mirror for all frozen numerical inputs. Use the already verified exact-byte Transformers4.57.6 read cache via PYTHONPATH=/private/tmp/ece253-transformers-identical-y02hocnv/site-packages, with OPENBLAS_NUM_THREADS=4 and OMP_NUM_THREADS=4; original environment/model paths remain unchanged. No dependency upgrade or new download is required. Existing-cache availability and every consumed mirror file must be rechecked if repeating later.
+7. In one final invocation, run the unchanged CLI on the actual local mirror:
+   .venv/bin/python -m framework.combination_study --study LOCAL_MIRROR --model /Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/weights/trocr --resume
+   Preserve the exact command/environment, loop log, process exit and before/completion receipts. If an invocation fails, retain partial outputs/logs and version the resumed-run audit; do not claim a single invocation afterward.
+8. Copy only completed run/cache/results back byte-for-byte, archive the final log, and independently recompute every page CER/WER and all24 micro summaries. Check exact3069 seed-value preservation and exact final cache-key union, the final source freeze, all diagnostics and any matching diagnostic predictions. Retain all regressions, missing rows, empty predictions and complete denominators.
+
+Restoration stage times are inherited from V1. Detection/base isolation/whitening/source slicing/overlay are measured together if they share one extraction timer; there is no separately measured slice duration. Recognition-loop durations exclude model loading, I/O mirror preparation and other pipeline work; they are not total experiment latency or speed comparisons.
+
+No retakes, clone/pull, training, model-version changes, reference edits or scoring-rule changes are part of this study. Same-data diagnostic gains must be interpreted as exploratory. Frozen code/artifact hashes, complete predictions, source-frame evidence and all limitations belong in the final report.

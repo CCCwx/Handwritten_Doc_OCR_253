@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "completed_utc": "2026-12-02T00:50:47.702468+00:00",
+  "results_sha256": "dec83deba9122f20430a6c756e6d770fd0e7139b36273272a20790ded247c993",
+  "freeze_sha256": "0cbf197484ad356b6351610efdf8df55ddc6fcf010b93d8751c8adabb4e5a3b0",
+  "independent_POST_sha256": "2848d59076a900192179a270915b7080e98bcf9e85b19759345d2a15813ea064",
+  "records": 168,
+  "summary_rows": 42,
+  "project_tests": 494,
+  "numerical_sources_unchanged": 57,
+  "repository_delivered_files_fresh_SHA": 54,
+  "V9_history_files_byte_preserved_by_delivery": 63,
+  "new_results_local_links_checked": 16,
+  "missing_links": [],
+  "report_durable_links": {
+    "status": "passed",
+    "report_sha256": "8e1267ac237e53bac5574a7ffcf86d13a4fe098bff5c8250222a623d9d0c5e82",
+    "durable_local_links_checked": 1645,
+    "missing_links": [],
+    "temporary_store_links": [],
+    "browser_render_checked": false,
+    "PNG_CRC_inherited_from_byte_exact_report_copy": true
+  },
+  "local_word_tradeoff_explicit": true,
+  "complete_study": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v10-20261201/verified-execution",
+  "report": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v10-20261201/REPORT.html",
+  "repo_results": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/geometry_correction/CROSS_PAGE_V10_RESULTS.md",
+  "no_new_photos": true,
+  "no_clone_pull_download_commit_push": true
+}

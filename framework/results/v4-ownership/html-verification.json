@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "report": "REPORT.html",
+  "report_sha256": "5dccdc4c3d8ff2105d560c5c77fb6e0c5a4d6dca815727f846be023ddc0b1b30",
+  "generator_sha256": "2796ebd2af1d8a410c3bf82218a68adbe40c19e4771d6478e4671ede3a929d14",
+  "record_count": 84,
+  "data_sha256": "93c7f1dbb43619207502c36b84582a099350bbf6765e185379c30c0a21a094b0",
+  "pre_ocr_image_qa_sha256": "b7407fd1414f2a485e458a2cbc7c0ea8e30af03f908ab866ed07ee07342ac31b",
+  "crop_slots": 648,
+  "contact_sheets": 14,
+  "local_links": 1005,
+  "image_references": 827,
+  "unique_images_verified": 827,
+  "unique_figures_embedded": 3,
+  "broken_targets": [],
+  "actual_browser_render_checked": false,
+  "shared_helpers_sha256": "83bdd4c55a88a4920e12feef73fc03dc1a2c9aa3e736bef432851a21eef41a4a",
+  "presentation": {
+    "title": "背景假行与跨行笔画修复：六分支对比",
+    "previous_label": "Previous curved extraction",
+    "current_label": "Candidate review + connected ink",
+    "comparison": "previous curve vs background / connected-ink revision",
+    "figure_name": "01-curve-vs-ownership-cer.png",
+    "baseline_description": "上一轮曲线行与首词修复",
+    "policy_description": "图像支持的候选行复核与跨行连通笔画归属"
+  }
+}

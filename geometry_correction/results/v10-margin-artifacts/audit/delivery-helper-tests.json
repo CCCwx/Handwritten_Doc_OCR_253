@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "checked_utc": "2026-12-01T23:15:04.075936+00:00",
+  "tests_passed": 19,
+  "exit_code": 0,
+  "helper_source_sha256": "66c8085ddfae194c7ba4adf976748f5a8c45ac75c712d5bc449150c0c72df672",
+  "test_source_sha256": "c77ed9338b83fb6f6aba8d85cb44e594b26ed8da3083313404d4b7c897db2b8d",
+  "test_log_name": "delivery-helper-tests.log",
+  "test_log_sha256": "f4ebd391d754c8997d08137c6c3678b1bd3b72da2962a6a274d806e6bfefcba2",
+  "scope": "Isolated synthetic temporary repositories only; no actual project delivery, model, OCR, image regeneration or numerical extraction executed. Fixed literal parent hashes/counts are patched only inside each synthetic test fixture.",
+  "actual_repository_written": false,
+  "actual_result_read": false,
+  "models_or_numerical_modules_imported": false,
+  "covered": [
+    "single completed receipt/POST",
+    "fixed parent/cache/history values",
+    "all frozen payload bytes",
+    "7 named actual-result figure SHA proof",
+    "42 separate cohort tables",
+    "dynamic project-test count",
+    "14 evaluation-tool tests separate",
+    "dynamic helper-test count",
+    "all raw/normalized regressions",
+    "actual-result-bound narrative",
+    "exact report ordinary-read/durable-store identity",
+    "all existing V9 compact history bytes preserved",
+    "default dry run and conflict rejection"
+  ]
+}

@@ -1,0 +1,372 @@
+{
+  "checked_utc": "2026-12-01T19:20:01.917143+00:00",
+  "replaced_storage_proof_sha256": "0c24f05415ae39bd7134c32e1605635b9617fd879f574a4b9bbd271cc1bf8f41",
+  "wrong_role_path": "audit/baseline-review.json",
+  "wrong_V9_review_sha256": "2c44a1f235aa4e28638ffe87d1795bc72fc231ff0b7f1c83a963ad7b53b10f8f",
+  "expected_V8_artifact_sha256": "056c7d21943907021c623981a46de035dc487294c2f738bc2c1b8dd4af9e6bb1",
+  "resolution": "Removed unneeded V9 review alias and quarantined file; no V8 audit/baseline-review alias claimed.",
+  "remaining_entries_rehashed_and_pinned": 72,
+  "pins": [
+    {
+      "relative_path": "evaluation/run.json",
+      "sha256": "886afabd7a7802b0fcccc021aaec156f7631de0dddd4893b36b3dd3c372d7cf8",
+      "pin_source": "pinned_final_V8_metadata"
+    },
+    {
+      "relative_path": "evaluation/ocr-cache.json",
+      "sha256": "af73259361f94630b2e170444cdba53a0ec3eef04b318e450a8b1d9ff8314a61",
+      "pin_source": "pinned_final_V8_metadata"
+    },
+    {
+      "relative_path": "manifest.json",
+      "sha256": "d0624458eee23023d03a84fbd62efe1ce85aa12ca694a06d7d0a9c10dd1f410a",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/plan.json",
+      "sha256": "639a032956084a87342cbe30a8c463343c4bc899abacad8973dee54a094faf24",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "freeze.json",
+      "sha256": "dd64ab6238687541381b00273f6ca17dfc7216c1b975fbb88521a65bc23d5ffe",
+      "pin_source": "pinned_final_V8_metadata"
+    },
+    {
+      "relative_path": "recognition-attempt-001.json",
+      "sha256": "939e8b8ef3c24810affac84f4ef90b5a57c58dc799343a1a07a5f27eb2199cef",
+      "pin_source": "pinned_final_V8_metadata"
+    },
+    {
+      "relative_path": "delivery-verification.json",
+      "sha256": "4575782f98f31ab512d0e4971dea99a6453957c9b8cbe5c31f64d096eeddf0b3",
+      "pin_source": "pinned_final_V8_metadata"
+    },
+    {
+      "relative_path": "audit/postflight-review.json",
+      "sha256": "3b3273e4f1ebf797db5c7aaad833c5a00bfbde5bdfc1f283e234a3a15da18d6b",
+      "pin_source": "pinned_final_V8_metadata"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/framework/combination_study.py",
+      "sha256": "2261b2d337bdf88207fd59b2fa314408d1e2e3971c05b9d92b5b2ceaaf1ff458",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/framework/contracts.py",
+      "sha256": "a16521b4eb745a5297c6e4f28fa11e74657caa468c597f415299e3baf5f18741",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/framework/io.py",
+      "sha256": "c88572c4ca404b3e90f6bb6198f6e72422c7838a68e4186d974e4c24cb439615",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/framework/ocr.py",
+      "sha256": "f90a0ea5958b064fc18f06a77e5a28926209809ea6d5aa971d2b8480135e56dd",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/framework/pipeline.py",
+      "sha256": "e8c6d3c35811bf50ab597f81a2ba262b247628b7b408fd4aeb212c74a5f40529",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/deblurring/__init__.py",
+      "sha256": "fec65107bd58adb42883ee642a0a0e03097d85b7b7b615d59c3452f3a5d64a80",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/deblurring/__main__.py",
+      "sha256": "3129adff95e0f38b87ab34cddfc27082c7892bcaec267ff5d40f160fdf55b44a",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/deblurring/api.py",
+      "sha256": "4db52bd177d87d1cf691c4787142cdf9c1f3bc08d663888d98db3da133b8c008",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/deblurring/cli.py",
+      "sha256": "e8009d9db9a8b4d7a8f92db3535eed67b4807592ff63424684a1987dc82e0562",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/deblurring/collection.py",
+      "sha256": "6e2b26ecc4a87ae3729ecbd92824af94fefcab3a9a00ee9297b5041a4ccda0ae",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/deblurring/docres.py",
+      "sha256": "57e67ca9dbe4745ce96485870ad52b58da8a9b4f46420341a7a5945b4e4ca4e4",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/deblurring/estimation.py",
+      "sha256": "9ec57263200ee3ed4934d47c2f9f078e8a2e11bb06815973fa72399baf280ceb",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/deblurring/experiments.py",
+      "sha256": "4b69f008d8b9462dc28ca917c8581b1a0b7dfe2cf0fe67ab77ccb2165908434a",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/deblurring/models.py",
+      "sha256": "2145931a38cf149ee5f9664d37d27b555b422d3819a7b30f2cafed56ee95a342",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/deblurring/preparation.py",
+      "sha256": "ba56d31e9b540ee5e7e6fb097aea1147a864ceed0a1a87617cc161bd1c9cc289",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/deblurring/psf.py",
+      "sha256": "e1b2001c2c4b65593dba8977e821bb990976dd7a11f10e719ccca0b6819939f2",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/deblurring/setup_models.py",
+      "sha256": "8c114962432e0512300d2b2e074f2ea658a37ebc5cb4b93e54dbfd80c774b285",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/deblurring/smoke.py",
+      "sha256": "717368c11c0808821f4cb08efe87221e358df5c77fe911b3054cca371e8f142b",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/deblurring/solvers.py",
+      "sha256": "16dfbfe74e55285a9fb110261e4f1ffee9aedc1b066d7212f5f2aed0c7fe649d",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/deblurring/study.py",
+      "sha256": "5cd6bdadd1fb96bf92bd80cef0f6d1b352d384d1ea4f4774e18755e708ca1d19",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/deblurring/verify_model.py",
+      "sha256": "60475a2723da9a9f7edb932191f7e00940f08c2e3455733a0e32df660430da67",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/shadow_removal/__init__.py",
+      "sha256": "a4eb5867bf71457894b9e83490e6601b5f4782ee38acc41fc15c5f03be9b15ad",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/shadow_removal/__main__.py",
+      "sha256": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/shadow_removal/api.py",
+      "sha256": "dd1a2448753185332f6071420eda033cc20506ddcea54cc3f90342aeb2d22dde",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/shadow_removal/cli.py",
+      "sha256": "2cc3a56b298cf0d2e7be9c5a45d379d89dcb8a6ba361e8289727ff2caaa09506",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/shadow_removal/collection.py",
+      "sha256": "80fc520be32adf858e2963a668b9941c77de05a82b4e8c709b7b8f4d4c177bd7",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/shadow_removal/docres.py",
+      "sha256": "e0e788c02978ed1180438ba08293789b91fabb064661708f98f8635fd37d43c7",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/shadow_removal/smoke.py",
+      "sha256": "95a17abc074e5462b575390adab9e16c0d65dbcadcc33ee7ebb9ea54db3f78fb",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/shadow_removal/study.py",
+      "sha256": "9c1dd9a98748d09849e2787060c166d41c4025fe4cf97ed426b6ff5155e906d6",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/shadow_removal/synthetic.py",
+      "sha256": "af6c0ebf6b659984481762ccfe1ec448f5bd83b5c561776a2e84de15fee5e607",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/shadow_removal/verify_model.py",
+      "sha256": "e8393db92b405a793649dc4e00203850a526fdd64b8fc6aceeb073276678682f",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/geometry_correction/__init__.py",
+      "sha256": "1cae4706687412aec3863eaaef03b13be84ebbf1be83808327ff30ff5485748c",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/geometry_correction/__main__.py",
+      "sha256": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/geometry_correction/api.py",
+      "sha256": "df8b7f0c2efff97095704c98eddc1be7acb2ce4f5c514c0afc74f98cd420f058",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/geometry_correction/automatic_lines.py",
+      "sha256": "d77dc85a16474f05a8100b29e2dfc1f88faec50a8f00e7d00c641d70b6cfc95a",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/geometry_correction/automatic_lines_v2.py",
+      "sha256": "6eb2e08ce83a87d94419536799d24440edcf4ea3f673fc1bef8b02cbc4d27a5c",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/geometry_correction/automatic_lines_v3.py",
+      "sha256": "e17e3b4c925d0a759cadb49374535fc3804b5e5692d5a51d80db5a2a660be3be",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/geometry_correction/cli.py",
+      "sha256": "ce0dc6fb993c3bb0afad013960231d43f0aef228cd6f9be3f695e7ebb8f08556",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/geometry_correction/connected_lines.py",
+      "sha256": "c157476b808e9064bd22cb3f500abf1d6a998c9670482a4cf15ced732791fc85",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/geometry_correction/curved_lines.py",
+      "sha256": "deb6b23875882aeebde387747dc69691efe30f8094b76d96a28d7e731eb3ebbb",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/geometry_correction/dense_sampling.py",
+      "sha256": "5cdde50dfe2d115409df886ee8d6015d1796b80d2ccb068edf0a428af603742c",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/geometry_correction/detection.py",
+      "sha256": "5581c1ee13783533d03d39053d387864ae55cd453ac0eb56179d77b5c1dd9d98",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/geometry_correction/docres_geometry.py",
+      "sha256": "785b9d4357d6d940f5d9a0fd50d1892f2f7cbe5a354acc60e06442ba83c213ee",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/geometry_correction/docres_study.py",
+      "sha256": "edc19f950fa26e7965aec0edc0845c206f2fe07a54c3f648bf73e1cdf365ccaf",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/geometry_correction/line_extent.py",
+      "sha256": "50aa86a00209d2af1e12cc3372e8e56a6a9f84fc6f1162567c27f03aa088adc6",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/geometry_correction/line_extraction.py",
+      "sha256": "f7076b4a549337d953c334c5527255756513f699cc0de64920a5ec46993067be",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/geometry_correction/line_matching.py",
+      "sha256": "f5c76acfdad878f50f7bcf9c6dece561b9dff5f2b476280770bb3aa53916ab0d",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/geometry_correction/line_sampling.py",
+      "sha256": "36f9c81130ed5555893877bcd793b4d1dd142f0fe3d4500b00b6398d308a5ef8",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/geometry_correction/line_study.py",
+      "sha256": "bc237e390fc2e359c371fe4e55560d26d4187512dbea14d38f227929cbaa41b3",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/geometry_correction/regions.py",
+      "sha256": "26d57ba4afcdd70c8b4538514ca1225605e42fa92b450ba3368cbb45260aa457",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/geometry_correction/row_cleanup.py",
+      "sha256": "ac9ebbcf6c44ba06ed3f2ee7a1b65bab3d9833f3e92f3a2ee863b75fb952f77b",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/geometry_correction/study.py",
+      "sha256": "5a166ffe605a8da311bbe3266832f4d44b71ae4f851b6973e83ab21adea410de",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/geometry_correction/text_region.py",
+      "sha256": "41f4e0b887a7a3d4716665e54ada0d379c3fcfc6bc15474e509c6a4f6a5f1e5e",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/frozen-source/geometry_correction/transforms.py",
+      "sha256": "eed80239b7b558d41ec5135aeacd1ce1aabf24974060e2d1c1b051ff7a074e6d",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/raw/writer1-p09-shadow-soft/line-01.png",
+      "sha256": "54b8bffeed57c6336857f4f96a5396d61441632b0deff718660e841882969f3e",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/gs/writer1-p08-clear/proposals.png",
+      "sha256": "56a918bcad3677c6946d5f92a9b9823a289a3c41ba9e3d59176576330f77ee0e",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/gbs/writer1-p09-clear/proposals.png",
+      "sha256": "e04cb15923b7f4faf869b35f3cad54887dec853ad9b485fd493a117c553fd190",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/raw/charles-g02-front/line-05.png",
+      "sha256": "2d8c7dc36f17f153e27890f2ead0b13b777e9484d6d5fe9e5c3d5701fdc16a3e",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/raw/writer1-p08-shadow-hard-dark/line-01.png",
+      "sha256": "3024316684d4b3f0d14cdfd7f86639a37ae135accb231aad9862d0e17c7210c4",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/raw/writer1-p08-shadow-hard-dark/line-08.png",
+      "sha256": "b7b417d225d5ee574ee8aceaa02eb3d8d8452d0553c23e2c3dec0a634cb5f836",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/raw/writer1-p09-shadow-hard-dark/line-01.png",
+      "sha256": "bdb8a37825f36560943b44a8c4b41abbd255478ef4eaa82461594decf6474d77",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/raw/writer1-p09-shadow-hard-dark/line-08.png",
+      "sha256": "98c77c2dc73ac04d520ba737d5f63fe90916efa7d7b3be5b62a0195a79621173",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "historical-ocr-cache.json",
+      "sha256": "60f914e789adb1ba12027992e3f23d3a97f8f18cfdbee8b2969301eee487f982",
+      "pin_source": "V8run.artifact_sha256"
+    },
+    {
+      "relative_path": "evaluation/results.json",
+      "sha256": "cfb541f059be15275111c278e81c9e417c19da2ea7f22c578bc76116874850b5",
+      "pin_source": "pinned_final_V8_metadata"
+    }
+  ],
+  "old_proof_preserved": "/private/tmp/ece253-v9-parent-v8/failed-preflight/20261201T192001Z-storage-proof.json"
+}

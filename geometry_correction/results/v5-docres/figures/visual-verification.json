@@ -1,0 +1,47 @@
+{
+  "all4_final_pngs_visually_reviewed": true,
+  "source_aspect_ratios_preserved": true,
+  "all8_aggregate_metrics_recomputed_from_integer_record_counts": true,
+  "final_png_count": 4,
+  "300dpi": true,
+  "final_results_sha256": "b93422b2b5b0242d9d45bb747b5682cdc37be707c36dc1c9d776be806bb2ace8",
+  "figure_data_sha256": "19eb5a2ee27d64ff0fc54b363d067ddf6a62f9f82775995f6ab73bee6e8105bd",
+  "figures": {
+    "01-common-protocol-cer.png": {
+      "sha256": "3cbac52668dfb12eabe0861e600b0ad8fb0211c4855a6ba6d02a263af8896674",
+      "size_px": [
+        3780,
+        2310
+      ],
+      "dpi": 300
+    },
+    "02-g01-medium-common.png": {
+      "sha256": "ce91f21c614a74351193e61e1569bf272ea3332e839029400d508ce6849cb176",
+      "size_px": [
+        3900,
+        2550
+      ],
+      "dpi": 300
+    },
+    "03-g02-clear-framing-loss.png": {
+      "sha256": "fd7ea00f221aa8acfc93133a19dfce979eaba0f5f18cb95def1e6d60d238f67d",
+      "size_px": [
+        3900,
+        3150
+      ],
+      "dpi": 300
+    },
+    "04-g03-strong-fold.png": {
+      "sha256": "d8f87a008189e1ff69f9c52c805d0a61f9e2be82a835b864b410cec9004e932a",
+      "size_px": [
+        3900,
+        3210
+      ],
+      "dpi": 300
+    }
+  },
+  "no_model_or_ocr_execution": true,
+  "no_frozen_artifact_or_repo_source_changes": true,
+  "limitations": "Three pages and all11 previously seen captures; exploratory comparison. No statistical generalization or ink-completeness claim. Display-only upper560-pixel crop in figure04 is labeled and changes no OCR input.",
+  "no_figure_label_clipping_or_overlap_seen": true
+}

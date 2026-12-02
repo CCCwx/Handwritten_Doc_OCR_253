@@ -1,0 +1,10 @@
+{
+  "changed_numerical_sources": {
+    "geometry_correction/automatic_lines_v2.py": "6eb2e08ce83a87d94419536799d24440edcf4ea3f673fc1bef8b02cbc4d27a5c",
+    "geometry_correction/detection.py": "5581c1ee13783533d03d39053d387864ae55cd453ac0eb56179d77b5c1dd9d98",
+    "geometry_correction/line_extent.py": "50aa86a00209d2af1e12cc3372e8e56a6a9f84fc6f1162567c27f03aa088adc6",
+    "geometry_correction/regions.py": "26d57ba4afcdd70c8b4538514ca1225605e42fa92b450ba3368cbb45260aa457"
+  },
+  "other50_numerical_sources_unchanged": true,
+  "test_suite_passed": 362
+}

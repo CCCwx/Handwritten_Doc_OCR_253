@@ -1,0 +1,1788 @@
+{
+  "scope": "image-only Geometry regression, no OCR, all original11real and all new14real",
+  "records": [
+    {
+      "sample_id": "charles-g01-clear",
+      "group": "old_real11",
+      "old_status": "rectified",
+      "new_status": "rectified",
+      "old_reason": "accepted",
+      "new_reason": "accepted",
+      "H_unchanged": true,
+      "old_H": [
+        [
+          1.2753167749098075,
+          0.028041822538269746,
+          -162.28810092503772
+        ],
+        [
+          -8.18627959085542e-06,
+          1.2916826611225483,
+          -173.84164635456085
+        ],
+        [
+          -1.0358164831427497e-05,
+          1.6294613538630447e-05,
+          1.0
+        ]
+      ],
+      "new_H": [
+        [
+          1.2753167749098075,
+          0.028041822538269746,
+          -162.28810092503772
+        ],
+        [
+          -8.18627959085542e-06,
+          1.2916826611225483,
+          -173.84164635456085
+        ],
+        [
+          -1.0358164831427497e-05,
+          1.6294613538630447e-05,
+          1.0
+        ]
+      ],
+      "global_text_boundary": {
+        "policy": "independent_crossed_text_chains_v1",
+        "manual_inputs_used": false,
+        "candidate_region_used_for_witnesses": false,
+        "global_compact_component_count": 179,
+        "credible_text_chain_count": 9,
+        "crossed_text_chain_count": 0,
+        "crossed_text_chains": [],
+        "minimum_chain_components": 4,
+        "minimum_chain_width_glyphs": 4,
+        "minimum_crossed_chains": 2,
+        "minimum_vertical_span_glyphs": 1.5,
+        "minimum_ink_pixels_each_side": 3,
+        "boundary_tolerance_detection_px": 2.6666666666666665,
+        "conflict": false,
+        "scope": "Multichain boundary-crossing ink veto, not complete foreground truth"
+      },
+      "old_source": "region",
+      "new_source": "region",
+      "fallback_attempted": false,
+      "H_exact_array_equal": true,
+      "output_shape_exact_equal": true
+    },
+    {
+      "sample_id": "charles-g01-front",
+      "group": "old_real11",
+      "old_status": "skipped",
+      "new_status": "skipped",
+      "old_reason": "ambiguous_boundary",
+      "new_reason": "ambiguous_boundary",
+      "H_unchanged": true,
+      "old_H": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "new_H": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "global_text_boundary": {
+        "policy": "independent_crossed_text_chains_v1",
+        "manual_inputs_used": false,
+        "candidate_region_used_for_witnesses": false,
+        "global_compact_component_count": 126,
+        "credible_text_chain_count": 7,
+        "crossed_text_chain_count": 0,
+        "crossed_text_chains": [],
+        "minimum_chain_components": 4,
+        "minimum_chain_width_glyphs": 4,
+        "minimum_crossed_chains": 2,
+        "minimum_vertical_span_glyphs": 1.5,
+        "minimum_ink_pixels_each_side": 3,
+        "boundary_tolerance_detection_px": 2.6666666666666665,
+        "conflict": false,
+        "scope": "Multichain boundary-crossing ink veto, not complete foreground truth"
+      },
+      "old_source": "region",
+      "new_source": "region",
+      "fallback_attempted": true,
+      "H_exact_array_equal": true,
+      "output_shape_exact_equal": true
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium",
+      "group": "old_real11",
+      "old_status": "rectified",
+      "new_status": "rectified",
+      "old_reason": "accepted",
+      "new_reason": "accepted",
+      "H_unchanged": true,
+      "old_H": [
+        [
+          1.9595815391968225,
+          0.29794540239413503,
+          -400.0709545885274
+        ],
+        [
+          0.10028686571042922,
+          2.3104815966122865,
+          -374.31070570961145
+        ],
+        [
+          7.082955150715817e-05,
+          0.0005722426771147003,
+          1.0
+        ]
+      ],
+      "new_H": [
+        [
+          1.9595815391968225,
+          0.29794540239413503,
+          -400.0709545885274
+        ],
+        [
+          0.10028686571042922,
+          2.3104815966122865,
+          -374.31070570961145
+        ],
+        [
+          7.082955150715817e-05,
+          0.0005722426771147003,
+          1.0
+        ]
+      ],
+      "global_text_boundary": {
+        "policy": "independent_crossed_text_chains_v1",
+        "manual_inputs_used": false,
+        "candidate_region_used_for_witnesses": false,
+        "global_compact_component_count": 213,
+        "credible_text_chain_count": 9,
+        "crossed_text_chain_count": 0,
+        "crossed_text_chains": [],
+        "minimum_chain_components": 4,
+        "minimum_chain_width_glyphs": 4,
+        "minimum_crossed_chains": 2,
+        "minimum_vertical_span_glyphs": 1.5,
+        "minimum_ink_pixels_each_side": 3,
+        "boundary_tolerance_detection_px": 2.6666666666666665,
+        "conflict": false,
+        "scope": "Multichain boundary-crossing ink veto, not complete foreground truth"
+      },
+      "old_source": "region",
+      "new_source": "region",
+      "fallback_attempted": false,
+      "H_exact_array_equal": true,
+      "output_shape_exact_equal": true
+    },
+    {
+      "sample_id": "charles-g01-tilt-strong",
+      "group": "old_real11",
+      "old_status": "rectified",
+      "new_status": "rectified",
+      "old_reason": "accepted",
+      "new_reason": "accepted",
+      "H_unchanged": true,
+      "old_H": [
+        [
+          2.7119068366929278,
+          0.5892846036572759,
+          -634.582613105445
+        ],
+        [
+          0.06033355812404068,
+          3.480638851160445,
+          -760.0046451331011
+        ],
+        [
+          2.694395875889339e-05,
+          0.0011054971803547218,
+          1.0
+        ]
+      ],
+      "new_H": [
+        [
+          2.7119068366929278,
+          0.5892846036572759,
+          -634.582613105445
+        ],
+        [
+          0.06033355812404068,
+          3.480638851160445,
+          -760.0046451331011
+        ],
+        [
+          2.694395875889339e-05,
+          0.0011054971803547218,
+          1.0
+        ]
+      ],
+      "global_text_boundary": {
+        "policy": "independent_crossed_text_chains_v1",
+        "manual_inputs_used": false,
+        "candidate_region_used_for_witnesses": false,
+        "global_compact_component_count": 215,
+        "credible_text_chain_count": 9,
+        "crossed_text_chain_count": 0,
+        "crossed_text_chains": [],
+        "minimum_chain_components": 4,
+        "minimum_chain_width_glyphs": 4,
+        "minimum_crossed_chains": 2,
+        "minimum_vertical_span_glyphs": 1.5,
+        "minimum_ink_pixels_each_side": 3,
+        "boundary_tolerance_detection_px": 2.6666666666666665,
+        "conflict": false,
+        "scope": "Multichain boundary-crossing ink veto, not complete foreground truth"
+      },
+      "old_source": "region",
+      "new_source": "region",
+      "fallback_attempted": false,
+      "H_exact_array_equal": true,
+      "output_shape_exact_equal": true
+    },
+    {
+      "sample_id": "charles-g02-clear",
+      "group": "old_real11",
+      "old_status": "rectified",
+      "new_status": "rectified",
+      "old_reason": "accepted",
+      "new_reason": "accepted",
+      "H_unchanged": true,
+      "old_H": [
+        [
+          1.0833879083611564,
+          -0.03219624452073364,
+          -12.90802802397984
+        ],
+        [
+          -0.026379763359672802,
+          1.049733921728915,
+          -51.022188782206435
+        ],
+        [
+          -8.59762851620529e-06,
+          -5.947434310014858e-05,
+          1.0
+        ]
+      ],
+      "new_H": [
+        [
+          1.0833879083611564,
+          -0.03219624452073364,
+          -12.90802802397984
+        ],
+        [
+          -0.026379763359672802,
+          1.049733921728915,
+          -51.022188782206435
+        ],
+        [
+          -8.59762851620529e-06,
+          -5.947434310014858e-05,
+          1.0
+        ]
+      ],
+      "global_text_boundary": {
+        "policy": "independent_crossed_text_chains_v1",
+        "manual_inputs_used": false,
+        "candidate_region_used_for_witnesses": false,
+        "global_compact_component_count": 132,
+        "credible_text_chain_count": 8,
+        "crossed_text_chain_count": 0,
+        "crossed_text_chains": [],
+        "minimum_chain_components": 4,
+        "minimum_chain_width_glyphs": 4,
+        "minimum_crossed_chains": 2,
+        "minimum_vertical_span_glyphs": 1.5,
+        "minimum_ink_pixels_each_side": 3,
+        "boundary_tolerance_detection_px": 2.6666666666666665,
+        "conflict": false,
+        "scope": "Multichain boundary-crossing ink veto, not complete foreground truth"
+      },
+      "old_source": "region",
+      "new_source": "region",
+      "fallback_attempted": false,
+      "H_exact_array_equal": true,
+      "output_shape_exact_equal": true
+    },
+    {
+      "sample_id": "charles-g02-front",
+      "group": "old_real11",
+      "old_status": "rectified",
+      "new_status": "rectified",
+      "old_reason": "accepted",
+      "new_reason": "accepted",
+      "H_unchanged": true,
+      "old_H": [
+        [
+          1.1400831579082122,
+          -0.027635601258130606,
+          -38.86651146231907
+        ],
+        [
+          -0.020279798668354908,
+          1.0889816826541463,
+          -90.41741351361694
+        ],
+        [
+          1.7459366428841026e-05,
+          -6.624277762907591e-05,
+          1.0
+        ]
+      ],
+      "new_H": [
+        [
+          1.1400831579082122,
+          -0.027635601258130606,
+          -38.86651146231907
+        ],
+        [
+          -0.020279798668354908,
+          1.0889816826541463,
+          -90.41741351361694
+        ],
+        [
+          1.7459366428841026e-05,
+          -6.624277762907591e-05,
+          1.0
+        ]
+      ],
+      "global_text_boundary": {
+        "policy": "independent_crossed_text_chains_v1",
+        "manual_inputs_used": false,
+        "candidate_region_used_for_witnesses": false,
+        "global_compact_component_count": 269,
+        "credible_text_chain_count": 10,
+        "crossed_text_chain_count": 0,
+        "crossed_text_chains": [],
+        "minimum_chain_components": 4,
+        "minimum_chain_width_glyphs": 4,
+        "minimum_crossed_chains": 2,
+        "minimum_vertical_span_glyphs": 1.5,
+        "minimum_ink_pixels_each_side": 3,
+        "boundary_tolerance_detection_px": 2.6666666666666665,
+        "conflict": false,
+        "scope": "Multichain boundary-crossing ink veto, not complete foreground truth"
+      },
+      "old_source": "region",
+      "new_source": "region",
+      "fallback_attempted": false,
+      "H_exact_array_equal": true,
+      "output_shape_exact_equal": true
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium",
+      "group": "old_real11",
+      "old_status": "rectified",
+      "new_status": "rectified",
+      "old_reason": "accepted",
+      "new_reason": "accepted",
+      "H_unchanged": true,
+      "old_H": [
+        [
+          2.5940491219187525,
+          0.49518090190959374,
+          -660.5944841896057
+        ],
+        [
+          0.03804110696889986,
+          3.2380795191098737,
+          -1155.5565436097486
+        ],
+        [
+          3.8828005081702625e-05,
+          0.0009570784842155848,
+          1.0
+        ]
+      ],
+      "new_H": [
+        [
+          2.5940491219187525,
+          0.49518090190959374,
+          -660.5944841896057
+        ],
+        [
+          0.03804110696889986,
+          3.2380795191098737,
+          -1155.5565436097486
+        ],
+        [
+          3.8828005081702625e-05,
+          0.0009570784842155848,
+          1.0
+        ]
+      ],
+      "global_text_boundary": {
+        "policy": "independent_crossed_text_chains_v1",
+        "manual_inputs_used": false,
+        "candidate_region_used_for_witnesses": false,
+        "global_compact_component_count": 331,
+        "credible_text_chain_count": 11,
+        "crossed_text_chain_count": 0,
+        "crossed_text_chains": [],
+        "minimum_chain_components": 4,
+        "minimum_chain_width_glyphs": 4,
+        "minimum_crossed_chains": 2,
+        "minimum_vertical_span_glyphs": 1.5,
+        "minimum_ink_pixels_each_side": 3,
+        "boundary_tolerance_detection_px": 2.6666666666666665,
+        "conflict": false,
+        "scope": "Multichain boundary-crossing ink veto, not complete foreground truth"
+      },
+      "old_source": "region",
+      "new_source": "region",
+      "fallback_attempted": false,
+      "H_exact_array_equal": true,
+      "output_shape_exact_equal": true
+    },
+    {
+      "sample_id": "charles-g03-clear",
+      "group": "old_real11",
+      "old_status": "skipped",
+      "new_status": "skipped",
+      "old_reason": "ambiguous_boundary",
+      "new_reason": "ambiguous_boundary",
+      "H_unchanged": true,
+      "old_H": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "new_H": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "global_text_boundary": {
+        "policy": "independent_crossed_text_chains_v1",
+        "manual_inputs_used": false,
+        "candidate_region_used_for_witnesses": false,
+        "global_compact_component_count": 285,
+        "credible_text_chain_count": 8,
+        "crossed_text_chain_count": 0,
+        "crossed_text_chains": [],
+        "minimum_chain_components": 4,
+        "minimum_chain_width_glyphs": 4,
+        "minimum_crossed_chains": 2,
+        "minimum_vertical_span_glyphs": 1.5,
+        "minimum_ink_pixels_each_side": 3,
+        "boundary_tolerance_detection_px": 2.6666666666666665,
+        "conflict": false,
+        "scope": "Multichain boundary-crossing ink veto, not complete foreground truth"
+      },
+      "old_source": "hough_ransac",
+      "new_source": "hough_ransac",
+      "fallback_attempted": true,
+      "H_exact_array_equal": true,
+      "output_shape_exact_equal": true
+    },
+    {
+      "sample_id": "charles-g03-front",
+      "group": "old_real11",
+      "old_status": "skipped",
+      "new_status": "skipped",
+      "old_reason": "ambiguous_boundary",
+      "new_reason": "ambiguous_boundary",
+      "H_unchanged": true,
+      "old_H": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "new_H": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "global_text_boundary": {
+        "policy": "independent_crossed_text_chains_v1",
+        "manual_inputs_used": false,
+        "candidate_region_used_for_witnesses": false,
+        "global_compact_component_count": 281,
+        "credible_text_chain_count": 8,
+        "crossed_text_chain_count": 0,
+        "crossed_text_chains": [],
+        "minimum_chain_components": 4,
+        "minimum_chain_width_glyphs": 4,
+        "minimum_crossed_chains": 2,
+        "minimum_vertical_span_glyphs": 1.5,
+        "minimum_ink_pixels_each_side": 3,
+        "boundary_tolerance_detection_px": 2.6666666666666665,
+        "conflict": false,
+        "scope": "Multichain boundary-crossing ink veto, not complete foreground truth"
+      },
+      "old_source": "hough_ransac",
+      "new_source": "hough_ransac",
+      "fallback_attempted": true,
+      "H_exact_array_equal": true,
+      "output_shape_exact_equal": true
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium",
+      "group": "old_real11",
+      "old_status": "rectified",
+      "new_status": "rectified",
+      "old_reason": "accepted",
+      "new_reason": "accepted",
+      "H_unchanged": true,
+      "old_H": [
+        [
+          1.4953584573414458,
+          0.20781660806080257,
+          -251.16256636557688
+        ],
+        [
+          -0.1157290241753467,
+          1.8444181093129646,
+          -158.38785725472434
+        ],
+        [
+          -9.174838715031516e-05,
+          0.00045524522448539355,
+          1.0
+        ]
+      ],
+      "new_H": [
+        [
+          1.4953584573414458,
+          0.20781660806080257,
+          -251.16256636557688
+        ],
+        [
+          -0.1157290241753467,
+          1.8444181093129646,
+          -158.38785725472434
+        ],
+        [
+          -9.174838715031516e-05,
+          0.00045524522448539355,
+          1.0
+        ]
+      ],
+      "global_text_boundary": {
+        "policy": "independent_crossed_text_chains_v1",
+        "manual_inputs_used": false,
+        "candidate_region_used_for_witnesses": false,
+        "global_compact_component_count": 236,
+        "credible_text_chain_count": 8,
+        "crossed_text_chain_count": 0,
+        "crossed_text_chains": [],
+        "minimum_chain_components": 4,
+        "minimum_chain_width_glyphs": 4,
+        "minimum_crossed_chains": 2,
+        "minimum_vertical_span_glyphs": 1.5,
+        "minimum_ink_pixels_each_side": 3,
+        "boundary_tolerance_detection_px": 2.6666666666666665,
+        "conflict": false,
+        "scope": "Multichain boundary-crossing ink veto, not complete foreground truth"
+      },
+      "old_source": "region",
+      "new_source": "region",
+      "fallback_attempted": false,
+      "H_exact_array_equal": true,
+      "output_shape_exact_equal": true
+    },
+    {
+      "sample_id": "charles-g03-tilt-strong",
+      "group": "old_real11",
+      "old_status": "rectified",
+      "new_status": "rectified",
+      "old_reason": "accepted",
+      "new_reason": "accepted",
+      "H_unchanged": true,
+      "old_H": [
+        [
+          37.639174513915364,
+          15.964063398902832,
+          -17966.299262432287
+        ],
+        [
+          -1.57294334726252,
+          57.35634145308681,
+          -26185.391607144116
+        ],
+        [
+          -0.0016345448054703778,
+          0.026036593714879225,
+          1.0
+        ]
+      ],
+      "new_H": [
+        [
+          37.639174513915364,
+          15.964063398902832,
+          -17966.299262432287
+        ],
+        [
+          -1.57294334726252,
+          57.35634145308681,
+          -26185.391607144116
+        ],
+        [
+          -0.0016345448054703778,
+          0.026036593714879225,
+          1.0
+        ]
+      ],
+      "global_text_boundary": {
+        "policy": "independent_crossed_text_chains_v1",
+        "manual_inputs_used": false,
+        "candidate_region_used_for_witnesses": false,
+        "global_compact_component_count": 233,
+        "credible_text_chain_count": 14,
+        "crossed_text_chain_count": 0,
+        "crossed_text_chains": [],
+        "minimum_chain_components": 4,
+        "minimum_chain_width_glyphs": 4,
+        "minimum_crossed_chains": 2,
+        "minimum_vertical_span_glyphs": 1.5,
+        "minimum_ink_pixels_each_side": 3,
+        "boundary_tolerance_detection_px": 2.6666666666666665,
+        "conflict": false,
+        "scope": "Multichain boundary-crossing ink veto, not complete foreground truth"
+      },
+      "old_source": "region",
+      "new_source": "region",
+      "fallback_attempted": false,
+      "H_exact_array_equal": true,
+      "output_shape_exact_equal": true
+    },
+    {
+      "sample_id": "writer1-p06-clear",
+      "group": "new_real14",
+      "old_status": "skipped",
+      "new_status": "skipped",
+      "old_reason": "ambiguous_boundary",
+      "new_reason": "ambiguous_boundary",
+      "H_unchanged": true,
+      "old_H": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "new_H": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "global_text_boundary": {
+        "policy": "independent_crossed_text_chains_v1",
+        "manual_inputs_used": false,
+        "candidate_region_used_for_witnesses": false,
+        "global_compact_component_count": 150,
+        "credible_text_chain_count": 10,
+        "crossed_text_chain_count": 0,
+        "crossed_text_chains": [],
+        "minimum_chain_components": 4,
+        "minimum_chain_width_glyphs": 4,
+        "minimum_crossed_chains": 2,
+        "minimum_vertical_span_glyphs": 1.5,
+        "minimum_ink_pixels_each_side": 3,
+        "boundary_tolerance_detection_px": 2.6666666666666665,
+        "conflict": false,
+        "scope": "Multichain boundary-crossing ink veto, not complete foreground truth"
+      },
+      "old_source": "region",
+      "new_source": "region",
+      "fallback_attempted": true,
+      "H_exact_array_equal": true,
+      "output_shape_exact_equal": true
+    },
+    {
+      "sample_id": "writer1-p06-shadow-soft",
+      "group": "new_real14",
+      "old_status": "skipped",
+      "new_status": "skipped",
+      "old_reason": "no_quad",
+      "new_reason": "no_quad",
+      "H_unchanged": true,
+      "old_H": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "new_H": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "global_text_boundary": null,
+      "old_source": null,
+      "new_source": null,
+      "fallback_attempted": true,
+      "H_exact_array_equal": true,
+      "output_shape_exact_equal": true
+    },
+    {
+      "sample_id": "writer1-p06-shadow-hard",
+      "group": "new_real14",
+      "old_status": "skipped",
+      "new_status": "skipped",
+      "old_reason": "ambiguous_boundary",
+      "new_reason": "text_boundary_conflict",
+      "H_unchanged": true,
+      "old_H": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "new_H": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "global_text_boundary": {
+        "policy": "independent_crossed_text_chains_v1",
+        "manual_inputs_used": false,
+        "candidate_region_used_for_witnesses": false,
+        "global_compact_component_count": 192,
+        "credible_text_chain_count": 10,
+        "crossed_text_chain_count": 6,
+        "crossed_text_chains": [
+          {
+            "bbox_xyxy": [
+              81,
+              161,
+              555,
+              199
+            ],
+            "components": 18,
+            "typical_height": 15.5,
+            "crossing_components": [
+              {
+                "bbox_xyxy": [
+                  166,
+                  173,
+                  200,
+                  192
+                ],
+                "interior_pixels": 126,
+                "exterior_pixels": 27
+              }
+            ]
+          },
+          {
+            "bbox_xyxy": [
+              79,
+              257,
+              380,
+              292
+            ],
+            "components": 10,
+            "typical_height": 16.0,
+            "crossing_components": [
+              {
+                "bbox_xyxy": [
+                  167,
+                  262,
+                  249,
+                  281
+                ],
+                "interior_pixels": 350,
+                "exterior_pixels": 4
+              }
+            ]
+          },
+          {
+            "bbox_xyxy": [
+              74,
+              282,
+              560,
+              316
+            ],
+            "components": 22,
+            "typical_height": 18.0,
+            "crossing_components": [
+              {
+                "bbox_xyxy": [
+                  236,
+                  296,
+                  268,
+                  316
+                ],
+                "interior_pixels": 102,
+                "exterior_pixels": 17
+              }
+            ]
+          },
+          {
+            "bbox_xyxy": [
+              78,
+              311,
+              573,
+              343
+            ],
+            "components": 14,
+            "typical_height": 15.0,
+            "crossing_components": [
+              {
+                "bbox_xyxy": [
+                  257,
+                  320,
+                  287,
+                  339
+                ],
+                "interior_pixels": 47,
+                "exterior_pixels": 43
+              }
+            ]
+          },
+          {
+            "bbox_xyxy": [
+              75,
+              343,
+              594,
+              382
+            ],
+            "components": 15,
+            "typical_height": 19.0,
+            "crossing_components": [
+              {
+                "bbox_xyxy": [
+                  269,
+                  349,
+                  304,
+                  369
+                ],
+                "interior_pixels": 88,
+                "exterior_pixels": 34
+              }
+            ]
+          },
+          {
+            "bbox_xyxy": [
+              78,
+              373,
+              588,
+              406
+            ],
+            "components": 24,
+            "typical_height": 14.0,
+            "crossing_components": [
+              {
+                "bbox_xyxy": [
+                  240,
+                  379,
+                  322,
+                  401
+                ],
+                "interior_pixels": 303,
+                "exterior_pixels": 20
+              }
+            ]
+          }
+        ],
+        "minimum_chain_components": 4,
+        "minimum_chain_width_glyphs": 4,
+        "minimum_crossed_chains": 2,
+        "minimum_vertical_span_glyphs": 1.5,
+        "minimum_ink_pixels_each_side": 3,
+        "boundary_tolerance_detection_px": 2.6666666666666665,
+        "conflict": true,
+        "scope": "Multichain boundary-crossing ink veto, not complete foreground truth"
+      },
+      "old_source": "region",
+      "new_source": "region",
+      "fallback_attempted": true,
+      "H_exact_array_equal": true,
+      "output_shape_exact_equal": true
+    },
+    {
+      "sample_id": "writer1-p07-clear",
+      "group": "new_real14",
+      "old_status": "skipped",
+      "new_status": "skipped",
+      "old_reason": "no_quad",
+      "new_reason": "no_quad",
+      "H_unchanged": true,
+      "old_H": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "new_H": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "global_text_boundary": null,
+      "old_source": null,
+      "new_source": null,
+      "fallback_attempted": true,
+      "H_exact_array_equal": true,
+      "output_shape_exact_equal": true
+    },
+    {
+      "sample_id": "writer1-p07-shadow-soft",
+      "group": "new_real14",
+      "old_status": "skipped",
+      "new_status": "skipped",
+      "old_reason": "ambiguous_boundary",
+      "new_reason": "ambiguous_boundary",
+      "H_unchanged": true,
+      "old_H": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "new_H": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "global_text_boundary": {
+        "policy": "independent_crossed_text_chains_v1",
+        "manual_inputs_used": false,
+        "candidate_region_used_for_witnesses": false,
+        "global_compact_component_count": 128,
+        "credible_text_chain_count": 7,
+        "crossed_text_chain_count": 1,
+        "crossed_text_chains": [
+          {
+            "bbox_xyxy": [
+              36,
+              147,
+              563,
+              179
+            ],
+            "components": 19,
+            "typical_height": 20.0,
+            "crossing_components": [
+              {
+                "bbox_xyxy": [
+                  254,
+                  155,
+                  265,
+                  178
+                ],
+                "interior_pixels": 15,
+                "exterior_pixels": 36
+              }
+            ]
+          }
+        ],
+        "minimum_chain_components": 4,
+        "minimum_chain_width_glyphs": 4,
+        "minimum_crossed_chains": 2,
+        "minimum_vertical_span_glyphs": 1.5,
+        "minimum_ink_pixels_each_side": 3,
+        "boundary_tolerance_detection_px": 2.6666666666666665,
+        "conflict": false,
+        "scope": "Multichain boundary-crossing ink veto, not complete foreground truth"
+      },
+      "old_source": "region",
+      "new_source": "region",
+      "fallback_attempted": true,
+      "H_exact_array_equal": true,
+      "output_shape_exact_equal": true
+    },
+    {
+      "sample_id": "writer1-p07-shadow-hard",
+      "group": "new_real14",
+      "old_status": "rectified",
+      "new_status": "skipped",
+      "old_reason": "accepted",
+      "new_reason": "text_boundary_conflict",
+      "H_unchanged": false,
+      "old_H": [
+        [
+          13.322823752819293,
+          0.3805804772248572,
+          -1182.1921356936473
+        ],
+        [
+          3.934158055662728,
+          17.038325774354366,
+          -5882.7447352786185
+        ],
+        [
+          0.003042322246182744,
+          0.00715516164241378,
+          1.0
+        ]
+      ],
+      "new_H": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "global_text_boundary": {
+        "policy": "independent_crossed_text_chains_v1",
+        "manual_inputs_used": false,
+        "candidate_region_used_for_witnesses": false,
+        "global_compact_component_count": 250,
+        "credible_text_chain_count": 11,
+        "crossed_text_chain_count": 4,
+        "crossed_text_chains": [
+          {
+            "bbox_xyxy": [
+              65,
+              160,
+              555,
+              197
+            ],
+            "components": 23,
+            "typical_height": 13.0,
+            "crossing_components": [
+              {
+                "bbox_xyxy": [
+                  145,
+                  174,
+                  170,
+                  186
+                ],
+                "interior_pixels": 35,
+                "exterior_pixels": 29
+              }
+            ]
+          },
+          {
+            "bbox_xyxy": [
+              62,
+              247,
+              538,
+              278
+            ],
+            "components": 32,
+            "typical_height": 12.0,
+            "crossing_components": [
+              {
+                "bbox_xyxy": [
+                  270,
+                  257,
+                  285,
+                  270
+                ],
+                "interior_pixels": 12,
+                "exterior_pixels": 46
+              }
+            ]
+          },
+          {
+            "bbox_xyxy": [
+              56,
+              306,
+              557,
+              333
+            ],
+            "components": 18,
+            "typical_height": 18.0,
+            "crossing_components": [
+              {
+                "bbox_xyxy": [
+                  301,
+                  314,
+                  342,
+                  329
+                ],
+                "interior_pixels": 23,
+                "exterior_pixels": 77
+              }
+            ]
+          },
+          {
+            "bbox_xyxy": [
+              55,
+              397,
+              418,
+              420
+            ],
+            "components": 16,
+            "typical_height": 16.5,
+            "crossing_components": [
+              {
+                "bbox_xyxy": [
+                  351,
+                  397,
+                  362,
+                  418
+                ],
+                "interior_pixels": 22,
+                "exterior_pixels": 20
+              }
+            ]
+          }
+        ],
+        "minimum_chain_components": 4,
+        "minimum_chain_width_glyphs": 4,
+        "minimum_crossed_chains": 2,
+        "minimum_vertical_span_glyphs": 1.5,
+        "minimum_ink_pixels_each_side": 3,
+        "boundary_tolerance_detection_px": 2.6666666666666665,
+        "conflict": true,
+        "scope": "Multichain boundary-crossing ink veto, not complete foreground truth"
+      },
+      "old_source": "region",
+      "new_source": "region",
+      "fallback_attempted": true,
+      "H_exact_array_equal": false,
+      "output_shape_exact_equal": false
+    },
+    {
+      "sample_id": "writer1-p08-clear",
+      "group": "new_real14",
+      "old_status": "skipped",
+      "new_status": "skipped",
+      "old_reason": "ambiguous_boundary",
+      "new_reason": "ambiguous_boundary",
+      "H_unchanged": true,
+      "old_H": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "new_H": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "global_text_boundary": {
+        "policy": "independent_crossed_text_chains_v1",
+        "manual_inputs_used": false,
+        "candidate_region_used_for_witnesses": false,
+        "global_compact_component_count": 363,
+        "credible_text_chain_count": 8,
+        "crossed_text_chain_count": 0,
+        "crossed_text_chains": [],
+        "minimum_chain_components": 4,
+        "minimum_chain_width_glyphs": 4,
+        "minimum_crossed_chains": 2,
+        "minimum_vertical_span_glyphs": 1.5,
+        "minimum_ink_pixels_each_side": 3,
+        "boundary_tolerance_detection_px": 2.6666666666666665,
+        "conflict": false,
+        "scope": "Multichain boundary-crossing ink veto, not complete foreground truth"
+      },
+      "old_source": "contour_weak",
+      "new_source": "contour_weak",
+      "fallback_attempted": true,
+      "H_exact_array_equal": true,
+      "output_shape_exact_equal": true
+    },
+    {
+      "sample_id": "writer1-p08-shadow-soft",
+      "group": "new_real14",
+      "old_status": "skipped",
+      "new_status": "skipped",
+      "old_reason": "no_quad",
+      "new_reason": "no_quad",
+      "H_unchanged": true,
+      "old_H": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "new_H": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "global_text_boundary": null,
+      "old_source": null,
+      "new_source": null,
+      "fallback_attempted": true,
+      "H_exact_array_equal": true,
+      "output_shape_exact_equal": true
+    },
+    {
+      "sample_id": "writer1-p08-shadow-hard",
+      "group": "new_real14",
+      "old_status": "skipped",
+      "new_status": "skipped",
+      "old_reason": "no_quad",
+      "new_reason": "no_quad",
+      "H_unchanged": true,
+      "old_H": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "new_H": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "global_text_boundary": null,
+      "old_source": null,
+      "new_source": null,
+      "fallback_attempted": true,
+      "H_exact_array_equal": true,
+      "output_shape_exact_equal": true
+    },
+    {
+      "sample_id": "writer1-p08-shadow-hard-dark",
+      "group": "new_real14",
+      "old_status": "skipped",
+      "new_status": "skipped",
+      "old_reason": "no_quad",
+      "new_reason": "no_quad",
+      "H_unchanged": true,
+      "old_H": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "new_H": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "global_text_boundary": null,
+      "old_source": null,
+      "new_source": null,
+      "fallback_attempted": true,
+      "H_exact_array_equal": true,
+      "output_shape_exact_equal": true
+    },
+    {
+      "sample_id": "writer1-p09-clear",
+      "group": "new_real14",
+      "old_status": "skipped",
+      "new_status": "skipped",
+      "old_reason": "ambiguous_boundary",
+      "new_reason": "ambiguous_boundary",
+      "H_unchanged": true,
+      "old_H": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "new_H": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "global_text_boundary": {
+        "policy": "independent_crossed_text_chains_v1",
+        "manual_inputs_used": false,
+        "candidate_region_used_for_witnesses": false,
+        "global_compact_component_count": 354,
+        "credible_text_chain_count": 8,
+        "crossed_text_chain_count": 1,
+        "crossed_text_chains": [
+          {
+            "bbox_xyxy": [
+              38,
+              271,
+              550,
+              298
+            ],
+            "components": 49,
+            "typical_height": 9.0,
+            "crossing_components": [
+              {
+                "bbox_xyxy": [
+                  38,
+                  280,
+                  61,
+                  298
+                ],
+                "interior_pixels": 92,
+                "exterior_pixels": 26
+              }
+            ]
+          }
+        ],
+        "minimum_chain_components": 4,
+        "minimum_chain_width_glyphs": 4,
+        "minimum_crossed_chains": 2,
+        "minimum_vertical_span_glyphs": 1.5,
+        "minimum_ink_pixels_each_side": 3,
+        "boundary_tolerance_detection_px": 2.6666666666666665,
+        "conflict": false,
+        "scope": "Multichain boundary-crossing ink veto, not complete foreground truth"
+      },
+      "old_source": "contour_weak",
+      "new_source": "contour_weak",
+      "fallback_attempted": true,
+      "H_exact_array_equal": true,
+      "output_shape_exact_equal": true
+    },
+    {
+      "sample_id": "writer1-p09-shadow-soft",
+      "group": "new_real14",
+      "old_status": "skipped",
+      "new_status": "skipped",
+      "old_reason": "no_quad",
+      "new_reason": "no_quad",
+      "H_unchanged": true,
+      "old_H": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "new_H": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "global_text_boundary": null,
+      "old_source": null,
+      "new_source": null,
+      "fallback_attempted": true,
+      "H_exact_array_equal": true,
+      "output_shape_exact_equal": true
+    },
+    {
+      "sample_id": "writer1-p09-shadow-hard",
+      "group": "new_real14",
+      "old_status": "skipped",
+      "new_status": "skipped",
+      "old_reason": "no_quad",
+      "new_reason": "no_quad",
+      "H_unchanged": true,
+      "old_H": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "new_H": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "global_text_boundary": null,
+      "old_source": null,
+      "new_source": null,
+      "fallback_attempted": true,
+      "H_exact_array_equal": true,
+      "output_shape_exact_equal": true
+    },
+    {
+      "sample_id": "writer1-p09-shadow-hard-dark",
+      "group": "new_real14",
+      "old_status": "skipped",
+      "new_status": "skipped",
+      "old_reason": "no_quad",
+      "new_reason": "no_quad",
+      "H_unchanged": true,
+      "old_H": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "new_H": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "global_text_boundary": null,
+      "old_source": null,
+      "new_source": null,
+      "fallback_attempted": true,
+      "H_exact_array_equal": true,
+      "output_shape_exact_equal": true
+    }
+  ],
+  "elapsed_seconds": 109.78611566592008,
+  "sources_sha256": {
+    "regions.py": "d1d1fd78bd6b3344f1666b26aa48174a115e818d567eb8e956d048e7cbf5f493",
+    "detection.py": "5581c1ee13783533d03d39053d387864ae55cd453ac0eb56179d77b5c1dd9d98"
+  },
+  "new_OCR": false,
+  "exact_regression": {
+    "old_real11": {
+      "records": 11,
+      "H_exact_same": 11,
+      "shape_exact_same": 11
+    },
+    "new_real14": {
+      "records": 14,
+      "H_exact_same": 13,
+      "shape_exact_same": 13
+    }
+  }
+}

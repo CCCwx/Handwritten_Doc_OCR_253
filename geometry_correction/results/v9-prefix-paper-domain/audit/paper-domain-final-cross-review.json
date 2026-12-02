@@ -1,0 +1,161 @@
+{
+  "status": "passed",
+  "checked_utc": "2026-12-01T05:55:17.203093+00:00",
+  "scope": "Read-only caller, raster coordinate/RLE and cleanup-protection review; heuristic final hash pending owner",
+  "open_findings": [],
+  "resolved_findings": [
+    {
+      "priority": "P1",
+      "title": "Raster weak-ink witness did not veto later gutter slicing",
+      "before_source_sha256": {
+        "paper_domain.py": "a75c4a4bf301dddc9083bde222b3f6ba44d0a0b0658fc34fef39e470cd0f11a4",
+        "text_region.py": "c355d2f0db2f3ea740183d603b61632a35bdd07a1ed0ff3087f9787e6c081ae8",
+        "automatic_lines_v3.py": "d065a552eeb785d1ed270bf5a4719f189745ae9f2990c2c5301fe52a71b96118",
+        "row_cleanup.py": "3edc520c17b396a26506e80392dd7d373412fa1b8a553a5ffeb465914919c0c7"
+      },
+      "after_source_sha256": {
+        "paper_domain.py": "a75c4a4bf301dddc9083bde222b3f6ba44d0a0b0658fc34fef39e470cd0f11a4",
+        "text_region.py": "c355d2f0db2f3ea740183d603b61632a35bdd07a1ed0ff3087f9787e6c081ae8",
+        "automatic_lines_v3.py": "d065a552eeb785d1ed270bf5a4719f189745ae9f2990c2c5301fe52a71b96118",
+        "row_cleanup.py": "52eb56c520bab137c856bf99a606b58d183bdebfc050c769a2cc4209cb10d4d5"
+      },
+      "independent_same_probe_sha256": "89f1b31f4fa5820ea39b7ab1030af67d566f7b3a7255f404650623dbd81d3143",
+      "before_probe": "work/geometry-crosspage-v9/cross-review/weak-gutter-probe.json",
+      "after_probe": "work/geometry-crosspage-v9/cross-review/fixed/weak-gutter-probe.json",
+      "before_weak_I_sliced_away": true,
+      "after_weak_I_sliced_away": false,
+      "after_slice_veto_reason": "protected_crossing_or_split_prefix",
+      "no_R_source_edits_by_reviewer": true
+    },
+    {
+      "priority": "P1",
+      "title": "Faint notebook ruling suppressed an otherwise recognized weak text row",
+      "before_source_sha256": "b27c078010b1376c345ae6e1d592803bf9cc1e961b5f5169808575c1574ed53c",
+      "after_source_sha256": "e2cc279648bf7ca9eae923391c2b43f4b99262a8d7ac47af1789b72d2dc0fc5a",
+      "before_probe": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/cross-review/weak-ruling-coverage-probe.json",
+      "after_probe": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/cross-review/final/weak-ruling-coverage-probe.json",
+      "resolution": "Removed the .02 exterior-connected whole-component veto; same ruled/unruled excluded weak row now both reject domain"
+    },
+    {
+      "priority": "P1",
+      "title": "Actual p09-deep GS Several S lost after new domain removed wide background anchors",
+      "trace": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/prefix/deep-prefix-trace.json",
+      "real_floor_only_control": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/prefix/deep-floor-only-control.json",
+      "after_source_sha256": "32a705117292e32d85d2a4ea79bec19bda39e3cfe2dd0cebd453f70155d0ea7f",
+      "resolution": "Removed third absolute .48 background veto in curved leading recovery, retaining all local contrast/shape/ownership/frame/gap guards; complete actual S restored with eight body crops"
+    }
+  ],
+  "independent_mask_edge_checks": {
+    "mask_alignment_checks": [
+      {
+        "shape": [
+          37,
+          23
+        ],
+        "passed": true,
+        "method": "independent floor pixel-center inverse index calculation"
+      },
+      {
+        "shape": [
+          73,
+          46
+        ],
+        "passed": true,
+        "method": "independent floor pixel-center inverse index calculation"
+      },
+      {
+        "shape": [
+          14,
+          11
+        ],
+        "passed": true,
+        "method": "independent floor pixel-center inverse index calculation"
+      },
+      {
+        "shape": [
+          19,
+          71
+        ],
+        "passed": true,
+        "method": "independent floor pixel-center inverse index calculation"
+      }
+    ],
+    "reversed_edge_direction_invariance": true,
+    "raster_no_verified_margin_abstention": true,
+    "source_sha256": {
+      "paper_domain.py": "a75c4a4bf301dddc9083bde222b3f6ba44d0a0b0658fc34fef39e470cd0f11a4",
+      "row_cleanup.py": "52eb56c520bab137c856bf99a606b58d183bdebfc050c769a2cc4209cb10d4d5"
+    }
+  },
+  "source_review_notes": [
+    "Raster masks remain full-frame on declared analysis grid and use nearest pixel-center mapping; independent asymmetric grid checks passed.",
+    "Quad corners and raster polygons are handled separately; verified raster margin segments use point-segment distance, and missing verified margins abstain.",
+    "Source arrays are not mutated by candidate evidence; masks and returned RLE contain normalized grid data only.",
+    "Protected raster text now enters existing protected-prefix bounding-box veto before source slicing.",
+    "Final multiscale edge witness deduplication and weak-chain selector version need re-review after domain owner finishes."
+  ],
+  "selected_existing_cleanup_tests": {
+    "passed": 6,
+    "selection": "confirmed_hole_gutter, actual_paper_exterior_prefix, no_visible_gutter_clutter, true_connected_stroke, protected_split_prefix, faint_near_edge",
+    "scope": "Existing positive true-gutter and protection tests; not a full-suite repeat",
+    "row_cleanup_sha256": "52eb56c520bab137c856bf99a606b58d183bdebfc050c769a2cc4209cb10d4d5"
+  },
+  "combined_actual_image_review": "work/geometry-crosspage-v9/prefix/combined-image-review.json",
+  "freeze_blocking": false,
+  "reviewed_final_source_sha256": {
+    "geometry_correction/paper_domain.py": "e2cc279648bf7ca9eae923391c2b43f4b99262a8d7ac47af1789b72d2dc0fc5a",
+    "geometry_correction/text_region.py": "27b5ac9a258e11e200caa8915fca49b7c025634d95d11e361d30f56a016a32ea",
+    "geometry_correction/automatic_lines_v2.py": "6eb2e08ce83a87d94419536799d24440edcf4ea3f673fc1bef8b02cbc4d27a5c",
+    "geometry_correction/automatic_lines_v3.py": "68168aae7bdd5cc08e9357693edfa7373a520d80398ad2e9388c55ae66340427",
+    "geometry_correction/row_cleanup.py": "52eb56c520bab137c856bf99a606b58d183bdebfc050c769a2cc4209cb10d4d5",
+    "geometry_correction/line_extent.py": "79b51919fd381fefa1e31f99b86d8fcc5ef037b2572fe079ac7e73b5792efa96",
+    "geometry_correction/curved_lines.py": "32a705117292e32d85d2a4ea79bec19bda39e3cfe2dd0cebd453f70155d0ea7f"
+  },
+  "final_independent_negative_probes": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/cross-review/final/final-independent-negative-checks.json",
+  "final_weak_I_source_pixels_preserved": 78,
+  "final_real_guardrail_review": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/prefix/curve-final-image-review.json",
+  "final_real_guardrails": {
+    "records": 9,
+    "actual_crops": 82,
+    "seven_record_sets_exactly_equal_V8": true,
+    "p09_soft_raw_The_complete": true,
+    "p09_deep_GS_Several_S_complete": true,
+    "source_pixel_identity_not_universal_ink_GT": true
+  },
+  "new_v3_bbox_mapping_check": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/cross-review/final/independent-text-bounds-check.json",
+  "final_selected_cleanup_tests": {
+    "passed": 3,
+    "seconds": 0.55,
+    "scope": "two existing genuine nontext-gutter positive controls plus new raster weak-prefix gutter protection",
+    "source_versions": {
+      "geometry_correction/paper_domain.py": "e2cc279648bf7ca9eae923391c2b43f4b99262a8d7ac47af1789b72d2dc0fc5a",
+      "geometry_correction/text_region.py": "27b5ac9a258e11e200caa8915fca49b7c025634d95d11e361d30f56a016a32ea",
+      "geometry_correction/automatic_lines_v2.py": "6eb2e08ce83a87d94419536799d24440edcf4ea3f673fc1bef8b02cbc4d27a5c",
+      "geometry_correction/automatic_lines_v3.py": "68168aae7bdd5cc08e9357693edfa7373a520d80398ad2e9388c55ae66340427",
+      "geometry_correction/row_cleanup.py": "52eb56c520bab137c856bf99a606b58d183bdebfc050c769a2cc4209cb10d4d5",
+      "geometry_correction/line_extent.py": "79b51919fd381fefa1e31f99b86d8fcc5ef037b2572fe079ac7e73b5792efa96",
+      "geometry_correction/curved_lines.py": "32a705117292e32d85d2a4ea79bec19bda39e3cfe2dd0cebd453f70155d0ea7f"
+    }
+  },
+  "final_static_review": [
+    "Independent raster masks remain aligned full-frame nearest pixel-center grids; quad and raster polygons are never aliased as four corners.",
+    "Multi-scale visible long-edge witnesses are de-duplicated by direction and supporting line distance; only unique supported visible margin edges enter hole-distance review.",
+    "Weak chain startup is domain-independent; full excluded chains veto, while complete bounded crossing glyphs require immutable padded-mask contact and bounded distance.",
+    "Raster text protection propagates to initial support, v3 core review, whitening and existing gutter bbox veto.",
+    "New v3 mixed-boundary rejection requires reliable raster/row agreement, long span, majority foreground exterior, texture outlier and absence of independent recognized text overlap; unknown/short/overlapping text remains.",
+    "Half-open recognized-chain bounds map as physical pixel-support edges; manual independent fourfold mapping check passed.",
+    "RLE/JSON metadata reviewed for valid internal image-generated inputs; no invalid finite values or ndarray leakage observed in actual saved diagnostics."
+  ],
+  "interpretation_limits": [
+    "Real p09-deep GS left C-shaped holes and some mat strips still remain; no universal background cleanup or ink-completeness claim.",
+    "Weak grouping remains pairwise at a 600px analysis cap; no broad performance benchmark or arbitrary-resolution latency claim.",
+    "Formal numerical OCR comparison not performed by this reviewer."
+  ],
+  "no_new_OCR": true,
+  "background_source_edits_by_this_reviewer": false,
+  "declared_implementation_ownership": [
+    "line_extent.py + tests/test_line_extent.py",
+    "curved_lines.py + tests/test_curved_lines.py"
+  ],
+  "source_frozen_for_handoff": true
+}

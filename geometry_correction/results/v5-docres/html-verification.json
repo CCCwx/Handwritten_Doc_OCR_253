@@ -1,0 +1,23 @@
+{
+  "records": 44,
+  "summaries": 8,
+  "prediction_slots": 385,
+  "hyperlinks": 663,
+  "image_tags": 604,
+  "verified_images": 604,
+  "details": 66,
+  "missing_targets": [],
+  "external_urls": [],
+  "bad_fragments": [],
+  "duplicate_ids": 0,
+  "contact_sheets": 11,
+  "qa_cases": 9,
+  "all_predictions_present": true,
+  "summary_denominators_checked": true,
+  "actual_qa_sha256": "4d424811410b07bf784b7406eb857771db3cdb74f544733566e1e5b6fd2bd29b",
+  "generator_sha256": "1d5299a2e29c14acb424e1c8c8e27f8b35698720528af2cf16c61e1721a02aba",
+  "browser_rendering_claimed": false,
+  "figures_embedded": 4,
+  "figures_folder_png_count": 4,
+  "report_sha256": "408eeed9aa269f2e6eb5282de77f702f6d58874b64870f6ccc53b25a32252efd"
+}

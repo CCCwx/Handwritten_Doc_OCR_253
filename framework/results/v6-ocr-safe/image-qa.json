@@ -1,0 +1,59 @@
+{
+  "review_utc": "2026-11-30T03:46:41.783917+00:00",
+  "status": "approved_for_final_six_branch_scoring",
+  "allow_new_OCR": true,
+  "quality_approval": false,
+  "new_OCR_used_for_development": true,
+  "no_OCR_executed_by_this_QA": true,
+  "decision": "允许最终六分支计分，不是质量或泛化认证；本轮已使用 OCR 反馈进行开发。",
+  "mechanical_evidence_path": "image-review/slice-image-qa.json",
+  "mechanical_evidence_sha256": "9f40a298c674ce3aac78c064305dd1e7a3d407404906ef9c8f7cf69ed2a3eaca",
+  "record_count": 84,
+  "crop_slots": 648,
+  "sliced_crops": 7,
+  "unchanged_V5_crops": 641,
+  "protected_source_windows": 126,
+  "protected_window_loss": 0,
+  "tail_owned_proxy_retained": 99278,
+  "tail_owned_proxy_baseline": 99278,
+  "split_pixels_uniquely_retained": 1066,
+  "discarded_crop_positions": 76801,
+  "discarded_positions_are_not_a_count_of_ink_or_nontext": true,
+  "all_slices_exact_V5_pixels": true,
+  "contact_sheets_covered": 14,
+  "freshly_viewed_changed_contacts": [
+    "contact-sheets/charles-g03-front--six-methods.png"
+  ],
+  "unchanged_contacts_inherited_by_SHA": 13,
+  "contact_inheritance_path": "image-review/contact-inheritance.json",
+  "contact_inheritance_sha256": "10264799c225ab114df600ed02267667c0d44c6c51f6902acd1e30662c5b0fa6",
+  "fresh_visual_evidence": [
+    "image-review/contact-halves/charles-g03-front--GS.png",
+    "figures/03-margin-before-after.png"
+  ],
+  "visual_review_notes": [
+    "All eight final g03 GS rows viewed in the full six-branch contact and the dedicated native GS column; all seven sliced prefixes retain visible first words and punctuation in these images.",
+    "Seven changed native crop inputs were also compared in source-aligned V5/V6 prefix views before formal preparation. Formal exact-slice QA binds these observations to the final pixels.",
+    "On, We, One, Another, A plus its following ink mark, We, and final We remain present; row7 is unchanged. No new visible prefix loss was observed in the current reviewed examples.",
+    "Figure03 shows identical source viewports and display scales. Gray hatch denotes pixels outside the input crop; no fabricated white after-crop is displayed.",
+    "g02 RAW line5 is an unchanged V5/V6 negative control; its remaining cloth is visible. It is not presented as repaired."
+  ],
+  "figure_path": "figures/03-margin-before-after.png",
+  "figure_sha256": "df2d36a0244e161b85ca47f80c14fdc8406cfa1aa2fdece86335a93230b07c7a",
+  "figure_provenance_path": "figures/03-margin-before-after-provenance.json",
+  "source_horizontal_processor_scale_range": [
+    1.2321428571428572,
+    1.2723880597014925
+  ],
+  "limitations": [
+    "Three previously seen physical pages; this is development evidence, not held-out validation or a universal ink-preservation guarantee.",
+    "126 fixed source-window checks are contrast proxies, including six windows added after the rejected V5 candidate failure; they are not complete ink ground truth.",
+    "Prefix foreground auditing uses the existing detector threshold; arbitrarily faint, undetected prefix ink is not certified by this test.",
+    "Margin slicing changes horizontal text occupancy under the fixed OCR resize. Any OCR improvement cannot be assigned solely to removal of white holes or the leading paper edge.",
+    "Thirteen current contacts are byte-identical to the previous reviewed V5 contacts; only the one changed g03-front sheet was freshly reviewed this round."
+  ],
+  "independent_full_QA_path": "image-review/full-image-qa.json",
+  "independent_full_QA_sha256": "fce39f38784a9c43ba5e6a0ccf6a65456fa811839deccba0ccea2a8476f6100c",
+  "root_visual_review_path": "image-review/root-visual-review.json",
+  "root_visual_review_sha256": "fac79d8b098087562b2a852c58713132fc3133327ccee1d134238a2d8d1fe4c2"
+}

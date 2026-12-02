@@ -1,0 +1,21 @@
+# Geometry V3 line isolation and source sampling
+
+**Goal:** Fix multi-row OCR crops and avoid unnecessary loss from prepared-image resampling, then run a matched comparison on the same 11 complete captures. No new photos, models or independent-test claims.
+
+**Design:** Keep V1/V2 page estimates, references and guide quadrilaterals immutable. Treat overlapping quadrilaterals as ordered support guides, not disjoint line masks. Use image-derived row ridges and whitespace separators without per-line projective rectification. Direct source sampling composes the native-to-prepared pixel-center transform with the frozen page matrix, so original pixels are sampled once. Every geometry branch receives the same extraction/sampling policy.
+
+**Scope:** `geometry_correction/line_extraction.py` (image-only guided isolation), `line_sampling.py` (coordinate composition and bounded direct tile sampling), `line_study.py` (controlled matrix, exact crop cache, results/provenance), tests and report/docs. Existing Geometry detector and frozen V1/V2 artifacts are not modified. If a native-density grid changes effective resolution, label that explicitly rather than calling it a pure interpolation change.
+
+- [x] Verify old source/artifacts, trace H/crop/OCR contracts, and quantify guide overlap. No H-direction or RGB/binary-input error found; detector's subpixel resize convention issue is deferred to keep page estimates fixed.
+- [x] Prototype row isolation and native sampling independently; visually inspect full lines, dots, descenders and cancelled ink. Do not choose per-image policies or reconstruct text from references.
+- [x] Implement the smallest validated helpers, with meaningful tests for neighboring rows, biased/overlapping guides, marks and missing/support failures, native pixel-center mapping and one-pass sampling.
+- [x] Freeze one image-based extraction policy before its first OCR run. Reuse the fixed local TrOCR configuration; preserve reference rows and empty predictions for failures.
+- [x] Compare raw/V1/V2 with prepared+bbox, prepared+isolated, native+bbox, native+isolated. Clearly identify resolution changes and use identical new protocol on every branch; old saved bbox scores remain historical cells, not unfair comparators.
+- [x] Inspect every resulting line strip and independently recompute all saved error counts, crop availability and exact baseline equality. Preserve original photo bytes and all V1/V2 files.
+- [x] Deliver an offline paired report, crops and reproduction instructions under new chat `outputs/geometry-study-v3-20261123/`, update repo documentation, and report remaining limitations without claiming new generalization or automatic line detection.
+
+**Constraints:** No per-line Homography that algebraically cancels the page transform in the primary experiment. Manual guides/line count must be disclosed. No test-result cherry-picking, metric clamping, dropping difficult rows, new capture or weight downloads. Any change in extraction protocol requires re-evaluating all compared branches under that same policy.
+
+**Image-QA correction before final delivery:** The initial four-cell run is preserved in `evaluation/` (132 records / 1104 line slots). Native-resolution g01 row8 showed real white holes in words; rereview also found lesser loss in prepared V2. The cause is local ridge DP forcing a short last row beyond its guide span. Refine only image-based horizontal support handling, freeze it after image QA, then rerun every branch into `evaluation-refined/`. Reuse predictions only for byte-identical OCR crops under the same checked model/recognizer, with recorded cache provenance. The initial result remains a negative comparison; a lower CER alone is not proof that all ink survived.
+
+**Completed:** Final support-aware policyv2 frozen and image-reviewed before refined OCR;153 tests pass. Final132 records/1104 line slots,24 aggregate summaries and552 isolated QA crops independently verified. FinalV2 native-isolated CER20/3963=0.5047%, five tilts9/1801=0.4997%; matchedraw17/3963=0.4290%, so no additional Geometry OCR benefit is established. Initial matrix and all earlier photos/results unchanged. Offline REPORT.html/RESULTS.md/REPRODUCE.txt, image-QA freeze, source/model hashes and verification records delivered. No new images, model retrieval, commits or pushes.

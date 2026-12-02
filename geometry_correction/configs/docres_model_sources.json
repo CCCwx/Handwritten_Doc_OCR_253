@@ -1,0 +1,24 @@
+{
+  "files": [
+    {
+      "repo": "DaVinciCode/doctra-docres-main",
+      "revision": "1e63badacc1b20489c0c29b12437c98bda51b12e",
+      "file": "docres.pkl",
+      "sha256": "1d6a89d754fe1e58ffd1865eab0ef3f03344798d39197b2d9a77ce4fbc8c02fd",
+      "bytes": 183260711,
+      "url": "https://huggingface.co/DaVinciCode/doctra-docres-main/resolve/1e63badacc1b20489c0c29b12437c98bda51b12e/docres.pkl?download=true"
+    },
+    {
+      "repo": "DaVinciCode/doctra-docres-mbd",
+      "revision": "915b8af52e726378d1a490d4e62dec73993b839b",
+      "file": "mbd.pkl",
+      "local_path": "weights/mbd/mbd.pkl",
+      "sha256": "7c2dc15a6b0e613adf7c3a794891f44caef544b92c5898ac610ae689e9cd9085",
+      "bytes": 712981585,
+      "url": "https://huggingface.co/DaVinciCode/doctra-docres-mbd/resolve/915b8af52e726378d1a490d4e62dec73993b839b/mbd.pkl?download=true"
+    }
+  ],
+  "docres_provenance": "Community mirror states these are official weights; upstream OneDrive bytes not independently verified",
+  "image_data": "Inference runs locally; no captured images uploaded",
+  "mbd_provenance": "Community mirror pinned915b8af52e726378d1a490d4e62dec73993b839b, hash verified locally; official OneDrive byte equivalence unverified."
+}

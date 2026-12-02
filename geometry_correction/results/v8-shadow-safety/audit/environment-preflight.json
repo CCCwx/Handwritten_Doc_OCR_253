@@ -1,0 +1,19 @@
+{
+  "created_utc": "2026-11-30T23:24:25.939369+00:00",
+  "role": "Import-only environment preflight; no model or processor instantiated, no image prediction",
+  "model_constructed": false,
+  "OCR_predictions": 0,
+  "elapsed_seconds": 19.45771491713822,
+  "versions": {
+    "torch": "2.9.1",
+    "transformers": "4.57.6",
+    "tokenizers": "0.22.2",
+    "safetensors": "0.8.0"
+  },
+  "module_paths": {
+    "torch": "/private/tmp/ece253-crosspage-v7-torch/torch/__init__.py",
+    "transformers": "/private/tmp/ece253-transformers-identical-y02hocnv/site-packages/transformers/__init__.py",
+    "tokenizers": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/.venv/lib/python3.13/site-packages/tokenizers/__init__.py",
+    "safetensors": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/.venv/lib/python3.13/site-packages/safetensors/__init__.py"
+  }
+}

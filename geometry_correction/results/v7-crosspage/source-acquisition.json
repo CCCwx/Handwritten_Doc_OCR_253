@@ -1,0 +1,122 @@
+{
+  "repository": "CCCwx/Handwritten_Doc_OCR_253",
+  "commit": "00ddab3dcbc5f4144f8b0bc9ed605deda9c4484b",
+  "scope": "14 original main real photos plus original collection/transcripts; no weights, no clone/pull, no excluded old photos",
+  "original_worktree_unchanged": true,
+  "files": [
+    {
+      "path": "sources/shadow_capture_extension/collection.json",
+      "git_blob": "c489242620a67ef05150b40467316e3348e240aa",
+      "sha256": "ebe98d871ce51ee11f6322ce332a9002d64c19d7fe86357bb44d4d12a1745e55",
+      "bytes": 21652
+    },
+    {
+      "path": "sources/shadow_capture_extension/writer1-p06/transcript.txt",
+      "git_blob": "2469cbfa31d0bb45b6f3297c2c17f14c9d1530f5",
+      "sha256": "ca18533fe813f4dc890c13d06c3dd66357e1be5812282dd60cdc58d5d0546387",
+      "bytes": 471
+    },
+    {
+      "path": "sources/shadow_capture_extension/writer1-p07/transcript.txt",
+      "git_blob": "c1c1ac7212e43c6bb483b06043e250c2e2eb7d47",
+      "sha256": "5091fac585bc75093891f635759a5ca075e28dd0d8c9c5dbea1b8e588fb2d1e0",
+      "bytes": 497
+    },
+    {
+      "path": "sources/shadow_capture_extension/writer1-p08/transcript.txt",
+      "git_blob": "d6cadf0f530d61e5f919153c1461b9ed9bcce39a",
+      "sha256": "a4825405b7e8460638ea8712d9b2f220d6e552745f4bb098258c3dfec804debb",
+      "bytes": 466
+    },
+    {
+      "path": "sources/shadow_capture_extension/writer1-p09/transcript.txt",
+      "git_blob": "57b42aca588b3d6bd5ba33d3a0f699fea0007eb0",
+      "sha256": "7fc91f4015ea051cf9c4e8b506235974d7a98bc8341f1136be12616c6e5f3cc5",
+      "bytes": 499
+    },
+    {
+      "path": "sources/shadow_capture_extension/writer1-p06/clear_p1.jpg",
+      "git_blob": "42ff192e5e54139eb847e3e06cf7943141e968df",
+      "sha256": "18f2ef455636d40cd41dfb37795a9848765be9fa352f7da26f44e878de066f80",
+      "bytes": 1861903
+    },
+    {
+      "path": "sources/shadow_capture_extension/writer1-p06/shadow_soft_p1.jpg",
+      "git_blob": "3ac3f849c9602d249b02eebf9bf8722d965287f2",
+      "sha256": "26f84ca1a41294bced5155a16ec5acad890e8b3c4954fff4a76fb5e9c0a1f1ec",
+      "bytes": 1823093
+    },
+    {
+      "path": "sources/shadow_capture_extension/writer1-p06/shadow_hard_p1.jpg",
+      "git_blob": "60ee9ab34d25e30e2ea9b45279001bb3eb9f4ac2",
+      "sha256": "b4bcd7a5f3e75a9386202b3ec199455fbadf470794e32018f01b4da234902b75",
+      "bytes": 1894071
+    },
+    {
+      "path": "sources/shadow_capture_extension/writer1-p07/clear_p2.jpg",
+      "git_blob": "0392ba799265fb8316745d4c141449e4756fe584",
+      "sha256": "b3c19ddc6384b2f8babff5f71ea74be355a8672b7dcdebc65ff7e7283c01509b",
+      "bytes": 1961631
+    },
+    {
+      "path": "sources/shadow_capture_extension/writer1-p07/shadow_soft_p2.jpg",
+      "git_blob": "60f2f2b54f4f8b5ef337db67db4b71764e4c80ab",
+      "sha256": "712d5d0b91c692a80308c46c0dab47cbe06e5547fd69d1f9b625661c45d80499",
+      "bytes": 1781689
+    },
+    {
+      "path": "sources/shadow_capture_extension/writer1-p07/shadow_hard_p2.jpg",
+      "git_blob": "7ba2c3e3bc5b708eb04483f23fd9fb94e10f1946",
+      "sha256": "ff0119fd3f2c53235065e929482f92b6a152de39bc961942b1700b8996bc1aad",
+      "bytes": 1739329
+    },
+    {
+      "path": "sources/shadow_capture_extension/writer1-p08/clear_p3.JPG",
+      "git_blob": "dbca601539f1bf5ca6255bc377b88004e9cafa70",
+      "sha256": "37d45498ae1d447d8e117b45538fd0e38086e6835ef714b246ea36c71274330e",
+      "bytes": 2018186
+    },
+    {
+      "path": "sources/shadow_capture_extension/writer1-p08/shadow_soft_p3.JPG",
+      "git_blob": "c44ec32692f3d8412d71d58b1068dd89521fe27e",
+      "sha256": "83cf347489dbe44289743ac43796047e0432c33a1b3cafa8bec21d07dc2419cf",
+      "bytes": 1700024
+    },
+    {
+      "path": "sources/shadow_capture_extension/writer1-p08/shadow_hard.jpg",
+      "git_blob": "70b3a3aa9d855455e2fae7dafc65089ad21e8eb9",
+      "sha256": "233960fece7484b07d81c4b8cf463a7f1a8e392299e4d3c28dae4f44cf1cba94",
+      "bytes": 1486680
+    },
+    {
+      "path": "sources/shadow_capture_extension/writer1-p08/shadow_hard_dark.jpg",
+      "git_blob": "07d460894b4859b844e97266573e63edd0a8be77",
+      "sha256": "3ed0b096f9de42cf7f55c8c88f8b264ac2e0591d17a00cb19ced3eeb80d3b6c6",
+      "bytes": 1439034
+    },
+    {
+      "path": "sources/shadow_capture_extension/writer1-p09/clear_p4.JPG",
+      "git_blob": "579c81141f62785bfe94bee87c949221d6a4f777",
+      "sha256": "b578e20c03374f711b8161656e99aa2afd84c62955e883016a95315958a4c140",
+      "bytes": 2189930
+    },
+    {
+      "path": "sources/shadow_capture_extension/writer1-p09/shadow_soft_p4.JPG",
+      "git_blob": "96509c5d36caef279a192f0499f6907ee02c2e8d",
+      "sha256": "93e0e5109c76ad0d9520c5b52419dcb9660fe8a6b885149bb01d9d65e8856d4f",
+      "bytes": 1748597
+    },
+    {
+      "path": "sources/shadow_capture_extension/writer1-p09/shadow_hard.jpg",
+      "git_blob": "991d51111f9d074ac585d17264a11a7994787487",
+      "sha256": "a525a6e2844c0c12c858c2a1b96d684d50fdd2d3ccd55a47f4c374138f14a5f3",
+      "bytes": 1462238
+    },
+    {
+      "path": "sources/shadow_capture_extension/writer1-p09/shadow_hard_dark.jpg",
+      "git_blob": "9ac1d87725d8127cb8364bfc3c2909f7459afbf0",
+      "sha256": "79c825ed3f6fc50960847e3ca3db01f4c6c56dc9a84708d95ef5a60adb999d90",
+      "bytes": 1623108
+    }
+  ]
+}

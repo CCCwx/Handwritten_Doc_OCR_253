@@ -1,0 +1,30 @@
+{
+  "time_utc": "2026-11-29T18:36:14.116364+00:00",
+  "reason": "First invocation interrupted by transient PIL.UnidentifiedImageError on a previously verified frozen PNG; immediate re-read bytes/hash/PIL succeeded. No numerical or image change, no algorithm tuning, no score selection.",
+  "first_invocation_completed_new_unique": 296,
+  "historical_cache_entries": 2383,
+  "partial_cache_entries": 2679,
+  "expected_remaining_new_unique": 332,
+  "cumulative_expected_new_unique": 628,
+  "partial_cache_snapshot": "replay/runtime/ocr-attempt1/partial-cache.json",
+  "partial_cache_snapshot_sha256": "05d6a38f150649cc99e06d87168f76e35690f309eee310caed31502b1019da03",
+  "first_invocation_log": "replay/runtime/ocr-attempt1/recognize.log",
+  "first_invocation_log_sha256": "423fd66b0f1a7182468ac8ca9bb3adf1d80dd494336507f5dd4a048374858f82",
+  "first_run_snapshot": "replay/runtime/ocr-attempt1/run-after-attempt1.json",
+  "first_run_snapshot_sha256": "cf5d671c488215f47089972c12b7b9e991663e306c7367f02ec25105a500294f",
+  "original_OCR_start_freeze_sha256": "9a1e2b23703300e019fd0ea27d83dcd83b20aaca8e8d9adc71537ce2d23a73eb",
+  "original137_frozen_files_unchanged": true,
+  "numerical_source_files_unchanged": 51,
+  "affected_crop_path": "evaluation/gbs/charles-g02-front/line-07.png",
+  "affected_crop_expected_sha256": "513fa5de9ec62d94b976f0e1f2c21c6875ff58170d5d05d3abc3374259b42c74",
+  "affected_crop_reread_sha256": "513fa5de9ec62d94b976f0e1f2c21c6875ff58170d5d05d3abc3374259b42c74",
+  "affected_crop_reread_PIL_success": {
+    "size": [
+      525,
+      42
+    ],
+    "mode": "RGB"
+  },
+  "no_numeric_artifacts_changed_or_regenerated": true,
+  "raw_result_timing_scope": "Final results will retain the last invocation counts/timing unchanged; report cumulative unique count separately. No complete inference-speed claim."
+}

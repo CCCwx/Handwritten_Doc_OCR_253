@@ -1,0 +1,347 @@
+{
+  "policy": "actual_formal_proposal_overlay_source_contexts",
+  "figure": "03-background-candidates.png",
+  "records": [
+    {
+      "sample_id": "charles-g02-front",
+      "method": "raw",
+      "original_candidate_index": 0,
+      "final_to_candidate_index": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "nearest_retained_candidate_index": 1,
+      "candidate_viewport_xyxy": [
+        0,
+        54,
+        960,
+        117
+      ],
+      "retained_text_separate_viewport_xyxy": [
+        0,
+        96,
+        960,
+        159
+      ],
+      "source_paths": [
+        "figures/background-source/old/raw/charles-g02-front/proposals.png",
+        "figures/background-source/new/raw/charles-g02-front/proposals.png"
+      ],
+      "source_sha256": [
+        "f54cd41b2f6fb94f913ca49e2752464891df99035a06ee41f985042c5275af2e",
+        "1135170902d901998cd5f1ef18314425e03c815f25237ca28cee0bc5f2da9f16"
+      ],
+      "same_viewport_and_scale_before_after": true
+    },
+    {
+      "sample_id": "charles-g02-front",
+      "method": "raw",
+      "original_candidate_index": 9,
+      "final_to_candidate_index": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "nearest_retained_candidate_index": 8,
+      "candidate_viewport_xyxy": [
+        0,
+        1160,
+        960,
+        1223
+      ],
+      "retained_text_separate_viewport_xyxy": [
+        0,
+        417,
+        960,
+        480
+      ],
+      "source_paths": [
+        "figures/background-source/old/raw/charles-g02-front/proposals.png",
+        "figures/background-source/new/raw/charles-g02-front/proposals.png"
+      ],
+      "source_sha256": [
+        "f54cd41b2f6fb94f913ca49e2752464891df99035a06ee41f985042c5275af2e",
+        "1135170902d901998cd5f1ef18314425e03c815f25237ca28cee0bc5f2da9f16"
+      ],
+      "same_viewport_and_scale_before_after": true
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium",
+      "method": "raw",
+      "original_candidate_index": 0,
+      "final_to_candidate_index": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "nearest_retained_candidate_index": 1,
+      "candidate_viewport_xyxy": [
+        0,
+        312,
+        960,
+        373
+      ],
+      "retained_text_separate_viewport_xyxy": [
+        0,
+        339,
+        960,
+        400
+      ],
+      "source_paths": [
+        "figures/background-source/old/raw/charles-g02-tilt-medium/proposals.png",
+        "figures/background-source/new/raw/charles-g02-tilt-medium/proposals.png"
+      ],
+      "source_sha256": [
+        "0b353726d3f8c1094b0da896c4c64b274d8407c0230cd75eba0076f88ebfc851",
+        "df3aad1ad3980b7c28562257c5608d427dfc10edb91ccd6b875fc88cb95c1ace"
+      ],
+      "same_viewport_and_scale_before_after": true
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium",
+      "method": "raw",
+      "original_candidate_index": 9,
+      "final_to_candidate_index": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "nearest_retained_candidate_index": 8,
+      "candidate_viewport_xyxy": [
+        0,
+        1187,
+        960,
+        1248
+      ],
+      "retained_text_separate_viewport_xyxy": [
+        0,
+        512,
+        960,
+        573
+      ],
+      "source_paths": [
+        "figures/background-source/old/raw/charles-g02-tilt-medium/proposals.png",
+        "figures/background-source/new/raw/charles-g02-tilt-medium/proposals.png"
+      ],
+      "source_sha256": [
+        "0b353726d3f8c1094b0da896c4c64b274d8407c0230cd75eba0076f88ebfc851",
+        "df3aad1ad3980b7c28562257c5608d427dfc10edb91ccd6b875fc88cb95c1ace"
+      ],
+      "same_viewport_and_scale_before_after": true
+    },
+    {
+      "sample_id": "charles-g03-clear",
+      "method": "gs",
+      "original_candidate_index": 0,
+      "final_to_candidate_index": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "nearest_retained_candidate_index": 1,
+      "candidate_viewport_xyxy": [
+        0,
+        29,
+        960,
+        98
+      ],
+      "retained_text_separate_viewport_xyxy": [
+        0,
+        129,
+        960,
+        198
+      ],
+      "source_paths": [
+        "figures/background-source/old/gs/charles-g03-clear/proposals.png",
+        "figures/background-source/new/gs/charles-g03-clear/proposals.png"
+      ],
+      "source_sha256": [
+        "8e4ed5811293bbb06161ff2409bb1ac0a642b3b7aa187e78db96191f332b4cda",
+        "fdb0e7ea81b046a7317fdc84c63edbfd8528a78f895598b2ec5a0d9d2bfcbee0"
+      ],
+      "same_viewport_and_scale_before_after": true
+    },
+    {
+      "sample_id": "charles-g03-clear",
+      "method": "gsb",
+      "original_candidate_index": 0,
+      "final_to_candidate_index": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "nearest_retained_candidate_index": 1,
+      "candidate_viewport_xyxy": [
+        0,
+        29,
+        960,
+        98
+      ],
+      "retained_text_separate_viewport_xyxy": [
+        0,
+        129,
+        960,
+        198
+      ],
+      "source_paths": [
+        "figures/background-source/old/gsb/charles-g03-clear/proposals.png",
+        "figures/background-source/new/gsb/charles-g03-clear/proposals.png"
+      ],
+      "source_sha256": [
+        "241a02ed10224d191b98af50053817cd91615c8a81b1cbdfcc120899fb93c7b4",
+        "076e28be0f19ee67685559d8573eced1a5a3bbcc203645836d73d4e7b7cedc78"
+      ],
+      "same_viewport_and_scale_before_after": true
+    },
+    {
+      "sample_id": "charles-g03-clear",
+      "method": "gbs",
+      "original_candidate_index": 0,
+      "final_to_candidate_index": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "nearest_retained_candidate_index": 1,
+      "candidate_viewport_xyxy": [
+        0,
+        29,
+        960,
+        98
+      ],
+      "retained_text_separate_viewport_xyxy": [
+        0,
+        129,
+        960,
+        198
+      ],
+      "source_paths": [
+        "figures/background-source/old/gbs/charles-g03-clear/proposals.png",
+        "figures/background-source/new/gbs/charles-g03-clear/proposals.png"
+      ],
+      "source_sha256": [
+        "990d16593f191700c72c2bfa9652c240c25dd36d0e41818ca285a538ba5ab709",
+        "2e308f92a4275401281dc169c5a797e971c5779297d2c4e8c62b9da9724b5cc4"
+      ],
+      "same_viewport_and_scale_before_after": true
+    },
+    {
+      "sample_id": "charles-g03-front",
+      "method": "gs",
+      "original_candidate_index": 0,
+      "final_to_candidate_index": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "nearest_retained_candidate_index": 1,
+      "candidate_viewport_xyxy": [
+        0,
+        18,
+        960,
+        103
+      ],
+      "retained_text_separate_viewport_xyxy": [
+        0,
+        150,
+        960,
+        235
+      ],
+      "source_paths": [
+        "figures/background-source/old/gs/charles-g03-front/proposals.png",
+        "figures/background-source/new/gs/charles-g03-front/proposals.png"
+      ],
+      "source_sha256": [
+        "dea0ad0caca190bed1b945a98fa88c118ee5066badb1357b338503ef53471f85",
+        "f81cf9d8509300861e50ca0a8ec650a60e0333eb42fe5f842e8dc067ca6c0977"
+      ],
+      "same_viewport_and_scale_before_after": true
+    },
+    {
+      "sample_id": "charles-g03-front",
+      "method": "gsb",
+      "original_candidate_index": 0,
+      "final_to_candidate_index": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "nearest_retained_candidate_index": 1,
+      "candidate_viewport_xyxy": [
+        0,
+        53,
+        960,
+        126
+      ],
+      "retained_text_separate_viewport_xyxy": [
+        0,
+        157,
+        960,
+        230
+      ],
+      "source_paths": [
+        "figures/background-source/old/gsb/charles-g03-front/proposals.png",
+        "figures/background-source/new/gsb/charles-g03-front/proposals.png"
+      ],
+      "source_sha256": [
+        "65ae1ab35174f2db2f4473ff83f42959f14c51b0f316fa2a41bfc9cdd5dc0d8c",
+        "ded12179f057d05716a41d3653d53bc627df7f30b57f1cc0295fe3dd3ca7752a"
+      ],
+      "same_viewport_and_scale_before_after": true
+    }
+  ],
+  "candidate_count_before": 657,
+  "candidate_count_after": 648,
+  "rejected_candidates": 9,
+  "changed_records": 7,
+  "no_ocr_used": true,
+  "no_manufactured_after_crops": true,
+  "layout": "single_column_1000px_for_legible_HTML_display",
+  "caption": "All9rejected background candidates from7existing page/method records. Both columns are the actual proposal overlays. Two separate source-coordinate viewports percard: rejected location andnearestretainedtextrow. Surviving guidecoordinates unchanged; no universal false-row orink-retention claim."
+}

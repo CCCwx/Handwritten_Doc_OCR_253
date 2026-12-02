@@ -1,0 +1,118 @@
+{
+  "created_utc": "2026-11-30T23:55:03.349623+00:00",
+  "role": "Image/test-informed development on7 seen pages; no OCR scores used for the line repair",
+  "new_OCR_calls": 0,
+  "new_models_or_downloads": 0,
+  "actual_RGB_edits": false,
+  "final_policy": "No absolute-background component deletion; unchanged local-contrast/shape/paper/hole/word-chain/ownership gates, plus confirmed same-area long orthogonal rule grid analysis mask; bounded extent stays bounded.",
+  "source_sha256": {
+    "geometry_correction/automatic_lines_v2.py": "6eb2e08ce83a87d94419536799d24440edcf4ea3f673fc1bef8b02cbc4d27a5c",
+    "geometry_correction/line_extent.py": "50aa86a00209d2af1e12cc3372e8e56a6a9f84fc6f1162567c27f03aa088adc6",
+    "geometry_correction/tests/test_automatic_lines_v2.py": "147698393973642438f1ffbc42abffe8af2a9e3d62dfeab1e48f2bcdd4404b31",
+    "geometry_correction/tests/test_line_extent.py": "9542851068f650dbbbf50f89c4fecb26ebc2f75dde973d221d74ec62f7085eee"
+  },
+  "attempts": [
+    {
+      "name": "baseline regressions",
+      "change": "Only new tests",
+      "observed": "5 failures/39 passes: dark page, shadow-side prefix, dark holes/ruling, dark edge scenario and owned dark prefix/suffix fail"
+    },
+    {
+      "name": "single-factor proposer gate deletion",
+      "change": "In-memory frozen V7 proposer only; extent floor retained",
+      "images": 64,
+      "OCR": false,
+      "evidence": "probe-no-brightness-floor/probe.json"
+    },
+    {
+      "name": "both absolute gates removed",
+      "change": "Initial two-line policy deletion, no rule-grid extension",
+      "observed": "57 pass/1 fail; regular dark grid became7 rows",
+      "selected_final": false
+    },
+    {
+      "name": "temporary wider-body row initiation",
+      "change": "Require one wider component to initiate row; narrow components remain eligible in supported row",
+      "observed": "8 degree grid remained2 false rows; PCA showed genuinely2D grid junction fragments",
+      "selected_final": false,
+      "evidence": "pca-body-probe.json"
+    },
+    {
+      "name": "single-axis vertical long-rule mask",
+      "change": "At least3 long near-vertical tracks; 2 degree then1 degree bank and raster snapping",
+      "observed": "Grid unit regressions eventually passed, but old g03-front GS became9 rows and two helpers added about4seconds per detector",
+      "selected_final": false,
+      "evidence": "final-image-check/checks.json"
+    },
+    {
+      "name": "same-area long H/V grid, Hough orientation only",
+      "change": "WORK prototype; one H/V pair continuous opening and actual K3,3 crossing required",
+      "observed": "68 target tests pass; g03-front GS has7H and6V but no K3,3, abstains and retains8 rows",
+      "selected_final": true,
+      "evidence": "grid-prototype-g03-front-gs/run.json"
+    },
+    {
+      "name": "final merged grid policy",
+      "change": "Removed temporary body-init condition; no extra minimum body requirement; exact WORK function plus explicit abstention diagnostics",
+      "observed": "68 target tests pass(5.21s);20 actual fixed processed-image checks, source RGB unchanged",
+      "evidence": "final-image-check-grid/checks.json"
+    },
+    {
+      "name": "private helper and trace naming only",
+      "change": "_long_vertical_rules -> _long_rule_grid; vertical_ruling -> grid_ruling",
+      "numeric_behavior_changed": false,
+      "evidence": "grid-trace-rename-proof.json",
+      "final_target_tests": "68 passed in5.21s"
+    }
+  ],
+  "tooling_incident": "A first rename script normalized a policy-string substring and aborted after changing the proposer import, causing two test-collection errors. It was corrected atomically across all4 files using identifier-only AST normalization before final tests; no pipeline preparation/OCR ran during that transient state.",
+  "image_checks": {
+    "captures": 20,
+    "old_targets": 10,
+    "old_target_row_count_changes": 0,
+    "actual_RGB_unmutated": 20,
+    "source_changes_during_checks": [],
+    "new_raw_rows": [
+      {
+        "sample_id": "writer1-p08-clear",
+        "baseline": 8,
+        "candidate": 8
+      },
+      {
+        "sample_id": "writer1-p08-shadow-hard-dark",
+        "baseline": 0,
+        "candidate": 8
+      },
+      {
+        "sample_id": "writer1-p09-shadow-soft",
+        "baseline": 3,
+        "candidate": 8
+      },
+      {
+        "sample_id": "writer1-p09-shadow-hard-dark",
+        "baseline": 0,
+        "candidate": 8
+      },
+      {
+        "sample_id": "writer1-p07-shadow-hard",
+        "baseline": 10,
+        "candidate": 11
+      },
+      {
+        "sample_id": "writer1-p06-shadow-hard",
+        "baseline": 10,
+        "candidate": 10
+      }
+    ],
+    "residual": "Some new GS inputs have an extra paper/desk row; these are retained and not fixed by expected count. Output counts are not ink-completeness truth.",
+    "grid_mask_activated_in_these20_real_checks": false,
+    "helper_total_seconds_median": 0.021735999500378966,
+    "complete_detector_seconds_median": 2.3662263124715537
+  },
+  "limitations": [
+    "No new heldout evidence: these7 pages are development/regression now.",
+    "Local contrast minimum.04 remains, so arbitrarily faint ink is not claimed recovered.",
+    "No semantic/text-insertion correction, no expected-count repair, no model/OCR-based selection.",
+    "This audit is candidate/test execution evidence, not a claim of pixel-level ink ground truth or final OCR gains."
+  ]
+}

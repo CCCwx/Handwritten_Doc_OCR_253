@@ -1,0 +1,25 @@
+{
+  "started_utc": "2026-12-02T00:40:26.652286+00:00",
+  "pid": 41449,
+  "status": "completed",
+  "runner_sha256": "26ba5886fc69e4e2df9c5c1ddd77ea67e5660e8b11a9b3b357c4d10a4d6af81f",
+  "freeze_sha256": "0cbf197484ad356b6351610efdf8df55ddc6fcf010b93d8751c8adabb4e5a3b0",
+  "approval_sha256": "193ba7e55b80230f3036c31f10ef87c6ec98f2ac8654280121b03c095de85fa0",
+  "actual_model_path": "/private/tmp/ece253-crosspage-v7-local-model",
+  "actual_torch_path": "/private/tmp/ece253-crosspage-v7-torch/torch/__init__.py",
+  "actual_transformers_path": "/private/tmp/ece253-transformers-identical-y02hocnv/site-packages/transformers/__init__.py",
+  "execution_env": {
+    "PYTHONPATH": "/private/tmp/ece253-crosspage-v7-torch:/private/tmp/ece253-transformers-identical-y02hocnv/site-packages",
+    "PYTHONPYCACHEPREFIX": "/private/tmp/ece253-crosspage-v7-bytecode",
+    "OPENBLAS_NUM_THREADS": "4",
+    "OMP_NUM_THREADS": "4"
+  },
+  "ended_utc": "2026-12-02T00:41:00.911579+00:00",
+  "recognize_body_perf_seconds": 34.25870829215273,
+  "utc_span_seconds": 34.259293,
+  "body_timer_scope": "After initial freeze/model-file checks and Torch import; includes combo model construction, OCR loop and final verification; excludes process startup/preflight",
+  "internal_ocr_loop_and_scoring_seconds": 12.951080958824605,
+  "internal_timer_scope": "Original crop-read/predict/cache-write/page-score loop, excluding model load and initial checks",
+  "new_unique_ocr_crops": 17,
+  "results_sha256": "dec83deba9122f20430a6c756e6d770fd0e7139b36273272a20790ded247c993"
+}

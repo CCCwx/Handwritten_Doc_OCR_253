@@ -1,0 +1,16 @@
+{
+  "record_created_utc": "2026-11-30T06:50:26.846822+00:00",
+  "runner": "work/geometry-crosspage-v7/run_study.py",
+  "phase": "recognize",
+  "actual_model_path": "/private/tmp/ece253-crosspage-v7-local-model",
+  "execution_env": {
+    "PYTHONPYCACHEPREFIX": "/private/tmp/ece253-crosspage-v7-bytecode",
+    "PYTHONPATH": "/private/tmp/ece253-transformers-identical-y02hocnv/site-packages",
+    "OPENBLAS_NUM_THREADS": "4",
+    "OMP_NUM_THREADS": "4"
+  },
+  "local_execution_after_import_cache_wait": true,
+  "prior_recognize_importer_starts": 1,
+  "prior_recognize_importer_OCR_predictions": 0,
+  "actual_model_inference_count_authority": "recognition-attempt files and final exact-RGB cache; never count importer-only initialization as OCR"
+}

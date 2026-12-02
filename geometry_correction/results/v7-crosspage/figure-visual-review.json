@@ -1,0 +1,12 @@
+{
+  "reviewed_utc": "2026-11-30T07:09:10.947112+00:00",
+  "actual_figures_viewed": [
+    "01-crosspage-cer.png",
+    "02-shadow-false-boundary.png",
+    "03-row-prefix-loss.png"
+  ],
+  "plots_and_labels_legible": true,
+  "prefix_source_context_union_of_raw_GS_row_y_ranges": true,
+  "inference_images_unchanged_by_display_composition": true,
+  "browser_render_checked": false
+}

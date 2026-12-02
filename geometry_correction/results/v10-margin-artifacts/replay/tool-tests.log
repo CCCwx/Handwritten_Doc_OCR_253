@@ -1,0 +1,21 @@
+test_changed_parent_current_output_and_metadata_refused (__main__.DisplayStorageTests.test_changed_parent_current_output_and_metadata_refused) ... ok
+test_development_identity_and_frozen_current_required (__main__.DisplayStorageTests.test_development_identity_and_frozen_current_required) ... ok
+test_metadata_publish_is_exact_and_conflict_refused (__main__.DisplayStorageTests.test_metadata_publish_is_exact_and_conflict_refused) ... ok
+test_missing_and_escape_have_no_fallback (__main__.DisplayStorageTests.test_missing_and_escape_have_no_fallback) ... ok
+test_parent_and_current_saved_payloads_are_not_recomputed (__main__.DisplayStorageTests.test_parent_and_current_saved_payloads_are_not_recomputed) ... ok
+test_approval_requires_bound_source_freeze_tests_and_images (__main__.IntegrityTests.test_approval_requires_bound_source_freeze_tests_and_images) ... ok
+test_atomic_json_does_not_leave_partial_target (__main__.IntegrityTests.test_atomic_json_does_not_leave_partial_target) ... ok
+test_fixed_parent_and_seed_identities (__main__.IntegrityTests.test_fixed_parent_and_seed_identities) ... ok
+test_incomplete_receipt_prevents_result_parsing (__main__.IntegrityTests.test_incomplete_receipt_prevents_result_parsing) ... ok
+test_independent_source_has_no_project_or_model_imports (__main__.IntegrityTests.test_independent_source_has_no_project_or_model_imports) ... ok
+test_input_path_escape_is_refused (__main__.IntegrityTests.test_input_path_escape_is_refused) ... ok
+test_runner_and_independent_selftests (__main__.IntegrityTests.test_runner_and_independent_selftests) ... ok
+test_single_internal_tab_and_raw_case_remain_scored (__main__.IntegrityTests.test_single_internal_tab_and_raw_case_remain_scored) ... ok
+test_three_cohorts_never_pooled_and_failures_keep_denominators (__main__.IntegrityTests.test_three_cohorts_never_pooled_and_failures_keep_denominators) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.035s
+
+OK
+self-test passed: cohorts, full failures/uncapped CER, paired counts, exact H/shape reuse, metadata-only storage rebinding; no model loaded
+Independent self-test passed: DP, empty/extra uncapped scores, normalization and exact raw whitespace; no model loaded

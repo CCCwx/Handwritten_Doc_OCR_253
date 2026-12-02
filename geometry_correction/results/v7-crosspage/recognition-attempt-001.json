@@ -1,0 +1,20 @@
+{
+  "started_utc": "2026-11-30T06:56:42.547672+00:00",
+  "pid": 11148,
+  "runner_sha256": "b9b01ccdceba18ccd975cfd5ed22bec367d7d1df4534498a405060602ccc16d4",
+  "freeze_sha256": "4009efcf7339be81c24d42a03beb0e40ea6d6fad55fd8cccd6a7b7715bdbf5d8",
+  "model_path": "/private/tmp/ece253-crosspage-v7-local-model",
+  "execution_env": {
+    "PYTHONPATH": "/private/tmp/ece253-transformers-identical-y02hocnv/site-packages",
+    "OPENBLAS_NUM_THREADS": "4",
+    "OMP_NUM_THREADS": "4"
+  },
+  "status": "completed",
+  "previous_attempts": 0,
+  "ended_utc": "2026-11-30T07:04:18.941884+00:00",
+  "recognize_wall_seconds": 456.39362966734916,
+  "internal_ocr_loop_and_scoring_seconds": 380.0271945409477,
+  "internal_clock_scope": "Original recognize loop includes crop reads, generation, cache writes and joined-page scoring; excludes model loading and initial artifact checks",
+  "new_unique_crops_this_invocation": 501,
+  "results_sha256": "5ce399ca54b71a74a66f6cd0c7157536fb30f1d5009f44641b02b50c729e7e9f"
+}

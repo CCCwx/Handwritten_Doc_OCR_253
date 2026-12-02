@@ -1,0 +1,54 @@
+{
+  "review_utc": "2026-11-29T18:24:36.969021+00:00",
+  "allow_new_OCR": true,
+  "quality_approval": false,
+  "new_OCR_used_for_development": false,
+  "decision": "Allow all84 frozen branches to be scored with all failures. All14 actual crop sheets and84 proposal/78 seam overlays reviewed; curved leading-word ownership repaired with no new severe visible word clipping. Image-only rejected draft preserved. This is not a target-ink completeness certificate.",
+  "records": 84,
+  "detected_slots": 657,
+  "available_crops": 657,
+  "same_grid_crop_pixels_checked": 29110527,
+  "fixed_word_window_result": {
+    "checks": 57,
+    "complete_in_intended_row": 56,
+    "weak_halo_pixels_to_previous_row": 7,
+    "unavailable_pixels": 0
+  },
+  "protected_words_result": {
+    "checks": 18,
+    "same_counts_as_V2": true,
+    "five_G_branches_all_intended_foreground_retained": true,
+    "raw_inherited_differences": "the246/248; saved416/420,4 to other row; were312/312"
+  },
+  "tail_rows_result": {
+    "checks": 12,
+    "baseline_owned_contrast_pixels": 99296,
+    "retained_in_intended_row": 99212,
+    "weak_halo_dots_edges_differences": 84,
+    "visible_main_words": "were/saved and full short final row retained; not a full-ink certificate"
+  },
+  "source_sha256": "deb6b23875882aeebde387747dc69691efe30f8094b76d96a28d7e731eb3ebbb",
+  "plan_sha256": "fd370978f210f294f11da3ebc99e9b232d08084222752f7867c4f2f88efdd960",
+  "evidence_sha256": {
+    "pre-ocr-verification.json": "1f0e25fa0fb56f147eda8ae969aa090b321ea136a811fe2b225ea52da874514c",
+    "test-results.txt": "a234465a851b9055b677bf4f06aeeb730aea21bf5687c2301e1f5326a5ddef5d",
+    "image-review/full-image-qa.json": "c4ad4a1bb02aaeec610cbb8dc510b505cce304cc03b39ab422365f5c4279b120",
+    "image-review/contact-visual-review.json": "cc4c53fe03db39eb6d2c788776c41d222d7a10d49cc2782f6745286bbb956c3e",
+    "image-review/formal-overlay-review.json": "9eae67a1074ffa5857e62fb6eee3647f4f60975d1ec4af836404623ec8f783fe",
+    "image-review/overlay-copy-provenance.json": "2f6e15cc076d2065c2db223b0608cee8ddefd5b4d43c117816fd3b339abc8892",
+    "image-review/model-availability.json": "2f061619191b68e21ebc9f3803a385be6022c14948bf8232add2f8fb78df0cca",
+    "figures/03-leading-word-crops.png": "dfd139e3399629b38314e794243d2895c7a6c25c4954d2a4a12ebe84cf615bbe"
+  },
+  "new_photos": 0,
+  "fresh_heldout": false,
+  "physical_pages": 3,
+  "limits": [
+    "56/57 word windows complete;7 weak gray GB-The halo pixels assigned to preceding row, retained as a diagnostic negative.",
+    "12 tail checks retain99212/99296 baseline-supported foreground proxy pixels;84 weak halos/dots/edges differ; visible were/saved/short row complete.",
+    "Inherited raw cloth/paper/holes, g03 S mat-edge false rows, connected multirow strokes, five no-row mixed branches and severe residual blur remain.",
+    "g02mixed GS row3 terminal tree is already outside the inherited crop; no claim all words/ink recovered.",
+    "Only3seen physical pages; no independent generalization or universal module-order conclusion.",
+    "Source-grid masking follows curves; no full-page dewarping or second interpolation, and global bodyROI-external words are not guaranteed."
+  ],
+  "unscored_rejected_draft": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/pipeline-v3-curve/unscored-draft1/HOLD.json"
+}

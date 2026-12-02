@@ -1,0 +1,195 @@
+{
+  "created_utc": "2026-11-30T06:34:02.891609+00:00",
+  "sample_id": "writer1-p07-shadow-hard",
+  "role": "Pre-OCR geometric failure evidence; no GT boxes/row count/text fed to detector and no algorithm change",
+  "geometry_status": "rectified",
+  "accepted_input_quad": [
+    [
+      79.39516605492449,
+      326.9330377253007
+    ],
+    [
+      348.31910647137994,
+      264.8383636028925
+    ],
+    [
+      714.2898005552112,
+      904.1618152763896
+    ],
+    [
+      62.80448738894233,
+      907.7160810865806
+    ]
+  ],
+  "G_output_shape": [
+    1280,
+    901,
+    3
+  ],
+  "reference_lines": 11,
+  "branches": {
+    "raw": {
+      "status": "ok",
+      "detected_line_count": 10,
+      "usable_crop_count": 10
+    },
+    "g": {
+      "status": "no_lines",
+      "detected_line_count": 0,
+      "usable_crop_count": 0
+    },
+    "gs": {
+      "status": "no_lines",
+      "detected_line_count": 0,
+      "usable_crop_count": 0
+    },
+    "gb": {
+      "status": "no_lines",
+      "detected_line_count": 0,
+      "usable_crop_count": 0
+    },
+    "gsb": {
+      "status": "no_lines",
+      "detected_line_count": 0,
+      "usable_crop_count": 0
+    },
+    "gbs": {
+      "status": "no_lines",
+      "detected_line_count": 0,
+      "usable_crop_count": 0
+    }
+  },
+  "raw_auto_foreground_pixels": 26320,
+  "raw_auto_foreground_centers_outside_G_domain": 25938,
+  "raw_rows_with_any_clipped_foreground": 10,
+  "raw_rows_with_all_foreground_centers_outside": 3,
+  "rows": [
+    {
+      "raw_detection_index": 0,
+      "source_foreground_pixels": 3421,
+      "foreground_centers_outside_G_domain": 3421,
+      "outside_fraction": 1.0,
+      "source_foreground_bbox": [
+        312,
+        187,
+        865,
+        259
+      ]
+    },
+    {
+      "raw_detection_index": 1,
+      "source_foreground_pixels": 2928,
+      "foreground_centers_outside_G_domain": 2928,
+      "outside_fraction": 1.0,
+      "source_foreground_bbox": [
+        366,
+        257,
+        887,
+        293
+      ]
+    },
+    {
+      "raw_detection_index": 2,
+      "source_foreground_pixels": 2806,
+      "foreground_centers_outside_G_domain": 2781,
+      "outside_fraction": 0.9910905203136137,
+      "source_foreground_bbox": [
+        382,
+        306,
+        893,
+        350
+      ]
+    },
+    {
+      "raw_detection_index": 3,
+      "source_foreground_pixels": 2535,
+      "foreground_centers_outside_G_domain": 2535,
+      "outside_fraction": 1.0,
+      "source_foreground_bbox": [
+        425,
+        351,
+        881,
+        385
+      ]
+    },
+    {
+      "raw_detection_index": 4,
+      "source_foreground_pixels": 2526,
+      "foreground_centers_outside_G_domain": 2483,
+      "outside_fraction": 0.9829770387965162,
+      "source_foreground_bbox": [
+        432,
+        396,
+        895,
+        436
+      ]
+    },
+    {
+      "raw_detection_index": 5,
+      "source_foreground_pixels": 2408,
+      "foreground_centers_outside_G_domain": 2397,
+      "outside_fraction": 0.9954318936877077,
+      "source_foreground_bbox": [
+        465,
+        442,
+        877,
+        479
+      ]
+    },
+    {
+      "raw_detection_index": 6,
+      "source_foreground_pixels": 2730,
+      "foreground_centers_outside_G_domain": 2593,
+      "outside_fraction": 0.9498168498168498,
+      "source_foreground_bbox": [
+        473,
+        490,
+        890,
+        533
+      ]
+    },
+    {
+      "raw_detection_index": 7,
+      "source_foreground_pixels": 2356,
+      "foreground_centers_outside_G_domain": 2259,
+      "outside_fraction": 0.9588285229202037,
+      "source_foreground_bbox": [
+        506,
+        537,
+        862,
+        573
+      ]
+    },
+    {
+      "raw_detection_index": 8,
+      "source_foreground_pixels": 2466,
+      "foreground_centers_outside_G_domain": 2418,
+      "outside_fraction": 0.9805352798053528,
+      "source_foreground_bbox": [
+        538,
+        583,
+        894,
+        629
+      ]
+    },
+    {
+      "raw_detection_index": 9,
+      "source_foreground_pixels": 2144,
+      "foreground_centers_outside_G_domain": 2123,
+      "outside_fraction": 0.9902052238805971,
+      "source_foreground_bbox": [
+        570,
+        633,
+        903,
+        668
+      ]
+    }
+  ],
+  "limits": "Raw contrast/ownership foreground is an automatic image-derived text-like proxy, not manual pixel GT. Outside-domain counts describe excluded sampling centers, not an information-theoretic claim about cubic-filter tails. Downstream S/B see only the rendered G image and cannot re-read excluded native source RGB.",
+  "consumed_sha256": {
+    "manifest.json": "d88ac259ca44080b8c3d024608ee69abf5d7b219bfd2d62e42c81f23ec86279c",
+    "evaluation/raw/writer1-p07-shadow-hard/record.json": "18d538d3805d3775d067330e25f0e238a82977f6d38a5f1c1316e55656e30770",
+    "evaluation/raw/writer1-p07-shadow-hard/isolation.json": "669eb0e6ce164211e783f21f9d27fd9e09b7c3a71d1f7ed62a3e505c11fcb11a",
+    "evaluation/g/writer1-p07-shadow-hard/record.json": "b3a2f74b42122e988b507158c46e974b984ef98818bb10e12daee70ca02ea624"
+  }
+}

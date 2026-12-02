@@ -7,6 +7,10 @@ build/
 dist/
 .tmp/
 .chart-data-*/
+.DS_Store
+
+# Optional downloaded MBD checkpoint; pinned source/checksum is versioned.
+/weights/mbd/mbd.pkl
 
 # Keep local Git metadata, credentials and workstation configuration private.
 **/.git/

@@ -1,0 +1,24 @@
+V7: OCR-informed supported paper-gutter source-slice study (existing data only)
+
+Study: /Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v7-raw-prefix-20261129
+Repository: /Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253
+Work: /Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/pipeline-v7-raw-prefix
+
+Primary baseline V6 supplies all3076 fixed historical predictions; secondary baseline V4 preserves the earlier raw crop comparison. Original V1 remains the restoration parent. All14 inputs, complete references, six branches, models/settings/configs and denominator rules remain fixed:84 records,648 detection slots,24 separate micro summaries. All3 physical pages are already seen development data; there is no held-out validation.
+
+V7 development deliberately uses diagnostic OCR. Its complete plans, all controls/candidates/failures, frozen input/source hashes, predictions, cache additions and execution receipts must be archived under replay/development and bound by development-ledger.json before final freeze. Diagnostic records never enter the final84-record denominators. Final inference starts again from the exact3076-entry V6 seed, independently re-decodes newly required final keys, and checks matching diagnostic RGB/model keys for identical predictions. Report diagnostic and final counts/invocations separately. Do not claim no OCR participation in development.
+
+The candidate retains V6 detection/guides/order/base isolation and full-frame whitening masks. It allows the prior conservative source slice without a repeated hole only when the candidate prefix contains actual paper-outside whitening evidence. Full base source bbox/masks stay recorded separately from the actual OCR source bbox/shape. Every final crop must be the declared left rectangular subarray of both its reconstructed full V6-white base and its actual V6 crop. No interpolation or text generation is added; narrower inputs change relative text scale under the unchanged fixed-size OCR processor. Existing threshold-based prefix protection does not guarantee arbitrary faint unrecognized marks.
+
+Reproduce in a separate new study destination; never overwrite a completed study:
+1. Keep old studies/photos/models/environment and original references unchanged. Use exact final numerical source version and archived frozen-source, not an earlier diagnostic candidate.
+2. From repository root: .venv/bin/python -m framework.combination_study --study STUDY --reuse-restoration-from /Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-study-20261128 --prepare-only
+3. Run relevant full tests, image QA with every changed row reviewed and protected ink/tail/split checks, then independent PRE over all84 records/648 slots and complete diagnostic evidence. PRE must verify final OCR outputs absent even though archived diagnostic outputs deliberately exist.
+4. Freeze final sources/inputs/artifacts/QA/protocol plus all diagnostic candidates, failures and ledger. OCR_used_for_development must be true and quality/generalization approval false.
+5. Build a complete byte-identical local mirror for final immutable inputs. Existing exact-byte Transformers4.57.6 cache PYTHONPATH=/private/tmp/ece253-transformers-identical-y02hocnv/site-packages, OPENBLAS_NUM_THREADS=4, OMP_NUM_THREADS=4. Freshly recheck the cache/consumed files and retain original model path weights/trocr. No downloads/upgrades are required.
+6. One final invocation from original3076 seed: .venv/bin/python -m framework.combination_study --study LOCAL_MIRROR --model /Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/weights/trocr --resume
+7. Archive actual command/environment/log/exit and mirror receipts, copy only run/cache/results back byte-for-byte, then independent POST recomputes page CER/WER/all24 summaries, exact cache union, complete negatives/missing predictions and same-key diagnostic consistency. Any failure/resume must remain visible; do not claim one invocation after multiple starts.
+
+Restoration stage times are inherited. Base extraction/whitening/slicing/overlay share the combined extraction clock; no isolated slice duration is measured. Recognition-loop times exclude model loading/mirror setup and are not total pipeline latency. No new retakes, reference/model/score changes or blind/generalization claims.
+
+Actual V7 development receipt: one frozen diagnostic invocation,12 page arms/99 crop slots,2 newly decoded RGB keys relative to original3076. Initial image-only candidate near-edge I/dot failures and edge46 alternative remain unscored and are not additional OCR calls. The final image-rule source was selected before these diagnostic scores; the task remains explicitly OCR-informed on seen data.

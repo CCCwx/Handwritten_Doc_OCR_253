@@ -1,0 +1,13 @@
+{
+  "time_utc": "2026-11-28T19:42:38.460661+00:00",
+  "hashes": {
+    "image-qa.json": "6a99de06533dcdfd4fec163178d280493de7aaee9d8fc52dde996ae218f68e35",
+    "pre-ocr-verification.json": "271de10a0ab41a2df7025faac83cef4a8d4c8a6a4aa03af7ff51d8ffac45c31e",
+    "input-review.json": "c13b151ab5c9174bfb8d06d69c62d5dd9a44094814079189f0225b6d1b4ddd94",
+    "historical-run.json": "fe6a645130147d11db898abcc6c57673f7a93550bf1cdc0164af91dc9a56d476",
+    "historical-ocr-cache.json": "834c3e2144f27d91f698acb075ef0393171e48e6efcb679013a357d646c465e6",
+    "stage-diagnostics-summary.json": "8dd618b632c0d225c071441a3f1432009b001f424f51cbb9ff16239b1c47effb"
+  },
+  "review_decision": "GO: evaluate the unchanged frozen outputs with all documented failures retained",
+  "note": "Actual all84 image QA and independent precheck exist before first newOCR prediction; numeric/crop artifacts frozen in evaluation/run.json."
+}

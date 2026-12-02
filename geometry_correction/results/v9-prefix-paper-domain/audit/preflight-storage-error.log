@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/private/tmp/ece253-v9-tools/storage_launch.py", line 103, in <module>
+    main()
+    ~~~~^^
+  File "/private/tmp/ece253-v9-tools/storage_launch.py", line 52, in main
+    assert artifact[relative] == expected, relative
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: audit/baseline-review.json

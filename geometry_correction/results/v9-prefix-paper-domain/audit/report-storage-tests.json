@@ -1,0 +1,15 @@
+{
+  "checked_utc": "2026-12-01T19:13:08.675927+00:00",
+  "exit_code": 0,
+  "tests_passed": 11,
+  "report_sha256": "409b671d655df90e621b797c05c725fe002e6018c3b46584efdf241586d4b89a",
+  "test_source_sha256": "7e85b002bed59acfe3e1f643d820879b68f79a056e486bb808b1958280052880",
+  "comparison_before_source_sha256": "b33637a854ac11251028c3c11f8d26c3ed9212465b93b89d7af78aa2f019976e",
+  "test_log_sha256": "321389b5d45409df6d898032231a9075c61538b6fcb71ce2fa7832ee1f0eb44e",
+  "model_or_pipeline_calls": 0,
+  "current_artifact_SHA_matches_frozen_expected_required": true,
+  "parent_declared_history_and_actual_alias_SHA_required": true,
+  "missing_key_or_missing_alias_refused_without_fallback": true,
+  "algorithm_source_edits": false,
+  "numerical_aggregate_summary_loop_and_group_table_AST_unchanged": true
+}

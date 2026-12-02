@@ -1,0 +1,532 @@
+{
+  "review_utc": "2026-11-29T08:18:13.126491+00:00",
+  "decision": "GO_FOR_NEW_OCR_WITH_KNOWN_IMAGE_FAILURES",
+  "allow_new_OCR": true,
+  "quality_approval": false,
+  "no_new_OCR_or_CER_read": true,
+  "review_scope": "All14 FRESH actual crop contact sheets/all84 branches, fullsizecriticalfirst-lastwords andall6g01strongrow8/shortrow9pairs; independentall84proposaloverlayreview included unchanged.",
+  "source_sha256": {
+    "framework/combination_study.py": "6f911f42ebd007e0b8bee193b0794d5f2993081348b06f798710e9e932d6e9ad",
+    "framework/contracts.py": "a16521b4eb745a5297c6e4f28fa11e74657caa468c597f415299e3baf5f18741",
+    "framework/io.py": "c88572c4ca404b3e90f6bb6198f6e72422c7838a68e4186d974e4c24cb439615",
+    "framework/ocr.py": "f90a0ea5958b064fc18f06a77e5a28926209809ea6d5aa971d2b8480135e56dd",
+    "framework/pipeline.py": "e8c6d3c35811bf50ab597f81a2ba262b247628b7b408fd4aeb212c74a5f40529",
+    "deblurring/__init__.py": "fec65107bd58adb42883ee642a0a0e03097d85b7b7b615d59c3452f3a5d64a80",
+    "deblurring/__main__.py": "3129adff95e0f38b87ab34cddfc27082c7892bcaec267ff5d40f160fdf55b44a",
+    "deblurring/api.py": "4db52bd177d87d1cf691c4787142cdf9c1f3bc08d663888d98db3da133b8c008",
+    "deblurring/cli.py": "e8009d9db9a8b4d7a8f92db3535eed67b4807592ff63424684a1987dc82e0562",
+    "deblurring/collection.py": "6e2b26ecc4a87ae3729ecbd92824af94fefcab3a9a00ee9297b5041a4ccda0ae",
+    "deblurring/docres.py": "57e67ca9dbe4745ce96485870ad52b58da8a9b4f46420341a7a5945b4e4ca4e4",
+    "deblurring/estimation.py": "9ec57263200ee3ed4934d47c2f9f078e8a2e11bb06815973fa72399baf280ceb",
+    "deblurring/experiments.py": "4b69f008d8b9462dc28ca917c8581b1a0b7dfe2cf0fe67ab77ccb2165908434a",
+    "deblurring/models.py": "2145931a38cf149ee5f9664d37d27b555b422d3819a7b30f2cafed56ee95a342",
+    "deblurring/preparation.py": "ba56d31e9b540ee5e7e6fb097aea1147a864ceed0a1a87617cc161bd1c9cc289",
+    "deblurring/psf.py": "e1b2001c2c4b65593dba8977e821bb990976dd7a11f10e719ccca0b6819939f2",
+    "deblurring/setup_models.py": "8c114962432e0512300d2b2e074f2ea658a37ebc5cb4b93e54dbfd80c774b285",
+    "deblurring/smoke.py": "717368c11c0808821f4cb08efe87221e358df5c77fe911b3054cca371e8f142b",
+    "deblurring/solvers.py": "16dfbfe74e55285a9fb110261e4f1ffee9aedc1b066d7212f5f2aed0c7fe649d",
+    "deblurring/study.py": "5cd6bdadd1fb96bf92bd80cef0f6d1b352d384d1ea4f4774e18755e708ca1d19",
+    "deblurring/verify_model.py": "60475a2723da9a9f7edb932191f7e00940f08c2e3455733a0e32df660430da67",
+    "shadow_removal/__init__.py": "a4eb5867bf71457894b9e83490e6601b5f4782ee38acc41fc15c5f03be9b15ad",
+    "shadow_removal/__main__.py": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+    "shadow_removal/api.py": "dd1a2448753185332f6071420eda033cc20506ddcea54cc3f90342aeb2d22dde",
+    "shadow_removal/cli.py": "2cc3a56b298cf0d2e7be9c5a45d379d89dcb8a6ba361e8289727ff2caaa09506",
+    "shadow_removal/collection.py": "80fc520be32adf858e2963a668b9941c77de05a82b4e8c709b7b8f4d4c177bd7",
+    "shadow_removal/docres.py": "e0e788c02978ed1180438ba08293789b91fabb064661708f98f8635fd37d43c7",
+    "shadow_removal/smoke.py": "95a17abc074e5462b575390adab9e16c0d65dbcadcc33ee7ebb9ea54db3f78fb",
+    "shadow_removal/study.py": "9c1dd9a98748d09849e2787060c166d41c4025fe4cf97ed426b6ff5155e906d6",
+    "shadow_removal/synthetic.py": "af6c0ebf6b659984481762ccfe1ec448f5bd83b5c561776a2e84de15fee5e607",
+    "shadow_removal/verify_model.py": "e8393db92b405a793649dc4e00203850a526fdd64b8fc6aceeb073276678682f",
+    "geometry_correction/__init__.py": "1cae4706687412aec3863eaaef03b13be84ebbf1be83808327ff30ff5485748c",
+    "geometry_correction/__main__.py": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+    "geometry_correction/api.py": "df8b7f0c2efff97095704c98eddc1be7acb2ce4f5c514c0afc74f98cd420f058",
+    "geometry_correction/automatic_lines.py": "d77dc85a16474f05a8100b29e2dfc1f88faec50a8f00e7d00c641d70b6cfc95a",
+    "geometry_correction/automatic_lines_v2.py": "ccc323fe36793d08d0a566fccaaac6a5a41caddc6f74d1699712c058dd853c8c",
+    "geometry_correction/cli.py": "ce0dc6fb993c3bb0afad013960231d43f0aef228cd6f9be3f695e7ebb8f08556",
+    "geometry_correction/dense_sampling.py": "5cdde50dfe2d115409df886ee8d6015d1796b80d2ccb068edf0a428af603742c",
+    "geometry_correction/detection.py": "044c3fd78b93f09cbdd19bedeea9bc0d400f4583f67dd9080b1fdc379bf234bc",
+    "geometry_correction/docres_geometry.py": "785b9d4357d6d940f5d9a0fd50d1892f2f7cbe5a354acc60e06442ba83c213ee",
+    "geometry_correction/docres_study.py": "edc19f950fa26e7965aec0edc0845c206f2fe07a54c3f648bf73e1cdf365ccaf",
+    "geometry_correction/line_extent.py": "42b487dec71f7e68f61f6952749b6a659af1ac98e15891b209cf712853b22523",
+    "geometry_correction/line_extraction.py": "f7076b4a549337d953c334c5527255756513f699cc0de64920a5ec46993067be",
+    "geometry_correction/line_matching.py": "f5c76acfdad878f50f7bcf9c6dece561b9dff5f2b476280770bb3aa53916ab0d",
+    "geometry_correction/line_sampling.py": "36f9c81130ed5555893877bcd793b4d1dd142f0fe3d4500b00b6398d308a5ef8",
+    "geometry_correction/line_study.py": "bc237e390fc2e359c371fe4e55560d26d4187512dbea14d38f227929cbaa41b3",
+    "geometry_correction/regions.py": "7f57ecd50d9515d06f8e34bef56059adbb029ad922f43da9d5be56911f8e2d44",
+    "geometry_correction/study.py": "5a166ffe605a8da311bbe3266832f4d44b71ae4f851b6973e83ab21adea410de",
+    "geometry_correction/text_region.py": "41f4e0b887a7a3d4716665e54ada0d379c3fcfc6bc15474e509c6a4f6a5f1e5e",
+    "geometry_correction/transforms.py": "eed80239b7b558d41ec5135aeacd1ce1aabf24974060e2d1c1b051ff7a074e6d"
+  },
+  "plan_sha256": "60a8712b77feda49cd32fe581f61b5507c10911de85452e1d6ac540bf04ac94b",
+  "actual_cases": 84,
+  "actual_detection_slots": 657,
+  "actual_usable_crops": 657,
+  "unavailable_slots": [],
+  "status_counts": {
+    "ok": 79,
+    "no_lines": 5
+  },
+  "all84_final_pngs_byte_identical_to_original_restoration": true,
+  "all657_available_crop_RGB_source_or_white_and_keys_exact": true,
+  "same_grid": "Finalprocessedprepared1280grid; no nativecamera RGB resampling or semanticpixelrepair.",
+  "contact_sheets": [
+    {
+      "sample_id": "charles-g01-clear",
+      "path": "contact-sheets/charles-g01-clear--six-methods.png",
+      "sha256": "df6a72e02c44f1f733559690afbd9531bb268325a4e043206f7914de04e3c84e",
+      "visually_reviewed": true
+    },
+    {
+      "sample_id": "charles-g01-front",
+      "path": "contact-sheets/charles-g01-front--six-methods.png",
+      "sha256": "1cf211b46e4bc311de3adfef41ac22dc906b73af4d6b47be12fe2a8aaac1357d",
+      "visually_reviewed": true
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium",
+      "path": "contact-sheets/charles-g01-tilt-medium--six-methods.png",
+      "sha256": "1646e560c319cee67d3fb3dd116cb4e04a8740fb4b26c0800ca22b4c21448464",
+      "visually_reviewed": true
+    },
+    {
+      "sample_id": "charles-g01-tilt-strong",
+      "path": "contact-sheets/charles-g01-tilt-strong--six-methods.png",
+      "sha256": "8d1ca75f4d0000fd8929abef6c5a3f9b2ebea1d5387a2b1b1840dc4685d59f68",
+      "visually_reviewed": true
+    },
+    {
+      "sample_id": "charles-g02-clear",
+      "path": "contact-sheets/charles-g02-clear--six-methods.png",
+      "sha256": "ef892ba173a5ced13913b7a3d3d1b807db33f9ff1d16bb5fbfafd4f6defd6164",
+      "visually_reviewed": true
+    },
+    {
+      "sample_id": "charles-g02-front",
+      "path": "contact-sheets/charles-g02-front--six-methods.png",
+      "sha256": "49da08377a5ff18f543590352ec6a28a08ccf48a5b8dbb1cd18ca0f337c5c0d1",
+      "visually_reviewed": true
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium",
+      "path": "contact-sheets/charles-g02-tilt-medium--six-methods.png",
+      "sha256": "9685afa9b83d388918da72f400d7c2e3077e55403a59046f21422575342ee2ca",
+      "visually_reviewed": true
+    },
+    {
+      "sample_id": "charles-g03-clear",
+      "path": "contact-sheets/charles-g03-clear--six-methods.png",
+      "sha256": "9d0b6b35455bce9c125f3628a84f60dd301a9922099bb6fe92f77ed4a2665dc9",
+      "visually_reviewed": true
+    },
+    {
+      "sample_id": "charles-g03-front",
+      "path": "contact-sheets/charles-g03-front--six-methods.png",
+      "sha256": "9528297f211b50e01c147252f9498be4cd31ad101e8f0e30fc3ffcfdeadb26d4",
+      "visually_reviewed": true
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium",
+      "path": "contact-sheets/charles-g03-tilt-medium--six-methods.png",
+      "sha256": "fb050974a7743e64eb487ee97b98970dd36b95aadc986b6f3d3132924742bf8c",
+      "visually_reviewed": true
+    },
+    {
+      "sample_id": "charles-g03-tilt-strong",
+      "path": "contact-sheets/charles-g03-tilt-strong--six-methods.png",
+      "sha256": "63406a18cfdb979b05f87e97e06bbdf8995ca66b8bbf5f39efafc145488f0fca",
+      "visually_reviewed": true
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium-added-mixed",
+      "path": "contact-sheets/charles-g01-tilt-medium-added-mixed--six-methods.png",
+      "sha256": "dcb42fa7779ecf90cd7534469b9661026140722bf731420e3ab56fe2c7233239",
+      "visually_reviewed": true
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium-added-mixed",
+      "path": "contact-sheets/charles-g02-tilt-medium-added-mixed--six-methods.png",
+      "sha256": "a8660688c7a627932cb96571349fc38b2aa9a0673de42c11679332039f71d108",
+      "visually_reviewed": true
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium-added-mixed",
+      "path": "contact-sheets/charles-g03-tilt-medium-added-mixed--six-methods.png",
+      "sha256": "1ea26d1624d81ed1e592b1ead94983555cdb57b1d65600db1f6b438affd855c7",
+      "visually_reviewed": true
+    }
+  ],
+  "proof_sha256": {
+    "image-review/actual-pixel-review.json": "80494e3c9369dbd6b4c4a43c059878db62320e74f2a5e3c929c0932716470001",
+    "image-review/known-formal-word-support.json": "bb5fc221d701be67ce7d3e0687aab273ccce554b0c0d9d83305934ee06e22f09",
+    "image-review/wide-word-group-support.json": "4297749e567e245494a0045e96edebec97939acf50541c2a06089d3753c7b42d",
+    "image-review/qa_actual_crops.py": "7c44ba5faa9a7286021754503a132ab01527ef8920085870a56db611c6d762ff",
+    "image-review/qa_actual_crops_final.py": "439d0233da31671fd6013ac873f7e1e0bf5aae6b6a31b9d17ed4bdb33769e053",
+    "image-review/proposals/proposal-review.json": "716b496f86a7f9610c9f6b0f13e26179335b5018512d64a1a017e4a7b9c9adfe",
+    "image-review/proposals/NOTES.txt": "1abc69593b535d129df4154e8402def0a7458fc766ae75229a2351d98ffd9032",
+    "image-review/proposals/numerical-proposal-evidence.json": "4463fc2a069473133b1ae72b3d6abb9d49c2f396309e740b0e7f11e86f311a02"
+  },
+  "small_word_window_checks": {
+    "count": 10,
+    "all_contrast_support_retained": true,
+    "scope": "Predeclaredboundedcontrastforegroundwindows only; NOT completeinkgroundtruth."
+  },
+  "wide_word_group_checks": {
+    "count": 11,
+    "full_retention_count": 7,
+    "unmatched_raw_foreground": [
+      {
+        "sample_id": "charles-g01-tilt-strong",
+        "method": "raw",
+        "physical_row": 3,
+        "retained": 648,
+        "total": 663,
+        "unmatched": 15,
+        "fraction": 0.9773755656108597
+      },
+      {
+        "sample_id": "charles-g01-tilt-strong",
+        "method": "raw",
+        "physical_row": 4,
+        "retained": 1578,
+        "total": 1584,
+        "unmatched": 6,
+        "fraction": 0.9962121212121212
+      },
+      {
+        "sample_id": "charles-g01-tilt-strong",
+        "method": "raw",
+        "physical_row": 5,
+        "retained": 1173,
+        "total": 1280,
+        "unmatched": 107,
+        "fraction": 0.91640625
+      },
+      {
+        "sample_id": "charles-g01-tilt-strong",
+        "method": "raw",
+        "physical_row": 6,
+        "retained": 3008,
+        "total": 3024,
+        "unmatched": 16,
+        "fraction": 0.9947089947089947
+      }
+    ],
+    "total_unmatched_in_these_raw_ROIs": 144,
+    "scope": "Baseline-ownedcontrastforeground inQA-onlyspansomittedbyfaileddevelopmentdraft2. These fractionsarenotallinkGT; no21all100claim. Visualwordpresenceallowsknownsmallfold/curve/halo differences."
+  },
+  "visually_fixed_development_regressions": [
+    {
+      "sample_id": "charles-g01-clear",
+      "methods": [
+        "gs",
+        "gsb",
+        "gbs"
+      ],
+      "details": "Physicalrow6 fullnotebook.Asmallchangeprefix visiblypresentagain."
+    },
+    {
+      "sample_id": "charles-g01-tilt-strong",
+      "methods": [
+        "raw"
+      ],
+      "details": "All9old/newcropcomparisonandactualrows2–6fullsize: Iplaced/The/We recorded/breakEach/notebookprefixesvisiblypresent; residualboundedforegrounddifferencesreportedabove."
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium-added-mixed",
+      "methods": [
+        "gs"
+      ],
+      "details": "Physicalrow6street-signendingandrow8us-time-discuss-plans tailvisiblyrestored."
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium-added-mixed",
+      "methods": [
+        "g"
+      ],
+      "details": "Weak8thphysicalrowresultsweresaved detectedagain; oldshadow/partialwordlimitsremain."
+    }
+  ],
+  "development_regression_recovery_is_NOT_gain_over_original_V1": true,
+  "short_final_row_guard": {
+    "visually_passed_all6_branches": true,
+    "details": "g01strongrow8weresavedremainscomplete; shortrow9foranothercarefulreviewhasnoobservedrow8word/descendertransfer.1:1PNGpairsreviewed.",
+    "artifacts": [
+      {
+        "path": "image-review/short-row-guard/g-g01strong-last2.png",
+        "sha256": "e702d7a5a954d573c9d2ef7f8dccaf707a827b1729a008e4b932f2344c5f1799"
+      },
+      {
+        "path": "image-review/short-row-guard/gb-g01strong-last2.png",
+        "sha256": "b7e4014b6e7fbcc1ee23a1e737d414ef075236cfc91b6368b1f82cb87a6d7226"
+      },
+      {
+        "path": "image-review/short-row-guard/gbs-g01strong-last2.png",
+        "sha256": "a28e6799bdd3295b9dfd55af32d5613a1a21d48ae579c6a204235f1f60bdb387"
+      },
+      {
+        "path": "image-review/short-row-guard/gs-g01strong-last2.png",
+        "sha256": "6d274d3b7b31644698d8778168c4076d7827693484fe49dbc8574dc62e0497a3"
+      },
+      {
+        "path": "image-review/short-row-guard/gsb-g01strong-last2.png",
+        "sha256": "f6aa9a243574bd930788f626935ba9dc64a0026d1218fcf266ba9159b3e74fdf"
+      },
+      {
+        "path": "image-review/short-row-guard/raw-g01strong-last2.png",
+        "sha256": "85ebce6508475b9204f5448ad92e6737d5073df837a598361262e57b7538c23b"
+      }
+    ]
+  },
+  "proposal_review_cases_unchanged": [
+    {
+      "sample_id": "charles-g01-clear",
+      "methods": [
+        "gs",
+        "gsb",
+        "gbs"
+      ],
+      "issue": "Validated word-group recovery",
+      "details": "Formal proposal spans preserve the notebook/A small change prefix lost in development draft2. Separate substantial word groups now contribute together; the helper remains frozen. Sampler independently verified actual full-size crops.",
+      "artifacts": [
+        "evaluation/gs/charles-g01-clear/proposals.png",
+        "evaluation/gs/charles-g01-clear/line-06.png"
+      ]
+    },
+    {
+      "sample_id": "charles-g01-tilt-strong",
+      "methods": [
+        "raw",
+        "g",
+        "gs",
+        "gb",
+        "gsb",
+        "gbs"
+      ],
+      "issue": "Validated prefixes and short-final-row sentinel",
+      "details": "All visible row bands retained. Raw I placed/The first/break Each prefixes recovered after row-local oversized-ink handling. Sampler independently viewed all six row8/row9 pairs: were/saved stay in row8 and no preceding-row text is transferred to short row9.",
+      "artifacts": [
+        "evaluation/raw/charles-g01-tilt-strong/proposals.png",
+        "evaluation/raw/charles-g01-tilt-strong/line-03.png",
+        "evaluation/raw/charles-g01-tilt-strong/line-05.png"
+      ]
+    },
+    {
+      "sample_id": "charles-g03-clear",
+      "methods": [
+        "gs",
+        "gsb",
+        "gbs"
+      ],
+      "issue": "Residual top paper/mat-edge false proposal",
+      "details": "Each has9 detections:8 visible text bands plus one top edge fragment. V1 counts12/11/11. Lower texture rows and punched-hole contamination are substantially reduced, but count alone is not completeness or precision.",
+      "artifacts": [
+        "evaluation/gsb/charles-g03-clear/proposals.png"
+      ]
+    },
+    {
+      "sample_id": "charles-g03-front",
+      "methods": [
+        "gs",
+        "gsb"
+      ],
+      "issue": "Residual top edge; uncertain region can retain left clutter",
+      "details": "GS and GSB each retain9 proposals including a top mat/paper-edge false row. GS uses full-frame fallback and real-row boxes can still include left hexmat/punch-hole fragments. GSB text-row bounds are cleaner; GBS has8 clean text proposals. No expected-count deletion is used.",
+      "artifacts": [
+        "evaluation/gs/charles-g03-front/proposals.png",
+        "evaluation/gsb/charles-g03-front/proposals.png",
+        "evaluation/gbs/charles-g03-front/proposals.png"
+      ]
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium",
+      "methods": [
+        "gb",
+        "gsb",
+        "gbs"
+      ],
+      "issue": "Blank lower ruling proposals rejected; curved prefixes remain a limit",
+      "details": "Final8 each versus V1 counts9/16/10. No proposals remain in the blank lower ruling area. Some initial curved capital/word portions remain outside straight quads. The source RGB is unchanged and all errors remain for scoring.",
+      "artifacts": [
+        "evaluation/gsb/charles-g03-tilt-medium/proposals.png"
+      ]
+    },
+    {
+      "sample_id": "charles-g03-tilt-strong",
+      "methods": [
+        "raw",
+        "g",
+        "gs",
+        "gb",
+        "gsb",
+        "gbs"
+      ],
+      "issue": "Curved leading-word clipping despite correct row-band count",
+      "details": "All have8 detections; B-bearing extra lower ruling proposals are removed. Curved first words can still be clipped or accompanied by neighboring-row initial fragments. Eight detections is not proof of complete ink or perfect automatic segmentation.",
+      "artifacts": [
+        "evaluation/gbs/charles-g03-tilt-strong/proposals.png"
+      ]
+    },
+    {
+      "sample_id": "charles-g02-front",
+      "methods": [
+        "raw"
+      ],
+      "issue": "Residual cloth and lower page/edge false rows",
+      "details": "10 proposals versus V1 13, including top cloth and a large lower page/edge false proposal. All visible text bands remain. Conservative recovery can broaden an already false row; this error is retained.",
+      "artifacts": [
+        "evaluation/raw/charles-g02-front/proposals.png"
+      ]
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium",
+      "methods": [
+        "raw"
+      ],
+      "issue": "Residual top/bottom cloth and page-edge false rows",
+      "details": "10 proposals remain, as in V1, including background bands. G-bearing branches each have8 text-band proposals. Severe perspective and cloth remain automatic-region failure cases.",
+      "artifacts": [
+        "evaluation/raw/charles-g02-tilt-medium/proposals.png"
+      ]
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium-added-mixed",
+      "methods": [
+        "raw",
+        "g",
+        "gb"
+      ],
+      "issue": "Partial dark-side text support retained in controls",
+      "details": "Raw4, G8, GB8 detections are partial row/right-tail observations; dark-side words and the shortest final row remain unsupported. The weak G eighth row lost in development draft2 is restored. S-bearing branches retain9 row bands.",
+      "artifacts": [
+        "evaluation/g/charles-g01-tilt-medium-added-mixed/proposals.png"
+      ]
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium-added-mixed",
+      "methods": [
+        "raw",
+        "g",
+        "gb",
+        "gs",
+        "gsb",
+        "gbs"
+      ],
+      "issue": "Dark controls and weak tail limits",
+      "details": "Raw retains one bottom edge false proposal; G/GB retain zero. S-bearing branches have8 text bands and recovered street-sign/final-plans sentinels, but not every faint tail glyph is guaranteed inside the proposal (for example maple-tree/sun tails). Full references and all false/missing slots stay in scoring.",
+      "artifacts": [
+        "evaluation/raw/charles-g02-tilt-medium-added-mixed/proposals.png",
+        "evaluation/gs/charles-g02-tilt-medium-added-mixed/proposals.png"
+      ]
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium-added-mixed",
+      "methods": [
+        "raw",
+        "g",
+        "gb",
+        "gs",
+        "gsb",
+        "gbs"
+      ],
+      "issue": "No-line controls and curved-prefix limits retained",
+      "details": "Raw/G/GB remain zero detections. S-bearing branches have8 row bands but some curved prefixes remain incomplete. No manual rescue, count repair, fresh data, or OCR-guided tuning is used.",
+      "artifacts": [
+        "evaluation/gs/charles-g03-tilt-medium-added-mixed/proposals.png"
+      ]
+    }
+  ],
+  "crop_review_residuals": [
+    {
+      "samples": [
+        "charles-g02-front",
+        "charles-g02-tilt-medium"
+      ],
+      "methods": [
+        "raw"
+      ],
+      "issue": "nontext_cloth_and_pageedge_rows",
+      "details": "Actual10proposalsincludetopclothandlowerpaperedge/blankpagecrop; allsourcecropsandfuturepredictionsretained."
+    },
+    {
+      "samples": [
+        "charles-g03-clear"
+      ],
+      "methods": [
+        "gs",
+        "gsb",
+        "gbs"
+      ],
+      "issue": "top_nontext_edge_row",
+      "details": "Oneactualtopmat/pageedgefalseproposalremains,9counts; noexpected-countpruning."
+    },
+    {
+      "samples": [
+        "charles-g03-front"
+      ],
+      "methods": [
+        "gs",
+        "gsb"
+      ],
+      "issue": "nontext_top_edge_and_holes",
+      "details": "Topfalseproposalremains;GSsomeactualcropsincludeleftmat/punchholes.GBS8cleanforreviewedsentinelrows."
+    },
+    {
+      "samples": [
+        "charles-g03-tilt-medium",
+        "charles-g03-tilt-strong"
+      ],
+      "methods": [
+        "raw",
+        "g",
+        "gs",
+        "gb",
+        "gsb",
+        "gbs"
+      ],
+      "issue": "curved_leading_words_and_neighbor_fragments",
+      "details": "SomeOnFriday/We/One/Anotherleadingpartsremaincutorappearasneighborrowfragments; strongcasesalsohavepartialholes.8countsdoesnotprovecompletetext. Theseareexplicitremainingfailures,notqualityapproval."
+    },
+    {
+      "samples": [
+        "charles-g02-tilt-medium"
+      ],
+      "methods": [
+        "gb",
+        "gsb"
+      ],
+      "issue": "residual_Three_leadingword_loss",
+      "details": "Theoldrow4Thecaseisfixed; row3Threeremainsomittedinthesecrops. No semanticrepair."
+    },
+    {
+      "samples": [
+        "charles-g01-tilt-medium-added-mixed",
+        "charles-g02-tilt-medium-added-mixed",
+        "charles-g03-tilt-medium-added-mixed"
+      ],
+      "methods": [
+        "raw",
+        "g",
+        "gb"
+      ],
+      "issue": "shadow_partial_missing_or_nontext_rows",
+      "details": "g01raw4uniformbboxcropscontainmultiplepartialrows;G/GB8retainmostlyrightsidefragmentsandmisslastrow.g02raw1cloth,G/GBzero;g03raw/G/GBzero. Fullrefsandallslotsremain; no countcompletionfromreferences."
+    }
+  ],
+  "official_figure": {
+    "path": "figures/03-known-word-crops.png",
+    "sha256": "1b848456c01cf26ddad2420550b3571ded0ab75d68da868d51c1eff327ae7f37",
+    "provenance": "figures/03-known-word-crops-provenance.json",
+    "provenance_sha256": "f757d4bfb4d070cd207dcb136d174e74481d8ca399ceecb66ca4c262c81fa8d7",
+    "comparison": "ORIGINALV1extractioncrops→actualfinalnewcrops only; no developmentdraft2gainfigure.",
+    "selected_before_new_OCR": true,
+    "visually_checked": true,
+    "semantic_pixel_edits": false
+  },
+  "development_failures_preserved": [
+    "work/pipeline-v2-region/development-draft1-evaluation",
+    "work/pipeline-v2-region/development-draft2-study"
+  ],
+  "no_numerical_source_edits_during_formal_review": true,
+  "browser_render_checked": false,
+  "limits": "GOauthorizesfull-denominatorscoringwithknownfailures.Itisnotperfectsegmentation,completeinkretention,freshheldoutoruniversalmethodorderapproval.All3physicalpagesalreadyseen."
+}

@@ -1,0 +1,1986 @@
+{
+  "completed_utc": "2026-12-01T00:12:39.991519+00:00",
+  "status": "completed_targeted_actual_crop_visual_review",
+  "experiment_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130",
+  "scope": {
+    "inputs": 7,
+    "physical_pages": [
+      "p06",
+      "p07",
+      "p08",
+      "p09"
+    ],
+    "branch_records": 16,
+    "actual_crop_images_in_native_contacts": 146,
+    "contacts_personally_viewed": 21,
+    "native_additional_views_personally_viewed": 5,
+    "selection": "Hard/deep shadow and row-start recovery targets from already-seen development/regression pages, not a fresh holdout",
+    "coverage_limit": "Targeted qualitative crop inspection, not all168 records, not pixel-level ink ground truth, not universal glyph/word preservation proof"
+  },
+  "safety_and_provenance": {
+    "runner_read_before_views": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/run_study.py",
+    "records_crops_read_from": "Actual active V8 prepare outputs; no recomputation/extraction rerun for this audit",
+    "new_ocr_executed_by_this_agent": false,
+    "new_ocr_results_or_cache_read_by_this_agent": false,
+    "numerical_source_modified": false,
+    "experiment_artifacts_modified": false,
+    "derived_work_files_only": true,
+    "recognition_boundary_note": "Final JSON is written at its true completion time after parent announced recognition start. This agent only summarized native image views and immutable prepared metadata, and did not read recognition results/cache/scores.",
+    "freeze_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/freeze.json",
+    "freeze_sha256": "dd64ab6238687541381b00273f6ca17dfc7216c1b975fbb88521a65bc23d5ffe",
+    "manifest_sha256": "d0624458eee23023d03a84fbd62efe1ce85aa12ca694a06d7d0a9c10dd1f410a"
+  },
+  "contact_policy": "Targeted actual V8 prepared crops; native whole crop pastes, no resize/crop/color changes, no reference registration",
+  "actual_native_contacts_personally_viewed": [
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p06-shadow-hard-detections-01-04.png",
+      "sha256": "2a4f8efaef3b9c5b488af2e66271a52157655e945ee986f6664d79589375ea70",
+      "detection_indices": [
+        0,
+        3
+      ]
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p06-shadow-hard-detections-05-08.png",
+      "sha256": "7ea0b2853026016af63d4ab3a014cb53178edb2356374994bee307df16a6bc70",
+      "detection_indices": [
+        4,
+        7
+      ]
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p06-shadow-hard-detections-09-10.png",
+      "sha256": "dbdeae72dda723a67d98cc93495d81a77b63e915fce53dd076d1308ec56c718e",
+      "detection_indices": [
+        8,
+        9
+      ]
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p07-shadow-hard-detections-01-04.png",
+      "sha256": "3751d315fa87c00c43758eac61f559e9b87cd4a013fcd80534c7c6bd42cdce23",
+      "detection_indices": [
+        0,
+        3
+      ]
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p07-shadow-hard-detections-05-08.png",
+      "sha256": "b753de136c814798b03c16b34b99afb83354f908989b09c2f0f36ada02e730f2",
+      "detection_indices": [
+        4,
+        7
+      ]
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p07-shadow-hard-detections-09-11.png",
+      "sha256": "6198dd084d6c7b843a5c3d85a384107c55b5aaa21dc0088ea2c2ee7e2ba3b8e7",
+      "detection_indices": [
+        8,
+        10
+      ]
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p08-clear-detections-01-04.png",
+      "sha256": "4a3d7f1aa50e1bc708d5d8302146be8c8e877e06d5f978466fa1ab74dab29080",
+      "detection_indices": [
+        0,
+        3
+      ]
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p08-clear-detections-05-08.png",
+      "sha256": "7f00d230ee70549cd180a0f8d3ce1c2fe782fb027b997597abe555f00adf0699",
+      "detection_indices": [
+        4,
+        7
+      ]
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p08-clear-detections-09-09.png",
+      "sha256": "753ebbcf52def953d5b5a9144937c779edfc41358b5b1c5a779cdf32e708b448",
+      "detection_indices": [
+        8,
+        8
+      ]
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p08-shadow-soft-detections-01-04.png",
+      "sha256": "3654ff92ec7e875d710629bb6cb99306a5a61fd3886ebc42a14221d0b9323097",
+      "detection_indices": [
+        0,
+        3
+      ]
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p08-shadow-soft-detections-05-08.png",
+      "sha256": "41e5cb807680bd4ab3a191198e56ee0d5566f54bc226e3128e37f3a501fe9228",
+      "detection_indices": [
+        4,
+        7
+      ]
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p08-shadow-soft-detections-09-09.png",
+      "sha256": "7ee70be49045931d0d9b969bb21d6517ab9fe7f98a9d744c130ddc26610e16c5",
+      "detection_indices": [
+        8,
+        8
+      ]
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p08-shadow-hard-dark-detections-01-04.png",
+      "sha256": "381af9cc3c289743489426dee90cd9a9b5dea237c4a40bee9e4c55c71e79636c",
+      "detection_indices": [
+        0,
+        3
+      ]
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p08-shadow-hard-dark-detections-05-08.png",
+      "sha256": "2cfb0d08e0562c549ef93cbd4f1fb347fb74ba34cd7a1f8aa2c339196d444336",
+      "detection_indices": [
+        4,
+        7
+      ]
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p08-shadow-hard-dark-detections-09-09.png",
+      "sha256": "26602b5562b8f3c2a809420c153ec6c87b846f157abc84efb55ae6b64bc78225",
+      "detection_indices": [
+        8,
+        8
+      ]
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p09-shadow-soft-detections-01-04.png",
+      "sha256": "a0160cd1f52a5f9c240fdc432021f6b324d1d6e659519860483b35452894d3a0",
+      "detection_indices": [
+        0,
+        3
+      ]
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p09-shadow-soft-detections-05-08.png",
+      "sha256": "20c62351fa1c342c6788705ec508c79cbec6c8c1ebcfd9349a7f99820361b535",
+      "detection_indices": [
+        4,
+        7
+      ]
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p09-shadow-soft-detections-09-09.png",
+      "sha256": "280a63e248a7e9970432850537821c3b34bcfb332ea4167651aee909de4601a7",
+      "detection_indices": [
+        8,
+        8
+      ]
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p09-shadow-hard-dark-detections-01-04.png",
+      "sha256": "b754d2fd0515df697e0182a3fb546ad1510aeb82aa64f6b4d4d50e1a524f9e06",
+      "detection_indices": [
+        0,
+        3
+      ]
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p09-shadow-hard-dark-detections-05-08.png",
+      "sha256": "2161caf6d64c810b785b699c3f6f319f7f34a52f94b926f7f3093b8bbd3da95b",
+      "detection_indices": [
+        4,
+        7
+      ]
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p09-shadow-hard-dark-detections-09-09.png",
+      "sha256": "c8aab78ef3149a2ebb7badda20154fbaf4d59cb49caa1d52405d6488aec70540",
+      "detection_indices": [
+        8,
+        8
+      ]
+    }
+  ],
+  "additional_native_views_personally_viewed": [
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p09-shadow-soft/line-01.png",
+      "sha256": "54b8bffeed57c6336857f4f96a5396d61441632b0deff718660e841882969f3e"
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p09-shadow-soft/proposals.png",
+      "sha256": "4d9de593e38ed401e4af78b60a9dc13534cc16504101b8e585c2f4d0e7d78597"
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/g/writer1-p07-shadow-hard/proposals.png",
+      "sha256": "c40e1a3fcfc1aebb8d7d94e518e1ef32a1b1f4b999ee98c2035f6e984bbe0126"
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p08-clear/proposals.png",
+      "sha256": "56a918bcad3677c6946d5f92a9b9823a289a3c41ba9e3d59176576330f77ee0e"
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/evaluation/raw/writer1-p09-shadow-soft/line-01.png",
+      "sha256": "5d06b8c57b328a8e3df3f53f5a7a76e163c26a4c2c9165e73b66ed03b8877001"
+    }
+  ],
+  "prepared_record_and_crop_inventory": [
+    {
+      "sample_id": "writer1-p06-shadow-hard",
+      "methods": [
+        "raw",
+        "gs"
+      ],
+      "records": [
+        {
+          "method": "raw",
+          "status": "ok",
+          "detected_rows": 10,
+          "reference_rows": 10,
+          "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p06-shadow-hard/record.json",
+          "record_sha256": "e03365e64a0521716b9bfdce15513af858b036de719691eca82390ba6d7b0d88",
+          "final_page_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p06-shadow-hard/processed.png",
+          "final_page_sha256": "1cb7657eb6b5b8297fe0ed4404ef4cdd8b99d22f9a9044d3ade9a793d9332086",
+          "crop_paths": [
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p06-shadow-hard/line-01.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p06-shadow-hard/line-02.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p06-shadow-hard/line-03.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p06-shadow-hard/line-04.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p06-shadow-hard/line-05.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p06-shadow-hard/line-06.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p06-shadow-hard/line-07.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p06-shadow-hard/line-08.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p06-shadow-hard/line-09.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p06-shadow-hard/line-10.png"
+          ],
+          "crop_sha256": [
+            "ad56a90d3b451ead978f2e6e5edc0ee23d4520988fb5285f791162cd123472a0",
+            "e7027b4b137e7d97953fe1903e2e61a5658bf25e563d3d15499b10b696fa65c5",
+            "48e23403828972fb70a62eafaa90812d5b4bb5068cec861e8ea026caf75974e1",
+            "1f50130eb6c07b67bc167f737d47de16b1c8b46ed6eedabb144b0af8bf84d27b",
+            "4f5d33c0e6e935d64e03f22779c9b4d02a0fbefd8b16a5347ed49c6107353518",
+            "ac8465b07e172ce5757a8e17216f905e1fc262b2923673ece133d6993e0f38a5",
+            "fca6abfb730a909ccea1fd625e9295eef2c79d9b5abba3b8524771ef3e6d9b4c",
+            "d347f5c2336ec306cb6f4f6c04671e8e56309aa0a46fe24a0e6836ea91dc19ab",
+            "26dce315bfd5e82c8e9c2847c71664e2d953a6b41e1e8754a94a3f3c0cf1721b",
+            "d77c7c560a31a60f51e7c6b19656b656dc6b5f3cd89c6b696767a722902638e7"
+          ],
+          "crop_shapes": [
+            [
+              812,
+              74
+            ],
+            [
+              814,
+              72
+            ],
+            [
+              816,
+              74
+            ],
+            [
+              826,
+              80
+            ],
+            [
+              840,
+              77
+            ],
+            [
+              836,
+              66
+            ],
+            [
+              839,
+              65
+            ],
+            [
+              797,
+              75
+            ],
+            [
+              845,
+              65
+            ],
+            [
+              855,
+              60
+            ]
+          ],
+          "visually_non_text_detection_indices_zero_based": [],
+          "visually_body_detection_indices_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "body_row_mapping_comment": "Human visual matching only; no candidate removed, added, or re-ordered in experiment"
+        },
+        {
+          "method": "gs",
+          "status": "ok",
+          "detected_rows": 10,
+          "reference_rows": 10,
+          "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p06-shadow-hard/record.json",
+          "record_sha256": "853b454f4eec5e5ab4504d5a5cfc649c92c1452109596cbbe86b2d9b9b0de406",
+          "final_page_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p06-shadow-hard/processed.png",
+          "final_page_sha256": "09535eca95376e3faddcaa06ef2f15ffaa9151efa11e36d4e6a5a724ed99c2e6",
+          "crop_paths": [
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p06-shadow-hard/line-01.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p06-shadow-hard/line-02.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p06-shadow-hard/line-03.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p06-shadow-hard/line-04.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p06-shadow-hard/line-05.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p06-shadow-hard/line-06.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p06-shadow-hard/line-07.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p06-shadow-hard/line-08.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p06-shadow-hard/line-09.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p06-shadow-hard/line-10.png"
+          ],
+          "crop_sha256": [
+            "ade41c20dbd776771917a176dd9285e22e487686b210a50ad78c83455505dfad",
+            "efcfc12b57a6849684c9040db15673f68f3dba92e922182ecbd488acfefb1374",
+            "53c4cd138963b924b9502120e8a3af2e8060f7bd002aee25620af40497857013",
+            "cd16db788a3a7e223107d9ff76115ad7086bfde33dc86276f03d87cc73bb0d7f",
+            "063ff45c6136180c9ee3cf277cbf3dc1955d56e9040c787d3c421825465b3c4e",
+            "ef57813cf71ea7d6e2e5af6a8e1fd5aecf673215b20fd32ce6c0756310693e35",
+            "be2f533b5eb2ad46a1c461afc019df7827947ba178b4c683655fb23585835758",
+            "9a89125676a96f41f771d523fb2264d06450907ec38f974a1d8a29788c7730b1",
+            "b8193a126507e9056350b59af991dcd6e4655f16a0d1b1b3ef142c9c06627ceb",
+            "45235592fbf5ca964d9e5f0b0b642ae1395c954ecef6595cfe4248a4e68c2b90"
+          ],
+          "crop_shapes": [
+            [
+              795,
+              79
+            ],
+            [
+              789,
+              74
+            ],
+            [
+              823,
+              77
+            ],
+            [
+              843,
+              81
+            ],
+            [
+              840,
+              77
+            ],
+            [
+              792,
+              66
+            ],
+            [
+              795,
+              66
+            ],
+            [
+              791,
+              75
+            ],
+            [
+              837,
+              65
+            ],
+            [
+              755,
+              92
+            ]
+          ],
+          "visually_non_text_detection_indices_zero_based": [],
+          "visually_body_detection_indices_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "body_row_mapping_comment": "Human visual matching only; no candidate removed, added, or re-ordered in experiment"
+        }
+      ],
+      "contacts": [
+        {
+          "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p06-shadow-hard-detections-01-04.png",
+          "sha256": "2a4f8efaef3b9c5b488af2e66271a52157655e945ee986f6664d79589375ea70",
+          "detection_indices": [
+            0,
+            3
+          ]
+        },
+        {
+          "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p06-shadow-hard-detections-05-08.png",
+          "sha256": "7ea0b2853026016af63d4ab3a014cb53178edb2356374994bee307df16a6bc70",
+          "detection_indices": [
+            4,
+            7
+          ]
+        },
+        {
+          "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p06-shadow-hard-detections-09-10.png",
+          "sha256": "dbdeae72dda723a67d98cc93495d81a77b63e915fce53dd076d1308ec56c718e",
+          "detection_indices": [
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "writer1-p07-shadow-hard",
+      "methods": [
+        "raw",
+        "g",
+        "gs"
+      ],
+      "records": [
+        {
+          "method": "raw",
+          "status": "ok",
+          "detected_rows": 11,
+          "reference_rows": 11,
+          "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p07-shadow-hard/record.json",
+          "record_sha256": "aefedd9439c23f48ed97a988d5b1666c1bfa7d3c09a5380e9b30770fe91b4b00",
+          "final_page_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p07-shadow-hard/processed.png",
+          "final_page_sha256": "0087c8b4c56b1f8f591790666e8d149c3621ac395aa8019cbd4e1e2b81509fb7",
+          "crop_paths": [
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p07-shadow-hard/line-01.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p07-shadow-hard/line-02.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p07-shadow-hard/line-03.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p07-shadow-hard/line-04.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p07-shadow-hard/line-05.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p07-shadow-hard/line-06.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p07-shadow-hard/line-07.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p07-shadow-hard/line-08.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p07-shadow-hard/line-09.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p07-shadow-hard/line-10.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p07-shadow-hard/line-11.png"
+          ],
+          "crop_sha256": [
+            "8cb7a7026e43cfcc83599baeb61ab7911fc3bd583292598163e9817a211f1049",
+            "ee836a500123b93b07987d577d99e11378f50643aa23f5a5236a238fdb2819a2",
+            "2444bb1e709f3e5892084854078849a50ecc2b2688a33ea3d92e94ad03fb54c0",
+            "f982feb19d8d4f814af03ea4fed01341cb711ebddefcc98f44a1014eb03391fe",
+            "9ab4fe83f640bfd9881bf190bd5650f748890cd86af1b1b3177667b9f8e02f6c",
+            "6a873eb0a583cb55e2a9378338e96e4bb34551a5fad48165e7ac83d62bdc3d45",
+            "fde2ad1516026dd37a82e06b378424dff40da247da1f36766eaa991047fdf68b",
+            "f54d91c8d174cd5f2f4d2aa58b35db9d2d005f00595b0138943c4ba2fa850bf8",
+            "26151498aac6d59a9a92fba71bb0bbf71a2893d9ceea47e51fd2e1cab7aae87c",
+            "2f3270f9247226807bc7cb2feda4e4d1342f64f0d3b13856f1bb0d7611c24d4d",
+            "db49d6c5ca3c2e83fe4400b7e1534b8d4e24a50bcb9ec64317deaa8da7d95979"
+          ],
+          "crop_shapes": [
+            [
+              770,
+              56
+            ],
+            [
+              793,
+              68
+            ],
+            [
+              800,
+              54
+            ],
+            [
+              793,
+              63
+            ],
+            [
+              806,
+              58
+            ],
+            [
+              803,
+              55
+            ],
+            [
+              803,
+              53
+            ],
+            [
+              781,
+              50
+            ],
+            [
+              812,
+              60
+            ],
+            [
+              823,
+              49
+            ],
+            [
+              386,
+              46
+            ]
+          ],
+          "visually_non_text_detection_indices_zero_based": [],
+          "visually_body_detection_indices_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "body_row_mapping_comment": "Human visual matching only; no candidate removed, added, or re-ordered in experiment"
+        },
+        {
+          "method": "g",
+          "status": "ok",
+          "detected_rows": 11,
+          "reference_rows": 11,
+          "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/g/writer1-p07-shadow-hard/record.json",
+          "record_sha256": "e4127eb9507927eaab0fef0b0319054ce3d79f7fa1a82bc2f8242d1f320c4365",
+          "final_page_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/g/writer1-p07-shadow-hard/processed.png",
+          "final_page_sha256": "0087c8b4c56b1f8f591790666e8d149c3621ac395aa8019cbd4e1e2b81509fb7",
+          "crop_paths": [
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/g/writer1-p07-shadow-hard/line-01.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/g/writer1-p07-shadow-hard/line-02.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/g/writer1-p07-shadow-hard/line-03.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/g/writer1-p07-shadow-hard/line-04.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/g/writer1-p07-shadow-hard/line-05.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/g/writer1-p07-shadow-hard/line-06.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/g/writer1-p07-shadow-hard/line-07.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/g/writer1-p07-shadow-hard/line-08.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/g/writer1-p07-shadow-hard/line-09.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/g/writer1-p07-shadow-hard/line-10.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/g/writer1-p07-shadow-hard/line-11.png"
+          ],
+          "crop_sha256": [
+            "8cb7a7026e43cfcc83599baeb61ab7911fc3bd583292598163e9817a211f1049",
+            "ee836a500123b93b07987d577d99e11378f50643aa23f5a5236a238fdb2819a2",
+            "2444bb1e709f3e5892084854078849a50ecc2b2688a33ea3d92e94ad03fb54c0",
+            "f982feb19d8d4f814af03ea4fed01341cb711ebddefcc98f44a1014eb03391fe",
+            "9ab4fe83f640bfd9881bf190bd5650f748890cd86af1b1b3177667b9f8e02f6c",
+            "6a873eb0a583cb55e2a9378338e96e4bb34551a5fad48165e7ac83d62bdc3d45",
+            "fde2ad1516026dd37a82e06b378424dff40da247da1f36766eaa991047fdf68b",
+            "f54d91c8d174cd5f2f4d2aa58b35db9d2d005f00595b0138943c4ba2fa850bf8",
+            "26151498aac6d59a9a92fba71bb0bbf71a2893d9ceea47e51fd2e1cab7aae87c",
+            "2f3270f9247226807bc7cb2feda4e4d1342f64f0d3b13856f1bb0d7611c24d4d",
+            "db49d6c5ca3c2e83fe4400b7e1534b8d4e24a50bcb9ec64317deaa8da7d95979"
+          ],
+          "crop_shapes": [
+            [
+              770,
+              56
+            ],
+            [
+              793,
+              68
+            ],
+            [
+              800,
+              54
+            ],
+            [
+              793,
+              63
+            ],
+            [
+              806,
+              58
+            ],
+            [
+              803,
+              55
+            ],
+            [
+              803,
+              53
+            ],
+            [
+              781,
+              50
+            ],
+            [
+              812,
+              60
+            ],
+            [
+              823,
+              49
+            ],
+            [
+              386,
+              46
+            ]
+          ],
+          "visually_non_text_detection_indices_zero_based": [],
+          "visually_body_detection_indices_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "body_row_mapping_comment": "Human visual matching only; no candidate removed, added, or re-ordered in experiment"
+        },
+        {
+          "method": "gs",
+          "status": "ok",
+          "detected_rows": 11,
+          "reference_rows": 11,
+          "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p07-shadow-hard/record.json",
+          "record_sha256": "abdff602f7ef806842b350692d47cda0bc85f1afdcdf659b34d4e7404471b2be",
+          "final_page_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p07-shadow-hard/processed.png",
+          "final_page_sha256": "10fbf33095cc98210bbeb753c4146b942607ea0735c7db52ed4566942f9d58fd",
+          "crop_paths": [
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p07-shadow-hard/line-01.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p07-shadow-hard/line-02.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p07-shadow-hard/line-03.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p07-shadow-hard/line-04.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p07-shadow-hard/line-05.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p07-shadow-hard/line-06.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p07-shadow-hard/line-07.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p07-shadow-hard/line-08.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p07-shadow-hard/line-09.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p07-shadow-hard/line-10.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p07-shadow-hard/line-11.png"
+          ],
+          "crop_sha256": [
+            "7c0528d253d46759cbb3ab05a2c616a340f1309f5344c880f5d47dc66777e6ce",
+            "41228b132e52532e62121a3b7c7235463342a3943fe15226d6202c786e5fcef3",
+            "11e93d6aefd806a9af69824e103ecfc67e1ae2f536ab365ded2ee80b1645f359",
+            "44ab7e7d9c9ab391c987f15a45371075b2e5e6ba16ea0460c5aaa1c08270799f",
+            "afd42db640ffa0a70d8512422189cf645b84a4c3f51d703f9fa4ad795c978fc0",
+            "b36dff30c3904bbb00b9661a2a114b68ed17cf8ef5518d24b6cadc281d8ad3d6",
+            "f2ee7a9a8cf4458b517e5bb36b82568cbb5f29534f4313d55671fce081f82daf",
+            "f9cf39912411590a5d23eed38debc3db58cc302b42b5714c704b386fcd4060a1",
+            "48c9dd4fe329e0e835da9a3e271802bc103a96b5b2a78b898fbdf10c073cf19f",
+            "8c82a875b677a0dab529bafa815be7f5160d8de8a4460dd7b180622c8ea49a49",
+            "b38991b5af8bd4424d366201c88e59a76965f8deb832903c2434ef747cddb302"
+          ],
+          "crop_shapes": [
+            [
+              775,
+              56
+            ],
+            [
+              800,
+              69
+            ],
+            [
+              800,
+              54
+            ],
+            [
+              786,
+              63
+            ],
+            [
+              784,
+              58
+            ],
+            [
+              821,
+              55
+            ],
+            [
+              794,
+              53
+            ],
+            [
+              778,
+              51
+            ],
+            [
+              801,
+              59
+            ],
+            [
+              894,
+              58
+            ],
+            [
+              392,
+              46
+            ]
+          ],
+          "visually_non_text_detection_indices_zero_based": [],
+          "visually_body_detection_indices_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "body_row_mapping_comment": "Human visual matching only; no candidate removed, added, or re-ordered in experiment"
+        }
+      ],
+      "contacts": [
+        {
+          "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p07-shadow-hard-detections-01-04.png",
+          "sha256": "3751d315fa87c00c43758eac61f559e9b87cd4a013fcd80534c7c6bd42cdce23",
+          "detection_indices": [
+            0,
+            3
+          ]
+        },
+        {
+          "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p07-shadow-hard-detections-05-08.png",
+          "sha256": "b753de136c814798b03c16b34b99afb83354f908989b09c2f0f36ada02e730f2",
+          "detection_indices": [
+            4,
+            7
+          ]
+        },
+        {
+          "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p07-shadow-hard-detections-09-11.png",
+          "sha256": "6198dd084d6c7b843a5c3d85a384107c55b5aaa21dc0088ea2c2ee7e2ba3b8e7",
+          "detection_indices": [
+            8,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "writer1-p08-clear",
+      "methods": [
+        "raw",
+        "gs"
+      ],
+      "records": [
+        {
+          "method": "raw",
+          "status": "ok",
+          "detected_rows": 8,
+          "reference_rows": 8,
+          "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p08-clear/record.json",
+          "record_sha256": "9d1b08c4933517216cf240f184c42a88f0feba97f641d79d5f739371dac2249a",
+          "final_page_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p08-clear/processed.png",
+          "final_page_sha256": "eb46f746df4d7ab275bc538c56f99cbf12b9b4f3995820ad2a7296f0a79fc75d",
+          "crop_paths": [
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p08-clear/line-01.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p08-clear/line-02.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p08-clear/line-03.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p08-clear/line-04.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p08-clear/line-05.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p08-clear/line-06.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p08-clear/line-07.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p08-clear/line-08.png"
+          ],
+          "crop_sha256": [
+            "82ccefe36031bc01575953cb87a4f64358d3246b1ad99e6c3c48a7ed0475324d",
+            "757dd397c0c73ce823ff6867b26f657a915dcffc772b4163eba8641eaab3c298",
+            "ff8c5fa59e052ba333c23cc86e2f8abcc1567ad3e41a2b44c1f67adee06270e7",
+            "f89fb69875700ae937ceb450e8131640723dd5cdc4299989c990e62719179c6b",
+            "28ad3dac8ee15b63a26a4de7ef6a7a673fe571d61df343f988d03f4a452b029e",
+            "d1574a8e3ae9e2bd256ef334358d8e2d7c13d9aeaa303fe8ac17ce492539f0e9",
+            "572834b5ec7a284b71fe413553f7edf09795686fb82b44362dce081cba956fe8",
+            "f930a3c76ca98491dcae26f76ed51b930743e731b74d689a41a83d9538b66c82"
+          ],
+          "crop_shapes": [
+            [
+              667,
+              58
+            ],
+            [
+              726,
+              59
+            ],
+            [
+              682,
+              49
+            ],
+            [
+              664,
+              47
+            ],
+            [
+              719,
+              49
+            ],
+            [
+              580,
+              50
+            ],
+            [
+              768,
+              44
+            ],
+            [
+              715,
+              51
+            ]
+          ],
+          "visually_non_text_detection_indices_zero_based": [],
+          "visually_body_detection_indices_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "body_row_mapping_comment": "Human visual matching only; no candidate removed, added, or re-ordered in experiment"
+        },
+        {
+          "method": "gs",
+          "status": "ok",
+          "detected_rows": 9,
+          "reference_rows": 8,
+          "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p08-clear/record.json",
+          "record_sha256": "77b296e287f77119ddf974c6801bf8fa0244efef2b590a56752fc7d74e486e2a",
+          "final_page_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p08-clear/processed.png",
+          "final_page_sha256": "c620fce7c31c9fe65bb341c14c02c573a6aeb2ececbd2bac46cc8a7da7b12d2c",
+          "crop_paths": [
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p08-clear/line-01.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p08-clear/line-02.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p08-clear/line-03.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p08-clear/line-04.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p08-clear/line-05.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p08-clear/line-06.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p08-clear/line-07.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p08-clear/line-08.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p08-clear/line-09.png"
+          ],
+          "crop_sha256": [
+            "3cacabeea0f106f8913b4a7b72509b6ee87bd200866754b780f399491afab219",
+            "e49e77f3f2b978b66ada6214822bd0a156f3bad346105a0c60c405ecca9aff31",
+            "8999900486f1abe22c400d9ee95bd1d475516d864203de7627330e3ff6903459",
+            "49854c68e8a4c8c17bef011ae77546b0b590e390ab003b38dce119097ed4687a",
+            "412d2386187777f2e5acb95ac1abda6b2124c2300af04fd21cae40fe6d5072bc",
+            "62e45b582be7fc234164e8897fd5fa5167c6e9d4ec0a752e6a48607971c07086",
+            "6b78f0630af97a666dfe9d03e1a64f5eb7926e445ef23c6ac7c50197b4b2533b",
+            "4f763ccfc3df5be5e566eda3e7e426dc70cc2e459003f9a52ae8a285e90902e9",
+            "79c14989ea3f2d4cc941117e974ce65db090385adafe30c3e71bd6a600d95979"
+          ],
+          "crop_shapes": [
+            [
+              839,
+              77
+            ],
+            [
+              726,
+              59
+            ],
+            [
+              836,
+              70
+            ],
+            [
+              829,
+              75
+            ],
+            [
+              720,
+              49
+            ],
+            [
+              580,
+              50
+            ],
+            [
+              960,
+              77
+            ],
+            [
+              960,
+              200
+            ],
+            [
+              960,
+              566
+            ]
+          ],
+          "visually_non_text_detection_indices_zero_based": [
+            8
+          ],
+          "visually_body_detection_indices_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "body_row_mapping_comment": "Human visual matching only; no candidate removed, added, or re-ordered in experiment"
+        }
+      ],
+      "contacts": [
+        {
+          "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p08-clear-detections-01-04.png",
+          "sha256": "4a3d7f1aa50e1bc708d5d8302146be8c8e877e06d5f978466fa1ab74dab29080",
+          "detection_indices": [
+            0,
+            3
+          ]
+        },
+        {
+          "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p08-clear-detections-05-08.png",
+          "sha256": "7f00d230ee70549cd180a0f8d3ce1c2fe782fb027b997597abe555f00adf0699",
+          "detection_indices": [
+            4,
+            7
+          ]
+        },
+        {
+          "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p08-clear-detections-09-09.png",
+          "sha256": "753ebbcf52def953d5b5a9144937c779edfc41358b5b1c5a779cdf32e708b448",
+          "detection_indices": [
+            8,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "writer1-p08-shadow-soft",
+      "methods": [
+        "raw",
+        "gs"
+      ],
+      "records": [
+        {
+          "method": "raw",
+          "status": "ok",
+          "detected_rows": 8,
+          "reference_rows": 8,
+          "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p08-shadow-soft/record.json",
+          "record_sha256": "457ab9b28857d4679755d43bb64ae1f45d529858e4a073b3a6dbcbaad13d2808",
+          "final_page_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p08-shadow-soft/processed.png",
+          "final_page_sha256": "15782f69501666d5adbaef6def5ba21dd37a0d315253de9412e49da674a3dd59",
+          "crop_paths": [
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p08-shadow-soft/line-01.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p08-shadow-soft/line-02.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p08-shadow-soft/line-03.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p08-shadow-soft/line-04.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p08-shadow-soft/line-05.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p08-shadow-soft/line-06.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p08-shadow-soft/line-07.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p08-shadow-soft/line-08.png"
+          ],
+          "crop_sha256": [
+            "4e6f8ae99b8e32af80de41d96093cc1beda799d0ceda605b28febf84d99230cb",
+            "f6880c5e4733150dd4d67712fe5bbf33cea65e9b7667d272281b6b4768f7955f",
+            "ccf151fe7f0a36986aa523965121514d791d8fe57295aec45f0e593db89df884",
+            "70ad1020ef44b321849ad6cf53648be269a0443428b31a154a055e6355566e4b",
+            "b85af0027312449cb62ec8e65d9abf5839b077dc7364fcfc7cf4ba14ed123ca9",
+            "160b0723d3c8fff4eddc133f99811a3d7a1c471f63500f07034f23e992ca5de7",
+            "0f4998c984af80d807a1f12c4d3fe06df8088187623b51f69c989aeffb7560ac",
+            "3aba796d8596af39662cf55290ca89d7252342986a67b44fc6cf7d12957ec3ef"
+          ],
+          "crop_shapes": [
+            [
+              699,
+              54
+            ],
+            [
+              688,
+              53
+            ],
+            [
+              653,
+              44
+            ],
+            [
+              640,
+              46
+            ],
+            [
+              696,
+              47
+            ],
+            [
+              564,
+              49
+            ],
+            [
+              749,
+              42
+            ],
+            [
+              707,
+              51
+            ]
+          ],
+          "visually_non_text_detection_indices_zero_based": [],
+          "visually_body_detection_indices_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "body_row_mapping_comment": "Human visual matching only; no candidate removed, added, or re-ordered in experiment"
+        },
+        {
+          "method": "gs",
+          "status": "ok",
+          "detected_rows": 9,
+          "reference_rows": 8,
+          "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p08-shadow-soft/record.json",
+          "record_sha256": "7b088b9da14511cc526ca2e1dca9365ad8d4fbe6ae22b92bcdf7878cbd87fbe2",
+          "final_page_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p08-shadow-soft/processed.png",
+          "final_page_sha256": "96238f9cfffa00a786e9475c02afd69fc1b3a1ac4fc5581779fe5f1d6309fdc9",
+          "crop_paths": [
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p08-shadow-soft/line-01.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p08-shadow-soft/line-02.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p08-shadow-soft/line-03.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p08-shadow-soft/line-04.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p08-shadow-soft/line-05.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p08-shadow-soft/line-06.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p08-shadow-soft/line-07.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p08-shadow-soft/line-08.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p08-shadow-soft/line-09.png"
+          ],
+          "crop_sha256": [
+            "1b8d92bf1ce8b23666afd765dfe1338178f3db3214deb894b22d7ba15ce84f74",
+            "e906ba98c831f689d6e67754edc8a205316e35c3a59a54b3bf33e05753c27e41",
+            "4c66a414dcc8357d200e93de2a682df84f98f69f83ccb651488f4a9ce4a1c002",
+            "603ffbbcb63a2f9b7f2dfe1df01b97b35f22ca3529f6dc3677165145721da282",
+            "02a1216eef60c15fb68f441ef1f999fd2417529312cdaafc594af5b3ab90120e",
+            "934a5aca2553b1346d808fe0fed98639d7ed192f190282ac43fd2399b8f1690a",
+            "b8f2cf40c6d37dce7664415f5a71940f90e1e451ed6ea3bfa0efe0ee40d03192",
+            "45d0863484991b9b4e2e11d8185195f1fe7fbeec2a9c063769c6647f4022806b",
+            "5d0329d66faa4d182d9c83f25a9491d22ecbfb266faf82218cfe0f3064c3b442"
+          ],
+          "crop_shapes": [
+            [
+              948,
+              108
+            ],
+            [
+              633,
+              54
+            ],
+            [
+              688,
+              53
+            ],
+            [
+              960,
+              73
+            ],
+            [
+              640,
+              46
+            ],
+            [
+              696,
+              47
+            ],
+            [
+              569,
+              49
+            ],
+            [
+              960,
+              98
+            ],
+            [
+              707,
+              52
+            ]
+          ],
+          "visually_non_text_detection_indices_zero_based": [
+            0
+          ],
+          "visually_body_detection_indices_zero_based": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "body_row_mapping_comment": "Human visual matching only; no candidate removed, added, or re-ordered in experiment"
+        }
+      ],
+      "contacts": [
+        {
+          "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p08-shadow-soft-detections-01-04.png",
+          "sha256": "3654ff92ec7e875d710629bb6cb99306a5a61fd3886ebc42a14221d0b9323097",
+          "detection_indices": [
+            0,
+            3
+          ]
+        },
+        {
+          "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p08-shadow-soft-detections-05-08.png",
+          "sha256": "41e5cb807680bd4ab3a191198e56ee0d5566f54bc226e3128e37f3a501fe9228",
+          "detection_indices": [
+            4,
+            7
+          ]
+        },
+        {
+          "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p08-shadow-soft-detections-09-09.png",
+          "sha256": "7ee70be49045931d0d9b969bb21d6517ab9fe7f98a9d744c130ddc26610e16c5",
+          "detection_indices": [
+            8,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "writer1-p08-shadow-hard-dark",
+      "methods": [
+        "raw",
+        "gs"
+      ],
+      "records": [
+        {
+          "method": "raw",
+          "status": "ok",
+          "detected_rows": 8,
+          "reference_rows": 8,
+          "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p08-shadow-hard-dark/record.json",
+          "record_sha256": "5a53e2d9be5fb049e9f815b2ce1c4948d0e3fdcd0af4959fb42cd33588b8421c",
+          "final_page_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p08-shadow-hard-dark/processed.png",
+          "final_page_sha256": "ba9ed39a63df452b967beeb646062d844fdd5082d2444b567a8c0d8e5121848d",
+          "crop_paths": [
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p08-shadow-hard-dark/line-01.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p08-shadow-hard-dark/line-02.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p08-shadow-hard-dark/line-03.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p08-shadow-hard-dark/line-04.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p08-shadow-hard-dark/line-05.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p08-shadow-hard-dark/line-06.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p08-shadow-hard-dark/line-07.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p08-shadow-hard-dark/line-08.png"
+          ],
+          "crop_sha256": [
+            "3024316684d4b3f0d14cdfd7f86639a37ae135accb231aad9862d0e17c7210c4",
+            "0112c028493a4d4508c627613696d130ec86425924d4384753d5989e990de835",
+            "239b6a026bc11e06ced20d6c445db95e9011e3ba80d62b8168909dd6f51ed504",
+            "395266862aaeeb1fadc44e09e508b045dd1739991f37109d8017f2ed0717ada8",
+            "770e4e0a44febdf292165b7a37f7f875d37f921c9fb0685fb50df0491fa097fd",
+            "4b207b53635094b30f09b1be93dcf171a0264623d42b1cc1bb0b08857d531811",
+            "49a6a7837f52ad5e62ef5a33e047b8979bb4c565b3e6700276f53add9baeea29",
+            "b7b417d225d5ee574ee8aceaa02eb3d8d8452d0553c23e2c3dec0a634cb5f836"
+          ],
+          "crop_shapes": [
+            [
+              655,
+              57
+            ],
+            [
+              712,
+              57
+            ],
+            [
+              676,
+              47
+            ],
+            [
+              659,
+              45
+            ],
+            [
+              719,
+              46
+            ],
+            [
+              583,
+              48
+            ],
+            [
+              774,
+              41
+            ],
+            [
+              725,
+              50
+            ]
+          ],
+          "visually_non_text_detection_indices_zero_based": [],
+          "visually_body_detection_indices_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "body_row_mapping_comment": "Human visual matching only; no candidate removed, added, or re-ordered in experiment"
+        },
+        {
+          "method": "gs",
+          "status": "ok",
+          "detected_rows": 9,
+          "reference_rows": 8,
+          "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p08-shadow-hard-dark/record.json",
+          "record_sha256": "b4281ba633b78101d6d6655b65cb913d45b0f08def079d4d676d7c34b004e328",
+          "final_page_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p08-shadow-hard-dark/processed.png",
+          "final_page_sha256": "95a68050260a8b2857b575955a4a25405abe29e00b87a186688a589c9ba71f7c",
+          "crop_paths": [
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p08-shadow-hard-dark/line-01.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p08-shadow-hard-dark/line-02.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p08-shadow-hard-dark/line-03.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p08-shadow-hard-dark/line-04.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p08-shadow-hard-dark/line-05.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p08-shadow-hard-dark/line-06.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p08-shadow-hard-dark/line-07.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p08-shadow-hard-dark/line-08.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p08-shadow-hard-dark/line-09.png"
+          ],
+          "crop_sha256": [
+            "81ea6450711110ce7cc379b549cc07dde1bf7191e638a7182a68b55bf34c2202",
+            "551126bf23879d67fc384ad65645f9cabb041c1702b5427fb06830bc5718f4ed",
+            "86b9eccb150ea1e53af624f632cd1bb7e373481a08e3a168357dff5ced1ff589",
+            "8ec176bd2c061d202c2175e00863d39852417baee7389f724b965092ec5419af",
+            "fe1f53df9098621b1819c78f3777d27112a312a6b9fc5ce836a70ae93820d60e",
+            "173ecc28d68f94c158c3652165ae226d93491e66f4f76dd8d70c26cf10644fce",
+            "61aef7b3ecd85bc2a6dd50d003ca14cf1362be1991a4b09faeb9a98390e0e635",
+            "d656533bae367e3876aeff88cd7e164641b4458fcc1bd860ba14841f969a93cf",
+            "5337fd9c33c4bab34585909cb6b6e5a799f90c947b23684026519b22c5eeaf06"
+          ],
+          "crop_shapes": [
+            [
+              909,
+              102
+            ],
+            [
+              775,
+              75
+            ],
+            [
+              786,
+              58
+            ],
+            [
+              790,
+              59
+            ],
+            [
+              788,
+              45
+            ],
+            [
+              790,
+              66
+            ],
+            [
+              583,
+              48
+            ],
+            [
+              819,
+              49
+            ],
+            [
+              835,
+              64
+            ]
+          ],
+          "visually_non_text_detection_indices_zero_based": [
+            0
+          ],
+          "visually_body_detection_indices_zero_based": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "body_row_mapping_comment": "Human visual matching only; no candidate removed, added, or re-ordered in experiment"
+        }
+      ],
+      "contacts": [
+        {
+          "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p08-shadow-hard-dark-detections-01-04.png",
+          "sha256": "381af9cc3c289743489426dee90cd9a9b5dea237c4a40bee9e4c55c71e79636c",
+          "detection_indices": [
+            0,
+            3
+          ]
+        },
+        {
+          "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p08-shadow-hard-dark-detections-05-08.png",
+          "sha256": "2cfb0d08e0562c549ef93cbd4f1fb347fb74ba34cd7a1f8aa2c339196d444336",
+          "detection_indices": [
+            4,
+            7
+          ]
+        },
+        {
+          "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p08-shadow-hard-dark-detections-09-09.png",
+          "sha256": "26602b5562b8f3c2a809420c153ec6c87b846f157abc84efb55ae6b64bc78225",
+          "detection_indices": [
+            8,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "writer1-p09-shadow-soft",
+      "methods": [
+        "raw",
+        "gs"
+      ],
+      "records": [
+        {
+          "method": "raw",
+          "status": "ok",
+          "detected_rows": 8,
+          "reference_rows": 8,
+          "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p09-shadow-soft/record.json",
+          "record_sha256": "105a68182dab7c30d3054d39d8be9a8d0cff3f7d415c0445b1d9d70f75972737",
+          "final_page_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p09-shadow-soft/processed.png",
+          "final_page_sha256": "bf486838044b7c48ac6e4e8c37d96fbb393f1c94aac7ac27092928475584290d",
+          "crop_paths": [
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p09-shadow-soft/line-01.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p09-shadow-soft/line-02.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p09-shadow-soft/line-03.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p09-shadow-soft/line-04.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p09-shadow-soft/line-05.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p09-shadow-soft/line-06.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p09-shadow-soft/line-07.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p09-shadow-soft/line-08.png"
+          ],
+          "crop_sha256": [
+            "54b8bffeed57c6336857f4f96a5396d61441632b0deff718660e841882969f3e",
+            "51c6fd080f241b5246db9e96d2b534b38c0bd993880969ff00cdc2542bc3381e",
+            "8276de6f622691f662c7d06640e0c83fa3092065d308e5dde6c9ab0e0cd9c305",
+            "d5f839b1cd67e200d9f499b5cf4df5e62db94633913a485a0ed84c43fac47382",
+            "266b8e667887eca7707d2a451c638cc85255e26c9791114036caae5a198060e1",
+            "cd09ad36760c7eefabaddff5ce9e9b92120484fd7e4575b821aa48962845492e",
+            "4040fbf1bc3efb647e9a2fd0bb58d4ecd9c1994ee22bc36cee69bd97a160d6a9",
+            "0f1f5da991dbb592942879bf3237f45c3bf0ae909873a80534f36fa0d786a2cd"
+          ],
+          "crop_shapes": [
+            [
+              666,
+              47
+            ],
+            [
+              751,
+              49
+            ],
+            [
+              705,
+              43
+            ],
+            [
+              659,
+              38
+            ],
+            [
+              673,
+              45
+            ],
+            [
+              729,
+              47
+            ],
+            [
+              758,
+              52
+            ],
+            [
+              743,
+              46
+            ]
+          ],
+          "visually_non_text_detection_indices_zero_based": [],
+          "visually_body_detection_indices_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "body_row_mapping_comment": "Human visual matching only; no candidate removed, added, or re-ordered in experiment"
+        },
+        {
+          "method": "gs",
+          "status": "ok",
+          "detected_rows": 9,
+          "reference_rows": 8,
+          "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p09-shadow-soft/record.json",
+          "record_sha256": "53b53834ad22b62d8f0f3d81d0dec8a4a293950e4093e3937de0e83c3b30faac",
+          "final_page_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p09-shadow-soft/processed.png",
+          "final_page_sha256": "ffb1bdfae2a66ef14062f38c92c3a522dc0337beb24ddcf60697174ac04da0da",
+          "crop_paths": [
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p09-shadow-soft/line-01.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p09-shadow-soft/line-02.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p09-shadow-soft/line-03.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p09-shadow-soft/line-04.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p09-shadow-soft/line-05.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p09-shadow-soft/line-06.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p09-shadow-soft/line-07.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p09-shadow-soft/line-08.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p09-shadow-soft/line-09.png"
+          ],
+          "crop_sha256": [
+            "caf947ee196f90708ebf43479c7a5d86e8ecf227c42854e9da473140f5f6242f",
+            "ad40c4de218a479a043608578727e80f5788690d2d0b5ccfade3619b402ec764",
+            "8df194720fae13d0b4086e85a39a2d002372aeb076ce4cf8a35694f4913741e9",
+            "da0998208a92badaff9966d5ea6cc3b74189d41141317c2668effbe1a3a5ea75",
+            "f6aa096ad38a44dd7db7415804b7ffb7c46a9e7cfca733afe5c394ad1d702819",
+            "a403713cbe252a2f5fe4f37d7b549b68a2e749869f15dbf371b2a30e88b56da8",
+            "4c9094b0eaaf478a020a6f3f76d07fe99b3c85c7726f1dd325a3ad533bd87474",
+            "9e054c46b88a8b33de81174e4b4b8a50a97847529b23d44b9a3311c20eab22f1",
+            "d11a1c6e0f9505d2a8a51e48f0979528d8adf1d60677c48f047967020c05cc30"
+          ],
+          "crop_shapes": [
+            [
+              958,
+              143
+            ],
+            [
+              795,
+              70
+            ],
+            [
+              795,
+              71
+            ],
+            [
+              823,
+              61
+            ],
+            [
+              659,
+              38
+            ],
+            [
+              674,
+              45
+            ],
+            [
+              729,
+              47
+            ],
+            [
+              837,
+              63
+            ],
+            [
+              746,
+              46
+            ]
+          ],
+          "visually_non_text_detection_indices_zero_based": [
+            0
+          ],
+          "visually_body_detection_indices_zero_based": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "body_row_mapping_comment": "Human visual matching only; no candidate removed, added, or re-ordered in experiment"
+        }
+      ],
+      "contacts": [
+        {
+          "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p09-shadow-soft-detections-01-04.png",
+          "sha256": "a0160cd1f52a5f9c240fdc432021f6b324d1d6e659519860483b35452894d3a0",
+          "detection_indices": [
+            0,
+            3
+          ]
+        },
+        {
+          "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p09-shadow-soft-detections-05-08.png",
+          "sha256": "20c62351fa1c342c6788705ec508c79cbec6c8c1ebcfd9349a7f99820361b535",
+          "detection_indices": [
+            4,
+            7
+          ]
+        },
+        {
+          "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p09-shadow-soft-detections-09-09.png",
+          "sha256": "280a63e248a7e9970432850537821c3b34bcfb332ea4167651aee909de4601a7",
+          "detection_indices": [
+            8,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "writer1-p09-shadow-hard-dark",
+      "methods": [
+        "raw",
+        "gs",
+        "gb"
+      ],
+      "records": [
+        {
+          "method": "raw",
+          "status": "ok",
+          "detected_rows": 8,
+          "reference_rows": 8,
+          "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p09-shadow-hard-dark/record.json",
+          "record_sha256": "9c632aeb4e16c76fbaf999dd1d600854a203518107ed964b34a0f5354151031f",
+          "final_page_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p09-shadow-hard-dark/processed.png",
+          "final_page_sha256": "47678db457b102a7cfcdcd18b2d908cf50cd3dcec5c393cfe6c64365b4d4578a",
+          "crop_paths": [
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p09-shadow-hard-dark/line-01.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p09-shadow-hard-dark/line-02.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p09-shadow-hard-dark/line-03.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p09-shadow-hard-dark/line-04.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p09-shadow-hard-dark/line-05.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p09-shadow-hard-dark/line-06.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p09-shadow-hard-dark/line-07.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p09-shadow-hard-dark/line-08.png"
+          ],
+          "crop_sha256": [
+            "bdb8a37825f36560943b44a8c4b41abbd255478ef4eaa82461594decf6474d77",
+            "50c6a428d6c4fa5a4d16468a0233b44df2c02f0039bfd115bf0ec859c345496e",
+            "1b2dea867ee7e50b97751dc6b22ecff81441a4c5238e987a0d4da9e2afea9f88",
+            "d8e6936bb74d4a2234ae64b4bfdae5927c93915b5a4a6c20b2b5d378099a1645",
+            "4e0b0907dd9770bff5ca530d3f06c62cafdf5320997e1805aa8af703fbb511d5",
+            "ae9a9522542d3ec2dcfb6acb4451cdd703bb229b746090e65d4edf56d7e9b85e",
+            "e501c6b08b4376785652b4e1e0c906c755558e10d539d022266ba5591d2c5f52",
+            "98c77c2dc73ac04d520ba737d5f63fe90916efa7d7b3be5b62a0195a79621173"
+          ],
+          "crop_shapes": [
+            [
+              761,
+              65
+            ],
+            [
+              779,
+              52
+            ],
+            [
+              793,
+              45
+            ],
+            [
+              742,
+              40
+            ],
+            [
+              759,
+              44
+            ],
+            [
+              750,
+              47
+            ],
+            [
+              780,
+              51
+            ],
+            [
+              828,
+              49
+            ]
+          ],
+          "visually_non_text_detection_indices_zero_based": [],
+          "visually_body_detection_indices_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "body_row_mapping_comment": "Human visual matching only; no candidate removed, added, or re-ordered in experiment"
+        },
+        {
+          "method": "gs",
+          "status": "ok",
+          "detected_rows": 9,
+          "reference_rows": 8,
+          "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p09-shadow-hard-dark/record.json",
+          "record_sha256": "088e95625ac6c70da9c804ab3408ee315db02010714ca9c54c4a73ff5e078424",
+          "final_page_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p09-shadow-hard-dark/processed.png",
+          "final_page_sha256": "889a0933338e175ad9220753438382f06500fadef67badcdf5284f7554f17728",
+          "crop_paths": [
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p09-shadow-hard-dark/line-01.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p09-shadow-hard-dark/line-02.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p09-shadow-hard-dark/line-03.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p09-shadow-hard-dark/line-04.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p09-shadow-hard-dark/line-05.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p09-shadow-hard-dark/line-06.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p09-shadow-hard-dark/line-07.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p09-shadow-hard-dark/line-08.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p09-shadow-hard-dark/line-09.png"
+          ],
+          "crop_sha256": [
+            "bbd822320cf579198f466b2a8dd4d0186204df4e6ecc466bf5e3f66223724e4a",
+            "499416ee8b19f234b27b9b35e314f92593b8a6bd8f5e59846f7a7dbe7d4abf87",
+            "ed1396fd4786cf00d9a9cf4dbe0ec1e591c0a70e4dd815df469d57466dbd7d1c",
+            "d0c20e662180eb6649afea3298ba46a8be86140ab4f51c8aac778e9002adbc06",
+            "0ec072eddcbf8cf7cbaca90d351df9b8e4d1cec66538f28ca77d2109c8c576be",
+            "cffd89613db1922afedf3dba5647fa0961056fc34a11565878c1afd35e587767",
+            "02f27bd0bdc7bbd9e7ba072394aef88acd83176ff15e6f9260c07f550fe02a83",
+            "9ab16abd3a0076abb04657a3555025c6326c3c69e47b0cba02fe000bccbba52c",
+            "575d37263cf86e422366cab6604f16bd514ff9f4276caff8a8dc75ebd5d8deef"
+          ],
+          "crop_shapes": [
+            [
+              859,
+              117
+            ],
+            [
+              835,
+              68
+            ],
+            [
+              821,
+              66
+            ],
+            [
+              835,
+              60
+            ],
+            [
+              783,
+              58
+            ],
+            [
+              799,
+              47
+            ],
+            [
+              854,
+              48
+            ],
+            [
+              876,
+              77
+            ],
+            [
+              831,
+              58
+            ]
+          ],
+          "visually_non_text_detection_indices_zero_based": [
+            0
+          ],
+          "visually_body_detection_indices_zero_based": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "body_row_mapping_comment": "Human visual matching only; no candidate removed, added, or re-ordered in experiment"
+        },
+        {
+          "method": "gb",
+          "status": "ok",
+          "detected_rows": 8,
+          "reference_rows": 8,
+          "record_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gb/writer1-p09-shadow-hard-dark/record.json",
+          "record_sha256": "0578ba62f3e3c9691374e2326a3c8f4d369af4e4c17b4d190acf2fce28d052aa",
+          "final_page_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gb/writer1-p09-shadow-hard-dark/processed.png",
+          "final_page_sha256": "fe9ea6c057f63f224fb4a430352e39086028b6e1e4c2af59447d0bcbf552b956",
+          "crop_paths": [
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gb/writer1-p09-shadow-hard-dark/line-01.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gb/writer1-p09-shadow-hard-dark/line-02.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gb/writer1-p09-shadow-hard-dark/line-03.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gb/writer1-p09-shadow-hard-dark/line-04.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gb/writer1-p09-shadow-hard-dark/line-05.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gb/writer1-p09-shadow-hard-dark/line-06.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gb/writer1-p09-shadow-hard-dark/line-07.png",
+            "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gb/writer1-p09-shadow-hard-dark/line-08.png"
+          ],
+          "crop_sha256": [
+            "0083bb8f61ea83a227e30b0ebb9b2b36ff2ac9a2d7a339921e41e12534f36192",
+            "192d6b4ffb8ea9b61efec8c98f49481b3b9c8cadaa627adab2afd11167cae7dd",
+            "0b38a3bb93407273ff84d92e7c6d57f97fc89514d37997117c8cfb9acabaaed6",
+            "ec1b88c9553b3dbfb76c6fd8c3f8c0036d8aeabf7825e035b950ac93e4bd079d",
+            "1de5dd397cdcb273f88c81da1e1378dd073dda90ac5b239afcd8688b2ae381bd",
+            "7cef76e57e2ec67d101edd1f06e7d336abb038c99471dfeafdaeb1636d920f8d",
+            "4508495569c67c627c7a1c4808cf541d452a9bcf3e0fa1862d3bc0e104100f14",
+            "eed20d1f8b9768c92f65d47c3cec91d59c6e24137bb50faf9df73b5123353255"
+          ],
+          "crop_shapes": [
+            [
+              761,
+              64
+            ],
+            [
+              779,
+              52
+            ],
+            [
+              793,
+              45
+            ],
+            [
+              742,
+              40
+            ],
+            [
+              759,
+              44
+            ],
+            [
+              750,
+              47
+            ],
+            [
+              780,
+              51
+            ],
+            [
+              826,
+              49
+            ]
+          ],
+          "visually_non_text_detection_indices_zero_based": [],
+          "visually_body_detection_indices_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "body_row_mapping_comment": "Human visual matching only; no candidate removed, added, or re-ordered in experiment"
+        }
+      ],
+      "contacts": [
+        {
+          "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p09-shadow-hard-dark-detections-01-04.png",
+          "sha256": "b754d2fd0515df697e0182a3fb546ad1510aeb82aa64f6b4d4d50e1a524f9e06",
+          "detection_indices": [
+            0,
+            3
+          ]
+        },
+        {
+          "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p09-shadow-hard-dark-detections-05-08.png",
+          "sha256": "2161caf6d64c810b785b699c3f6f319f7f34a52f94b926f7f3093b8bbd3da95b",
+          "detection_indices": [
+            4,
+            7
+          ]
+        },
+        {
+          "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/writer1-p09-shadow-hard-dark-detections-09-09.png",
+          "sha256": "c8aab78ef3149a2ebb7badda20154fbaf4d59cb49caa1d52405d6488aec70540",
+          "detection_indices": [
+            8,
+            8
+          ]
+        }
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "sample_id": "writer1-p06-shadow-hard",
+      "methods": [
+        "raw",
+        "gs"
+      ],
+      "detected_rows": [
+        10,
+        10
+      ],
+      "observed": "All ten physical handwriting rows visible in both native crop sets, including shadow-side starts The library / after sunset /16 cards /from corner and final even when\u2026; right ends also visible. No No/Date candidate or obvious merge observed.",
+      "residual": "A small spine/paper-edge sliver remains left of GS final row; this is visible clutter, not a missing word in the inspected crop.",
+      "scope": "Qualitative whole-crop view, not pixel-ink GT or recognition certification"
+    },
+    {
+      "sample_id": "writer1-p07-shadow-hard",
+      "methods": [
+        "raw",
+        "g",
+        "gs"
+      ],
+      "detected_rows": [
+        11,
+        11,
+        11
+      ],
+      "observed": "All eleven physical handwriting rows visible in the actual native crops, with both left shadow-side starts and right words intact. In particular the final and32white labels. row is present. G is visually the same full-frame fallback as raw. GS retains all body text.",
+      "residual": "No extra non-text row or obvious merged body row observed in these three branch crop sets."
+    },
+    {
+      "sample_id": "writer1-p08-clear",
+      "methods": [
+        "raw",
+        "gs"
+      ],
+      "detected_rows": [
+        8,
+        9
+      ],
+      "observed": "Raw has eight isolated complete handwritten rows, including initial A small / Fresh rain / Oliver / The repair / There are / Look / Each / After. GS has all eight body rows and an additional ninth bottom candidate with no handwriting.",
+      "residual": "GS row7 includes a left punched hole and mat strips. GS body row8 is 960x200, with words across the upper strip and extensive blank ruled paper/holes underneath; extra row9 is 960x566 with ruled paper/holes/mat and no handwritten body. This is genuine remaining input contamination, not proof of recognition error."
+    },
+    {
+      "sample_id": "writer1-p08-shadow-soft",
+      "methods": [
+        "raw",
+        "gs"
+      ],
+      "detected_rows": [
+        8,
+        9
+      ],
+      "observed": "Raw has eight separate complete body rows; the former physical rows6/7 tail merge is not visible. GS detection1 is a non-text top paper edge/desk strip; detections2..9 contain all eight body rows. Both branches retain first and last words.",
+      "residual": "Raw row1 still contains a left punched hole. GS detections4 and8 include desk/holes alongside intact body; extra top non-text row remains."
+    },
+    {
+      "sample_id": "writer1-p08-shadow-hard-dark",
+      "methods": [
+        "raw",
+        "gs"
+      ],
+      "detected_rows": [
+        8,
+        9
+      ],
+      "observed": "All eight body lines now present in raw actual crops and GS detections2..9, including dark left A small/Fresh/The/After prefixes and full right ends. No obvious missing body row, merge or word boundary truncation observed.",
+      "residual": "GS detection1 is a non-text top paper-edge/desk strip. Multiple true GS row crops retain small right mat/paper-edge strips. Original dark appearance remains; crop readability is not a recognition guarantee."
+    },
+    {
+      "sample_id": "writer1-p09-shadow-soft",
+      "methods": [
+        "raw",
+        "gs"
+      ],
+      "detected_rows": [
+        8,
+        9
+      ],
+      "observed": "Raw has all eight body-row candidates and restores rows4..8 previously absent, but native line01 and proposals confirm that the left box boundary cuts the beginning The: T and part of h are absent. Other raw rows and right ends visually complete. GS detection1 is a non-text top paper edge/desk strip, detections2..9 contain the eight body rows including complete The in first true row.",
+      "residual": "Real remaining raw first-word clipping despite count eight. GS top false row plus paper holes/mat strips remains.",
+      "extra_native_views": [
+        "outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p09-shadow-soft/line-01.png",
+        "outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p09-shadow-soft/proposals.png"
+      ]
+    },
+    {
+      "sample_id": "writer1-p09-shadow-hard-dark",
+      "methods": [
+        "raw",
+        "gs",
+        "gb"
+      ],
+      "detected_rows": [
+        8,
+        9,
+        8
+      ],
+      "observed": "Raw and GB actual crop sets each contain all eight separate body rows, including complete first The morning train and final We reached starts and right endings. The former central two-row GB fragment is not visible in the new GB crops. GS detection1 is a non-text top paper-edge/desk strip; detections2..9 contain all eight body lines with their starts and ends visually present.",
+      "residual": "Punched holes remain left of several raw/GB body lines, especially physical2..5 and8. GS body crops retain holes/paper edges and several small mat strips. No obvious body-row merge or word clipping observed in these viewed native crops; darkness remains."
+    }
+  ],
+  "p07_fallback_check": {
+    "H_same_as_v7": false,
+    "new_geometry_status": "skipped",
+    "new_geometry_reason": "text_boundary_conflict",
+    "output_shape": [
+      1280,
+      960,
+      3
+    ],
+    "raw_g_final_rgb_keys_equal": true,
+    "raw_g_crop_keys_equal": true,
+    "visual_result": "Actual G full-frame proposal image and all11 crops inspected; GS also contains all11 body rows including final and32white labels. No erroneous shadow wedge in this fallback. Equality supports identity fallback verification only, not general text-preservation certification."
+  },
+  "remaining_defects": [
+    {
+      "sample_id": "writer1-p09-shadow-soft",
+      "method": "raw",
+      "detection_index_zero_based": 0,
+      "kind": "first_word_left_clipping",
+      "evidence": "Native crop begins at partial h/e; proposals red left boundary cuts T and part of h from original visible The. All8 row candidates present does not fix this word defect.",
+      "baseline_native_comparison": "Personally viewed V7 corresponding line01, which contains only narrow covered platform. New row recovers much more body, but first word remains incomplete; no claim this is a newly introduced loss."
+    },
+    {
+      "sample_id": "writer1-p08-clear",
+      "method": "gs",
+      "detection_indices_zero_based": [
+        7,
+        8
+      ],
+      "kind": "large_blank_and_non_text_candidate",
+      "evidence": "Body row8 crop960x200 includes its intact top handwriting strip plus substantial blank ruled paper/holes below. Extra detection9 crop960x566 contains no handwritten body, with paper holes, ruling and mat. This is a real remaining crop input defect; downstream resize degradation is a risk, not an observed OCR conclusion."
+    },
+    {
+      "sample_ids": [
+        "writer1-p08-shadow-soft",
+        "writer1-p08-shadow-hard-dark",
+        "writer1-p09-shadow-soft",
+        "writer1-p09-shadow-hard-dark"
+      ],
+      "method": "gs",
+      "detection_index_zero_based": 0,
+      "kind": "top_paper_edge_or_desk_false_row",
+      "evidence": "Each inspected GS set includes a top non-text candidate followed by its8 real body rows. These candidates are retained for faithful scoring."
+    },
+    {
+      "kind": "paper_holes_and_mat_residue",
+      "evidence": "Holes, spine edges or mat slivers remain in several true rows, especially GS p08clear/p08soft and raw/GB p09deep. Body words appear present where stated, but background contamination is not solved."
+    }
+  ],
+  "blocking_assessment": {
+    "new_body_damage_requiring_abort_observed_in_targeted_views": false,
+    "continue_frozen_regression_scoring": true,
+    "rationale": "The viewed severe omissions/merges are substantially recovered and no new body destruction relative to the inspected V7 evidence is established. Remaining first-word clipping, non-text candidates and oversized blank envelopes are real defects and must stay in scoring/reporting. This targeted image audit supports completing one frozen run, not a claim of complete Geometry correctness or guaranteed OCR improvement.",
+    "no_source_tuning_or_count_filtering_after_review": true
+  },
+  "files_written_for_this_audit": [
+    "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/make_main_run_contacts.py",
+    "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/contact-inventory.json",
+    "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual/partial-notes.json",
+    "21 native crop contact PNGs under /Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/lines/main-run-visual",
+    "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/main-run-extension-visual-review.json"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "status": "procedure_clarified_before_freeze_and_before_candidate_OCR",
+  "recorded_utc": "2026-12-02T00:25:04.599964+00:00",
+  "original_protocol_sha256": "c665c3bd00adf7aa96cd76ace05cff053f0d9ca86eba7faf551417940835241d",
+  "original_clause": "Re-extract all168 records and review changed native crops before freezing.",
+  "actual_order": "Final source selection and494-test suite; prepare writes all168 fixed-control extractions and an immutable artifact freeze; manually review those frozen crop bytes and bind exact evidence; approve internally before one final OCR. Early manual reviews also use committed records while preparation runs and must later match the final freeze.",
+  "reason": "The prepared runner writes the byte freeze at the end of extraction. The decisive no-candidate-OCR gate remains after full frozen-image QA; there is no change of numerical sources, data, methods, scoring, cache or recognizer settings.",
+  "original_protocol_preserved": true,
+  "selection_without_candidate_OCR": true
+}

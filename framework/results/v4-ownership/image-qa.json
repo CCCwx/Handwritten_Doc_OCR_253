@@ -1,0 +1,46 @@
+{
+  "review_utc": "2026-11-29T19:33:15.984797+00:00",
+  "allow_new_OCR": true,
+  "quality_approval": false,
+  "new_OCR_used_for_development": false,
+  "decision": "Score all84 fixed preparations in allsixbranches. All14actualcropcontacts and84proposals/78seams reviewed; no new severe target word clipping observed. Nineimage-supportedbackgroundcandidates rejected, one1066pixelmulticore componentuniquelypartitioned. Fullreferences/finalextras/zeros/failures retained. This is development evidence, not complete ink truth or generalization certification.",
+  "direct_comparison": "pipeline-v3-curve-20261129",
+  "records": 84,
+  "candidate_rows_before_review": 657,
+  "rejected_background_candidates": 9,
+  "final_detected_and_usable_crops": 648,
+  "status_counts": {
+    "ok": 79,
+    "no_lines": 5
+  },
+  "previous_prefix_windows": 57,
+  "previous_protected_word_windows": 18,
+  "previous_window_counts_exactly_same_as_V3": true,
+  "tail_row_checks": 12,
+  "V3_owned_tested_tail_foreground_retained": [
+    99278,
+    99278
+  ],
+  "accepted_cross_row_components": 1,
+  "split_source_foreground_pixels": 1066,
+  "unique_foreground_assignment_verified": true,
+  "residuals": [
+    "Rawg02mixed stillhasonecloth/edgefalsecandidate dueinsufficientindependentpaper/rowevidence.",
+    "Retainedrealrows mayincludecloth/mat/holes/paperfragments, notablyg03frontGS.",
+    "Sharedcancelled/scribbledink hasnocleanpixeltruth; graphallocatesactualpixels,doesnotclean orreconstruct.",
+    "56clippedcrossingcomponents and10withouttwocrediblecores keepbasepolicy; notallcrossings solved.",
+    "Fivezero-rowfailures andheavyblur/partialtextinmixedvariants persist, includingGSg02mixedtree outsideexistingcrop.",
+    "Only3seenphysicalpages; fixedwordwindows areforegroundproxies,notcompleteinkGT."
+  ],
+  "evidence_sha256": {
+    "image-review/root-contact-review.json": "52ff4caa6c80c625d15b31985a6ba68a91d0e2e37d81a831de11afce25006d1b",
+    "image-review/previous-fix-protection.json": "6b6614ad239bbcc983af7505ff5921608e59809b23799b964a4db886b10059f5",
+    "image-review/background-formal-review.json": "ae2f6664f88b2dba4500df5ddf86f9bd324e1ee4b6c3d86f492691508fb7bb3f",
+    "image-review/connected-pixel-qa.json": "4659df6cf0780f285d38d716c692ee428372c481114ccea0893b95952a7bb76d",
+    "image-review/connected-visual-review.json": "1b549973c53a4d4bfb88aa4c2ba33529a101aea586dd6d87716e76c30f4bd9fe",
+    "figures/03-background-candidates.png": "5438ff41f49e82c6fa84eaa614da887e9c12f1aca76aa38ad30e4cefed3f76b9",
+    "figures/04-connected-word-crops.png": "493abf18304fe0a3e76e459ab664f85c69f088eb232afc0effa1056d490e2826",
+    "pre-ocr-verification.json": "23c8e14b094a4940a855fc81f078aa5b95a928769e37865476ff14a71b01b08a",
+    "test-results.txt": "f865256168dd7bb57269ea2a1f0ab81319c29ba30bf77fcfe12c31d067ac03d2"
+  }
+}

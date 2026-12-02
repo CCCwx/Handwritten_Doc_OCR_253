@@ -1,0 +1,2523 @@
+{
+  "status": "passed",
+  "checked_utc": "2026-11-28T18:50:37.220461+00:00",
+  "counts": {
+    "project_framework_source_files": 21,
+    "retrieved_upstream_files": 20,
+    "upstream_python_files": 17,
+    "ML_checkpoints": 2,
+    "TrOCR_files": 8,
+    "records": 44,
+    "analytic_inverse_fields_exact": 33,
+    "canonical_docres_images_exact": 11,
+    "common_render_pixels_replayed": 54868480,
+    "native_camera_support_pixels_replayed": 142317216,
+    "native_RGB_probe_pixels_exact": 4741,
+    "crop_files_checked": 385,
+    "old_archive_files_unchanged": 6329,
+    "original_photos_unchanged": 22
+  },
+  "record_status_counts": {
+    "ok": 44
+  },
+  "extraction_mode_counts": {
+    "isolation_failed_bbox_all_rows": 5,
+    "frozen_v3_isolation": 39
+  },
+  "camera_support": [
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-clear",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-clear",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-clear",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-clear",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-clear",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-clear",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-clear",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-clear",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-clear",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-clear",
+      "row": 9,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-clear",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-clear",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-clear",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-clear",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-clear",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-clear",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-clear",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-clear",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-clear",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-clear",
+      "row": 9,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-clear",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-clear",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-clear",
+      "row": 2,
+      "bbox_support_fraction": 0.999607996863975
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-clear",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-clear",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-clear",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-clear",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-clear",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-clear",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-clear",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-clear",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-clear",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-clear",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-clear",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-clear",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-clear",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-clear",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-clear",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-front",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-front",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-front",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-front",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-front",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-front",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-front",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-front",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-front",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-front",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-front",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-front",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-front",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-front",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-front",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-front",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-front",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-front",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-front",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-front",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-front",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-front",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-front",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-front",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-front",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-front",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-front",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-front",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-front",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-front",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-front",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-front",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-front",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-front",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-front",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-front",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-clear",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-clear",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-clear",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-clear",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-clear",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-clear",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-clear",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-clear",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-clear",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-clear",
+      "row": 0,
+      "bbox_support_fraction": 0.911504424778761
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-clear",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-clear",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-clear",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-clear",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-clear",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-clear",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-clear",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-clear",
+      "row": 0,
+      "bbox_support_fraction": 0.908256880733945
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-clear",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-clear",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-clear",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-clear",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-clear",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-clear",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-clear",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-clear",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-clear",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-clear",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-clear",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-clear",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-clear",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-clear",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-clear",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-front",
+      "row": 0,
+      "bbox_support_fraction": 0.8985507246376812
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-front",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-front",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-front",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-front",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-front",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-front",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-front",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-front",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-front",
+      "row": 9,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-front",
+      "row": 10,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-front",
+      "row": 11,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-front",
+      "row": 12,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-front",
+      "row": 0,
+      "bbox_support_fraction": 0.8985507246376812
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-front",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-front",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-front",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-front",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-front",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-front",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-front",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-front",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-front",
+      "row": 9,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-front",
+      "row": 10,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-front",
+      "row": 11,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-front",
+      "row": 12,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-front",
+      "row": 0,
+      "bbox_support_fraction": 0.9101123595505618
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-front",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-front",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-front",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-front",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-front",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-front",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-front",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-front",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-front",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-front",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-front",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-front",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-front",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-front",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-front",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 9,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 9,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 0,
+      "bbox_support_fraction": 0.9072164948453608
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 5,
+      "bbox_support_fraction": 0.9986559139784946
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 7,
+      "bbox_support_fraction": 0.9986737400530504
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-clear",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-clear",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-clear",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-clear",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-clear",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-clear",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-clear",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-clear",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-clear",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-clear",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-clear",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-clear",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-clear",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-clear",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-clear",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-clear",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-clear",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-clear",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-clear",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-clear",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-clear",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-clear",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-clear",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-clear",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-clear",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-clear",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-clear",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-clear",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-clear",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-clear",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-clear",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-clear",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-front",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-front",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-front",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-front",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-front",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-front",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-front",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-front",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-front",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-front",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-front",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-front",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-front",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-front",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-front",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-front",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-front",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-front",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-front",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-front",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-front",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-front",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-front",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-front",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-front",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-front",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-front",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-front",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-front",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-front",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-front",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-front",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    }
+  ],
+  "source_sha256": {
+    "geometry_correction/docres_study.py": "edc19f950fa26e7965aec0edc0845c206f2fe07a54c3f648bf73e1cdf365ccaf",
+    "geometry_correction/docres_geometry.py": "785b9d4357d6d940f5d9a0fd50d1892f2f7cbe5a354acc60e06442ba83c213ee",
+    "geometry_correction/dense_sampling.py": "5cdde50dfe2d115409df886ee8d6015d1796b80d2ccb068edf0a428af603742c",
+    "geometry_correction/automatic_lines.py": "d77dc85a16474f05a8100b29e2dfc1f88faec50a8f00e7d00c641d70b6cfc95a",
+    "geometry_correction/line_extraction.py": "f7076b4a549337d953c334c5527255756513f699cc0de64920a5ec46993067be",
+    "geometry_correction/line_matching.py": "f5c76acfdad878f50f7bcf9c6dece561b9dff5f2b476280770bb3aa53916ab0d",
+    "geometry_correction/line_sampling.py": "36f9c81130ed5555893877bcd793b4d1dd142f0fe3d4500b00b6398d308a5ef8",
+    "geometry_correction/line_study.py": "bc237e390fc2e359c371fe4e55560d26d4187512dbea14d38f227929cbaa41b3",
+    "geometry_correction/study.py": "5a166ffe605a8da311bbe3266832f4d44b71ae4f851b6973e83ab21adea410de",
+    "geometry_correction/transforms.py": "eed80239b7b558d41ec5135aeacd1ce1aabf24974060e2d1c1b051ff7a074e6d",
+    "geometry_correction/api.py": "df8b7f0c2efff97095704c98eddc1be7acb2ce4f5c514c0afc74f98cd420f058",
+    "geometry_correction/detection.py": "044c3fd78b93f09cbdd19bedeea9bc0d400f4583f67dd9080b1fdc379bf234bc",
+    "geometry_correction/regions.py": "7f57ecd50d9515d06f8e34bef56059adbb029ad922f43da9d5be56911f8e2d44",
+    "framework/__init__.py": "7c1fc5f1b5d5ce25e4ae67dbf254945c7ea86e24f6f414955532f118b23e2939",
+    "framework/contracts.py": "a16521b4eb745a5297c6e4f28fa11e74657caa468c597f415299e3baf5f18741",
+    "framework/io.py": "c88572c4ca404b3e90f6bb6198f6e72422c7838a68e4186d974e4c24cb439615",
+    "framework/metrics.py": "e7d1e66271b5ce164a46f981a983d479f83fb33b8b0dc6cd53b836153d566fa0",
+    "framework/ocr.py": "f90a0ea5958b064fc18f06a77e5a28926209809ea6d5aa971d2b8480135e56dd",
+    "framework/pipeline.py": "e8c6d3c35811bf50ab597f81a2ba262b247628b7b408fd4aeb212c74a5f40529",
+    "framework/provenance.py": "1c320c6178bc155bf17fb5eacd4bb1afda8a423a2d8bc58aa923c796a7f7d41f",
+    "framework/segmentation.py": "f26825e46a789eb8c9742b9080555fec4e2512be3c9378cfd53496cb68cb5e66"
+  },
+  "checkpoint_provenance": {
+    "docres": {
+      "path": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/weights/docres/docres.pkl",
+      "bytes": 183260711,
+      "sha256": "1d6a89d754fe1e58ffd1865eab0ef3f03344798d39197b2d9a77ce4fbc8c02fd"
+    },
+    "mbd": {
+      "path": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/weights/mbd/mbd.pkl",
+      "bytes": 712981585,
+      "sha256": "7c2dc15a6b0e613adf7c3a794891f44caef544b92c5898ac610ae689e9cd9085"
+    }
+  },
+  "scope": "Field/RGB/support/artifact and text-count checks only. No neural models loaded. Finite folds are retained; no single H is invented for DocRes.",
+  "summary": [
+    {
+      "subset": "all11",
+      "geometry": "raw",
+      "captures": 11,
+      "char_errors": 1083,
+      "char_count": 4044,
+      "word_errors": 184,
+      "word_count": 726,
+      "cer": 0.2678041543026706,
+      "wer": 0.2534435261707989,
+      "reference_lines": 92,
+      "detected_lines": 101,
+      "usable_crops": 101,
+      "exact_count_captures": 7,
+      "failures": 0,
+      "fallback_captures": 3
+    },
+    {
+      "subset": "all11",
+      "geometry": "v1",
+      "captures": 11,
+      "char_errors": 1069,
+      "char_count": 4044,
+      "word_errors": 177,
+      "word_count": 726,
+      "cer": 0.2643422354104847,
+      "wer": 0.24380165289256198,
+      "reference_lines": 92,
+      "detected_lines": 100,
+      "usable_crops": 100,
+      "exact_count_captures": 8,
+      "failures": 0,
+      "fallback_captures": 2
+    },
+    {
+      "subset": "all11",
+      "geometry": "v2",
+      "captures": 11,
+      "char_errors": 81,
+      "char_count": 4044,
+      "word_errors": 42,
+      "word_count": 726,
+      "cer": 0.020029673590504452,
+      "wer": 0.05785123966942149,
+      "reference_lines": 92,
+      "detected_lines": 92,
+      "usable_crops": 92,
+      "exact_count_captures": 11,
+      "failures": 0,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "all11",
+      "geometry": "docres",
+      "captures": 11,
+      "char_errors": 172,
+      "char_count": 4044,
+      "word_errors": 61,
+      "word_count": 726,
+      "cer": 0.04253214638971316,
+      "wer": 0.08402203856749312,
+      "reference_lines": 92,
+      "detected_lines": 92,
+      "usable_crops": 92,
+      "exact_count_captures": 11,
+      "failures": 0,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "five_tilts",
+      "geometry": "raw",
+      "captures": 5,
+      "char_errors": 600,
+      "char_count": 1838,
+      "word_errors": 103,
+      "word_count": 328,
+      "cer": 0.3264417845484222,
+      "wer": 0.31402439024390244,
+      "reference_lines": 42,
+      "detected_lines": 44,
+      "usable_crops": 44,
+      "exact_count_captures": 4,
+      "failures": 0,
+      "fallback_captures": 1
+    },
+    {
+      "subset": "five_tilts",
+      "geometry": "v1",
+      "captures": 5,
+      "char_errors": 600,
+      "char_count": 1838,
+      "word_errors": 103,
+      "word_count": 328,
+      "cer": 0.3264417845484222,
+      "wer": 0.31402439024390244,
+      "reference_lines": 42,
+      "detected_lines": 44,
+      "usable_crops": 44,
+      "exact_count_captures": 4,
+      "failures": 0,
+      "fallback_captures": 1
+    },
+    {
+      "subset": "five_tilts",
+      "geometry": "v2",
+      "captures": 5,
+      "char_errors": 63,
+      "char_count": 1838,
+      "word_errors": 27,
+      "word_count": 328,
+      "cer": 0.03427638737758433,
+      "wer": 0.08231707317073171,
+      "reference_lines": 42,
+      "detected_lines": 42,
+      "usable_crops": 42,
+      "exact_count_captures": 5,
+      "failures": 0,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "five_tilts",
+      "geometry": "docres",
+      "captures": 5,
+      "char_errors": 144,
+      "char_count": 1838,
+      "word_errors": 45,
+      "word_count": 328,
+      "cer": 0.07834602829162132,
+      "wer": 0.13719512195121952,
+      "reference_lines": 42,
+      "detected_lines": 42,
+      "usable_crops": 42,
+      "exact_count_captures": 5,
+      "failures": 0,
+      "fallback_captures": 0
+    }
+  ],
+  "prediction_slots_retained": 385,
+  "pre_ocr_artifact_files_unchanged": 925,
+  "pre_ocr_verification_sha256": "a0e268125234f98553945f24b3e61790195360099854d6f7f1fb3fc96071ffd2",
+  "numeric_RGB_support_replay_reused_after_exact_byte_freeze_check": true,
+  "independent_actual_neural_output_prepost_parity": {
+    "captures": 11,
+    "report_sha256": "51de755848cd72075fab0ebf58231f499506439caf52a7ff6447e151b2d6d102",
+    "neural_reruns": 0
+  },
+  "limits": "All3pages already seen; no newblindtest. Primary comparison uses common dense sampling for ALL4; V4 is historical. Camera support and exact implementation parity do not prove complete ink retention. No CUDA neural parity claim."
+}

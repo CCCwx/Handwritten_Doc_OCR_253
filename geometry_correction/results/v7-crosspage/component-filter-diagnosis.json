@@ -1,0 +1,79 @@
+{
+  "role": "Post-hoc diagnostic replay of frozen existing component filters, not a policy experiment or OCR",
+  "script_sha256": "24857fad67de9dcbd491e8de2cf48eb43314b354054b5f359859a8ac94ec8593",
+  "records": [
+    {
+      "sample_id": "writer1-p08-clear",
+      "method": "raw",
+      "components_before_any_filter": 945,
+      "components_passing_size_shape_filters": 378,
+      "then_removed_by_absolute_background_floor_0_48": 121,
+      "accepted_before_hole_support_filter": 257,
+      "saved_after_hole_support_filter": 257,
+      "median_background_quantiles": [
+        0.30716471737623213,
+        0.4737784329354763,
+        0.49770197857916354,
+        0.5142823784947395,
+        0.5562470852732658
+      ],
+      "source_record_sha256": "7544b51cc046907d5bbaae778fb512ffc8376a3dd61757f3dc6de1529b7c87cc",
+      "inference_or_parameter_changes": false
+    },
+    {
+      "sample_id": "writer1-p08-clear",
+      "method": "gs",
+      "components_before_any_filter": 3458,
+      "components_passing_size_shape_filters": 1115,
+      "then_removed_by_absolute_background_floor_0_48": 671,
+      "accepted_before_hole_support_filter": 444,
+      "saved_after_hole_support_filter": 443,
+      "median_background_quantiles": [
+        0.16401569139957428,
+        0.3080941290855408,
+        0.4060549075603485,
+        0.5150304176658391,
+        0.7693176608085632
+      ],
+      "source_record_sha256": "d6ab10f38344ccab46247f506ccdd96fb07d7b467d67216150ca670e371aad69",
+      "inference_or_parameter_changes": false
+    },
+    {
+      "sample_id": "writer1-p08-shadow-hard-dark",
+      "method": "raw",
+      "components_before_any_filter": 384,
+      "components_passing_size_shape_filters": 355,
+      "then_removed_by_absolute_background_floor_0_48": 355,
+      "accepted_before_hole_support_filter": 0,
+      "saved_after_hole_support_filter": 0,
+      "median_background_quantiles": [
+        0.12156862765550613,
+        0.2508784445226192,
+        0.3285725575387478,
+        0.38089804631471635,
+        0.44425882685184476
+      ],
+      "source_record_sha256": "0bb5b1a6f4a570dc19e23e534079454e4375d5a8204482c25819fad25c7a5ab0",
+      "inference_or_parameter_changes": false
+    },
+    {
+      "sample_id": "writer1-p08-shadow-hard-dark",
+      "method": "gs",
+      "components_before_any_filter": 2520,
+      "components_passing_size_shape_filters": 1021,
+      "then_removed_by_absolute_background_floor_0_48": 1021,
+      "accepted_before_hole_support_filter": 0,
+      "saved_after_hole_support_filter": 0,
+      "median_background_quantiles": [
+        0.0941176488995552,
+        0.0941176488995552,
+        0.21057255582511425,
+        0.3725411840677261,
+        0.38940000659227364
+      ],
+      "source_record_sha256": "5e076fa8fff934ce432630dac947d30b23aeaaf89ae707f69ebd91072cc9ac40",
+      "inference_or_parameter_changes": false
+    }
+  ],
+  "conclusion": "For the deep-shadow raw/GS cases every size/shape-eligible component is removed by the existing absolute background<.48 rule. No alternative threshold is evaluated. This does not quantify how many removed components are actual ink on other images."
+}

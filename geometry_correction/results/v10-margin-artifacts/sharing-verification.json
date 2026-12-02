@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "prepared_utc": "2026-12-02T01:42:19.983752+00:00",
+  "role": "Team sharing edition; original local-delivery audit remains historical and unmodified",
+  "allowed_documentation_changes": {
+    "geometry_correction/CROSS_PAGE_V10_RESULTS.md": {
+      "local_delivery_sha256": "37526d9012305305428492162b20cb8f9a53ffb8201221803c4aff75541368f5",
+      "sharing_edition_sha256": "7d5adf6120ecf5b3d08996c37f6a2674504756df915106f7b9c40c43ad1d5873"
+    },
+    "README.md": {
+      "local_delivery_sha256": "8fa0c15a2620eca57b05c59bcbce47846c0492d9c11101677cf0b59aa615e9ac",
+      "sharing_edition_sha256": "306b6535a3db24506632d9771c8ac5de214b1c08be5b47e3b52e8352f56434bf"
+    }
+  },
+  "other_original_delivered_files_unchanged": 52,
+  "frozen_numerical_sources_unchanged": 57,
+  "numeric_results_sha256": "dec83deba9122f20430a6c756e6d770fd0e7139b36273272a20790ded247c993",
+  "freeze_sha256": "0cbf197484ad356b6351610efdf8df55ddc6fcf010b93d8751c8adabb4e5a3b0",
+  "source_and_result_JSON_edited": false,
+  "excluded_local_MBD_checkpoint_bytes": 712981585,
+  "portable_entry": "README.md"
+}

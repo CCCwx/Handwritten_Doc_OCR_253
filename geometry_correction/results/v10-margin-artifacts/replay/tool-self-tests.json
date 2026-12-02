@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "checked_utc": "2026-12-01T23:10:01.739943+00:00",
+  "unit_tests": 14,
+  "unit_log_sha256": "7aede7f9e0a933760d9479994bcf4f83b9f8ba96252ca8fa901f3b1b20de3534",
+  "ast_parsed": 4,
+  "baseline_records": 168,
+  "baseline_inputs": 28,
+  "baseline_pages": 7,
+  "baseline_sources": 55,
+  "baseline_cache_keys": 4308,
+  "fixed_dependency_versions": {
+    "numpy": "2.1.3",
+    "scipy": "1.15.3",
+    "scikit-image": "0.25.0",
+    "Pillow": "11.1.0",
+    "torch": "2.9.1",
+    "transformers": "4.57.6",
+    "jiwer": "4.0.0"
+  },
+  "expected_ocr": {
+    "model": "microsoft/trocr-base-handwritten",
+    "path": "/private/tmp/ece253-crosspage-v7-local-model",
+    "device": "cpu",
+    "dtype": "float32",
+    "num_beams": 1,
+    "do_sample": false,
+    "max_new_tokens": 96,
+    "batch_size": 8,
+    "input": "unaltered grayscale/RGB line crops; grayscale replicated to RGB; standard TrOCR processor; no OCR fine tuning"
+  },
+  "model_bytes_read": false,
+  "numerical_extraction_executed": false,
+  "OCR_executed": false,
+  "model_libraries_imported": false,
+  "tools": {
+    "run_study.py": "26ba5886fc69e4e2df9c5c1ddd77ea67e5660e8b11a9b3b357c4d10a4d6af81f",
+    "verify_study.py": "ba3919f1b34e1b547939c5febcf96c0c760c793ab14621d50a375ec1e35a1dd8",
+    "report.py": "950f2f86dbfa106f65952f607ffdd28a8840db70df965be06acb982ef3b34d54",
+    "test_tools.py": "dd9b1037a18700bcfbe38f6c70b4da00bb8e31c57ba859a14fbd536478d73f43",
+    "baseline-review.json": "ca033ce2d8facd1ea57aa98e21dff1803a048125ee43209d22adb9cd733aee46",
+    "baseline-postflight-review.json": "f1e362f5680520e9db81fd948922073db6f5dd18c84c802d464b17fa26053cdf"
+  },
+  "ordinary_tool_bytes_identical": true,
+  "report_figure_selftest_sha256": "59c05dcf2d9bd8f2d10e69ec779890197cd5746c7ba7fad323205b6365e83b59",
+  "report_figure_selftest_scope": "Saved V9 on both sides, display-only fixture; seven PNGs and40 exact encoded evidence sources checked, no V10 numerical run."
+}

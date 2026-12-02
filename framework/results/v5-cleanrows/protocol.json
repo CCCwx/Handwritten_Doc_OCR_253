@@ -1,0 +1,20 @@
+{
+  "study": "conservative_in_crop_background_cleanup_v5",
+  "restoration_parent": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-study-20261128",
+  "comparison_parent": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v4-ownership-20261129",
+  "new_photos": 0,
+  "fresh_heldout": false,
+  "input_policy": "Same14inputs/84branches;11real+3semi from3seenphysicalpages;24separatemicrogroups",
+  "restoration_policy": "Bytecopy84finalfloat/PNG,154stagecontents unchanged; no restorationtuning",
+  "extraction_policy": "EXACTV4detector/guides/order/bboxes/shapes/648slots; postcropwhiteningonly, baseisolation unchanged",
+  "pixel_policy": "OnlyexistingV4nonwhitecroppixels mayturnwhite; allotherbytes unchanged. No resize/warp/newsourcepixels. Reasonmaskunion=actualremovedRLE.",
+  "scoring_policy": "Fixed8fileTrOCR/recognizercode/greedy/batch8/max96/CPU4; fullreferences/allslots/extras/emptyfailures;uncappedpageCER/WER",
+  "cache_policy": "ExactRGBshape/bytes+same model/settings;3057historicalvalues immutable",
+  "historical_cache_sha256": "1cca0893b430f00fa1195c0492c845fba45230b40d5889932644ecdaffdb86b1",
+  "baseline_results_sha256": "93c7f1dbb43619207502c36b84582a099350bbf6765e185379c30c0a21a094b0",
+  "historical_run_sha256": "8e8098db110f86339c555f42138ff99a837ad22f3a3b61924638b16800c67911",
+  "timing_policy": "Restoration stage_elapsed_ms inherited from the parent execution, not rerun; extraction_elapsed_ms jointly includes detection, base isolation, crop cleanup and overlay generation; excludes copying/file IO/OCR and is not end-to-end latency",
+  "new_ocr_predictions_used_to_choose_cleanup": false,
+  "independent_before_inventory": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/pipeline-v5-cleanrows/protocol/before.json",
+  "execution_io_policy": "SinglebyteidenticallocalTEMPinputmirror/existingexactTransformers4.57.6readcache; originalmodelpath, no upgrades/downloads"
+}

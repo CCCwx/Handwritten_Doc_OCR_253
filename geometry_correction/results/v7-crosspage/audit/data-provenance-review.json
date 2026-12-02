@@ -1,0 +1,789 @@
+{
+  "schema": 1,
+  "status": "provenance_audit_passed_for_fixed_existing_four_page_set",
+  "review_local_date": "2026-11-29",
+  "review_utc": "2026-11-30T06:21:44.333736+00:00",
+  "reviewer": "independent connected_ink agent",
+  "root_repository": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253",
+  "source_commit": "00ddab3dcbc5f4144f8b0bc9ed605deda9c4484b",
+  "scope": "Read-only provenance audit; exactly this audit JSON is written. No Geometry/S/B/OCR code changes, no restoration or OCR inference. Root separately retrieved 14 original main photos plus 5 metadata/transcript files into a new study; this agent independently checked their saved SHA/bytes.",
+  "applicable_AGENTS_found": [],
+  "AGENTS_search_scope": [
+    "repository ancestors",
+    "BASE ancestors",
+    "recursive repo including hidden/nonignored directories"
+  ],
+  "candidate_inventory": {
+    "captured_page_ids": [
+      "writer1-p01",
+      "writer1-p02",
+      "writer1-p03",
+      "writer1-p06",
+      "writer1-p07",
+      "writer1-p08",
+      "writer1-p09"
+    ],
+    "captured_pages": 7,
+    "shadow_p04_p05_are_uncaptured_pencil_templates_not_extra_pages": true,
+    "selected_frozen_geometry_crosspage_page_ids": [
+      "writer1-p06",
+      "writer1-p07",
+      "writer1-p08",
+      "writer1-p09"
+    ],
+    "selected_pages": 4,
+    "selected_recorded_writers": 2,
+    "new_vs_prior_Geometry_writers_or_devices_independent": false,
+    "writer_identity_limit": "Geometry writers remain anonymous writer01/02/03. Repeated HUAWEI LIO-AN00/iPhone groups mean new physical pages do not establish new authors or devices relative to Geometry. No cross-alias identity assertion."
+  },
+  "recommendation": {
+    "primary": "Freeze V7 before any new score and include all 14 canonical original photographs from p06–p09 as Geometry cross-page transfer; retain every failure. Report the two historical S strata separately.",
+    "historical_S_test_stratum": [
+      "writer1-p08",
+      "writer1-p09"
+    ],
+    "historical_S_tuning_stratum": [
+      "writer1-p06",
+      "writer1-p07"
+    ],
+    "strict_all_module_blind_test": false,
+    "wording": "New to the audited Geometry development page set; old S-development/test data. Frozen-policy cross-page validation, not all-module blind validation.",
+    "old_p01_p02_p03": "Keep outside this new primary set: B/S shared pages, including B-selected p01/p02 and B/S historical test p03; possible old Geometry fixture-use uncertainty was not resolved in this audit. Do not need them to obtain four distinct extension pages."
+  },
+  "source_acquisition_independently_verified": {
+    "files": 19,
+    "photos": 14,
+    "metadata_and_transcripts": 5,
+    "all_sha256_and_bytes_match": true,
+    "source_acquisition_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/source-acquisition.json",
+    "source_acquisition_sha256": "8990f77c578a39748af0c8f09d1c842278e7bf21b491c833c6cf80a8bc1c548c",
+    "worktree_sparse_data_absence_is_not_image_absence_after_root_retrieval": true
+  },
+  "geometry_disjointness": {
+    "reference_page_ids": [
+      "charles-g01",
+      "charles-g02",
+      "charles-g03"
+    ],
+    "unique_original_or_superseded_photo_hashes_in_capture_manifests": 22,
+    "new14_photo_hash_intersection": [],
+    "new4_normalized_reference_intersection_with_g01_g02_g03": [],
+    "historical_numerical_fixture": "outputs/geometry-numerical-20261119/manifest.json: artificial-marks-01 plus blank controls; explicitly no real handwriting.",
+    "evidence_limit": "Page-byte/reference disjointness plus audited Geometry manifests/docs support new physical pages for this run. This does not prove no external person ever viewed these images. Broad historical tree grep was stopped rather than treating an incomplete scan as proof."
+  },
+  "pages": [
+    {
+      "page_id": "writer1-p06",
+      "writer_recorded": "Qianli Ma",
+      "device_group_recorded": "HUAWEI LIO-AN00",
+      "pen_recorded": "ink",
+      "old_shadow_split": "tuning",
+      "old_shadow_role": "parameter_selection",
+      "geometry_role_recommendation": "frozen_cross_page_transfer_primary",
+      "all_module_role": "S-development-data stratum",
+      "reference_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/sources/shadow_capture_extension/writer1-p06/transcript.txt",
+      "reference_sha256": "ca18533fe813f4dc890c13d06c3dd66357e1be5812282dd60cdc58d5d0546387",
+      "reference_git_blob": "2469cbfa31d0bb45b6f3297c2c17f14c9d1530f5",
+      "reference_line_count": 10,
+      "joined_normalized_char_count": 450,
+      "normalized_word_count": 80,
+      "legacy_transcript_verified": true,
+      "new_visual_retranscription_performed_by_this_audit": false,
+      "normalized_reference_distinct_from_each_g01_g02_g03": true,
+      "first_reference_line": "The library opens early on Monday and closes",
+      "clean_reused_from": null,
+      "historical_manual_crop": [
+        0,
+        0.12,
+        1,
+        0.74
+      ],
+      "historical_manual_line_boxes_are_not_runtime_inputs": true
+    },
+    {
+      "page_id": "writer1-p07",
+      "writer_recorded": "Qianli Ma",
+      "device_group_recorded": "HUAWEI LIO-AN00",
+      "pen_recorded": "ink",
+      "old_shadow_split": "tuning",
+      "old_shadow_role": "parameter_selection",
+      "geometry_role_recommendation": "frozen_cross_page_transfer_primary",
+      "all_module_role": "S-development-data stratum",
+      "reference_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/sources/shadow_capture_extension/writer1-p07/transcript.txt",
+      "reference_sha256": "5091fac585bc75093891f635759a5ca075e28dd0d8c9c5dbea1b8e588fb2d1e0",
+      "reference_git_blob": "c1c1ac7212e43c6bb483b06043e250c2e2eb7d47",
+      "reference_line_count": 11,
+      "joined_normalized_char_count": 469,
+      "normalized_word_count": 81,
+      "legacy_transcript_verified": true,
+      "new_visual_retranscription_performed_by_this_audit": false,
+      "normalized_reference_distinct_from_each_g01_g02_g03": true,
+      "first_reference_line": "We checked the supply list before leaving the",
+      "clean_reused_from": null,
+      "historical_manual_crop": [
+        0,
+        0.12,
+        1,
+        0.74
+      ],
+      "historical_manual_line_boxes_are_not_runtime_inputs": true
+    },
+    {
+      "page_id": "writer1-p08",
+      "writer_recorded": "Qile Zhang",
+      "device_group_recorded": "iPhone 16 Pro",
+      "pen_recorded": "ink",
+      "old_shadow_split": "test",
+      "old_shadow_role": "previously_scored_test_and_reported",
+      "geometry_role_recommendation": "frozen_cross_page_transfer_primary",
+      "all_module_role": "historical-S-test stratum, already scored/reported",
+      "reference_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/sources/shadow_capture_extension/writer1-p08/transcript.txt",
+      "reference_sha256": "a4825405b7e8460638ea8712d9b2f220d6e552745f4bb098258c3dfec804debb",
+      "reference_git_blob": "d6cadf0f530d61e5f919153c1461b9ed9bcce39a",
+      "reference_line_count": 8,
+      "joined_normalized_char_count": 443,
+      "normalized_word_count": 83,
+      "legacy_transcript_verified": true,
+      "new_visual_retranscription_performed_by_this_audit": false,
+      "normalized_reference_distinct_from_each_g01_g02_g03": true,
+      "first_reference_line": "A small garden stands behind the workshop near the river.",
+      "clean_reused_from": null,
+      "historical_manual_crop": [
+        0.03,
+        0.015,
+        0.99,
+        0.4
+      ],
+      "historical_manual_line_boxes_are_not_runtime_inputs": true
+    },
+    {
+      "page_id": "writer1-p09",
+      "writer_recorded": "Qile Zhang",
+      "device_group_recorded": "iPhone 16 Pro",
+      "pen_recorded": "ink",
+      "old_shadow_split": "test",
+      "old_shadow_role": "previously_scored_test_and_reported",
+      "geometry_role_recommendation": "frozen_cross_page_transfer_primary",
+      "all_module_role": "historical-S-test stratum, already scored/reported",
+      "reference_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/sources/shadow_capture_extension/writer1-p09/transcript.txt",
+      "reference_sha256": "7fc91f4015ea051cf9c4e8b506235974d7a98bc8341f1136be12616c6e5f3cc5",
+      "reference_git_blob": "57b42aca588b3d6bd5ba33d3a0f699fea0007eb0",
+      "reference_line_count": 8,
+      "joined_normalized_char_count": 480,
+      "normalized_word_count": 83,
+      "legacy_transcript_verified": true,
+      "new_visual_retranscription_performed_by_this_audit": false,
+      "normalized_reference_distinct_from_each_g01_g02_g03": true,
+      "first_reference_line": "The morning train arrived beside a narrow covered platform.",
+      "clean_reused_from": null,
+      "historical_manual_crop": [
+        0.03,
+        0.015,
+        0.99,
+        0.4
+      ],
+      "historical_manual_line_boxes_are_not_runtime_inputs": true
+    }
+  ],
+  "canonical_main14_inputs": [
+    {
+      "sample_id": "writer1-p06-clear",
+      "page_id": "writer1-p06",
+      "original_repo_path": "data/shadow_capture_extension/writer1-p06/clear_p1.jpg",
+      "local_study_source": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/sources/shadow_capture_extension/writer1-p06/clear_p1.jpg",
+      "condition": "clear",
+      "kind": "clear",
+      "old_shadow_split": "tuning",
+      "writer_recorded": "Qianli Ma",
+      "device_group_recorded": "HUAWEI LIO-AN00",
+      "source_sha256": "18f2ef455636d40cd41dfb37795a9848765be9fa352f7da26f44e878de066f80",
+      "git_lfs_pointer_blob": "42ff192e5e54139eb847e3e06cf7943141e968df",
+      "bytes": 1861903,
+      "stored_image_size": [
+        2736,
+        3648
+      ],
+      "exif_make_model_orientation": {
+        "271": "HUAWEI",
+        "272": "LIO-AN00",
+        "274": 0
+      },
+      "historical_preparation_for_provenance_only": {
+        "crop": [
+          0,
+          438,
+          2736,
+          2700
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "new_source_hash_disjoint_from_geometry_photo_hashes": true
+    },
+    {
+      "sample_id": "writer1-p06-shadow-soft",
+      "page_id": "writer1-p06",
+      "original_repo_path": "data/shadow_capture_extension/writer1-p06/shadow_soft_p1.jpg",
+      "local_study_source": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/sources/shadow_capture_extension/writer1-p06/shadow_soft_p1.jpg",
+      "condition": "shadow_soft",
+      "kind": "real_shadow",
+      "old_shadow_split": "tuning",
+      "writer_recorded": "Qianli Ma",
+      "device_group_recorded": "HUAWEI LIO-AN00",
+      "source_sha256": "26f84ca1a41294bced5155a16ec5acad890e8b3c4954fff4a76fb5e9c0a1f1ec",
+      "git_lfs_pointer_blob": "3ac3f849c9602d249b02eebf9bf8722d965287f2",
+      "bytes": 1823093,
+      "stored_image_size": [
+        2736,
+        3648
+      ],
+      "exif_make_model_orientation": {
+        "271": "HUAWEI",
+        "272": "LIO-AN00",
+        "274": 0
+      },
+      "historical_preparation_for_provenance_only": {
+        "crop": [
+          0,
+          438,
+          2736,
+          2700
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "new_source_hash_disjoint_from_geometry_photo_hashes": true
+    },
+    {
+      "sample_id": "writer1-p06-shadow-hard",
+      "page_id": "writer1-p06",
+      "original_repo_path": "data/shadow_capture_extension/writer1-p06/shadow_hard_p1.jpg",
+      "local_study_source": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/sources/shadow_capture_extension/writer1-p06/shadow_hard_p1.jpg",
+      "condition": "shadow_hard",
+      "kind": "real_shadow",
+      "old_shadow_split": "tuning",
+      "writer_recorded": "Qianli Ma",
+      "device_group_recorded": "HUAWEI LIO-AN00",
+      "source_sha256": "b4bcd7a5f3e75a9386202b3ec199455fbadf470794e32018f01b4da234902b75",
+      "git_lfs_pointer_blob": "60ee9ab34d25e30e2ea9b45279001bb3eb9f4ac2",
+      "bytes": 1894071,
+      "stored_image_size": [
+        2736,
+        3648
+      ],
+      "exif_make_model_orientation": {
+        "271": "HUAWEI",
+        "272": "LIO-AN00",
+        "274": 0
+      },
+      "historical_preparation_for_provenance_only": {
+        "crop": [
+          0,
+          438,
+          2736,
+          2700
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "new_source_hash_disjoint_from_geometry_photo_hashes": true
+    },
+    {
+      "sample_id": "writer1-p07-clear",
+      "page_id": "writer1-p07",
+      "original_repo_path": "data/shadow_capture_extension/writer1-p07/clear_p2.jpg",
+      "local_study_source": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/sources/shadow_capture_extension/writer1-p07/clear_p2.jpg",
+      "condition": "clear",
+      "kind": "clear",
+      "old_shadow_split": "tuning",
+      "writer_recorded": "Qianli Ma",
+      "device_group_recorded": "HUAWEI LIO-AN00",
+      "source_sha256": "b3c19ddc6384b2f8babff5f71ea74be355a8672b7dcdebc65ff7e7283c01509b",
+      "git_lfs_pointer_blob": "0392ba799265fb8316745d4c141449e4756fe584",
+      "bytes": 1961631,
+      "stored_image_size": [
+        2736,
+        3648
+      ],
+      "exif_make_model_orientation": {
+        "271": "HUAWEI",
+        "272": "LIO-AN00",
+        "274": 0
+      },
+      "historical_preparation_for_provenance_only": {
+        "crop": [
+          0,
+          438,
+          2736,
+          2700
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "new_source_hash_disjoint_from_geometry_photo_hashes": true
+    },
+    {
+      "sample_id": "writer1-p07-shadow-soft",
+      "page_id": "writer1-p07",
+      "original_repo_path": "data/shadow_capture_extension/writer1-p07/shadow_soft_p2.jpg",
+      "local_study_source": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/sources/shadow_capture_extension/writer1-p07/shadow_soft_p2.jpg",
+      "condition": "shadow_soft",
+      "kind": "real_shadow",
+      "old_shadow_split": "tuning",
+      "writer_recorded": "Qianli Ma",
+      "device_group_recorded": "HUAWEI LIO-AN00",
+      "source_sha256": "712d5d0b91c692a80308c46c0dab47cbe06e5547fd69d1f9b625661c45d80499",
+      "git_lfs_pointer_blob": "60f2f2b54f4f8b5ef337db67db4b71764e4c80ab",
+      "bytes": 1781689,
+      "stored_image_size": [
+        2736,
+        3648
+      ],
+      "exif_make_model_orientation": {
+        "271": "HUAWEI",
+        "272": "LIO-AN00",
+        "274": 0
+      },
+      "historical_preparation_for_provenance_only": {
+        "crop": [
+          0,
+          438,
+          2736,
+          2700
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "new_source_hash_disjoint_from_geometry_photo_hashes": true
+    },
+    {
+      "sample_id": "writer1-p07-shadow-hard",
+      "page_id": "writer1-p07",
+      "original_repo_path": "data/shadow_capture_extension/writer1-p07/shadow_hard_p2.jpg",
+      "local_study_source": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/sources/shadow_capture_extension/writer1-p07/shadow_hard_p2.jpg",
+      "condition": "shadow_hard",
+      "kind": "real_shadow",
+      "old_shadow_split": "tuning",
+      "writer_recorded": "Qianli Ma",
+      "device_group_recorded": "HUAWEI LIO-AN00",
+      "source_sha256": "ff0119fd3f2c53235065e929482f92b6a152de39bc961942b1700b8996bc1aad",
+      "git_lfs_pointer_blob": "7ba2c3e3bc5b708eb04483f23fd9fb94e10f1946",
+      "bytes": 1739329,
+      "stored_image_size": [
+        2736,
+        3648
+      ],
+      "exif_make_model_orientation": {
+        "271": "HUAWEI",
+        "272": "LIO-AN00",
+        "274": 0
+      },
+      "historical_preparation_for_provenance_only": {
+        "crop": [
+          0,
+          438,
+          2736,
+          2700
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "new_source_hash_disjoint_from_geometry_photo_hashes": true
+    },
+    {
+      "sample_id": "writer1-p08-clear",
+      "page_id": "writer1-p08",
+      "original_repo_path": "data/shadow_capture_extension/writer1-p08/clear_p3.JPG",
+      "local_study_source": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/sources/shadow_capture_extension/writer1-p08/clear_p3.JPG",
+      "condition": "clear",
+      "kind": "clear",
+      "old_shadow_split": "test",
+      "writer_recorded": "Qile Zhang",
+      "device_group_recorded": "iPhone 16 Pro",
+      "source_sha256": "37d45498ae1d447d8e117b45538fd0e38086e6835ef714b246ea36c71274330e",
+      "git_lfs_pointer_blob": "dbca601539f1bf5ca6255bc377b88004e9cafa70",
+      "bytes": 2018186,
+      "stored_image_size": [
+        4032,
+        3024
+      ],
+      "exif_make_model_orientation": {
+        "271": "Apple",
+        "272": "iPhone 16 Pro",
+        "274": 6
+      },
+      "historical_preparation_for_provenance_only": {
+        "crop": [
+          91,
+          60,
+          2994,
+          1613
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "new_source_hash_disjoint_from_geometry_photo_hashes": true
+    },
+    {
+      "sample_id": "writer1-p08-shadow-soft",
+      "page_id": "writer1-p08",
+      "original_repo_path": "data/shadow_capture_extension/writer1-p08/shadow_soft_p3.JPG",
+      "local_study_source": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/sources/shadow_capture_extension/writer1-p08/shadow_soft_p3.JPG",
+      "condition": "shadow_soft",
+      "kind": "real_shadow",
+      "old_shadow_split": "test",
+      "writer_recorded": "Qile Zhang",
+      "device_group_recorded": "iPhone 16 Pro",
+      "source_sha256": "83cf347489dbe44289743ac43796047e0432c33a1b3cafa8bec21d07dc2419cf",
+      "git_lfs_pointer_blob": "c44ec32692f3d8412d71d58b1068dd89521fe27e",
+      "bytes": 1700024,
+      "stored_image_size": [
+        4032,
+        3024
+      ],
+      "exif_make_model_orientation": {
+        "271": "Apple",
+        "272": "iPhone 16 Pro",
+        "274": 6
+      },
+      "historical_preparation_for_provenance_only": {
+        "crop": [
+          91,
+          60,
+          2994,
+          1613
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "new_source_hash_disjoint_from_geometry_photo_hashes": true
+    },
+    {
+      "sample_id": "writer1-p08-shadow-hard",
+      "page_id": "writer1-p08",
+      "original_repo_path": "data/shadow_capture_extension/writer1-p08/shadow_hard.jpg",
+      "local_study_source": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/sources/shadow_capture_extension/writer1-p08/shadow_hard.jpg",
+      "condition": "shadow_hard",
+      "kind": "real_shadow",
+      "old_shadow_split": "test",
+      "writer_recorded": "Qile Zhang",
+      "device_group_recorded": "iPhone 16 Pro",
+      "source_sha256": "233960fece7484b07d81c4b8cf463a7f1a8e392299e4d3c28dae4f44cf1cba94",
+      "git_lfs_pointer_blob": "70b3a3aa9d855455e2fae7dafc65089ad21e8eb9",
+      "bytes": 1486680,
+      "stored_image_size": [
+        4032,
+        3024
+      ],
+      "exif_make_model_orientation": {
+        "271": null,
+        "272": null,
+        "274": 6
+      },
+      "historical_preparation_for_provenance_only": {
+        "crop": [
+          91,
+          60,
+          2994,
+          1613
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "new_source_hash_disjoint_from_geometry_photo_hashes": true
+    },
+    {
+      "sample_id": "writer1-p08-shadow-hard-dark",
+      "page_id": "writer1-p08",
+      "original_repo_path": "data/shadow_capture_extension/writer1-p08/shadow_hard_dark.jpg",
+      "local_study_source": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/sources/shadow_capture_extension/writer1-p08/shadow_hard_dark.jpg",
+      "condition": "shadow_hard_dark",
+      "kind": "real_shadow",
+      "old_shadow_split": "test",
+      "writer_recorded": "Qile Zhang",
+      "device_group_recorded": "iPhone 16 Pro",
+      "source_sha256": "3ed0b096f9de42cf7f55c8c88f8b264ac2e0591d17a00cb19ced3eeb80d3b6c6",
+      "git_lfs_pointer_blob": "07d460894b4859b844e97266573e63edd0a8be77",
+      "bytes": 1439034,
+      "stored_image_size": [
+        4032,
+        3024
+      ],
+      "exif_make_model_orientation": {
+        "271": null,
+        "272": null,
+        "274": 6
+      },
+      "historical_preparation_for_provenance_only": {
+        "crop": [
+          91,
+          60,
+          2994,
+          1613
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "new_source_hash_disjoint_from_geometry_photo_hashes": true
+    },
+    {
+      "sample_id": "writer1-p09-clear",
+      "page_id": "writer1-p09",
+      "original_repo_path": "data/shadow_capture_extension/writer1-p09/clear_p4.JPG",
+      "local_study_source": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/sources/shadow_capture_extension/writer1-p09/clear_p4.JPG",
+      "condition": "clear",
+      "kind": "clear",
+      "old_shadow_split": "test",
+      "writer_recorded": "Qile Zhang",
+      "device_group_recorded": "iPhone 16 Pro",
+      "source_sha256": "b578e20c03374f711b8161656e99aa2afd84c62955e883016a95315958a4c140",
+      "git_lfs_pointer_blob": "579c81141f62785bfe94bee87c949221d6a4f777",
+      "bytes": 2189930,
+      "stored_image_size": [
+        4032,
+        3024
+      ],
+      "exif_make_model_orientation": {
+        "271": "Apple",
+        "272": "iPhone 16 Pro",
+        "274": 6
+      },
+      "historical_preparation_for_provenance_only": {
+        "crop": [
+          91,
+          60,
+          2994,
+          1613
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "new_source_hash_disjoint_from_geometry_photo_hashes": true
+    },
+    {
+      "sample_id": "writer1-p09-shadow-soft",
+      "page_id": "writer1-p09",
+      "original_repo_path": "data/shadow_capture_extension/writer1-p09/shadow_soft_p4.JPG",
+      "local_study_source": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/sources/shadow_capture_extension/writer1-p09/shadow_soft_p4.JPG",
+      "condition": "shadow_soft",
+      "kind": "real_shadow",
+      "old_shadow_split": "test",
+      "writer_recorded": "Qile Zhang",
+      "device_group_recorded": "iPhone 16 Pro",
+      "source_sha256": "93e0e5109c76ad0d9520c5b52419dcb9660fe8a6b885149bb01d9d65e8856d4f",
+      "git_lfs_pointer_blob": "96509c5d36caef279a192f0499f6907ee02c2e8d",
+      "bytes": 1748597,
+      "stored_image_size": [
+        4032,
+        3024
+      ],
+      "exif_make_model_orientation": {
+        "271": "Apple",
+        "272": "iPhone 16 Pro",
+        "274": 6
+      },
+      "historical_preparation_for_provenance_only": {
+        "crop": [
+          91,
+          60,
+          2994,
+          1613
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "new_source_hash_disjoint_from_geometry_photo_hashes": true
+    },
+    {
+      "sample_id": "writer1-p09-shadow-hard",
+      "page_id": "writer1-p09",
+      "original_repo_path": "data/shadow_capture_extension/writer1-p09/shadow_hard.jpg",
+      "local_study_source": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/sources/shadow_capture_extension/writer1-p09/shadow_hard.jpg",
+      "condition": "shadow_hard",
+      "kind": "real_shadow",
+      "old_shadow_split": "test",
+      "writer_recorded": "Qile Zhang",
+      "device_group_recorded": "iPhone 16 Pro",
+      "source_sha256": "a525a6e2844c0c12c858c2a1b96d684d50fdd2d3ccd55a47f4c374138f14a5f3",
+      "git_lfs_pointer_blob": "991d51111f9d074ac585d17264a11a7994787487",
+      "bytes": 1462238,
+      "stored_image_size": [
+        4032,
+        3024
+      ],
+      "exif_make_model_orientation": {
+        "271": null,
+        "272": null,
+        "274": 6
+      },
+      "historical_preparation_for_provenance_only": {
+        "crop": [
+          91,
+          60,
+          2994,
+          1613
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "new_source_hash_disjoint_from_geometry_photo_hashes": true
+    },
+    {
+      "sample_id": "writer1-p09-shadow-hard-dark",
+      "page_id": "writer1-p09",
+      "original_repo_path": "data/shadow_capture_extension/writer1-p09/shadow_hard_dark.jpg",
+      "local_study_source": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/sources/shadow_capture_extension/writer1-p09/shadow_hard_dark.jpg",
+      "condition": "shadow_hard_dark",
+      "kind": "real_shadow",
+      "old_shadow_split": "test",
+      "writer_recorded": "Qile Zhang",
+      "device_group_recorded": "iPhone 16 Pro",
+      "source_sha256": "79c825ed3f6fc50960847e3ca3db01f4c6c56dc9a84708d95ef5a60adb999d90",
+      "git_lfs_pointer_blob": "9ac1d87725d8127cb8364bfc3c2909f7459afbf0",
+      "bytes": 1623108,
+      "stored_image_size": [
+        4032,
+        3024
+      ],
+      "exif_make_model_orientation": {
+        "271": null,
+        "272": null,
+        "274": 6
+      },
+      "historical_preparation_for_provenance_only": {
+        "crop": [
+          91,
+          60,
+          2994,
+          1613
+        ],
+        "resize_width": 1280,
+        "color": "RGB",
+        "note": "No restoration-dependent crop or reference-based input alignment"
+      },
+      "new_source_hash_disjoint_from_geometry_photo_hashes": true
+    }
+  ],
+  "excluded_extension_inputs": [
+    {
+      "original_repo_path": "data/shadow_capture_extension/writer1-p06/shadow_hard_dark_p1.jpg",
+      "reason": "Unconfirmed provenance; excluded by original study"
+    },
+    {
+      "original_repo_path": "data/shadow_capture_extension/writer1-p07/shadow_hard_dark_p2.jpg",
+      "reason": "Unconfirmed provenance; excluded by original study"
+    },
+    {
+      "original_repo_path": "data/shadow_capture_extension/writer1-p08/shadow_hard_p3.JPG",
+      "reason": "Superseded original version; use no-suffix shadow_hard.jpg"
+    },
+    {
+      "original_repo_path": "data/shadow_capture_extension/writer1-p08/shadow_hard_dark_p3.JPG",
+      "reason": "Superseded original version; use no-suffix shadow_hard_dark.jpg"
+    },
+    {
+      "original_repo_path": "data/shadow_capture_extension/writer1-p09/shadow_hard_p4.JPG",
+      "reason": "Superseded original version; use no-suffix shadow_hard.jpg"
+    },
+    {
+      "original_repo_path": "data/shadow_capture_extension/writer1-p09/shadow_hard_dark_p4.JPG",
+      "reason": "Superseded original version; use no-suffix shadow_hard_dark.jpg"
+    }
+  ],
+  "old_module_relationships": {
+    "B": "deblurring/annotations/pilot.json has p01/p02 tuning and p03 test; pilot_calibration_provenance.json records p01/p02 selection.",
+    "S_camera": "shadow_capture_pilot p01–p03 reuse the same physical pages/clear image hashes as B; p01/p02 tuning, p03 test. p04/p05 were never photographed.",
+    "S_extension": "p06/p07 real CER selected stroke multiplier6/sigma3 (the S configuration reused in combinations); p08/p09 already evaluated and figures/results inspected. All4 are S-seen, not neural training/fine-tuning data.",
+    "B_extension": "The recorded B calibration pages are p01/p02; no p06–p09 B-selection use was found in the audited calibration record. This alone cannot certify universal unviewed status.",
+    "old_scores_not_direct_controls": "Historical S metrics used manually reviewed rectangular line boxes, a body ROI and width1280; current V7 automatic/fullpage metric cannot be numerically pooled with them."
+  },
+  "input_and_GT_limits": [
+    "Keep actual p07 lables typo; use transcript.txt rather than copy_text templates. Reference texts/line counts are evaluation-only, never detector or runtime crop inputs.",
+    "Do not reuse historical manual crop/line_boxes as runtime inputs if claiming the unchanged image-only V7 fullframe procedure. p08/p09 have large blank lower margins; wholeframe max-side1280 gives different text scale than historical cropped-width1280 S inputs. Retain resulting failures instead of post-score crop tuning.",
+    "Original source photos are real shadow/clear captures; nominal soft/hard labels are not calibrated one-factor severity. They were not collected as controlled medium/strong perspective tests. New synthetic tilts, if any, must remain separately labeled.",
+    "Four pages belong to two recorded writer/device groups, not14 independent pages. Authors/devices/paper/environment covary and may overlap Geometry aliases; no independent-author/device claim.",
+    "Four no-suffix hard/hard_dark images carry orientation but no EXIF make/model. Their iPhone16Pro group identity is inherited user/earlier-capture metadata. HUAWEI EXIF orientation0 is nonstandard; preserve current image-loader behavior and record actual input preparation.",
+    "No aligned clean pixel GT for real shadows/angles; clear photos are not registered pixel ground truth. No real PSNR/SSIM claim.",
+    "This audit performed no fresh full retranscription; actual transcripts were legacy-reviewed and newly retrieved byte-exact. p08 clear was visually viewed only as source/page/layout evidence."
+  ],
+  "runtime_IO_note": "The first git ls-tree --long triggered a failed implicit promisor fetch due missing blobs/DNS; no data obtained by that attempt. Subsequent local object inspection disabled lazy fetch/promisor. Source retrieval shown here was separately performed and recorded by root at fixed commit, without clone/pull/weights.",
+  "evidence": [
+    {
+      "path": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/shadow_removal/EXTENSION_STUDY.md",
+      "sha256": "fa6606095474646869b46940a102e7556a42eac8bcb4260d1428fa0d0591cad9"
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/shadow_removal/EXTENSION_RESULTS.md",
+      "sha256": "0b7e6970daade8555f7a0c7cfd95fa2334c21bed81b48ca839c09aeb5b76c4fa"
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/shadow_removal/README.md",
+      "sha256": "3c812a78702363c7d6f049ddff042ba00842a4dccd847b3e945f7acec64e565b"
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/shadow_removal/results/data/extension-inputs.json",
+      "sha256": "2e03b3290b12487f05130f7e1504d4c3484f339cbe731c4c9894d7b6eddb26e9"
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/shadow_removal/results/data/extension-frozen.json",
+      "sha256": "3d8b28495ea5244cffb17145e691e8886608a45dcc575ed3f3a10f357855c8f9"
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/deblurring/annotations/pilot.json",
+      "sha256": "1469f4c1e8271e6665e189384b55bcc3876b984b1dbe3018eac931f463bf961b"
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/deblurring/configs/pilot_calibration_provenance.json",
+      "sha256": "be0f8fbd05c254530efa4c3f8998da8eecb8ef29b0ed4d0102c17fdaf84ec7e5"
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/deblurring/STUDY.md",
+      "sha256": "86fd37fcb813b2b60e4a5c7969dc8a4afebf450785c9a479aab510981d8f2724"
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/geometry_correction/VALIDATION.md",
+      "sha256": "a3beaf26148328d48e4cf4fd49c778ec07f4611a9001a4aeba07e3ca3ae525bc"
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-numerical-20261119/manifest.json",
+      "sha256": "d7109ff5a70c5b5db87b63439d045e9e0e29848680d167d88c187202af40d16a"
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v7-raw-prefix-20261129/manifest.json",
+      "sha256": "faddab7dd805c9916cfdb606b432ffe9f9e9330ef1e93a7e12d875251351189b"
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/source-acquisition.json",
+      "sha256": "8990f77c578a39748af0c8f09d1c842278e7bf21b491c833c6cf80a8bc1c548c"
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/sources/shadow_capture_extension/collection.json",
+      "sha256": "ebe98d871ce51ee11f6322ce332a9002d64c19d7fe86357bb44d4d12a1745e55"
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/data/geometry_capture_pilot/manifest.json",
+      "sha256": "b7e3960221a58e8bdc12d5210fce6e15739071a2d630b4aa2993c1776918c942"
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/data/geometry_capture_pilot/manifest.main.json",
+      "sha256": "711a2268b7495abaf64aafb6a09d02299906ccbab018609ce4122ca58bd7a303"
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/data/geometry_capture_pilot/manifest.challenges.json",
+      "sha256": "256d8fbce8c3d0736cfadaa35e5095d1bbb204ba78fb9a6fb40385dfccf5b6fb"
+    }
+  ]
+}

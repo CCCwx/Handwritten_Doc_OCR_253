@@ -1,0 +1,45 @@
+Conservative in-crop mat / punch-hole cleanup, 2026-11-29
+
+Repo: /Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253
+Study: /Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129
+Restoration parent: /Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-study-20261128
+Direct comparison/cache parent: /Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v4-ownership-20261129
+
+Keep exact14 inputs/84branches/648slots, V4 detector/guides/orderedbboxes/crop
+shapes and pre-cleanup connected isolation. The new row_cleanup stage may ONLY
+turn existing nonwhite crop pixels white. No new source pixels, resampling,
+recropping, inpainting, reference/count/filename/manualROI/OCR inputs. Separate
+cleanup.json contains actual removal/reason RLE and image evidence/abstention.
+Zero/single rows keep the original crop. All refs, extras, empty/failed predictions
+remain scored, uncapped page CER/WER. QA windows are not algorithm inputs/inkGT.
+
+Choose an UNUSED NEW study directory; copy inputs/, configs/, synthetic/,
+manifest.json, config-provenance.json, input-review.json from direct parent.
+Copy parent evaluation/results.json to baseline-results.json, evaluation/run.json
+to historical-run.json and evaluation/ocr-cache.json to historical-ocr-cache.json.
+Update protocol.json with exact parent identities. From repo root:
+.venv/bin/python -m framework.combination_study --study NEW --reuse-restoration-from ORIGINAL --prepare-only
+.venv/bin/python -m framework.combination_cleanup_report --study NEW --contacts-only
+
+Run archived numerical sources in evaluation/frozen-source for exact replay.
+Review every changed pixel region and all14sixbranch contacts; check true edge
+letters, open O/dots/shorts and previous57/18/12/1066pixel protections. Preserve
+unscored rejected versions. IndependentPRE then freeze all numeric outputs,
+inputs, configs, models and imageQA before new OCR. No score-based retuning.
+.venv/bin/python -m framework.combination_study --study NEW --resume
+.venv/bin/python -m framework.combination_cleanup_report --study NEW
+
+Same pinned local8file TrOCR, greedy/batch8/max96/CPU4, identicalrecognizer code;
+cache3057 exact RGBshape/bytes only, with same model/settings. 11real,5overlap
+tilts,3medium,3semi separately:24micro summaries. 3seenpages, no heldout evidence.
+Semisynthetic G froze before addedshadow/blur; no mixedboundaryfinding claim.
+No clean pixelGT/realPSNR/SSIM. Restoration84float/PNG and154stagecontents are
+copied, timing inherited. extraction_elapsed_ms combines detection, base isolation, cleanup and overlay; it is not a separate cleanup timer or end-to-end latency. See replay/protocol/timing-scope-clarification.json for the pre-freeze reporting-label correction; no elapsed value changed.
+
+Known macOS cold-file reads can be avoided through a verified identical local
+input mirror and existing same-byte Transformers4.57.6 read cache; originalmodel
+path/environment stay unchanged. See io-mirror receipts and replay/runtime.
+V4baseline imageQA may read its previously verified local mirror with freshSHA
+against the immutable V4run map; audit explicitly distinguishes that from fresh
+Cloud reads. No model/package upgrade/download this round. Full reports are
+checked offline for links/images only, not browser-render validated. No git ops.

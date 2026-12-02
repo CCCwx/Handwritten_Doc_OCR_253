@@ -1,0 +1,33 @@
+{
+  "checked_utc": "2026-12-01T00:11:56.023869+00:00",
+  "phase": "before_final_OCR",
+  "review_scope": "Root actual-image review plus independent legacy/extension image-only reviewers; selected crops, not ground-truth ink certification",
+  "root_viewed_images": {
+    "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/geometry/writer1-p07-shadow-hard/detection-overlay.png": "d425b743d767144fef049e55fca89ba2a1614a1655a9b3719af3b890ec81be40",
+    "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/charles-g02-front/line-01.png": "bf9214ba805c8a1e1caadeb85f8a292fbec4a75e4d705b842e8e148a0d59a893",
+    "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/charles-g02-front/line-03.png": "08bd644dde31361cbc69e6b930be2db27362199a6cf23fbcdc33356cd0e47367",
+    "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/main-run-g02-front-I-contact.png": "3b30d24919299d3f2c9725ba061530db730f0af64805d4b7354b280ae5e8e2b9",
+    "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/main-run-g03-front-GS-all-lines-contact.png": "b3a49b0e0a134646cee9adc188897e880e7b67faa6e77cd67a8dd9ac4e8506b4",
+    "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v8/main-run-g03-strong-raw-before-current-contact.png": "95a60bc04c9c70e616cd345bc8513874053854055e7e3ea7e762f64d60c8389c",
+    "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p08-shadow-hard-dark/line-01.png": "3024316684d4b3f0d14cdfd7f86639a37ae135accb231aad9862d0e17c7210c4",
+    "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/gs/writer1-p08-shadow-hard-dark/line-01.png": "81ea6450711110ce7cc379b549cc07dde1bf7191e638a7182a68b55bf34c2202",
+    "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v8-20261130/evaluation/raw/writer1-p09-shadow-soft/line-01.png": "54b8bffeed57c6336857f4f96a5396d61441632b0deff718660e841882969f3e"
+  },
+  "observations": [
+    "p07 false shadow wedge is vetoed, retaining original frame; remaining real H unchanged.",
+    "g02 raw leading I retained; extra upper white margin kept for scoring.",
+    "g03 front GS eight actual text crops, no added ninth row; not all crop keys unchanged.",
+    "g03 strong raw newly exposes existing hole fragment at row4 after row3/4 ownership changes; no new text truncation found in aligned local review; G/GS unchanged.",
+    "p08 deep raw actual first line complete; GS actual first crop is paper/table false row.",
+    "p09 soft raw first crop still cuts The; actual eight-row count does not establish full coverage.",
+    "Extension reviewer completed p09 deep raw/GS/GB image review before OCR launch, eight body rows plus GS false top row; final written inventory still being assembled."
+  ],
+  "freeze_blocking": false,
+  "policy_changes_based_on_new_OCR": false,
+  "model_predictions_this_round_at_review": 0,
+  "limitations": [
+    "No independent corner or ink GT.",
+    "New grid rule can remove analysis support from writing touching confirmed rules.",
+    "Remaining false rows, blanks, holes, old raw perspective clipping and word ownership are retained."
+  ]
+}

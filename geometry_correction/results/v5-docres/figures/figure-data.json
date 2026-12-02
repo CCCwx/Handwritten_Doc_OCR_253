@@ -1,0 +1,330 @@
+{
+  "results_sha256": "b93422b2b5b0242d9d45bb747b5682cdc37be707c36dc1c9d776be806bb2ace8",
+  "metric": "Micro-averaged full-page normalized character edit rate; all detections retained",
+  "common_pixel_policy": "All4: shared SciPy cubic B-spline/white prepared renderer, frozen automatic detector, one-pass source-RGB native body sampling, frozen isolation/fallback and fixed TrOCR",
+  "canonical_role": "Upstream cv2 linear/black DocRes output is parity-only and is not shown or scored in these figures",
+  "all_captures_previously_seen": true,
+  "summary": [
+    {
+      "subset": "all11",
+      "geometry": "raw",
+      "captures": 11,
+      "char_errors": 1083,
+      "char_count": 4044,
+      "word_errors": 184,
+      "word_count": 726,
+      "cer": 0.2678041543026706,
+      "wer": 0.2534435261707989,
+      "reference_lines": 92,
+      "detected_lines": 101,
+      "usable_crops": 101,
+      "exact_count_captures": 7,
+      "failures": 0,
+      "fallback_captures": 3
+    },
+    {
+      "subset": "all11",
+      "geometry": "v1",
+      "captures": 11,
+      "char_errors": 1069,
+      "char_count": 4044,
+      "word_errors": 177,
+      "word_count": 726,
+      "cer": 0.2643422354104847,
+      "wer": 0.24380165289256198,
+      "reference_lines": 92,
+      "detected_lines": 100,
+      "usable_crops": 100,
+      "exact_count_captures": 8,
+      "failures": 0,
+      "fallback_captures": 2
+    },
+    {
+      "subset": "all11",
+      "geometry": "v2",
+      "captures": 11,
+      "char_errors": 81,
+      "char_count": 4044,
+      "word_errors": 42,
+      "word_count": 726,
+      "cer": 0.020029673590504452,
+      "wer": 0.05785123966942149,
+      "reference_lines": 92,
+      "detected_lines": 92,
+      "usable_crops": 92,
+      "exact_count_captures": 11,
+      "failures": 0,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "all11",
+      "geometry": "docres",
+      "captures": 11,
+      "char_errors": 172,
+      "char_count": 4044,
+      "word_errors": 61,
+      "word_count": 726,
+      "cer": 0.04253214638971316,
+      "wer": 0.08402203856749312,
+      "reference_lines": 92,
+      "detected_lines": 92,
+      "usable_crops": 92,
+      "exact_count_captures": 11,
+      "failures": 0,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "five_tilts",
+      "geometry": "raw",
+      "captures": 5,
+      "char_errors": 600,
+      "char_count": 1838,
+      "word_errors": 103,
+      "word_count": 328,
+      "cer": 0.3264417845484222,
+      "wer": 0.31402439024390244,
+      "reference_lines": 42,
+      "detected_lines": 44,
+      "usable_crops": 44,
+      "exact_count_captures": 4,
+      "failures": 0,
+      "fallback_captures": 1
+    },
+    {
+      "subset": "five_tilts",
+      "geometry": "v1",
+      "captures": 5,
+      "char_errors": 600,
+      "char_count": 1838,
+      "word_errors": 103,
+      "word_count": 328,
+      "cer": 0.3264417845484222,
+      "wer": 0.31402439024390244,
+      "reference_lines": 42,
+      "detected_lines": 44,
+      "usable_crops": 44,
+      "exact_count_captures": 4,
+      "failures": 0,
+      "fallback_captures": 1
+    },
+    {
+      "subset": "five_tilts",
+      "geometry": "v2",
+      "captures": 5,
+      "char_errors": 63,
+      "char_count": 1838,
+      "word_errors": 27,
+      "word_count": 328,
+      "cer": 0.03427638737758433,
+      "wer": 0.08231707317073171,
+      "reference_lines": 42,
+      "detected_lines": 42,
+      "usable_crops": 42,
+      "exact_count_captures": 5,
+      "failures": 0,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "five_tilts",
+      "geometry": "docres",
+      "captures": 5,
+      "char_errors": 144,
+      "char_count": 1838,
+      "word_errors": 45,
+      "word_count": 328,
+      "cer": 0.07834602829162132,
+      "wer": 0.13719512195121952,
+      "reference_lines": 42,
+      "detected_lines": 42,
+      "usable_crops": 42,
+      "exact_count_captures": 5,
+      "failures": 0,
+      "fallback_captures": 0
+    }
+  ],
+  "examples": {
+    "charles-g01-tilt-medium": {
+      "raw": {
+        "cer": 0.01891891891891892,
+        "char_errors": 7,
+        "char_count": 370,
+        "detected_line_count": 9,
+        "reference_line_count": 9,
+        "extraction_mode": "frozen_v3_isolation"
+      },
+      "v1": {
+        "cer": 0.01891891891891892,
+        "char_errors": 7,
+        "char_count": 370,
+        "detected_line_count": 9,
+        "reference_line_count": 9,
+        "extraction_mode": "frozen_v3_isolation"
+      },
+      "v2": {
+        "cer": 0.005405405405405406,
+        "char_errors": 2,
+        "char_count": 370,
+        "detected_line_count": 9,
+        "reference_line_count": 9,
+        "extraction_mode": "frozen_v3_isolation"
+      },
+      "docres": {
+        "cer": 0.005405405405405406,
+        "char_errors": 2,
+        "char_count": 370,
+        "detected_line_count": 9,
+        "reference_line_count": 9,
+        "extraction_mode": "frozen_v3_isolation"
+      }
+    },
+    "charles-g02-clear": {
+      "raw": {
+        "cer": 0.035326086956521736,
+        "char_errors": 13,
+        "char_count": 368,
+        "detected_line_count": 9,
+        "reference_line_count": 8,
+        "extraction_mode": "isolation_failed_bbox_all_rows"
+      },
+      "v1": {
+        "cer": 0.005434782608695652,
+        "char_errors": 2,
+        "char_count": 368,
+        "detected_line_count": 8,
+        "reference_line_count": 8,
+        "extraction_mode": "frozen_v3_isolation"
+      },
+      "v2": {
+        "cer": 0.005434782608695652,
+        "char_errors": 2,
+        "char_count": 368,
+        "detected_line_count": 8,
+        "reference_line_count": 8,
+        "extraction_mode": "frozen_v3_isolation"
+      },
+      "docres": {
+        "cer": 0.02717391304347826,
+        "char_errors": 10,
+        "char_count": 368,
+        "detected_line_count": 8,
+        "reference_line_count": 8,
+        "extraction_mode": "frozen_v3_isolation"
+      }
+    },
+    "charles-g03-tilt-strong": {
+      "raw": {
+        "cer": 0.09041095890410959,
+        "char_errors": 33,
+        "char_count": 365,
+        "detected_line_count": 8,
+        "reference_line_count": 8,
+        "extraction_mode": "frozen_v3_isolation"
+      },
+      "v1": {
+        "cer": 0.09041095890410959,
+        "char_errors": 33,
+        "char_count": 365,
+        "detected_line_count": 8,
+        "reference_line_count": 8,
+        "extraction_mode": "frozen_v3_isolation"
+      },
+      "v2": {
+        "cer": 0.07671232876712329,
+        "char_errors": 28,
+        "char_count": 365,
+        "detected_line_count": 8,
+        "reference_line_count": 8,
+        "extraction_mode": "frozen_v3_isolation"
+      },
+      "docres": {
+        "cer": 0.29041095890410956,
+        "char_errors": 106,
+        "char_count": 365,
+        "detected_line_count": 8,
+        "reference_line_count": 8,
+        "extraction_mode": "frozen_v3_isolation"
+      }
+    }
+  },
+  "source_image_sha256": {
+    "evaluation/raw/charles-g01-tilt-medium/common.png": "3f5ecfcc8d5b9558ac47bb0b4f38b9e2e9460546f07d0cf8e3781d6757c6b6bc",
+    "evaluation/v1/charles-g01-tilt-medium/common.png": "3f5ecfcc8d5b9558ac47bb0b4f38b9e2e9460546f07d0cf8e3781d6757c6b6bc",
+    "evaluation/v2/charles-g01-tilt-medium/common.png": "b2fd45b4f7aee1cda781e53af6078c6bd52e35b632e26d1442ff1bdcff12c025",
+    "evaluation/docres/charles-g01-tilt-medium/common.png": "02a6c87abda15bbb4d17c9e975811893facc498ad1976fa07158b04b93e691af",
+    "evaluation/raw/charles-g01-tilt-medium/line-08.png": "2d989884d869c4b0bde3dd0c97a5401871c023f8b5ed401acfa8c134ddfd3732",
+    "evaluation/v1/charles-g01-tilt-medium/line-08.png": "2d989884d869c4b0bde3dd0c97a5401871c023f8b5ed401acfa8c134ddfd3732",
+    "evaluation/v2/charles-g01-tilt-medium/line-08.png": "34b287168f0cf3860055439b5d325eabe8d4170fb60e0f65a2bc88a14436a577",
+    "evaluation/docres/charles-g01-tilt-medium/line-08.png": "78438d4d9f5e0c564e8325a6b6520a1c0bb33f3f8b91d4a07c109d27d6463f81",
+    "evaluation/raw/charles-g02-clear/common.png": "01be0dd87287efa5d4ddf21d93208efa91a61fe879d01c160b148448327a3cdf",
+    "evaluation/v2/charles-g02-clear/common.png": "f97d6feaaac1012cac8e6896382e53d8a8f40e25fc3a3e7de0b976a99c863851",
+    "evaluation/docres/charles-g02-clear/common.png": "43f598bd0d0e33efd5bf2cf1a5c0a010bbac8180a3d9d7c789c5b31577771951",
+    "evaluation/raw/charles-g02-clear/line-01.png": "018e378814f0ada0369a71c84a0d3e7c2d8e7d5af29e8143c543b6b08bc7932c",
+    "evaluation/v2/charles-g02-clear/line-01.png": "e01b66ff37eb5e59138c6647669a8b4b1f767458fcd5966b8c5481c2a9a32ec9",
+    "evaluation/docres/charles-g02-clear/line-01.png": "c69dc610d7eef47ee381b9e21992e932537586f9b6a295821bfa6eb459d49b5b",
+    "evaluation/raw/charles-g02-clear/line-02.png": "2c0aad43af7ea613c1b1f1399065d46ff3c657c7f910e21cdd3fc083522dab83",
+    "evaluation/v2/charles-g02-clear/line-02.png": "aeb6b09c6f5f64f8c34ae7d45d43d6d405b8952ab23e483d9d853cd80d1dfe07",
+    "evaluation/docres/charles-g02-clear/line-02.png": "8b3c8fc7692071d8bff9bbf7a24c8a89b5ee981167857375fa264f44cd6cf46e",
+    "evaluation/raw/charles-g02-clear/line-03.png": "2699b0bfd735d25e2d5e2d2997138c458a0a7e2212c902f9b94c5c745985169a",
+    "evaluation/v2/charles-g02-clear/line-03.png": "d9367756cacafdc9e13690aab94891f146705d34e26c30d73de2d2d27e449649",
+    "evaluation/docres/charles-g02-clear/line-03.png": "8204dd059b70778b68b6473622b9e470698cbad24853ba00169531bd9a62ec91",
+    "evaluation/v2/charles-g03-tilt-strong/common.png": "81d2fd3c76e4ea5a48d81549cfdac79053a650f6807dcb9ee3274dea081c9d96",
+    "evaluation/docres/charles-g03-tilt-strong/common.png": "f1b8823f086491ada55aa5b9a44b5bb6245d94f9188ab5ff19930c9adb3df2ce",
+    "evaluation/v2/charles-g03-tilt-strong/line-01.png": "df0a36d2d8955ad186af9ed0fa0da14dd39d4ebbd1aaf004e4dee9ab185c3bd5",
+    "evaluation/docres/charles-g03-tilt-strong/line-01.png": "fb0f245cf74742c23e2d19cf771ce2bd7d43ee9bf2a6d9b2482662016ecdc81e",
+    "evaluation/v2/charles-g03-tilt-strong/line-02.png": "4db337d2fa29aaafacaccfbef0d15132e2a044135582eab444f1ae292a77cc8f",
+    "evaluation/docres/charles-g03-tilt-strong/line-02.png": "c42b9a9a3d8ad70cdff24d066b6d2a2180059465703c06c9191eb3be208c631f",
+    "evaluation/v2/charles-g03-tilt-strong/line-03.png": "cd54a340a6d29bccc1d8f4bbeaaefb41cf57648a92ffa027b78f77b48941ecfc",
+    "evaluation/docres/charles-g03-tilt-strong/line-03.png": "b45184d46533d98804732df149c59de26ed06183c56a4d9eb60eb472fd146de4"
+  },
+  "field_parity_report_sha256": "51de755848cd72075fab0ebf58231f499506439caf52a7ff6447e151b2d6d102",
+  "g03strong_docres_field_review": {
+    "finite_fraction": 1.0,
+    "strict_source_center_support_fraction": 1.0,
+    "cell_negative_triangle_fraction": 0.005366223123024456,
+    "cell_near_zero_triangle_fraction": 0.005208057324503225,
+    "triangle_determinant_min": -0.0473875030875206,
+    "triangle_determinant_max": 0.6871556006371975,
+    "near_zero_threshold": 1e-06,
+    "geometry_policy": "Report cells/foreground separately; do not clip, smooth, replace or discard the field",
+    "output_mbd_positive_fraction": 0.9666682942708333,
+    "mbd_foreground_cells": 1184752,
+    "foreground_negative_triangle_fraction": 0.005472875335935284,
+    "foreground_near_zero_triangle_fraction": 0.003428565640741691,
+    "foreground_definition": "All four cell vertices map into positive predicted MBD mask via nearest; no GT mask"
+  },
+  "figures": {
+    "01-common-protocol-cer.png": {
+      "sha256": "3cbac52668dfb12eabe0861e600b0ad8fb0211c4855a6ba6d02a263af8896674",
+      "size_px": [
+        3780,
+        2310
+      ],
+      "dpi": 300
+    },
+    "02-g01-medium-common.png": {
+      "sha256": "ce91f21c614a74351193e61e1569bf272ea3332e839029400d508ce6849cb176",
+      "size_px": [
+        3900,
+        2550
+      ],
+      "dpi": 300
+    },
+    "03-g02-clear-framing-loss.png": {
+      "sha256": "fd7ea00f221aa8acfc93133a19dfce979eaba0f5f18cb95def1e6d60d238f67d",
+      "size_px": [
+        3900,
+        3150
+      ],
+      "dpi": 300
+    },
+    "04-g03-strong-fold.png": {
+      "sha256": "d8f87a008189e1ff69f9c52c805d0a61f9e2be82a835b864b410cec9004e932a",
+      "size_px": [
+        3900,
+        3210
+      ],
+      "dpi": 300
+    }
+  },
+  "pre_ocr_visual_qa_sha256": "4d424811410b07bf784b7406eb857771db3cdb74f544733566e1e5b6fd2bd29b"
+}

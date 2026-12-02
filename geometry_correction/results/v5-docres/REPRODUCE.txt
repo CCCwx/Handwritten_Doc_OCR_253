@@ -1,0 +1,87 @@
+DocRes Geometry V5 — local CPU replay (2026-11-28)
+
+Run commands from /Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253.
+Historical V1–V4 outputs must remain unchanged. Always choose a NEW study path.
+No clone, pull, full LFS fetch, new photo, training, or remote image upload is needed.
+
+CURRENT ASSETS (already installed and SHA-verified)
+external/DocRes:20 selected upstream files at d3e3a18c7c7ad10e4615ca2eb6a10f83128d8560
+weights/docres/docres.pkl:183260711B, SHA2561d6a89d754fe1e58ffd1865eab0ef3f03344798d39197b2d9a77ce4fbc8c02fd
+weights/mbd/mbd.pkl:712981585B, SHA2567c2dc15a6b0e613adf7c3a794891f44caef544b92c5898ac610ae689e9cd9085
+weights/trocr:existing8-file snapshot, unchanged; no redownload.
+Model source URLs/revisions:asset-specification.json, retrieval-records.json,
+weights/model_sources.json and geometry_correction/configs/docres_model_sources.json.
+Community mirror payloads are verified against recorded hashes. Equality to the
+upstream OneDrive payload bytes was not independently established.
+
+OPTIONAL SELECTIVE RETRIEVAL ON A MACHINE MISSING ASSETS
+Run assets-replay/retrieve_pinned_assets.py --stage /absolute/NEW-staging-folder
+using this report's script location. It reads assets-replay/assets.json, retrieves
+only20 selected source files plus2 checkpoints, checks checkpoint sizes/hashes,
+and refuses to overwrite existing staging targets. It never downloads TrOCR.
+Install the verified external/DocRes source subtree and weights/docres,weights/mbd
+into the corresponding repo paths after preserving any existing files. Keep the
+combined weights/model_sources.json; do not overwrite it with a two-model list.
+The original script's readiness-review docstring describes the historical review;
+this V5 experiment actually executed it after user authorization.
+
+ENVIRONMENT
+Python3.13.5; Torch2.9.1; NumPy2.1.3; SciPy1.15.3; scikit-image0.25.0;
+Pillow11.1.0; transformers4.57.6; jiwer4.0.0;
+opencv-python-headless4.11.0.86; einops0.8.1; torch threads4; CPU FP32.
+The last two packages were added to the repo-local .venv; existing Torch/NumPy
+were kept. pip check passed. No torchvision or legacy CUDA environment is needed.
+Full exact run/source/model metadata:evaluation/run.json and frozen-source/.
+
+PREPARE A NEW REPLAY STUDY (change NEW before executing)
+Use this shell-independent Python snippet, with existing-study and NEW absolute paths:
+
+from pathlib import Path
+import shutil
+existing = Path('/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-docres-study-20261128')
+new = Path('/absolute/path/geometry-docres-REPLAY-NEW')
+new.mkdir(parents=True, exist_ok=False)
+for directory in ('prepared', 'sources'):
+    shutil.copytree(existing/directory, new/directory)
+for filename in ('manifest.json', 'protocol.json', 'v4-historical-run.json',
+                 'historical-ocr-cache.json', 'v4-historical-results.json'):
+    shutil.copyfile(existing/filename, new/filename)
+
+Then run (replace NEW by that new directory):
+.venv/bin/python -m geometry_correction.docres_study --study NEW --prepare-only
+.venv/bin/python -m geometry_correction.docres_report --study NEW --contacts-only
+
+Inspect all44 common full frames and all native line crops before OCR; preserve
+all detections, failures, folds and full references. Freeze source/model/crop hashes.
+For strict reproduction the numerical source files must match this study's frozen
+snapshot; reusing a changed detector/adapter/sampler is a new experiment.
+
+.venv/bin/python -m geometry_correction.docres_study --study NEW --resume
+.venv/bin/python -m geometry_correction.docres_report --study NEW
+
+--resume validates frozen project code, DocRes weights, manifest, crop RGB keys,
+TrOCR source/model/settings and exact-RGB cache compatibility. Independent final
+verification additionally checks all upstream/grid/artifact hashes and recounts
+metrics. OCR can resume after interruption without regenerating prepared crops.
+All new predictions are saved to evaluation/ocr-cache.json; final44 records and
+8 micro-averaged summaries to evaluation/results.json. REPORT.html is offline.
+
+PROTOCOL
+ALL4 methods use backward XY fields and the same SciPy cubic B-spline/white RGB
+renderer, native-source pixel-center lift, frozen V4 full-frame proposals and V3
+line isolation. Canonical DocRes cv2 linear/black previews are parity/debug images
+only, not OCR input. H controls are re-rendered here; V4 scores are historical.
+Finite learned folds are preserved. Only invalid/out-of-domain/source positions
+are white. Full page joined metrics score ALL proposals against ALL references;
+no true row count/GT ROI/corner/text enters detection. No manual row selection.
+4044/1838 reference chars for all11/five tilts. All3 pages are seen development;
+11 captures are repeated views of25 distinct handwriting rows, not11 pages.
+
+CHECKS AND EVIDENCE
+193 tests passed in19.90s. Test log:test-results.txt.
+Pre-OCR proof:pre-ocr-verification.json. Final proof:verification.json when complete.
+Pinned CPU preprocessing/postprocessing parity (using cached network outputs):parity/.
+This does NOT establish CUDA-vs-CPU neural-output parity.
+Image QA deliberately retains learned framing loss (g02clear) and learned fold
+(g03strong), plus automatic first-word/background failures. Count agreement,
+finite grids and source support do not prove ink retention. No OCR-driven repair.

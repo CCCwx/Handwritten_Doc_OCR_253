@@ -1,0 +1,251 @@
+{
+  "figure": "figures/03-known-word-crops.png",
+  "figure_sha256": "1b848456c01cf26ddad2420550b3571ded0ab75d68da868d51c1eff327ae7f37",
+  "plan_sha256": "60a8712b77feda49cd32fe581f61b5507c10911de85452e1d6ac540bf04ac94b",
+  "qa_script_sha256": "7c44ba5faa9a7286021754503a132ab01527ef8920085870a56db611c6d762ff",
+  "selection_before_new_OCR": true,
+  "no_semantic_pixel_edits": true,
+  "resizing": "Paired crops use one common display scale; all source crops retained, no cropping/reconstruction.",
+  "cases": [
+    {
+      "sample_id": "charles-g01-tilt-strong",
+      "method": "gs",
+      "predeclared_diagnostic_window_xyxy": [
+        1034,
+        481,
+        1097,
+        514
+      ],
+      "old_detection_index": 5,
+      "new_detection_index": 5,
+      "old_crop_source": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-study-20261128/evaluation/gs/charles-g01-tilt-strong/line-06.png",
+      "old_crop_sha256": "308ec3a6ce69fab49d2a46936851871298c8810c2456464fedc218da73416850",
+      "new_crop_path": "evaluation/gs/charles-g01-tilt-strong/line-06.png",
+      "new_crop_sha256": "a8d64e5001fdd7411fa1e69f1412c7c3e5f34e53f3bd6259bb25e31ad7147e2b",
+      "old_bbox_xyxy": [
+        78,
+        445,
+        1055,
+        531
+      ],
+      "new_bbox_xyxy": [
+        78,
+        445,
+        1103,
+        531
+      ],
+      "old_contrast_support": {
+        "retained": 185,
+        "total": 773,
+        "fraction": 0.23932729624838292
+      },
+      "new_contrast_support": {
+        "retained": 773,
+        "total": 773,
+        "fraction": 1.0
+      },
+      "included_in_predeclared_figure": true,
+      "self_contained_old_crop_copy": "figures/source-crops/old/gs/charles-g01-tilt-strong/line-06.png"
+    },
+    {
+      "sample_id": "charles-g01-tilt-strong",
+      "method": "gsb",
+      "predeclared_diagnostic_window_xyxy": [
+        1034,
+        481,
+        1097,
+        514
+      ],
+      "old_detection_index": 5,
+      "new_detection_index": 5,
+      "old_crop_source": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-study-20261128/evaluation/gsb/charles-g01-tilt-strong/line-06.png",
+      "old_crop_sha256": "04717baa4dfa757600693eb66ee3301b38c5a2d58a0e359b4783df34752e09ab",
+      "new_crop_path": "evaluation/gsb/charles-g01-tilt-strong/line-06.png",
+      "new_crop_sha256": "abbe92ebf6dab32ad7a4b6e74d7b2f7332a460473772ddad43d98fd025c6d2e2",
+      "old_bbox_xyxy": [
+        78,
+        445,
+        1055,
+        531
+      ],
+      "new_bbox_xyxy": [
+        78,
+        445,
+        1102,
+        531
+      ],
+      "old_contrast_support": {
+        "retained": 176,
+        "total": 721,
+        "fraction": 0.24410540915395285
+      },
+      "new_contrast_support": {
+        "retained": 721,
+        "total": 721,
+        "fraction": 1.0
+      },
+      "included_in_predeclared_figure": true,
+      "self_contained_old_crop_copy": "figures/source-crops/old/gsb/charles-g01-tilt-strong/line-06.png"
+    },
+    {
+      "sample_id": "charles-g01-tilt-strong",
+      "method": "gbs",
+      "predeclared_diagnostic_window_xyxy": [
+        1034,
+        481,
+        1097,
+        514
+      ],
+      "old_detection_index": 5,
+      "new_detection_index": 5,
+      "old_crop_source": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-study-20261128/evaluation/gbs/charles-g01-tilt-strong/line-06.png",
+      "old_crop_sha256": "0fba9ff51c6437fefe781a45655cab34a312ce37e288d2bcfe925548161cd230",
+      "new_crop_path": "evaluation/gbs/charles-g01-tilt-strong/line-06.png",
+      "new_crop_sha256": "178ea9f10724a7ac4a9aaeafb09ccd3037729cc8c61bbe51f53605c69984d20a",
+      "old_bbox_xyxy": [
+        78,
+        445,
+        1055,
+        531
+      ],
+      "new_bbox_xyxy": [
+        78,
+        444,
+        1102,
+        531
+      ],
+      "old_contrast_support": {
+        "retained": 175,
+        "total": 724,
+        "fraction": 0.24171270718232044
+      },
+      "new_contrast_support": {
+        "retained": 724,
+        "total": 724,
+        "fraction": 1.0
+      },
+      "included_in_predeclared_figure": true,
+      "self_contained_old_crop_copy": "figures/source-crops/old/gbs/charles-g01-tilt-strong/line-06.png"
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium",
+      "method": "gb",
+      "predeclared_diagnostic_window_xyxy": [
+        26,
+        158,
+        61,
+        188
+      ],
+      "old_detection_index": 3,
+      "new_detection_index": 3,
+      "old_crop_source": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-study-20261128/evaluation/gb/charles-g02-tilt-medium/line-04.png",
+      "old_crop_sha256": "0c2d4b68bed18168c947554221a663f5a58d605c4d4933308f6d295862b7b0ea",
+      "new_crop_path": "evaluation/gb/charles-g02-tilt-medium/line-04.png",
+      "new_crop_sha256": "d8ee148f92b670c40c82260e0a8d02e7f98e51681cd277aadb3d747cc48189da",
+      "old_bbox_xyxy": [
+        100,
+        170,
+        568,
+        210
+      ],
+      "new_bbox_xyxy": [
+        0,
+        152,
+        568,
+        211
+      ],
+      "old_contrast_support": {
+        "retained": 0,
+        "total": 367,
+        "fraction": 0.0
+      },
+      "new_contrast_support": {
+        "retained": 367,
+        "total": 367,
+        "fraction": 1.0
+      },
+      "included_in_predeclared_figure": true,
+      "self_contained_old_crop_copy": "figures/source-crops/old/gb/charles-g02-tilt-medium/line-04.png"
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium",
+      "method": "gsb",
+      "predeclared_diagnostic_window_xyxy": [
+        26,
+        158,
+        61,
+        188
+      ],
+      "old_detection_index": 3,
+      "new_detection_index": 3,
+      "old_crop_source": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-study-20261128/evaluation/gsb/charles-g02-tilt-medium/line-04.png",
+      "old_crop_sha256": "6ccb8dc0d24b62823295a254ab0e05ce249b6d683c251df6d7d97086f282eaf4",
+      "new_crop_path": "evaluation/gsb/charles-g02-tilt-medium/line-04.png",
+      "new_crop_sha256": "b6cb72e7f16523a5d1ef92a528fa95dc83b436b6395e4fad5715a6ae4c429b1b",
+      "old_bbox_xyxy": [
+        100,
+        170,
+        568,
+        210
+      ],
+      "new_bbox_xyxy": [
+        0,
+        151,
+        568,
+        210
+      ],
+      "old_contrast_support": {
+        "retained": 0,
+        "total": 395,
+        "fraction": 0.0
+      },
+      "new_contrast_support": {
+        "retained": 395,
+        "total": 395,
+        "fraction": 1.0
+      },
+      "included_in_predeclared_figure": true,
+      "self_contained_old_crop_copy": "figures/source-crops/old/gsb/charles-g02-tilt-medium/line-04.png"
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium",
+      "method": "gbs",
+      "predeclared_diagnostic_window_xyxy": [
+        26,
+        158,
+        61,
+        188
+      ],
+      "old_detection_index": 3,
+      "new_detection_index": 3,
+      "old_crop_source": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-study-20261128/evaluation/gbs/charles-g02-tilt-medium/line-04.png",
+      "old_crop_sha256": "1ee8dabe57ca3cd16a6233ba9b899f41812cedc26cb25698c04c844d5785ceeb",
+      "new_crop_path": "evaluation/gbs/charles-g02-tilt-medium/line-04.png",
+      "new_crop_sha256": "750e7eb1b5dc454ad24814ce308e3237c8821e6a39d4021fea2476774dae4cca",
+      "old_bbox_xyxy": [
+        100,
+        170,
+        568,
+        210
+      ],
+      "new_bbox_xyxy": [
+        0,
+        142,
+        568,
+        210
+      ],
+      "old_contrast_support": {
+        "retained": 0,
+        "total": 398,
+        "fraction": 0.0
+      },
+      "new_contrast_support": {
+        "retained": 398,
+        "total": 398,
+        "fraction": 1.0
+      },
+      "included_in_predeclared_figure": true,
+      "self_contained_old_crop_copy": "figures/source-crops/old/gbs/charles-g02-tilt-medium/line-04.png"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "torch_threads": 4,
+  "CPU_dtype": "float32",
+  "captures": 11,
+  "model_init_ms": 1232.9574166797101,
+  "neural_and_canonical_ms": {
+    "median": 1678.6874579265714,
+    "mean": 1771.8262119980698,
+    "min": 1546.289916150272,
+    "max": 2548.5703330487013,
+    "all": [
+      2548.5703330487013,
+      1615.6405410729349,
+      1629.021749831736,
+      1678.6874579265714,
+      1596.8559999018908,
+      1546.289916150272,
+      1984.9594589322805,
+      1847.038459032774,
+      1721.0981249809265,
+      1642.830583266914,
+      1679.095707833767
+    ]
+  },
+  "stage_median_ms": {
+    "mask": 209.73008405417204,
+    "grid": 1470.8511671051383,
+    "remap": 5.416207946836948
+  },
+  "preparation_peak_rss_bytes": 2314354688,
+  "includes_OCR": false,
+  "timing_scope": "MBD+DocRes+canonicalcv2remap only; excludes common source sampling/detection/isolation. Initialization is cold instance, filesystem cache may already be warm."
+}

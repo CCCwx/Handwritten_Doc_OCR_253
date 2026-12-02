@@ -1,0 +1,1353 @@
+{
+  "status": "passed",
+  "checked_utc": "2026-11-30T03:49:59.343020+00:00",
+  "check_started_utc": "2026-11-30T03:49:51.453817+00:00",
+  "pre_OCR": false,
+  "no_models_or_project_numerical_modules_loaded": true,
+  "verification_scope": "Exact restoration/V5 detector/guide/base-isolation identity; unchanged base whitening plus independently replayed conditional OCR source slices, declared output-frame/shape changes, reason-mask/source evidence replay, crop RGB/source/white provenance, source/config/model/input freeze and independently recomputed CER/WER. Completeness of target ink is not certified; separate visual QA required.",
+  "target_ink_completeness_certified_by_this_audit": false,
+  "independent_verifier_sha256": "6f14f8b6bf337684013bd4ccd66fce83a4c1c467f88bc860bb959beaacfc98cc",
+  "independent_metric_oracle_sha256": "5093a0a0aedb730bd9e03c3837915af31316595727b386a3aa3d486cf0084d5e",
+  "before_inventory_sha256": "7c4745ea21b676cb56c1a4e3b51b5d812f7377dd336b223f168858804d9e4523",
+  "metadata_before_sha256": "ed2eed51116714864f0354e5f5728c35621209a3a3a412b90cfcd8fed4b4b8d0",
+  "protocol_sha256": "169a3cb1fb5c23f852c496c224cc12d304102fd1dfaa9d089d7670d7ba8afa91",
+  "records": 84,
+  "development_OCR_used_for_final_policy_selection": true,
+  "development_verification_sha256": "d35d3d24f34949090ce5c2bf23ca9225aa9b86d141372b664b4c64df7335412f",
+  "secondary_baseline_results_sha256": "93c7f1dbb43619207502c36b84582a099350bbf6765e185379c30c0a21a094b0",
+  "numerical_source_files": 54,
+  "model_files": 8,
+  "detected_slots_retained": 648,
+  "usable_crops": 648,
+  "pixel_proof_counts": {
+    "identical_parent_float_files": 84,
+    "identical_parent_PNG_files": 84,
+    "unchanged_primary_V5_detector_records_checked": 84,
+    "inherited_stage_records": 154,
+    "unchanged_processed_RGB_pixels": 108742400,
+    "original_proposer_candidates_reviewed": 657,
+    "background_candidates_rejected_with_image_evidence": 9,
+    "retained_candidates_exact_original_guides": 648,
+    "clipped_source_frame_components_rejected_as_extent_anchors": 107,
+    "clipped_analysis_ROI_components_rejected_as_extent_anchors": 7,
+    "small_unsupported_external_components_rejected_as_extent_anchors": 5,
+    "leading_extents_checked": 647,
+    "leading_extents_extended": 54,
+    "curve_isolation_records_checked": 78,
+    "strict_order_curve_columns_checked": 58006,
+    "strict_order_separator_columns_checked": 58006,
+    "seam_intersection_components_recorded": 67,
+    "whole_components_reassigned": 24,
+    "unreassigned_large_or_multirow_components_retained": 43,
+    "crop_files_checked": 648,
+    "crop_RGB_pixels_checked": 27834037,
+    "cleanup_records_checked": 84,
+    "cleanup_fixed_crop_slots_checked": 648,
+    "cleanup_rows_changed": 12,
+    "cleanup_crop_pixel_instances_whitened": 29779,
+    "cleanup_unique_source_positions_whitened": 29576,
+    "cleanup_reason_overlap_pixels": 0,
+    "cleanup_reason_crop_pixel_instances_outside_padded_paper": 24135,
+    "cleanup_reason_crop_pixel_instances_repeated_margin_punch_hole": 5644,
+    "declared_OCR_source_frames_replayed": 648,
+    "OCR_crop_frames_narrowed": 7,
+    "ownership_RLE_foreground_pixels_checked": 2975414,
+    "ownership_components_audited": 67,
+    "external_extent_anchors_with_glyph_scale_support_checked": 62,
+    "independently_replayed_geodesic_components": 1,
+    "uniquely_retained_split_foreground_pixels": 1066,
+    "sliced_source_grid_pixel_instances": 76801,
+    "sliced_remaining_nonwhite_pixel_instances": 17143
+  },
+  "baseline_consumed_read_location": {
+    "original_study": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129",
+    "actual_read_root": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3",
+    "secondary_raw_crop_study": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v4-ownership-20261129",
+    "secondary_raw_read_root": "/private/tmp/ece253-ownership-inference-20261129-acpt1j50",
+    "fresh_same_byte_consumed_files": 78,
+    "files": {
+      "evaluation/raw/charles-g01-clear/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/raw/charles-g01-clear/isolation.json",
+        "sha256": "4cb4a14938e16666d10c20599026fd17ac8912e31cbec3c3310c7403b80daef0",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/raw/charles-g01-clear/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/g/charles-g01-clear/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/g/charles-g01-clear/isolation.json",
+        "sha256": "3aeb8da9496c1044771eb03d0f1c9a0d8cb5eda64b8c9c5d3e1fb120bbda2941",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/g/charles-g01-clear/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gs/charles-g01-clear/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gs/charles-g01-clear/isolation.json",
+        "sha256": "65d21d4760a8818f09f345ff02e64a49be43a9aa0116e1650254f9c31a6ba6c4",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gs/charles-g01-clear/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gb/charles-g01-clear/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gb/charles-g01-clear/isolation.json",
+        "sha256": "fdaf00363e1179b11cf39e2eb7b519273218c7a12c3c99f4608090afd1867e92",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gb/charles-g01-clear/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gsb/charles-g01-clear/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gsb/charles-g01-clear/isolation.json",
+        "sha256": "5818577b5d6f76f82de250664fd92cbbd8ae45b1c76778ad7b47cec8f0821b90",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gsb/charles-g01-clear/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gbs/charles-g01-clear/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gbs/charles-g01-clear/isolation.json",
+        "sha256": "52d5bb56e495708dc24d4e7365b1408daa7e69b1569e73b584cc04e8208c8fb6",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gbs/charles-g01-clear/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/raw/charles-g01-front/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/raw/charles-g01-front/isolation.json",
+        "sha256": "ed22c7b7318940fc6398bf0610997664fdb2457cdfe2aacaa68175ac301ee546",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/raw/charles-g01-front/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/g/charles-g01-front/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/g/charles-g01-front/isolation.json",
+        "sha256": "ed22c7b7318940fc6398bf0610997664fdb2457cdfe2aacaa68175ac301ee546",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/g/charles-g01-front/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gs/charles-g01-front/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gs/charles-g01-front/isolation.json",
+        "sha256": "c338afeb85d57fabf5804d10515af5655e7d18bc8b9ef4acad050315f2d10be6",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gs/charles-g01-front/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gb/charles-g01-front/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gb/charles-g01-front/isolation.json",
+        "sha256": "9e22503a59d2643c3ea7953788918edfa12e6872db4e8adaf6ad0c3d23765f3e",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gb/charles-g01-front/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gsb/charles-g01-front/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gsb/charles-g01-front/isolation.json",
+        "sha256": "4c058340003813f04d45e56cc978edcbdbf9e395c87e20fd4732091c31c38cde",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gsb/charles-g01-front/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gbs/charles-g01-front/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gbs/charles-g01-front/isolation.json",
+        "sha256": "b8d747aaa2706b130989d24911f104a959f07d40aa1cb74eb737060644ebc0f0",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gbs/charles-g01-front/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/raw/charles-g01-tilt-medium/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/raw/charles-g01-tilt-medium/isolation.json",
+        "sha256": "2803a6d518dec6297c277c6a02dce2a34da300cadcaf613cd918a44fc0827ae5",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/raw/charles-g01-tilt-medium/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/g/charles-g01-tilt-medium/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/g/charles-g01-tilt-medium/isolation.json",
+        "sha256": "522c93671a4714a24b0868495f5fe9049b67feef5acc78ac29516944cecfd36b",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/g/charles-g01-tilt-medium/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gs/charles-g01-tilt-medium/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gs/charles-g01-tilt-medium/isolation.json",
+        "sha256": "6dfd30be26ae622f0c11bfe3a9c2982355fa6270a7112eac09360263885ab46e",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gs/charles-g01-tilt-medium/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gb/charles-g01-tilt-medium/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gb/charles-g01-tilt-medium/isolation.json",
+        "sha256": "6733c596b8028aa01a21324c5a8d4818e98d7e5f2e2c7a3acf49787bd3627453",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gb/charles-g01-tilt-medium/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gsb/charles-g01-tilt-medium/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gsb/charles-g01-tilt-medium/isolation.json",
+        "sha256": "8c958dca1c04ac8ca6b5899607117f9e0ec69cd7ab915e913626fee6c67b7f71",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gsb/charles-g01-tilt-medium/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gbs/charles-g01-tilt-medium/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gbs/charles-g01-tilt-medium/isolation.json",
+        "sha256": "b54308215506bcbc20fda8c51298b2ff8402e0fb08981473d0151ddc61af335a",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gbs/charles-g01-tilt-medium/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/raw/charles-g01-tilt-strong/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/raw/charles-g01-tilt-strong/isolation.json",
+        "sha256": "f4b3c6e0571ba870178797ecb4b9b049748da8522325be24312d06b6ba01521e",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/raw/charles-g01-tilt-strong/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/g/charles-g01-tilt-strong/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/g/charles-g01-tilt-strong/isolation.json",
+        "sha256": "7be969116d3d46d2741ff32e79f9e788482f10b8ab33325e96e8755ecaf2cb84",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/g/charles-g01-tilt-strong/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gs/charles-g01-tilt-strong/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gs/charles-g01-tilt-strong/isolation.json",
+        "sha256": "bae2a1c6ed21be161da66ce3edfeda4337994c8dc35c959d79f2d541aa040016",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gs/charles-g01-tilt-strong/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gb/charles-g01-tilt-strong/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gb/charles-g01-tilt-strong/isolation.json",
+        "sha256": "34f076cbbb6c4b715ecb5d2785119f5fa3ccc0b5ce12c5badefb3258c5eaf3c4",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gb/charles-g01-tilt-strong/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gsb/charles-g01-tilt-strong/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gsb/charles-g01-tilt-strong/isolation.json",
+        "sha256": "d22cccdc05a7a68107d326fe1426d006b4bd9fef65e0d6ee54fa3b1fb2506a17",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gsb/charles-g01-tilt-strong/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gbs/charles-g01-tilt-strong/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gbs/charles-g01-tilt-strong/isolation.json",
+        "sha256": "c2193bfef25b806d665d5d477acc253b72996e9ce774b0db66d12a704e1acaa6",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gbs/charles-g01-tilt-strong/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/raw/charles-g02-clear/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/raw/charles-g02-clear/isolation.json",
+        "sha256": "bbfe8cd9727aa283b8dc2d720425b2730e81708cb677faf61de51686c07fbff9",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/raw/charles-g02-clear/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/g/charles-g02-clear/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/g/charles-g02-clear/isolation.json",
+        "sha256": "9c387575a486b5dabedbe19fa1f306874a6453a9240f88c63be4a1273ff3b7ed",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/g/charles-g02-clear/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gs/charles-g02-clear/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gs/charles-g02-clear/isolation.json",
+        "sha256": "07b44343a55e66523c94d425cbdbc4b1b4fe9468fc1d8680799a86e6efd51218",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gs/charles-g02-clear/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gb/charles-g02-clear/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gb/charles-g02-clear/isolation.json",
+        "sha256": "b1bc14cec5c2d6e3f5d27de12a13721193514b84b178a955c1bc6fd0d2834b34",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gb/charles-g02-clear/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gsb/charles-g02-clear/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gsb/charles-g02-clear/isolation.json",
+        "sha256": "c3887caa808627119394084a07abc0b236745632f32478e0ac6a940b3c0b9ba8",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gsb/charles-g02-clear/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gbs/charles-g02-clear/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gbs/charles-g02-clear/isolation.json",
+        "sha256": "c4526965a7676a33592315fbb85f00f492ae2507eb6371350bc5a1efd120deee",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gbs/charles-g02-clear/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/raw/charles-g02-front/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/raw/charles-g02-front/isolation.json",
+        "sha256": "576f6e8ed501ed8b1d23c208d71c5f0bdb0ae27b74fea030e46815ecc86b4649",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/raw/charles-g02-front/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/g/charles-g02-front/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/g/charles-g02-front/isolation.json",
+        "sha256": "936837ff9fdb60db8ff26072d8c573d00f317df7ec76927f1ddc5d4c72a194d0",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/g/charles-g02-front/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gs/charles-g02-front/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gs/charles-g02-front/isolation.json",
+        "sha256": "179be8343ceb270d5b57c45ef694a153eb222c47ab7c94e200e80e5736af658b",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gs/charles-g02-front/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gb/charles-g02-front/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gb/charles-g02-front/isolation.json",
+        "sha256": "1a58c2cb9a43d346bfd0fdaf8895250dbdee2a7d5c9c3b4c74a888870b403da3",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gb/charles-g02-front/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gsb/charles-g02-front/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gsb/charles-g02-front/isolation.json",
+        "sha256": "364c7a2ff244be9be526f7615014efb901e47fd0ac35423f411040ea847e59fb",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gsb/charles-g02-front/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gbs/charles-g02-front/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gbs/charles-g02-front/isolation.json",
+        "sha256": "21726951ae27bcbcd78966d29b0b66102409f4ad10f152e4853d558b00ef9f0d",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gbs/charles-g02-front/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/raw/charles-g02-tilt-medium/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/raw/charles-g02-tilt-medium/isolation.json",
+        "sha256": "870028e6ed7c2d18d2ca8a18234621ba0dd81335a8f1691548ae6548c9d4c3a1",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/raw/charles-g02-tilt-medium/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/g/charles-g02-tilt-medium/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/g/charles-g02-tilt-medium/isolation.json",
+        "sha256": "cbdee425dd50d2018e674a46f88e3843b4bc161178f1e39031d645b764f5bd48",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/g/charles-g02-tilt-medium/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gs/charles-g02-tilt-medium/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gs/charles-g02-tilt-medium/isolation.json",
+        "sha256": "dc253e7444acc256e2f0c3da743ff5743be9e8587f558e41c5889b28e19ab141",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gs/charles-g02-tilt-medium/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gb/charles-g02-tilt-medium/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gb/charles-g02-tilt-medium/isolation.json",
+        "sha256": "f39bf964681f84266a9ea154bdd8b5e3c02ffbaef86a24540034f93b646e29fb",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gb/charles-g02-tilt-medium/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gsb/charles-g02-tilt-medium/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gsb/charles-g02-tilt-medium/isolation.json",
+        "sha256": "c954a89f587d02c778d2d0da92d589219324ab62787119ddd5d03ac204bdd62b",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gsb/charles-g02-tilt-medium/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gbs/charles-g02-tilt-medium/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gbs/charles-g02-tilt-medium/isolation.json",
+        "sha256": "18373994e0753cfd832dd88d6dfceb7b0eb7741cf5b934deff685a78d4c700e5",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gbs/charles-g02-tilt-medium/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/raw/charles-g03-clear/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/raw/charles-g03-clear/isolation.json",
+        "sha256": "76b15b22eebc46b11df449fd6ea4d8beb409f26161dac68b91f1687dc100e3bf",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/raw/charles-g03-clear/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/g/charles-g03-clear/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/g/charles-g03-clear/isolation.json",
+        "sha256": "76b15b22eebc46b11df449fd6ea4d8beb409f26161dac68b91f1687dc100e3bf",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/g/charles-g03-clear/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gs/charles-g03-clear/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gs/charles-g03-clear/isolation.json",
+        "sha256": "5a6302d992e04a19fba244f92af63639ab8645c1ba9e50c111d3e572ba13ace9",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gs/charles-g03-clear/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gb/charles-g03-clear/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gb/charles-g03-clear/isolation.json",
+        "sha256": "e235ddc48c590eed8b5d2cf3c69397ce35c495b95bda2719510cee128f79d15d",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gb/charles-g03-clear/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gsb/charles-g03-clear/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gsb/charles-g03-clear/isolation.json",
+        "sha256": "e3ea84fc45dd8f4241d014477e64df217fdf1b18936d01c9b997ae9f34389442",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gsb/charles-g03-clear/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gbs/charles-g03-clear/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gbs/charles-g03-clear/isolation.json",
+        "sha256": "c933d2267b817331f7d9844f8e9ee4a04a64307701c00bfc79529588b646fbe0",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gbs/charles-g03-clear/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/raw/charles-g03-front/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/raw/charles-g03-front/isolation.json",
+        "sha256": "c09bca0bd79be76ef20ffcc22af2c82e582f6fca20f8fa73df6c48c4e8827c71",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/raw/charles-g03-front/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/g/charles-g03-front/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/g/charles-g03-front/isolation.json",
+        "sha256": "c09bca0bd79be76ef20ffcc22af2c82e582f6fca20f8fa73df6c48c4e8827c71",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/g/charles-g03-front/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gs/charles-g03-front/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gs/charles-g03-front/isolation.json",
+        "sha256": "a073a8d44d507b6b8c29d73bc4581439acab1642ca9043d354d5af0066b96bb0",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gs/charles-g03-front/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gb/charles-g03-front/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gb/charles-g03-front/isolation.json",
+        "sha256": "e4fe119ff7c139cb2a80ef59ea83cbca0864b0244647146bfde956ab2c03bcaa",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gb/charles-g03-front/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gsb/charles-g03-front/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gsb/charles-g03-front/isolation.json",
+        "sha256": "363476df78ad82b939e1bd231f5f974db3ee76510a98ecff7150351791f4f15a",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gsb/charles-g03-front/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gbs/charles-g03-front/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gbs/charles-g03-front/isolation.json",
+        "sha256": "cd9399470adb0ba50f62618096dcff0ada4da6f37ae44928346615b6800997c0",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gbs/charles-g03-front/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/raw/charles-g03-tilt-medium/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/raw/charles-g03-tilt-medium/isolation.json",
+        "sha256": "c5a8745ddaba36a407a2a412a6c4075c30c5714cb9f938eecc7b23f77c0469dc",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/raw/charles-g03-tilt-medium/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/g/charles-g03-tilt-medium/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/g/charles-g03-tilt-medium/isolation.json",
+        "sha256": "078b8fdea93d8331cfd2014afe83569b68606770c8b4fd57dfa931321b49c6a1",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/g/charles-g03-tilt-medium/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gs/charles-g03-tilt-medium/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gs/charles-g03-tilt-medium/isolation.json",
+        "sha256": "b9afc24dfd8a90d5e9403d013618940b5c3f03acfa5a3042e5e2c61d4f32100f",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gs/charles-g03-tilt-medium/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gb/charles-g03-tilt-medium/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gb/charles-g03-tilt-medium/isolation.json",
+        "sha256": "c3e8a081ae7bf99a0d96334691eaf18f179738077d34fadf991d149cb9936052",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gb/charles-g03-tilt-medium/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gsb/charles-g03-tilt-medium/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gsb/charles-g03-tilt-medium/isolation.json",
+        "sha256": "c1199e5f3d54e2c9ea84be4bd69841593b057de68e2df0b67dbd9cc4f182e47a",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gsb/charles-g03-tilt-medium/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gbs/charles-g03-tilt-medium/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gbs/charles-g03-tilt-medium/isolation.json",
+        "sha256": "133037662e50ba3398ba3e7960c57eeda5a8342a74c76889aac8b4f64f3a8de6",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gbs/charles-g03-tilt-medium/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/raw/charles-g03-tilt-strong/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/raw/charles-g03-tilt-strong/isolation.json",
+        "sha256": "e79a7a787cdbf4f2eed7bae2ae08b97a3c722e64c1e81c927688f5dee46aec3d",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/raw/charles-g03-tilt-strong/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/g/charles-g03-tilt-strong/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/g/charles-g03-tilt-strong/isolation.json",
+        "sha256": "233caae479c8e6804f0548a02d5667c3eb9388d93773823a621c0a4b2c7df0e3",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/g/charles-g03-tilt-strong/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gs/charles-g03-tilt-strong/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gs/charles-g03-tilt-strong/isolation.json",
+        "sha256": "44998b98b984042a62b92f092ca166ef3965c65ad51f1c8e4b09ff4a31d9f0e1",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gs/charles-g03-tilt-strong/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gb/charles-g03-tilt-strong/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gb/charles-g03-tilt-strong/isolation.json",
+        "sha256": "61c26ee8f173d333880e8542437cca7d9e28ca9110e5a57b03df4eb43b81543e",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gb/charles-g03-tilt-strong/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gsb/charles-g03-tilt-strong/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gsb/charles-g03-tilt-strong/isolation.json",
+        "sha256": "add631b7842ef0794b3f56b5e221601bbc3293315c9a64e64138daa98a4c8273",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gsb/charles-g03-tilt-strong/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gbs/charles-g03-tilt-strong/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gbs/charles-g03-tilt-strong/isolation.json",
+        "sha256": "628275a2bf5badad26c95932f46291854373f2888cb461ad0e56b6d7c254eaa2",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gbs/charles-g03-tilt-strong/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/raw/charles-g01-tilt-medium-added-mixed/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/raw/charles-g01-tilt-medium-added-mixed/isolation.json",
+        "sha256": "c6431e57e1dd63ae25df28306fa8cd5d95d879d28fd782b12d4f6d08c13b1cf0",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/raw/charles-g01-tilt-medium-added-mixed/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/g/charles-g01-tilt-medium-added-mixed/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/g/charles-g01-tilt-medium-added-mixed/isolation.json",
+        "sha256": "b2d2e1b14a3220e4c2f75e592c9d1984035c587e0bb0c80adb778e0d759ac68a",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/g/charles-g01-tilt-medium-added-mixed/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gs/charles-g01-tilt-medium-added-mixed/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gs/charles-g01-tilt-medium-added-mixed/isolation.json",
+        "sha256": "49d5b9500e0f5319711bebafd71dae24f2f8bf7f3a0be0f4d026a92aad18d633",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gs/charles-g01-tilt-medium-added-mixed/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gb/charles-g01-tilt-medium-added-mixed/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gb/charles-g01-tilt-medium-added-mixed/isolation.json",
+        "sha256": "0317ab24f9d31938263265e45a62b4a602df59eaac3d71e8163cc91656bc97cd",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gb/charles-g01-tilt-medium-added-mixed/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gsb/charles-g01-tilt-medium-added-mixed/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gsb/charles-g01-tilt-medium-added-mixed/isolation.json",
+        "sha256": "2c48d96167f3dd3ae123279e247e3cf918d85fef49a76c7253ff4a1caeacacfe",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gsb/charles-g01-tilt-medium-added-mixed/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gbs/charles-g01-tilt-medium-added-mixed/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gbs/charles-g01-tilt-medium-added-mixed/isolation.json",
+        "sha256": "b66890f853139f8b4cc25ab5b8bfce90a1390a6998852221cc1b1e96d602ed0d",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gbs/charles-g01-tilt-medium-added-mixed/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gs/charles-g02-tilt-medium-added-mixed/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gs/charles-g02-tilt-medium-added-mixed/isolation.json",
+        "sha256": "b6e0d9855c019101ce092ce2654890886c2a32d57d067d41506aef455f6195a2",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gs/charles-g02-tilt-medium-added-mixed/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gsb/charles-g02-tilt-medium-added-mixed/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gsb/charles-g02-tilt-medium-added-mixed/isolation.json",
+        "sha256": "352128b03b323b3cc244dba48e50cc4f99a2a905236f9796e19eb47a7aa81823",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gsb/charles-g02-tilt-medium-added-mixed/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gbs/charles-g02-tilt-medium-added-mixed/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gbs/charles-g02-tilt-medium-added-mixed/isolation.json",
+        "sha256": "4f9476530b6d1194bb15df926ea2d6ff506aa4d7818908b8d7289740e27205a3",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gbs/charles-g02-tilt-medium-added-mixed/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gs/charles-g03-tilt-medium-added-mixed/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gs/charles-g03-tilt-medium-added-mixed/isolation.json",
+        "sha256": "97e2c5301c3f441382508c92df5f91b5a1f8b68f852776a197e09a2f5fbd76f9",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gs/charles-g03-tilt-medium-added-mixed/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gsb/charles-g03-tilt-medium-added-mixed/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gsb/charles-g03-tilt-medium-added-mixed/isolation.json",
+        "sha256": "486df8fd1bce73c4f0137fa1e58e3d87e38364adda77c175521821f2bd48e382",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gsb/charles-g03-tilt-medium-added-mixed/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      },
+      "evaluation/gbs/charles-g03-tilt-medium-added-mixed/isolation.json": {
+        "actual_read_path": "/private/tmp/ece253-cleanrows-inference-20261129-dk320sv3/evaluation/gbs/charles-g03-tilt-medium-added-mixed/isolation.json",
+        "sha256": "3b5e2572f981cd3acae8c102e2ceddaa53fb31c13cd3752293d8c569a265f9e2",
+        "original_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v5-cleanrows-20261129/evaluation/gbs/charles-g03-tilt-medium-added-mixed/isolation.json",
+        "original_metadata_attestation": {
+          "category": "baseline_isolation_consumed_via_identical_TMP",
+          "metadata_unchanged": true,
+          "SHA_freshly_verified_on_drift": false
+        }
+      }
+    },
+    "scope": "Baseline crops/isolation read freshly from the prior independently verified exact-byte local mirror; original Cloud file identity uses prior SHA plus unchanged size/mtime/inode, with fresh original SHA on drift. No claim to reread stable original Cloud PNG bytes."
+  },
+  "PRIMARY_original_prior_attestation": {
+    "scope": "Original PRIMARY archived sources and original processed float/PNG/crop/isolation files; baseline crops/isolation are freshly consumed from their exact-byte local mirror. Prior passed SHA plus exact before size/mtime/inode; any metadata drift freshly SHA-verified. Critical PRIMARY manifest/run/plan/results/cache/start/verification JSON, consumed V1/new image files, current/new archived sources, models/configs/inputs are freshly hashed.",
+    "files": 300,
+    "categories": {
+      "archived_numerical_source": 54,
+      "processed_PNG": 84,
+      "processed_float": 84,
+      "baseline_isolation_consumed_via_identical_TMP": 78
+    },
+    "unchanged_metadata": 300,
+    "metadata_drift_freshly_SHA_verified": []
+  },
+  "record_status_counts": {
+    "ok": 79,
+    "no_lines": 5
+  },
+  "extraction_mode_counts": {
+    "automatic_curve_multicore_graph_ownership_v2": 78,
+    "single_detection_bbox": 1,
+    "no_rows": 5
+  },
+  "historical_preservation": {
+    "previous_output_files": 15176,
+    "original_photos": 22,
+    "unchanged_metadata": 15188,
+    "changed_metadata_SHA_identical": [
+      "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v4-ownership-20261129/evaluation/raw/charles-g01-tilt-medium/processed.png",
+      "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v4-ownership-20261129/evaluation/raw/charles-g03-clear/processed.png",
+      "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v4-ownership-20261129/evaluation/raw/charles-g03-tilt-strong/processed.png",
+      "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v4-ownership-20261129/evaluation/gb/charles-g01-tilt-medium/processed.png",
+      "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v4-ownership-20261129/evaluation/gsb/charles-g01-tilt-medium/processed.png",
+      "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v4-ownership-20261129/evaluation/gsb/charles-g02-clear/processed.png",
+      "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v4-ownership-20261129/evaluation/gs/charles-g03-tilt-medium/processed.png",
+      "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v4-ownership-20261129/evaluation/gs/charles-g02-tilt-medium-added-mixed/processed.png",
+      "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v4-ownership-20261129/evaluation/gbs/charles-g02-front/processed.png",
+      "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v4-ownership-20261129/evaluation/gbs/charles-g01-front/processed.png"
+    ],
+    "scope": "Previously attested hashes plus unchanged size/mtime/inode. Changed metadata triggers fresh SHA; no claim to re-read all unused cold historical images."
+  },
+  "TrOCR_metadata_present_at_check": true,
+  "TrOCR_results_present_at_check": true,
+  "OCR_cache_present_at_check": true,
+  "reference_denominators": {
+    "real_all11": [
+      11,
+      4044,
+      726,
+      92
+    ],
+    "real_five_tilts": [
+      5,
+      1838,
+      328,
+      42
+    ],
+    "real_medium3": [
+      3,
+      1103,
+      199,
+      25
+    ],
+    "synthetic_mixed3": [
+      3,
+      1103,
+      199,
+      25
+    ]
+  },
+  "limits": "Fourteen already seen inputs from only three physical pages; all six branches, real and mixed groups separate, full references and extra/missing predictions retained. OCR-informed development on these same inputs; no restoration rerun or fresh heldout evaluation.",
+  "diagnostic_matching_final_redecoded_keys": 7,
+  "execution_location_proof": {
+    "files": 1470,
+    "crop_files": 648,
+    "symlinks": 0,
+    "byte_identical_runtime_resources": 2240,
+    "historical_cache_entries": 3069,
+    "new_predictions": 7,
+    "process_starts": 1,
+    "model_path_unchanged": true,
+    "receipt_sha256": "4d54f3c2c168d6de27be5a36fadf07554e96c8c1eb14302c7664d6cd369d0c32",
+    "completion_sha256": "6e71acdf44b1365c4b3a6c68064728b3edb48b7a2dd474a230f1587e1377e358",
+    "scope": "FreshSHA of all immutable temp/original consumed files, exact input crop SHA, same-byte runtime resources, original model path and output-copy byte equality; crop RGB decode read from local identical mirror."
+  },
+  "summary": [
+    {
+      "subset": "real_all11",
+      "method": "raw",
+      "captures": 11,
+      "char_errors": 129,
+      "char_count": 4044,
+      "word_errors": 52,
+      "word_count": 726,
+      "cer": 0.031899109792284865,
+      "wer": 0.07162534435261708,
+      "reference_lines": 92,
+      "detected_lines": 92,
+      "usable_crops": 92,
+      "exact_count_captures": 11,
+      "failures": 0,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "real_all11",
+      "method": "g",
+      "captures": 11,
+      "char_errors": 37,
+      "char_count": 4044,
+      "word_errors": 22,
+      "word_count": 726,
+      "cer": 0.009149357072205737,
+      "wer": 0.030303030303030304,
+      "reference_lines": 92,
+      "detected_lines": 92,
+      "usable_crops": 92,
+      "exact_count_captures": 11,
+      "failures": 0,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "real_all11",
+      "method": "gs",
+      "captures": 11,
+      "char_errors": 34,
+      "char_count": 4044,
+      "word_errors": 23,
+      "word_count": 726,
+      "cer": 0.008407517309594461,
+      "wer": 0.03168044077134986,
+      "reference_lines": 92,
+      "detected_lines": 92,
+      "usable_crops": 92,
+      "exact_count_captures": 11,
+      "failures": 0,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "real_all11",
+      "method": "gb",
+      "captures": 11,
+      "char_errors": 38,
+      "char_count": 4044,
+      "word_errors": 24,
+      "word_count": 726,
+      "cer": 0.009396636993076163,
+      "wer": 0.03305785123966942,
+      "reference_lines": 92,
+      "detected_lines": 92,
+      "usable_crops": 92,
+      "exact_count_captures": 11,
+      "failures": 0,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "real_all11",
+      "method": "gsb",
+      "captures": 11,
+      "char_errors": 39,
+      "char_count": 4044,
+      "word_errors": 23,
+      "word_count": 726,
+      "cer": 0.009643916913946587,
+      "wer": 0.03168044077134986,
+      "reference_lines": 92,
+      "detected_lines": 92,
+      "usable_crops": 92,
+      "exact_count_captures": 11,
+      "failures": 0,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "real_all11",
+      "method": "gbs",
+      "captures": 11,
+      "char_errors": 39,
+      "char_count": 4044,
+      "word_errors": 23,
+      "word_count": 726,
+      "cer": 0.009643916913946587,
+      "wer": 0.03168044077134986,
+      "reference_lines": 92,
+      "detected_lines": 92,
+      "usable_crops": 92,
+      "exact_count_captures": 11,
+      "failures": 0,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "real_five_tilts",
+      "method": "raw",
+      "captures": 5,
+      "char_errors": 114,
+      "char_count": 1838,
+      "word_errors": 41,
+      "word_count": 328,
+      "cer": 0.062023939064200215,
+      "wer": 0.125,
+      "reference_lines": 42,
+      "detected_lines": 42,
+      "usable_crops": 42,
+      "exact_count_captures": 5,
+      "failures": 0,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "real_five_tilts",
+      "method": "g",
+      "captures": 5,
+      "char_errors": 22,
+      "char_count": 1838,
+      "word_errors": 10,
+      "word_count": 328,
+      "cer": 0.011969532100108813,
+      "wer": 0.03048780487804878,
+      "reference_lines": 42,
+      "detected_lines": 42,
+      "usable_crops": 42,
+      "exact_count_captures": 5,
+      "failures": 0,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "real_five_tilts",
+      "method": "gs",
+      "captures": 5,
+      "char_errors": 17,
+      "char_count": 1838,
+      "word_errors": 11,
+      "word_count": 328,
+      "cer": 0.009249183895538629,
+      "wer": 0.03353658536585366,
+      "reference_lines": 42,
+      "detected_lines": 42,
+      "usable_crops": 42,
+      "exact_count_captures": 5,
+      "failures": 0,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "real_five_tilts",
+      "method": "gb",
+      "captures": 5,
+      "char_errors": 21,
+      "char_count": 1838,
+      "word_errors": 11,
+      "word_count": 328,
+      "cer": 0.011425462459194777,
+      "wer": 0.03353658536585366,
+      "reference_lines": 42,
+      "detected_lines": 42,
+      "usable_crops": 42,
+      "exact_count_captures": 5,
+      "failures": 0,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "real_five_tilts",
+      "method": "gsb",
+      "captures": 5,
+      "char_errors": 24,
+      "char_count": 1838,
+      "word_errors": 13,
+      "word_count": 328,
+      "cer": 0.013057671381936888,
+      "wer": 0.039634146341463415,
+      "reference_lines": 42,
+      "detected_lines": 42,
+      "usable_crops": 42,
+      "exact_count_captures": 5,
+      "failures": 0,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "real_five_tilts",
+      "method": "gbs",
+      "captures": 5,
+      "char_errors": 21,
+      "char_count": 1838,
+      "word_errors": 12,
+      "word_count": 328,
+      "cer": 0.011425462459194777,
+      "wer": 0.036585365853658534,
+      "reference_lines": 42,
+      "detected_lines": 42,
+      "usable_crops": 42,
+      "exact_count_captures": 5,
+      "failures": 0,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "real_medium3",
+      "method": "raw",
+      "captures": 3,
+      "char_errors": 56,
+      "char_count": 1103,
+      "word_errors": 21,
+      "word_count": 199,
+      "cer": 0.050770625566636446,
+      "wer": 0.10552763819095477,
+      "reference_lines": 25,
+      "detected_lines": 25,
+      "usable_crops": 25,
+      "exact_count_captures": 3,
+      "failures": 0,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "real_medium3",
+      "method": "g",
+      "captures": 3,
+      "char_errors": 5,
+      "char_count": 1103,
+      "word_errors": 4,
+      "word_count": 199,
+      "cer": 0.004533091568449683,
+      "wer": 0.020100502512562814,
+      "reference_lines": 25,
+      "detected_lines": 25,
+      "usable_crops": 25,
+      "exact_count_captures": 3,
+      "failures": 0,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "real_medium3",
+      "method": "gs",
+      "captures": 3,
+      "char_errors": 8,
+      "char_count": 1103,
+      "word_errors": 6,
+      "word_count": 199,
+      "cer": 0.007252946509519492,
+      "wer": 0.03015075376884422,
+      "reference_lines": 25,
+      "detected_lines": 25,
+      "usable_crops": 25,
+      "exact_count_captures": 3,
+      "failures": 0,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "real_medium3",
+      "method": "gb",
+      "captures": 3,
+      "char_errors": 5,
+      "char_count": 1103,
+      "word_errors": 4,
+      "word_count": 199,
+      "cer": 0.004533091568449683,
+      "wer": 0.020100502512562814,
+      "reference_lines": 25,
+      "detected_lines": 25,
+      "usable_crops": 25,
+      "exact_count_captures": 3,
+      "failures": 0,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "real_medium3",
+      "method": "gsb",
+      "captures": 3,
+      "char_errors": 11,
+      "char_count": 1103,
+      "word_errors": 7,
+      "word_count": 199,
+      "cer": 0.009972801450589302,
+      "wer": 0.035175879396984924,
+      "reference_lines": 25,
+      "detected_lines": 25,
+      "usable_crops": 25,
+      "exact_count_captures": 3,
+      "failures": 0,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "real_medium3",
+      "method": "gbs",
+      "captures": 3,
+      "char_errors": 13,
+      "char_count": 1103,
+      "word_errors": 8,
+      "word_count": 199,
+      "cer": 0.011786038077969175,
+      "wer": 0.04020100502512563,
+      "reference_lines": 25,
+      "detected_lines": 25,
+      "usable_crops": 25,
+      "exact_count_captures": 3,
+      "failures": 0,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "synthetic_mixed3",
+      "method": "raw",
+      "captures": 3,
+      "char_errors": 967,
+      "char_count": 1103,
+      "word_errors": 190,
+      "word_count": 199,
+      "cer": 0.8766999093381687,
+      "wer": 0.9547738693467337,
+      "reference_lines": 25,
+      "detected_lines": 5,
+      "usable_crops": 5,
+      "exact_count_captures": 0,
+      "failures": 1,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "synthetic_mixed3",
+      "method": "g",
+      "captures": 3,
+      "char_errors": 979,
+      "char_count": 1103,
+      "word_errors": 180,
+      "word_count": 199,
+      "cer": 0.8875793291024479,
+      "wer": 0.9045226130653267,
+      "reference_lines": 25,
+      "detected_lines": 8,
+      "usable_crops": 8,
+      "exact_count_captures": 0,
+      "failures": 2,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "synthetic_mixed3",
+      "method": "gs",
+      "captures": 3,
+      "char_errors": 176,
+      "char_count": 1103,
+      "word_errors": 51,
+      "word_count": 199,
+      "cer": 0.15956482320942883,
+      "wer": 0.2562814070351759,
+      "reference_lines": 25,
+      "detected_lines": 25,
+      "usable_crops": 25,
+      "exact_count_captures": 3,
+      "failures": 0,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "synthetic_mixed3",
+      "method": "gb",
+      "captures": 3,
+      "char_errors": 976,
+      "char_count": 1103,
+      "word_errors": 180,
+      "word_count": 199,
+      "cer": 0.8848594741613781,
+      "wer": 0.9045226130653267,
+      "reference_lines": 25,
+      "detected_lines": 8,
+      "usable_crops": 8,
+      "exact_count_captures": 0,
+      "failures": 2,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "synthetic_mixed3",
+      "method": "gsb",
+      "captures": 3,
+      "char_errors": 147,
+      "char_count": 1103,
+      "word_errors": 45,
+      "word_count": 199,
+      "cer": 0.13327289211242066,
+      "wer": 0.22613065326633167,
+      "reference_lines": 25,
+      "detected_lines": 25,
+      "usable_crops": 25,
+      "exact_count_captures": 3,
+      "failures": 0,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "synthetic_mixed3",
+      "method": "gbs",
+      "captures": 3,
+      "char_errors": 150,
+      "char_count": 1103,
+      "word_errors": 45,
+      "word_count": 199,
+      "cer": 0.1359927470534905,
+      "wer": 0.22613065326633167,
+      "reference_lines": 25,
+      "detected_lines": 25,
+      "usable_crops": 25,
+      "exact_count_captures": 3,
+      "failures": 0,
+      "fallback_captures": 0
+    }
+  ],
+  "prediction_slots_retained": 648,
+  "new_unique_crop_keys": 7,
+  "old_cache_keys_unchanged": 3069,
+  "pre_OCR_artifact_files_unchanged": 1461,
+  "pre_OCR_verification_sha256": "6b6c3ece7d0098d84ef7f377de82bf7a000934a887b2ad42808d766d1b3992cf",
+  "pre_OCR_image_QA_sha256": "229a871c9b499143a831a46fe3d107b5dea90575b22d3ee1fb281ed0c46e6a73",
+  "OCR_start_freeze_sha256": "f56476f7119b1d18db35f846d26e06e3a4403c65ef6668974e2cd6cd88dffef0",
+  "freshly_SHA_hashed_files_this_audit": 5967
+}

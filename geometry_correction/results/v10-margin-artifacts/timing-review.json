@@ -1,0 +1,10 @@
+{
+  "receipt_sha256": "fae7db0a8c28f2ee9122f0a0754ab8f780c95b835318bdab903b3579cb9b447a",
+  "recognize_body_perf_seconds": 34.25870829215273,
+  "utc_span_seconds": 34.259293,
+  "internal_loop_perf_seconds": 12.951080958824605,
+  "utc_and_perf_agree": true,
+  "discrepancy_cause": "not established",
+  "end_to_end_latency_claim": false,
+  "body_timer_scope": "After initial freeze/model-file checks and Torch import; includes combo model construction, OCR loop and final verification; excludes process startup/preflight"
+}

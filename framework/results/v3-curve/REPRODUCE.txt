@@ -1,0 +1,49 @@
+Continuous curved-row ownership revision, 2026-11-29
+
+Repo: /Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253
+Study: /Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v3-curve-20261129
+Immutable restoration parent: /Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-study-20261128
+Immediate comparison/cache parent: /Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v2-region-20261128
+
+Only extraction changes. Preserve original V2 detector/extent/region and V3
+isolator. New geometry_correction/curved_lines.py uses the final processed RGB
+and image-only ordered proposals. No filenames, references, manualROI, expected
+counts, OCR or scores enter tracking. No second image warp: every crop pixel
+is the final processed page at the same source-grid position, or white.
+
+For a fresh replay choose an UNUSED absolute output directory. Copy inputs/,
+configs/, synthetic/, manifest.json, config-provenance.json, input-review.json
+from the immediate parent. Copy its evaluation/results.json as baseline-results.json,
+evaluation/run.json as historical-run.json and evaluation/ocr-cache.json as
+historical-ocr-cache.json. Preserve and update protocol.json with exact ancestry.
+Do not point prepare at an existing evaluation directory.
+
+From repo root:
+.venv/bin/python -m framework.combination_study --study NEW --reuse-restoration-from ORIGINAL --prepare-only
+.venv/bin/python -m framework.combination_curve_report --study NEW --contacts-only
+
+Review all actual overlays/crops and all14 six-branch contacts. Check source-only
+word windows and previous short-line/tail failures. Independently verify input,
+configuration, source/model hashes, all84 restoration byte identities and every
+same-grid crop. Preserve rejected unscored drafts. Save image-qa.json and a
+passed pre-ocr-verification.json, then freeze all numerical outputs and QA before
+new OCR. The fixed original restore is copied, not executed or retuned.
+
+.venv/bin/python -m framework.combination_study --study NEW --resume
+.venv/bin/python -m framework.combination_curve_report --study NEW
+
+TrOCR: exact same8 local files, CPU4threads, greedy, batch8, max_new_tokens96;
+only identical RGBshape/bytes with identical model/settings/code reuse cache.
+All reference text, extra/missing proposals, zero rows, failures and empty
+predictions are scored in reading order. Page CER/WER is uncapped. Report11real,
+5overlappingtilts,3medium and3semisynthetic separately,24group/branchrows.
+Only3seen physical pages, no freshholdout; this is development, not generalization.
+Semi-synthetics retain frozen G from before added degradation, not a test of
+boundary finding under combined degradation. No new photos/training or changed models. See image-review/model-availability.json for the unused identical-file fallback download.
+Restoration timings are inherited; extraction/OCR times are newly measured,
+not complete end-to-end latency. Local archived paths/models remain required.
+
+Frozen numerical sources are under evaluation/frozen-source/. Independent
+protocol/metric replay scripts are in replay/. HTML integrity checks are offline
+only; browser rendering was not verified. Previous V2 region results and original
+photos are preserved, no git commit/push is part of this task.

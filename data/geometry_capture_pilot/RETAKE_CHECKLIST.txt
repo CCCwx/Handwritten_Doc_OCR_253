@@ -1,0 +1,61 @@
+当前状态（2026-11-23）：7张v2已收到，6张整页可用；用户决定不再补拍g02强透视。以下清单保留为历史采集说明，当前无需继续补拍。
+
+Geometry 补拍清单：只补7张
+
+使用每页原来的同一张手写纸，不重写、不换成A4。g01不是A4没有关系。
+每页尽量沿用原来的手机和镜头倍率，一组内不要来回切换镜头。
+先把纸尽量放平，移开手；普通照片模式，不用扫描、自动拉正、滤镜或裁边。
+光照均匀，点按文字区域对焦，稳住后拍。保留原始分辨率和文件。
+关键检查：四角都可见，四周均有背景，最好各留画面约5%–10%的余量。
+尤其检查近处两个下角。文字完整不等于整页完整，不能只取有字的区域。
+角度以正上方为0°，只是目测提示，不是与桌面的夹角，也不是精确标定。
+旧图全部保留；新图只放retakes/并使用下面的v2文件名。
+如果原件是HEIC等格式，保留真实后缀，不要仅改成.jpg；告诉我实际格式后由我更新清单。
+三张difficult本次先保留，不在这7张补拍清单中。
+
+保存根目录：
+/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/data/geometry_capture_pilot
+
+[ ] 1. charles-g01 / 清晰整页参考
+对应旧图：charles-g01/clear.jpg
+怎么拍：用同一张已写好的纸，尽量放平；镜头从正上方对准纸张中心，手机往后移，直到上、下、左、右四角都完整入镜，四周各有一圈背景。不要只拍文字区域。
+新文件名：clear_v2.jpg
+完整保存路径：/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/data/geometry_capture_pilot/charles-g01/retakes/clear_v2.jpg
+
+[ ] 2. charles-g01 / 中等透视
+对应旧图：charles-g01/tilt_medium.jpg
+怎么拍：沿原 tilt_medium 的拍摄方向斜拍，保持中等梯形变形；手机后退，特别检查右下角，确保完整纸张都在画面里。目测偏离正上方约25–35°仅作提示。
+新文件名：tilt_medium_v2.jpg
+完整保存路径：/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/data/geometry_capture_pilot/charles-g01/retakes/tilt_medium_v2.jpg
+
+[ ] 3. charles-g01 / 较强透视
+对应旧图：charles-g01/tilt_strong.jpg
+怎么拍：沿原 tilt_strong 的方向保持明显透视，让远端明显变窄；手机后退直到右下角及其他三角都露出并留背景。目测偏离正上方约45–60°仅作提示。
+新文件名：tilt_strong_v2.jpg
+完整保存路径：/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/data/geometry_capture_pilot/charles-g01/retakes/tilt_strong_v2.jpg
+
+[ ] 4. charles-g02 / 正面整页控制
+对应旧图：charles-g02/front.jpg
+怎么拍：镜头从正上方对准纸张中心、纸面尽量平整。比原 front 拍得更远，必须拍到整张纸的右边和底边，不能只拍有字的上半页。
+新文件名：front_v2.jpg
+完整保存路径：/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/data/geometry_capture_pilot/charles-g02/retakes/front_v2.jpg
+
+[ ] 5. charles-g02 / 中等透视
+对应旧图：charles-g02/title_medium.jpg
+怎么拍：保留原中等倾斜方向，后退并重新构图，纸张右边和底边都要进入画面，四角外围留背景。新文件名用 tilt，不用 title。
+新文件名：tilt_medium_v2.jpg
+完整保存路径：/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/data/geometry_capture_pilot/charles-g02/retakes/tilt_medium_v2.jpg
+
+[ ] 6. charles-g02 / 较强透视
+对应旧图：charles-g02/title_strong.jpg
+怎么拍：保留原强透视方向与明显梯形，后退直到整张纸都能看到；重点检查右上、右下和左下角。新文件名用 tilt。
+新文件名：tilt_strong_v2.jpg
+完整保存路径：/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/data/geometry_capture_pilot/charles-g02/retakes/tilt_strong_v2.jpg
+
+[ ] 7. charles-g03 / 较强透视
+对应旧图：charles-g03/tilt_strong.JPG
+怎么拍：沿原强透视方向补拍，手机后退或抬高以扩大取景，特别把左下纸角拍进来；保持全部四角、整页文字及外围背景完整。
+新文件名：tilt_strong_v2.JPG
+完整保存路径：/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/data/geometry_capture_pilot/charles-g03/retakes/tilt_strong_v2.JPG
+
+拍完逐张放大检查文字是否清楚、四角是否完整，再通过原画质传输保存。全部放好后告诉我“7张已补拍”，我先复核采集质量。

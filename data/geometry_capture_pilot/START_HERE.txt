@@ -1,0 +1,117 @@
+标注状态更新（2026-11-23）：11张整页主样本的实际逐行文字、角点近似和行多边形已审核，manifest中的坐标对应原图读取EXIF方向后。核实文字见各页transcript.verified.txt；以下旧的“未审核”说明保留为历史。四张挑战图不进入OCR主统计。
+
+当前采集状态（2026-11-23）
+
+已收到原15张及补拍7张，共22张不同照片；原件与文件名全部保留。
+补拍6张可用；用户决定不再补拍。g02强透视保留作出框挑战，当前采集可以进入先导实验。
+无需新增v3照片；g02缺少四角完整强透视对照，实验报告按实际覆盖范围说明。
+g02三张补拍均为1279×1706且无EXIF；有手机原画质版本时补传，不因文件名重拍。
+
+manifest.json：15个原计划采集位置，已登记补拍与旧图来源。
+manifest.main.json：11张整页先导照片，7张tuning（g01/g02）、4张test（g03）。
+manifest.challenges.json：4张困难诊断照片；不与整页主样本混算。
+
+g01/g02/g03由三位不同作者书写，匿名编号writer01/02/03。
+g01不是A4，g02/g03仅表示可能是A4；三页实际宽高仍未知，不能默认A4比例。
+全部转录仍未标记为审核完成；模板不直接作真值。
+g01实际9行，g02/g03实际8行。无需因行数、纸张或作者不同而重写。
+g03保持留出test；采集质量审核不等于用测试效果调参。
+
+下面是最初采集计划，保留作来源记录；与上述现状不同之处以上述说明为准。
+
+Geometry 三页试采
+
+总计：3页手写，每页5张，共15张。三页内容不同；前两页开发，第三页留出测试。
+
+抄写要求
+1. 优先 A4 竖向白纸；若只有 US Letter 也可，但三页尺寸一致，记录实际尺寸。
+2. 三页用同一支黑色墨水笔，以自然、清晰的英文笔迹书写；这轮不用铅笔。
+3. 每页只抄指定的8行英文，保留大小写、数字、空格和句号。不写标题、编号或页码。
+4. 每个完整句子写成纸上一行，共8行；屏幕自动折行不算新行。不合并、不自行断词。两侧留至少2 cm。
+5. 第一行约在距纸张顶端4 cm处；后续行基线间隔约2–2.5 cm，第8行约在纸张中下部。
+6. 可在下面垫横线纸帮助排版，拍照前抽走；不在纸张正面画边框或辅助线。
+7. 抄错可直接重写该页；若保留改写或错拼，拍后告诉我，实际转录按笔迹审核。不要默认模板就是真值。
+
+拍摄要求
+1. 全部尽量用同一部手机的普通照片模式、1x主摄。优先保存原始 JPG；不使用文档扫描、自动透视矫正、滤镜或人像虚化。
+2. 正常条件用平整、哑光、深色桌面，让纸与背景明显区分；移开其他纸张、书本和尺子。
+3. 均匀照明，避免手机或手的深阴影遮住文字；点按文字区域对焦，稳住后拍。
+4. 除第2页的 difficult 外，四角完整入镜，纸外留一圈约5%–10%的背景。不要裁图，不要旋转或拉正导出图。
+5. clear、front、medium、strong 均把纸压平后再移开手。只在第3页 difficult 引入轻微卷曲。
+6. 透视角度从“正上方为0°”开始估计，不是镜头与桌面的夹角。数值只是拍摄提示，不记录为精确实测角度。
+7. 放大检查：文字清楚、没有明显手抖虚影、四角条件符合清单。仅重拍技术失误，不根据算法结果挑照片。
+
+文件与审核
+1. 用 AirDrop、数据线或原画质文件传输保留原始分辨率和EXIF，避免聊天压缩/截图。
+2. JPG 按清单命名。若原件是 HEIC/PNG，保留真实格式并告诉我，不要只把后缀改为 .jpg；后续由我转码并更新清单。
+3. 目录已建好。copy_text.txt 是抄写源；transcript.draft.txt 是待审核草稿，尚不是已核实转录。
+4. 不必填写角点或行框，也不必修改JSON。照片到位后我来审核和补标注。
+5. manifest 里实际手机、纸张、作者、拍摄状态均留待确认；每页 capture_notes.txt 可填写，也可在聊天里告诉我。
+6. 不覆盖重拍原件。第一次正式照片用清单名，多出的重拍存 retakes/ 并另行记录原因，尚不计作新增独立样本。
+7. 第3页先保留为test。前两页选参数、冻结后才跑第3页；测试页的基本清晰度/标注审核不等同于用其结果调参。
+
+采完告诉我：保存路径、手机型号、纸张实际尺寸、笔的颜色和类型、是否均由同一人书写，以及任何错拼/重拍/意外阴影。
+
+保存根目录
+/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/data/geometry_capture_pilot
+
+
+charles-g01（tuning）
+斜拍方向：右侧
+困难条件：换成与白纸颜色接近的浅色桌面，整页放平、四角完整。不要加入阴影或遮挡。
+
+Morning light filled the quiet reading room.
+I placed a notebook beside the open window.
+The first page contained a short list of tasks.
+We recorded 24 samples before the lunch break.
+Each label matched one entry in the notebook.
+A small change in angle altered the page shape.
+I checked every line and kept the original notes.
+The results were saved for another careful review.
+
+照片：
+[ ] charles-g01/clear.jpg
+[ ] charles-g01/front.jpg
+[ ] charles-g01/tilt_medium.jpg
+[ ] charles-g01/tilt_strong.jpg
+[ ] charles-g01/difficult.jpg
+
+charles-g02（tuning）
+斜拍方向：纸张下方（靠近最后一行的一侧）
+困难条件：仍用深色桌面，把左上角稍微移出画面；所有文字必须仍完整入镜，其他纸边尽量可见。
+
+After class, we walked through the public garden.
+A narrow path curved around the shallow pond.
+Three wooden benches stood beside a maple tree.
+The next bus was expected to arrive at 4 pm.
+I drew a simple map and marked the nearest gate.
+My friend compared the map with a street sign.
+We returned before the clouds covered the sun.
+The quiet walk gave us time to discuss our plans.
+
+照片：
+[ ] charles-g02/clear.jpg
+[ ] charles-g02/front.jpg
+[ ] charles-g02/tilt_medium.jpg
+[ ] charles-g02/tilt_strong.jpg
+[ ] charles-g02/difficult.jpg
+
+charles-g03（test）
+斜拍方向：左侧
+困难条件：仍用深色桌面，让纸张右侧轻轻翘起、形成小幅弯曲，四角和全部文字仍入镜。前三页其余照片都保持平整。
+
+On Friday, our group prepared a small display.
+We arranged the cards in two straight rows.
+One student checked the names on every card.
+Another counted 18 tickets near the entrance.
+A visitor asked how the experiment would work.
+We explained the steps without changing the setup.
+The final photograph showed the complete table.
+We left a clear record for the following team.
+
+照片：
+[ ] charles-g03/clear.jpg
+[ ] charles-g03/front.jpg
+[ ] charles-g03/tilt_medium.jpg
+[ ] charles-g03/tilt_strong.jpg
+[ ] charles-g03/difficult.jpg

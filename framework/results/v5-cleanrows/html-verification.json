@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "report": "REPORT.html",
+  "report_sha256": "5ce843070b0e04416297341758212bad60af592814a03335698874b86f449da9",
+  "generator_sha256": "36675c0e96eb9776f764d8c1df3c82c26e23ddbb603a359f353c45d3669126e2",
+  "record_count": 84,
+  "data_sha256": "e7e1815385b0c6a61a6b26a3fcf16d6a96cc59bd1b25f6e72975579144d57f0d",
+  "pre_ocr_image_qa_sha256": "3472ee9d458e6ac6e563285bd2b7bcca795373d7cfd0942fb8c5db68e5bb65d5",
+  "crop_slots": 648,
+  "contact_sheets": 14,
+  "local_links": 1172,
+  "image_references": 910,
+  "unique_images_verified": 910,
+  "unique_figures_embedded": 2,
+  "broken_targets": [],
+  "actual_browser_render_checked": false,
+  "shared_helpers_sha256": "83bdd4c55a88a4920e12feef73fc03dc1a2c9aa3e736bef432851a21eef41a4a",
+  "presentation": {
+    "title": "行内桌垫与孔洞清理：六分支对比",
+    "previous_label": "Previous ownership extraction",
+    "current_label": "Conservative fixed-crop cleanup",
+    "comparison": "previous ownership vs conservative fixed-crop cleanup",
+    "figure_name": "01-ownership-vs-cleanrows-cer.png",
+    "baseline_description": "上一轮背景假行与跨行笔画修复",
+    "policy_description": "固定行框内、由图像支持的桌垫与重复孔洞掩码，行框、尺寸和采样保持不变"
+  }
+}

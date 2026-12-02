@@ -1,0 +1,7 @@
+{
+  "method": "confidence_guided",
+  "confidence_threshold": 0.78,
+  "min_edge_support": 0.65,
+  "fallback": true,
+  "on_failure": "skip"
+}

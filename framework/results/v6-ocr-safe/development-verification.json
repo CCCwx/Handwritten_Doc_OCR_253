@@ -1,0 +1,82 @@
+{
+  "status": "passed",
+  "checked_utc": "2026-11-30T03:42:04.126039+00:00",
+  "scope": "Two explicitly OCR-informed selected-case development experiments; all candidates retained, not final84-record/24-summary validation",
+  "no_models_or_project_numerical_modules_loaded": true,
+  "independent_verifier_sha256": "ced77492b074d663d252ba864ecdbba2caa60da91809122a7919a5826e42fc1b",
+  "independent_metric_oracle_sha256": "5093a0a0aedb730bd9e03c3837915af31316595727b386a3aa3d486cf0084d5e",
+  "development_ledger_sha256": "12bff57ff7058a3e7da33b0636447e2c85b67d41ccef05dd669d7d83fcb94645",
+  "counts": {
+    "candidate_crop_slots_checked": 181,
+    "candidate_page_records_checked": 22
+  },
+  "diagnostics": [
+    {
+      "stage": "diagnostic1",
+      "records": 20,
+      "crop_slots": 165,
+      "new_unique": 21,
+      "freeze_sha256": "978b24bee4c31f6b6bd912892a784fc2d45c4b33d48f590197bb55d11e6f9138",
+      "results_sha256": "1a38bef3e3e3cf06a06d1f2de94786b9e27fde36f6e75a223bb8681cd27e0d05",
+      "process_starts": 1,
+      "recognition_loop_seconds_not_total": 12.745447415858507
+    },
+    {
+      "stage": "diagnostic2",
+      "records": 2,
+      "crop_slots": 16,
+      "new_unique": 14,
+      "freeze_sha256": "2ce7564bc16e6a396732c4e677d6fee344e4732e7371d1a0e7b4be50aa865a2e",
+      "results_sha256": "c2fefd108a38a72209f9bf090d8d1720c03f77bfc83b50e9e31ba449d6827cf8",
+      "process_starts": 1,
+      "recognition_loop_seconds_not_total": 7.647071374580264
+    }
+  ],
+  "immutable_seed_entries": 3069,
+  "development_new_unique": 35,
+  "development_process_starts": 2,
+  "target_case_arms": [
+    {
+      "stage": "diagnostic1",
+      "variant": "v4_original",
+      "char_errors": 11,
+      "word_errors": 4
+    },
+    {
+      "stage": "diagnostic1",
+      "variant": "v5_white_both",
+      "char_errors": 22,
+      "word_errors": 9
+    },
+    {
+      "stage": "diagnostic1",
+      "variant": "paper_only_white",
+      "char_errors": 19,
+      "word_errors": 8
+    },
+    {
+      "stage": "diagnostic1",
+      "variant": "holes_only_white",
+      "char_errors": 31,
+      "word_errors": 9
+    },
+    {
+      "stage": "diagnostic1",
+      "variant": "paper_white_holes_paper_rgb",
+      "char_errors": 18,
+      "word_errors": 8
+    },
+    {
+      "stage": "diagnostic2",
+      "variant": "background_all_exactmask",
+      "char_errors": 38,
+      "word_errors": 11
+    },
+    {
+      "stage": "diagnostic2",
+      "variant": "confirmed_hole_margin_slice",
+      "char_errors": 1,
+      "word_errors": 2
+    }
+  ]
+}

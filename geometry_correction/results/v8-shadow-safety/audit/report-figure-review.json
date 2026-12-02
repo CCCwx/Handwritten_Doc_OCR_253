@@ -1,0 +1,20 @@
+{
+  "reviewed_utc": "2026-12-01T05:06:34.229522+00:00",
+  "root_viewed_all_six": true,
+  "checks": [
+    "three separate cohort bar charts match actual before/after",
+    "p07 retained original frame after shadow-veto; no successful-rectification claim",
+    "deep Raw eight body rows, GS nine including visible paper-top false row",
+    "p08 first three actual Raw crops recover left prefixes",
+    "figures are saved-output display only, no new model or pipeline calls"
+  ],
+  "files": {
+    "figures/05-deep-shadow-rows.png": "e5cb3592df866d5ddece4b3b98396a6a25bbb7bcb3cbf5643f60f8cbb66bcfe0",
+    "figures/04-p07-hard-page.png": "1cee4478468139b91873527b23f2484de84249c231cc1c8ffc71c677a1bc47e1",
+    "figures/06-p08-clear-prefix.png": "68d65765400cbb631c320d500015d510c6d58665375b2f06feb2a8a8f839e63d",
+    "figures/01-legacy_real11-cer.png": "5574cde6774b0c8e6f4b1467765f7fd413ed553ddb21af8a5a6ebd92053a6d72",
+    "figures/03-mixed3-cer.png": "9f270e75cdec23b2f5da2fd59a73389fd0ccc21ec830c941d8d3b8cd3ea268e8",
+    "figures/02-extension_real14-cer.png": "d66601014c61a85807294cf716b5e35ab7ae6f349554e233d408290ce84ba9c7"
+  },
+  "browser_render_checked": false
+}

@@ -1,0 +1,3304 @@
+{
+  "status": "passed",
+  "checked_utc": "2026-11-28T18:45:28.860037+00:00",
+  "counts": {
+    "project_framework_source_files": 21,
+    "retrieved_upstream_files": 20,
+    "upstream_python_files": 17,
+    "ML_checkpoints": 2,
+    "TrOCR_files": 8,
+    "records": 44,
+    "analytic_inverse_fields_exact": 33,
+    "canonical_docres_images_exact": 11,
+    "common_render_pixels_replayed": 54868480,
+    "native_camera_support_pixels_replayed": 142317216,
+    "native_RGB_probe_pixels_exact": 4741,
+    "crop_files_checked": 385,
+    "old_archive_files_unchanged": 6329,
+    "original_photos_unchanged": 22
+  },
+  "record_status_counts": {
+    "ok": 44
+  },
+  "extraction_mode_counts": {
+    "isolation_failed_bbox_all_rows": 5,
+    "frozen_v3_isolation": 39
+  },
+  "camera_support": [
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-clear",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-clear",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-clear",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-clear",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-clear",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-clear",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-clear",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-clear",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-clear",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-clear",
+      "row": 9,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-clear",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-clear",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-clear",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-clear",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-clear",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-clear",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-clear",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-clear",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-clear",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-clear",
+      "row": 9,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-clear",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-clear",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-clear",
+      "row": 2,
+      "bbox_support_fraction": 0.999607996863975
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-clear",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-clear",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-clear",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-clear",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-clear",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-clear",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-clear",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-clear",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-clear",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-clear",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-clear",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-clear",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-clear",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-clear",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-clear",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-front",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-front",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-front",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-front",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-front",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-front",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-front",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-front",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-front",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-front",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-front",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-front",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-front",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-front",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-front",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-front",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-front",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-front",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-front",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-front",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-front",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-front",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-front",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-front",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-front",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-front",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-front",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-front",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-front",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-front",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-front",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-front",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-front",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-front",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-front",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-front",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-tilt-medium",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g01-tilt-strong",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-clear",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-clear",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-clear",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-clear",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-clear",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-clear",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-clear",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-clear",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-clear",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-clear",
+      "row": 0,
+      "bbox_support_fraction": 0.911504424778761
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-clear",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-clear",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-clear",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-clear",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-clear",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-clear",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-clear",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-clear",
+      "row": 0,
+      "bbox_support_fraction": 0.908256880733945
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-clear",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-clear",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-clear",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-clear",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-clear",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-clear",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-clear",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-clear",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-clear",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-clear",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-clear",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-clear",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-clear",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-clear",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-clear",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-front",
+      "row": 0,
+      "bbox_support_fraction": 0.8985507246376812
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-front",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-front",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-front",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-front",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-front",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-front",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-front",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-front",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-front",
+      "row": 9,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-front",
+      "row": 10,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-front",
+      "row": 11,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-front",
+      "row": 12,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-front",
+      "row": 0,
+      "bbox_support_fraction": 0.8985507246376812
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-front",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-front",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-front",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-front",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-front",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-front",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-front",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-front",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-front",
+      "row": 9,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-front",
+      "row": 10,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-front",
+      "row": 11,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-front",
+      "row": 12,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-front",
+      "row": 0,
+      "bbox_support_fraction": 0.9101123595505618
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-front",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-front",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-front",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-front",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-front",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-front",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-front",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-front",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-front",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-front",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-front",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-front",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-front",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-front",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-front",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 9,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 8,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 9,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 0,
+      "bbox_support_fraction": 0.9072164948453608
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 5,
+      "bbox_support_fraction": 0.9986559139784946
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g02-tilt-medium",
+      "row": 7,
+      "bbox_support_fraction": 0.9986737400530504
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-clear",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-clear",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-clear",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-clear",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-clear",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-clear",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-clear",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-clear",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-clear",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-clear",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-clear",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-clear",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-clear",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-clear",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-clear",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-clear",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-clear",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-clear",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-clear",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-clear",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-clear",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-clear",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-clear",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-clear",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-clear",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-clear",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-clear",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-clear",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-clear",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-clear",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-clear",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-clear",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-front",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-front",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-front",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-front",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-front",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-front",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-front",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-front",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-front",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-front",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-front",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-front",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-front",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-front",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-front",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-front",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-front",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-front",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-front",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-front",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-front",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-front",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-front",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-front",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-front",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-front",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-front",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-front",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-front",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-front",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-front",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-front",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-tilt-medium",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "raw",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v1",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "v2",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 0,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 1,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 2,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 3,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 4,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 5,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 6,
+      "bbox_support_fraction": 1.0
+    },
+    {
+      "method": "docres",
+      "sample_id": "charles-g03-tilt-strong",
+      "row": 7,
+      "bbox_support_fraction": 1.0
+    }
+  ],
+  "source_sha256": {
+    "geometry_correction/docres_study.py": "edc19f950fa26e7965aec0edc0845c206f2fe07a54c3f648bf73e1cdf365ccaf",
+    "geometry_correction/docres_geometry.py": "785b9d4357d6d940f5d9a0fd50d1892f2f7cbe5a354acc60e06442ba83c213ee",
+    "geometry_correction/dense_sampling.py": "5cdde50dfe2d115409df886ee8d6015d1796b80d2ccb068edf0a428af603742c",
+    "geometry_correction/automatic_lines.py": "d77dc85a16474f05a8100b29e2dfc1f88faec50a8f00e7d00c641d70b6cfc95a",
+    "geometry_correction/line_extraction.py": "f7076b4a549337d953c334c5527255756513f699cc0de64920a5ec46993067be",
+    "geometry_correction/line_matching.py": "f5c76acfdad878f50f7bcf9c6dece561b9dff5f2b476280770bb3aa53916ab0d",
+    "geometry_correction/line_sampling.py": "36f9c81130ed5555893877bcd793b4d1dd142f0fe3d4500b00b6398d308a5ef8",
+    "geometry_correction/line_study.py": "bc237e390fc2e359c371fe4e55560d26d4187512dbea14d38f227929cbaa41b3",
+    "geometry_correction/study.py": "5a166ffe605a8da311bbe3266832f4d44b71ae4f851b6973e83ab21adea410de",
+    "geometry_correction/transforms.py": "eed80239b7b558d41ec5135aeacd1ce1aabf24974060e2d1c1b051ff7a074e6d",
+    "geometry_correction/api.py": "df8b7f0c2efff97095704c98eddc1be7acb2ce4f5c514c0afc74f98cd420f058",
+    "geometry_correction/detection.py": "044c3fd78b93f09cbdd19bedeea9bc0d400f4583f67dd9080b1fdc379bf234bc",
+    "geometry_correction/regions.py": "7f57ecd50d9515d06f8e34bef56059adbb029ad922f43da9d5be56911f8e2d44",
+    "framework/__init__.py": "7c1fc5f1b5d5ce25e4ae67dbf254945c7ea86e24f6f414955532f118b23e2939",
+    "framework/contracts.py": "a16521b4eb745a5297c6e4f28fa11e74657caa468c597f415299e3baf5f18741",
+    "framework/io.py": "c88572c4ca404b3e90f6bb6198f6e72422c7838a68e4186d974e4c24cb439615",
+    "framework/metrics.py": "e7d1e66271b5ce164a46f981a983d479f83fb33b8b0dc6cd53b836153d566fa0",
+    "framework/ocr.py": "f90a0ea5958b064fc18f06a77e5a28926209809ea6d5aa971d2b8480135e56dd",
+    "framework/pipeline.py": "e8c6d3c35811bf50ab597f81a2ba262b247628b7b408fd4aeb212c74a5f40529",
+    "framework/provenance.py": "1c320c6178bc155bf17fb5eacd4bb1afda8a423a2d8bc58aa923c796a7f7d41f",
+    "framework/segmentation.py": "f26825e46a789eb8c9742b9080555fec4e2512be3c9378cfd53496cb68cb5e66"
+  },
+  "checkpoint_provenance": {
+    "docres": {
+      "path": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/weights/docres/docres.pkl",
+      "bytes": 183260711,
+      "sha256": "1d6a89d754fe1e58ffd1865eab0ef3f03344798d39197b2d9a77ce4fbc8c02fd"
+    },
+    "mbd": {
+      "path": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/weights/mbd/mbd.pkl",
+      "bytes": 712981585,
+      "sha256": "7c2dc15a6b0e613adf7c3a794891f44caef544b92c5898ac610ae689e9cd9085"
+    }
+  },
+  "scope": "Field/RGB/support/artifact and text-count checks only. No neural models loaded. Finite folds are retained; no single H is invented for DocRes.",
+  "TrOCR_metadata_present_at_check": false,
+  "TrOCR_results_present_at_check": false,
+  "frozen_artifact_sha256": {
+    "docres/charles-g01-clear/backward_grid.npy": "f211ded005b0cd0ccd591dd8cdbbeaade4f465c10e0105f938f7caf91932df9a",
+    "docres/charles-g01-clear/body.png": "13d97175d4590f4fdc84d3eacb06731b4434d7fe6027a0b23bdb5ef1aaf9297e",
+    "docres/charles-g01-clear/canonical.png": "95b5bc7a33b1bb419f94ed5bc9a18cfc13244eab668f6e47f70b2d54a83c562b",
+    "docres/charles-g01-clear/common-source-support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "docres/charles-g01-clear/common.png": "37742c5c5091bf5ae44d6f1e0490abeceea9c3130cae014b2538af4b7df5bcbb",
+    "docres/charles-g01-clear/document_mask.png": "16d7d451be0de21d66299d6d3958a2c5fbf91cb1ccedc88d8a8f3dfd42207194",
+    "docres/charles-g01-clear/isolation.json": "a153a400d5662e4bdee7c6b88700634de14be151a65942113a419abc0a1c2041",
+    "docres/charles-g01-clear/line-01.png": "febed37a52be60f571aab2235bb1daaa2126ac6086b210c06b55060bff2ca616",
+    "docres/charles-g01-clear/line-02.png": "f38f8ad49287de81e945fc6a735c6f90ad6f305f3958f4f34fee496dc693df87",
+    "docres/charles-g01-clear/line-03.png": "f22c343fe916909af0749479af34af887d5a7382885a74879926ba12f62c698d",
+    "docres/charles-g01-clear/line-04.png": "451b1d5e421bfd2c4f99062f520daf9c23431e48bd0e225c361114221aa242cb",
+    "docres/charles-g01-clear/line-05.png": "e1a4cccacd343fed1a362e38c3d589708f83202e52c3a0b60688ee3a4e695577",
+    "docres/charles-g01-clear/line-06.png": "da9535d301982f1e2afefe8acd97b2e8d5a934096238293fe9bde238fe940e67",
+    "docres/charles-g01-clear/line-07.png": "2d8c176c94fff3f9fd13cf31042917b6d52083fc45364ec4227c30b2eca1a857",
+    "docres/charles-g01-clear/line-08.png": "774e1c799f8c1dd36b922b7df90c10bc79976110e8cb277ff49a3e842f8d99b0",
+    "docres/charles-g01-clear/line-09.png": "459374e67237c98283ba81d2b54835f8bec7a7dc55bec76563abf671bb903bb5",
+    "docres/charles-g01-clear/model.json": "c9c3809287bcfcbc261b267c53404f15104319dcea1e5e71e7becac450910e7a",
+    "docres/charles-g01-clear/native-source-support.png": "d7198481b81ec3bfeb70db81c281dba10e0d39c5009f3295be5ed2ce6b0ce7c1",
+    "docres/charles-g01-clear/neural-debug.npz": "235beef0b092e56aa6cf6a70cf8e901bae6d0a104592beb0eb6741c6eee1bceb",
+    "docres/charles-g01-clear/prompt_mask.png": "88e2a61499df4c411ac066bb59aab0828c16595a394f728323a0a591cc91240f",
+    "docres/charles-g01-clear/prompt_x.png": "bfd3a113f26d944f814245d24a1ed50a41669378c4c718ac9519f3622933aa1b",
+    "docres/charles-g01-clear/prompt_y.png": "2824e5b09241d67fd5c7d7b1705913ec983403b94d92b9a6967163b125d3d6f4",
+    "docres/charles-g01-clear/proposals.json": "6c3731ba252707e5f83067d895c085fd3e71901537b16e77d52a0f1a2550e6a4",
+    "docres/charles-g01-clear/proposals.png": "f686ca8f5439a3c9c6f624edf47988ca9c802032a4d3f7e38b1abd9d0486ff25",
+    "docres/charles-g01-clear/record.json": "9b2de5d63c7cd206ad3eb157703250def90723fdf3bc5f005f049445258f9762",
+    "docres/charles-g01-clear/seams.png": "3dcd9db6999e57daf67612c37d5bed27a0b5565f7d6c18fc62032a54f80f5fa6",
+    "docres/charles-g01-clear/source_support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "docres/charles-g01-front/backward_grid.npy": "1cac9f94db16beea3313f16aaf79aa9c1a8d89f903c78c7b88bab80dd383a307",
+    "docres/charles-g01-front/body.png": "488288177ad2b328bda48c9e0bff10cf61198f1cd51b1ca8bdff1a9eaed80c7f",
+    "docres/charles-g01-front/canonical.png": "a6b09b96d3e3b733039b83079702f61a5ae756344a06974bf8bccb6da20c7098",
+    "docres/charles-g01-front/common-source-support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "docres/charles-g01-front/common.png": "08f5573f4df26621643fb1965b0885684e98e43ba8862fc46ec371824bf35565",
+    "docres/charles-g01-front/document_mask.png": "008486734785a4b58826bc616a32ef3d50e2c1d069fd342c75f9d0427f3e4eac",
+    "docres/charles-g01-front/isolation.json": "4ce845977e1b7700ff683d4c666b746d94bc6b2f758a445df4c87c882c8c96a3",
+    "docres/charles-g01-front/line-01.png": "8f241ca6fe69d55d6e0410056837f06733d0828d380e335ef2188fcb76314433",
+    "docres/charles-g01-front/line-02.png": "074e97e457a5761e047f55666f9ae565843fa27cd723bc6ba950ec5f3870ce6c",
+    "docres/charles-g01-front/line-03.png": "6143b4ed7fa0e2eb76d12b7901966be2ac8a1dc82738a3aac0c6a147d31dad51",
+    "docres/charles-g01-front/line-04.png": "063bb2669ef8b1945170f43f69a7a8841bd1be610f147890f11bcf4f85513142",
+    "docres/charles-g01-front/line-05.png": "00ae57fb0133c9051ae615602551a7c3313b94541abdc8a6dedce7728b55c889",
+    "docres/charles-g01-front/line-06.png": "7f51539184cc43cf5ab56a6f90461874082a411300819830c539816866903a45",
+    "docres/charles-g01-front/line-07.png": "b0feac7c7394eb3f24cf6acd6d7b1c4d37cdaf7cbf2a1f45afd738f0ebd702f5",
+    "docres/charles-g01-front/line-08.png": "15567302d386eecaba01e7b9aa8abef55768625dd561fc096ffa8fb32fbd1110",
+    "docres/charles-g01-front/line-09.png": "b8fdf4207ef6a32478e5951b5932d26d9bd02750b8beab84c5f4f1018457c9ca",
+    "docres/charles-g01-front/model.json": "8cce27dde81b0335db484e531cdf48564636626151e44376b0e5522ebee4ef37",
+    "docres/charles-g01-front/native-source-support.png": "ddc9ab30d33ba1e9041ad7b089928e3e95e1fc9b76da6b4f1a9589f7d799f2da",
+    "docres/charles-g01-front/neural-debug.npz": "be99a1112f922c7df4710ce9037f16c62063071c9fec17cd03bbb402e955a0a3",
+    "docres/charles-g01-front/prompt_mask.png": "e85b853b850984ec3f8e206e5718432096d6d85ae9d3c6b719ec71d30d4fd0c1",
+    "docres/charles-g01-front/prompt_x.png": "bfd3a113f26d944f814245d24a1ed50a41669378c4c718ac9519f3622933aa1b",
+    "docres/charles-g01-front/prompt_y.png": "2824e5b09241d67fd5c7d7b1705913ec983403b94d92b9a6967163b125d3d6f4",
+    "docres/charles-g01-front/proposals.json": "3e9ac8ede479420e91ab56dcfe9fe0ed5215fd8b31c3bfb56aec37c8c3556d81",
+    "docres/charles-g01-front/proposals.png": "8bf90e4ed8be70da470eb9fa28cf0a2aca3968dff6bc86b5acc5b148b8f5846e",
+    "docres/charles-g01-front/record.json": "dd3e065992f5cc679755f65f0b577b73f16fea28301fb9f3f8cb4b3d05ef7c60",
+    "docres/charles-g01-front/seams.png": "2be1d219e3d942a1d7b49ba6bb034ccad4fe308788ff84ce16c8f31e504e93e5",
+    "docres/charles-g01-front/source_support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "docres/charles-g01-tilt-medium/backward_grid.npy": "9f55b1a17fb8ed15bd412877555a26577914e41c680ac6dcce85e8b7351c209d",
+    "docres/charles-g01-tilt-medium/body.png": "effcd867123d693088451b8ccc7b5f94fb82359cb422b8ad442cb3a644a81e55",
+    "docres/charles-g01-tilt-medium/canonical.png": "4a4d0ffdb3daa1c459242050bc94c1bf22e07bb5fdc737017ed919f529c2d65d",
+    "docres/charles-g01-tilt-medium/common-source-support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "docres/charles-g01-tilt-medium/common.png": "02a6c87abda15bbb4d17c9e975811893facc498ad1976fa07158b04b93e691af",
+    "docres/charles-g01-tilt-medium/document_mask.png": "4c0ac143e2aeb1c106a6678682cb9d73612af463968492cfdee2f31533bd8df2",
+    "docres/charles-g01-tilt-medium/isolation.json": "5a9aa903e8111a25a476450e7f4d2528929a3320cf9a109fb23927ce3d37ce62",
+    "docres/charles-g01-tilt-medium/line-01.png": "00aeb27fb2f2f0283044ca9aa68ce1f28a9eb5693c249710fa15976ff8910de0",
+    "docres/charles-g01-tilt-medium/line-02.png": "279bb24a2ce4d9ae48170917469da012a41e922b425ca87a7271dd902afd1467",
+    "docres/charles-g01-tilt-medium/line-03.png": "8eee5cbfc742cc54f91047c6994db066d29e7e91ee9d5cfc1f7bd4e6b3f180d4",
+    "docres/charles-g01-tilt-medium/line-04.png": "37fd43bfe5830afa291009e61a9d94f757797f76a5f5462bede451d1ccdcb316",
+    "docres/charles-g01-tilt-medium/line-05.png": "aba909d7d7eedfdb03bbda956996a7f236fe26e91c38a5b5df981593a714c4ed",
+    "docres/charles-g01-tilt-medium/line-06.png": "7f93e4082800af3b79b9459bb6ab8e731164272bba6093d4480d14c60ab9922c",
+    "docres/charles-g01-tilt-medium/line-07.png": "2f6944c9e4862dcb48c95eb6c91c7ac1ffc45a759d9bb949db60c70612433042",
+    "docres/charles-g01-tilt-medium/line-08.png": "78438d4d9f5e0c564e8325a6b6520a1c0bb33f3f8b91d4a07c109d27d6463f81",
+    "docres/charles-g01-tilt-medium/line-09.png": "b88195a131059f543c48ea2e5b4755336042ab53e8580eb998af0962adb77204",
+    "docres/charles-g01-tilt-medium/model.json": "ff2da54cc58ee5f4d66dd80b0d3b95c6a2b1551972506834e5586f32d7aa0030",
+    "docres/charles-g01-tilt-medium/native-source-support.png": "29b1b70dcf5580f3ae12447b112f26540f8694e0e6b20c8a034cd8e2f3b0d253",
+    "docres/charles-g01-tilt-medium/neural-debug.npz": "75f8683090191e208899af7649a697487c1b7183ba7cb729d968ad088d177a90",
+    "docres/charles-g01-tilt-medium/prompt_mask.png": "a14dc286aa89781653bfd11961abe72dbfaaa83a2577bd998b7c033bbb114458",
+    "docres/charles-g01-tilt-medium/prompt_x.png": "bfd3a113f26d944f814245d24a1ed50a41669378c4c718ac9519f3622933aa1b",
+    "docres/charles-g01-tilt-medium/prompt_y.png": "2824e5b09241d67fd5c7d7b1705913ec983403b94d92b9a6967163b125d3d6f4",
+    "docres/charles-g01-tilt-medium/proposals.json": "2da153bc3d2eb9db33d0df05cfa8698f052fbbd7c9d3b05e0b2eae6b226897e9",
+    "docres/charles-g01-tilt-medium/proposals.png": "35cac680df87693256001cf12baa9d707694e18aedf190d921b0a9441bae036c",
+    "docres/charles-g01-tilt-medium/record.json": "ceada9c3d8ed97b5e45bf0b58b210ac4f1343c615b47404b6076e30a7d967f60",
+    "docres/charles-g01-tilt-medium/seams.png": "d26d152af67470f91b634826e3a1b301efc8b94ff3a973898808ba1631811cc6",
+    "docres/charles-g01-tilt-medium/source_support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "docres/charles-g01-tilt-strong/backward_grid.npy": "8799a3a9cbcd1d7189ed978cb6782bb10e656e17adedb53e94b5c420313c9091",
+    "docres/charles-g01-tilt-strong/body.png": "a35dfc498831c22b081e88d5dcc389fbd1c6a5a24e79c209d2acfc3aff5f817a",
+    "docres/charles-g01-tilt-strong/canonical.png": "c37061fc7d9227a2edd2b983c8598fbe9158b88b4bb24f6d3cc4f83a1922f05a",
+    "docres/charles-g01-tilt-strong/common-source-support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "docres/charles-g01-tilt-strong/common.png": "425c80b75a774e3cb1b00d1acacddba161d3897d17f3fed62fdaa1527e1fb692",
+    "docres/charles-g01-tilt-strong/document_mask.png": "be320bb554d4bca801c0c5e5a018bf1e4fca0810390f3b6aa4b69c49b074048c",
+    "docres/charles-g01-tilt-strong/isolation.json": "35e6211c86a7c3e7950d58a251d3ae610571c47584122bcc3d2301568591c2ba",
+    "docres/charles-g01-tilt-strong/line-01.png": "d267be16abb8fc8217abd7db4110c0b8401c088ea2623fbc5910adeaada56135",
+    "docres/charles-g01-tilt-strong/line-02.png": "9b2015495c3a345adae626f9fd0bb8c27ada7efe47d3a32ffafcd0a55a08287c",
+    "docres/charles-g01-tilt-strong/line-03.png": "89fa083ed1b83c31c612a68eaf8f995b0a1137cbf803b21759dac411eb52b441",
+    "docres/charles-g01-tilt-strong/line-04.png": "aca86aa24c47fecccbcf2d4510b2fa5e1c6244a71628eb16f3430a04ad08ca9d",
+    "docres/charles-g01-tilt-strong/line-05.png": "45b42c2d60f395fd1a768619892818ba546365c55153fa84af6441037f8508c6",
+    "docres/charles-g01-tilt-strong/line-06.png": "171d601304f1b61958423235fd546ae902eb2e7d790afc6f11a101d0aae3b7ef",
+    "docres/charles-g01-tilt-strong/line-07.png": "2c54429c1066230f7dfaf1e014c907ba01c03c5885b3e88215dff305c62c67e2",
+    "docres/charles-g01-tilt-strong/line-08.png": "728bff417f420d03a6df05b31a8fd2a0ed27d37954e9d2458f84c57d895bbaa2",
+    "docres/charles-g01-tilt-strong/line-09.png": "993fbe26b98d389ae1d32c64422fc779293d5703ad6334be062a821c15a48e02",
+    "docres/charles-g01-tilt-strong/model.json": "4d091e1391fe861402a6d05d07ab70488088a0bf9df67179e78ec92b68a57cf3",
+    "docres/charles-g01-tilt-strong/native-source-support.png": "3aeb062357877760928993d8440a32d85aee2e08a0c1220ebcd851b0916170c8",
+    "docres/charles-g01-tilt-strong/neural-debug.npz": "5eadc628b5f8ff586701134a3044b1159a8f1e5f8e8b6cf9a870367442dc7fa4",
+    "docres/charles-g01-tilt-strong/prompt_mask.png": "f41b596d47feb0a620c62e71f9ad07d0f3e350a7e7d0d37db8a3f9046d304331",
+    "docres/charles-g01-tilt-strong/prompt_x.png": "bfd3a113f26d944f814245d24a1ed50a41669378c4c718ac9519f3622933aa1b",
+    "docres/charles-g01-tilt-strong/prompt_y.png": "2824e5b09241d67fd5c7d7b1705913ec983403b94d92b9a6967163b125d3d6f4",
+    "docres/charles-g01-tilt-strong/proposals.json": "987ad695875398e96720be7bf2c2043f8dc2ceb397ee50cc5a964045287b179b",
+    "docres/charles-g01-tilt-strong/proposals.png": "113623f90d1d81c5a7e4f1fa12038af8ecab1663bad28a9eea3ed8522891c0d4",
+    "docres/charles-g01-tilt-strong/record.json": "fe3b67761b03a1a74611288d7fdecefe0a1674cd6f35f96e537767265705a6ce",
+    "docres/charles-g01-tilt-strong/seams.png": "ff956a5e7e74b4cdaaaa156df982133566c478abc9af5ad70ffac2c6300a5a21",
+    "docres/charles-g01-tilt-strong/source_support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "docres/charles-g02-clear/backward_grid.npy": "6e199f6ae250aa5216ed92ef2f477fbf37627b83d227c4c838b70ccefd7aa67b",
+    "docres/charles-g02-clear/body.png": "08c917e6ce41e3738846548ee0b7819da11947d02e378c04d1b544a75ede71cd",
+    "docres/charles-g02-clear/canonical.png": "88067ef4d53029085fbfb48eee0c3411c6f7557c1fdd666916dbb64b619621bd",
+    "docres/charles-g02-clear/common-source-support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "docres/charles-g02-clear/common.png": "43f598bd0d0e33efd5bf2cf1a5c0a010bbac8180a3d9d7c789c5b31577771951",
+    "docres/charles-g02-clear/document_mask.png": "e893e75d78b34cb9f7d5b243039185f812187dc6ba086a3429cd4d69c8d7aad8",
+    "docres/charles-g02-clear/isolation.json": "88a2b6e6f4eef349c28a33594a7f738f3d9396523b1ccaf45b85027065820e56",
+    "docres/charles-g02-clear/line-01.png": "c69dc610d7eef47ee381b9e21992e932537586f9b6a295821bfa6eb459d49b5b",
+    "docres/charles-g02-clear/line-02.png": "8b3c8fc7692071d8bff9bbf7a24c8a89b5ee981167857375fa264f44cd6cf46e",
+    "docres/charles-g02-clear/line-03.png": "8204dd059b70778b68b6473622b9e470698cbad24853ba00169531bd9a62ec91",
+    "docres/charles-g02-clear/line-04.png": "19a5c1894c0230e5da71bf839cbc3fc3ffe3e748a9256bf29f257c72e862bc2c",
+    "docres/charles-g02-clear/line-05.png": "01a1b5f050edd2532619fbfbac66936d8a06dc48b64e99ad8d4ca0ad38405273",
+    "docres/charles-g02-clear/line-06.png": "217646834fde3ce80066c64e6e4597cc87ad9e6fc39874115a7fdd66873c87d2",
+    "docres/charles-g02-clear/line-07.png": "226028ff416edb5333efad410cbbc433c650299e5a24e4283e61801663fd0f10",
+    "docres/charles-g02-clear/line-08.png": "9ac63ffe54c0d5d1eff65ba34f8695826851feddb7941d3aabe5c56286a26c1b",
+    "docres/charles-g02-clear/model.json": "91df0165e799db0c1ea7d01ceed4f1a5135440d1b00a846c2cbb1610271b65b0",
+    "docres/charles-g02-clear/native-source-support.png": "a957ddb783ab84328a2b9df197fd59a724e8f4b6008bcf4a7321180a03f71d96",
+    "docres/charles-g02-clear/neural-debug.npz": "2ac36e33e055ec6c9b489e2bfb49ea6dc99b470004d9d15ad9a08f27216cd6f4",
+    "docres/charles-g02-clear/prompt_mask.png": "6d4adb83f308befc0588dc9cedbfe40a82986bd138d9f0c87e7634b4c9d7406a",
+    "docres/charles-g02-clear/prompt_x.png": "bfd3a113f26d944f814245d24a1ed50a41669378c4c718ac9519f3622933aa1b",
+    "docres/charles-g02-clear/prompt_y.png": "2824e5b09241d67fd5c7d7b1705913ec983403b94d92b9a6967163b125d3d6f4",
+    "docres/charles-g02-clear/proposals.json": "23fad816badb7f48795a77a8ca0dd2ab8b957684e9f15f0461d0d4e6634844b2",
+    "docres/charles-g02-clear/proposals.png": "888c585c151d96826ad2235faae4e072777f36eb3622e5c01095e319bb47f9c6",
+    "docres/charles-g02-clear/record.json": "22b861d8b0b8f74d6a0f55aa16492786c60f3d10ed146e246863a3bf7b0e015a",
+    "docres/charles-g02-clear/seams.png": "798801ef4c7c20baca10650982ab1bfb591eaa580a05652c96746ac5e90ecc5d",
+    "docres/charles-g02-clear/source_support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "docres/charles-g02-front/backward_grid.npy": "39f3e5672e5e69a39c472af606b199ef2637a582a1a76b5a7c2597251c54dfd2",
+    "docres/charles-g02-front/body.png": "3b3c6d3f637179f5da63d26cea2dcf0146170a7e345a93d1c97c2033c4a9b716",
+    "docres/charles-g02-front/canonical.png": "9cdfa61cd8351080c17de2910d8f0e789ba1bccad504f9e1e839a7a4d27374db",
+    "docres/charles-g02-front/common-source-support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "docres/charles-g02-front/common.png": "5babb952e9280e3dca458c5061b1bbae937840264d3f6dc257cad4d71778a8b1",
+    "docres/charles-g02-front/document_mask.png": "b4cbf7d212a8eb7ea3a0175eaabfa9b5062c32b9556aecdb52131ed311079461",
+    "docres/charles-g02-front/isolation.json": "87fca67442d64525e3dc560a2661d71b93213869b556f46cd82a266f52260415",
+    "docres/charles-g02-front/line-01.png": "dccb685fe865d7f9ec659b98a36292ebc8b65599b9f86b69ac034b820e42f40e",
+    "docres/charles-g02-front/line-02.png": "a9859d0f60435fbb34b46128fb57caeaebf252f41c674550b292944f9c43b64f",
+    "docres/charles-g02-front/line-03.png": "ec588f9c5b418f4c0dba1ef1e550f87be171a98ea7bb88acb9f66dc59344acb4",
+    "docres/charles-g02-front/line-04.png": "ed051d7dfe46f2b2e332f1b4c7bcf6951c1f2865108b6913e65663860da7a64f",
+    "docres/charles-g02-front/line-05.png": "32d96ed2f0521e93207165d8e1d148435b5075a6924d7c7b1e5a2defe19cbf28",
+    "docres/charles-g02-front/line-06.png": "b2cf191ce5ee6850fdef29d7e637d820542deba6acd07be9a4fceab59034ce3d",
+    "docres/charles-g02-front/line-07.png": "36d554e839b3a20c3fa703d690cc9a57c8dd4b9b27801467c0e71b00de43eaa5",
+    "docres/charles-g02-front/line-08.png": "55beaa3ec37f51612b44ac3bad8674d687c9224a3936eed68cc6457da16148ff",
+    "docres/charles-g02-front/model.json": "e162bcf723a2abf54c1e6d9258873b0597adcbb62ac3d85223b9b51d991dc272",
+    "docres/charles-g02-front/native-source-support.png": "7d92cfdbe619ef5b900a46b17aed05e1791caba16af87ab768e28641532aa1f7",
+    "docres/charles-g02-front/neural-debug.npz": "8199892f077bbb21b4a201d9834b61ec82e6f5fb0f197add8d127df132c78cc8",
+    "docres/charles-g02-front/prompt_mask.png": "1425a78c96f3bfde4e8b49378e0160cd3a21c888870fef4c514c25ac3a06da1e",
+    "docres/charles-g02-front/prompt_x.png": "bfd3a113f26d944f814245d24a1ed50a41669378c4c718ac9519f3622933aa1b",
+    "docres/charles-g02-front/prompt_y.png": "2824e5b09241d67fd5c7d7b1705913ec983403b94d92b9a6967163b125d3d6f4",
+    "docres/charles-g02-front/proposals.json": "df5964ca300fce74452327b9fa4291bfda869b5faa083989b6e2d10f194c387a",
+    "docres/charles-g02-front/proposals.png": "66d27ce8ca3f83d9474e976b2e10d2ada11c5aa9fb8c2476e49186dce3237084",
+    "docres/charles-g02-front/record.json": "a3c6e736ae5321857dd174ec0d5e8ed14c71458be0ca2397c5bf81eb4463c46c",
+    "docres/charles-g02-front/seams.png": "583700c60839b268dd2b7965036b3c5950cdbfeb30f165f627e34adcfd3566dc",
+    "docres/charles-g02-front/source_support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "docres/charles-g02-tilt-medium/backward_grid.npy": "21ebe39706c9040a3cb3a4d3f7889413b835127fb0b037590ea2ad00b4f99845",
+    "docres/charles-g02-tilt-medium/body.png": "073fdf2cc51b07da5feba81a38fcb3c1fc035f710c2da7bb1bdca6206acc89aa",
+    "docres/charles-g02-tilt-medium/canonical.png": "eb5e0d594ea3dd7b29b1a5a7f2b459a99d245a84d0c1cf71fd45070766ded81b",
+    "docres/charles-g02-tilt-medium/common-source-support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "docres/charles-g02-tilt-medium/common.png": "154ad5d8163d1c73cffcd1e4ca2dc48f5a01dcd0221a4f5c375531985737109c",
+    "docres/charles-g02-tilt-medium/document_mask.png": "b9d0af52d4e6f5af978c6ae1cf0e305c27c1f284bc43d3b787cc2777fb97a0ca",
+    "docres/charles-g02-tilt-medium/isolation.json": "8b772108f9c04c5c0c71adc3b11f788ad159dfb3fb88723f4bf3c6fe601e6c3f",
+    "docres/charles-g02-tilt-medium/line-01.png": "e980793af69aa731cb1b405d1f7d86787b8cf0e34cec2609070cf316507f289f",
+    "docres/charles-g02-tilt-medium/line-02.png": "5d7ffc19a086c79d1dbec2cd174a48295242951e923d30e2123813e20a95b29c",
+    "docres/charles-g02-tilt-medium/line-03.png": "ec65e15c2a4bd82b86397ec4c8d7427e9550088b2f587bc804c756e7e7cc7182",
+    "docres/charles-g02-tilt-medium/line-04.png": "e623caacd44b5b894cfed1691dd627fcd49588155cfff94f833ed38088cb2323",
+    "docres/charles-g02-tilt-medium/line-05.png": "4dee71a239f5b8b06bcdc45fd204f09904d0aa4343aece3ec9e947bab486cf99",
+    "docres/charles-g02-tilt-medium/line-06.png": "ccd9c6050e9c7ea7a26756c890ed2ee311a24efeaf9f2ef6fb0ee6c1d18bc8cb",
+    "docres/charles-g02-tilt-medium/line-07.png": "d812684eedcca1dceb8b9dc3ac3c663315f22e48a97fd63cb0b9f37caa00b68f",
+    "docres/charles-g02-tilt-medium/line-08.png": "db15a50c0d9458935f8450bb1eec44f73cede8db5fcee2e2c5ff0eb6345f5f29",
+    "docres/charles-g02-tilt-medium/model.json": "3940257556a3a3fc8debc08820825dc720eb1f301e240b87e0e78f06f9c5f985",
+    "docres/charles-g02-tilt-medium/native-source-support.png": "d0b7250552bbeea023d9deeff850817e310b9da3e93b1151936b550f2e148e78",
+    "docres/charles-g02-tilt-medium/neural-debug.npz": "5a6dfcbec4d2e0923124b2cecb1dac571f1d9a4b443682a1e9bf73d4e2f83a41",
+    "docres/charles-g02-tilt-medium/prompt_mask.png": "b09a2a068a634a0ddfdbc0b0f9d8df1b4b908af2c55391addff562b116e96ed6",
+    "docres/charles-g02-tilt-medium/prompt_x.png": "bfd3a113f26d944f814245d24a1ed50a41669378c4c718ac9519f3622933aa1b",
+    "docres/charles-g02-tilt-medium/prompt_y.png": "2824e5b09241d67fd5c7d7b1705913ec983403b94d92b9a6967163b125d3d6f4",
+    "docres/charles-g02-tilt-medium/proposals.json": "7cf1d31f4c10a57f20c935ced88d7959b5cf36752e75e449a95f6a815ca585f0",
+    "docres/charles-g02-tilt-medium/proposals.png": "8e15ab769ff55a08bda7889eba2a3ebb0b649d23a9487aeb2c1199a937f201d7",
+    "docres/charles-g02-tilt-medium/record.json": "b324ec11c257f4365cbe5b65f25f62d6ef7df6df4bc0faa8285a5142ed5cf5f8",
+    "docres/charles-g02-tilt-medium/seams.png": "88a33caf8eb44b63bc16be30fd62a3d12c939518766c321ad8898750348aebeb",
+    "docres/charles-g02-tilt-medium/source_support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "docres/charles-g03-clear/backward_grid.npy": "9ddf7fb6a16b0881bacd4017c7d5aca28850ad6922204a8c7fe45642443ec48e",
+    "docres/charles-g03-clear/body.png": "57e7dd469e0b2c780a503cb2ce8651ce0e490311a37036f41c278ba279848531",
+    "docres/charles-g03-clear/canonical.png": "8a780a3a63ec6a1c3669b7d3d19343addd6481dd39afc05c2b91e5b5a8fb41d4",
+    "docres/charles-g03-clear/common-source-support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "docres/charles-g03-clear/common.png": "1a7d53d4d44185b150cf67d86df0f0c5efad828d544953f5cd53ac7ed5c4539c",
+    "docres/charles-g03-clear/document_mask.png": "20399bd9db9552a4d9e879c38e997b7fc00144b7496575be23e960e985b1c9e9",
+    "docres/charles-g03-clear/isolation.json": "43acbece03f76dd090adf30fc9d5049443e4e8f01c4c7b835a6564768fe725b9",
+    "docres/charles-g03-clear/line-01.png": "e60c828df42cd14a05c1884f831594271a0487b3af6856621b0f552b50ff523c",
+    "docres/charles-g03-clear/line-02.png": "8cc932f05cf9049ecc94dbe578c5e49332d2d2e60f3cdce7888ccd1357c1ce0c",
+    "docres/charles-g03-clear/line-03.png": "5eaaa19191972466a5db18cefe86cf9d6496f614889d537c82fef85f57b9a6e2",
+    "docres/charles-g03-clear/line-04.png": "7c759808035cf4aa1eb39fe8d4eae4fded5bb12eb4091b71315042d1022f1cd9",
+    "docres/charles-g03-clear/line-05.png": "f5408d4aa180b008f54dd642148646cb5def3fa6e9be33b03a3581b819f279e9",
+    "docres/charles-g03-clear/line-06.png": "7f6b314f8907d16d4f02a25da3511ddd59c7524a3b1e032d58ad2a63427a0404",
+    "docres/charles-g03-clear/line-07.png": "752af542e7518db046260c2ba2837d4155e420c6e5c2187f0715c663b2cab50d",
+    "docres/charles-g03-clear/line-08.png": "def185ffd022e2125cc5f426fb596ea5b41649bdeb547d4799b767705c12a68c",
+    "docres/charles-g03-clear/model.json": "aaf90cdac5457f5aadf49f80c42dc6157f9594f6171b91e2dacf5d1039c171d8",
+    "docres/charles-g03-clear/native-source-support.png": "d62e69aae1c79084c61fd208250f6afed55942b711dc25dfd2ba4c0cfb128403",
+    "docres/charles-g03-clear/neural-debug.npz": "86c716dcf64efb0b71b63dfa24befabaf7d7d3faa53c28cc69cf93df70adc378",
+    "docres/charles-g03-clear/prompt_mask.png": "c66eaaaa7bb60d373dd5269bfd3dab27fc4b813186002542348cb7df39d40cd7",
+    "docres/charles-g03-clear/prompt_x.png": "bfd3a113f26d944f814245d24a1ed50a41669378c4c718ac9519f3622933aa1b",
+    "docres/charles-g03-clear/prompt_y.png": "2824e5b09241d67fd5c7d7b1705913ec983403b94d92b9a6967163b125d3d6f4",
+    "docres/charles-g03-clear/proposals.json": "f65563bc24b4aede5322dc85d886d7f0d7afd6edeb6ac7fea50350cee6a1066c",
+    "docres/charles-g03-clear/proposals.png": "c46d9cdc075970dc01d1b3e93f5eb22f10928c67fca286de8482e06e90a35c1f",
+    "docres/charles-g03-clear/record.json": "b28dfc5383bbaa2e4ba1fef4d9eb4963cba7dd15dd70eba0cc8700c10f010761",
+    "docres/charles-g03-clear/seams.png": "e87e4b294d8d7d5ffca8f4aa4a7e77774e26f2708baa1c51d0e383bd681731ea",
+    "docres/charles-g03-clear/source_support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "docres/charles-g03-front/backward_grid.npy": "26cd6b41a9bacfefde35817b8bea7505f29117aaf46b2a8c0152c3b9f9c14080",
+    "docres/charles-g03-front/body.png": "d210b54213522f55a947d29e352676403235af709dc38c205d98fb97b64c0845",
+    "docres/charles-g03-front/canonical.png": "c9e76f9a1258308420abaef3c49fdea04a0abf6ad785ea159946a45fe464be2d",
+    "docres/charles-g03-front/common-source-support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "docres/charles-g03-front/common.png": "d3ec52608723a4a48f3d204303d1a59d4ceb0061b70fc1ce4d16f0f4b037be76",
+    "docres/charles-g03-front/document_mask.png": "a51ffacfe14c6dcc7608403d161f9a4d8e3ae2f6a647deb4ca5ccc617a40d0af",
+    "docres/charles-g03-front/isolation.json": "1fefc1167fa7de46cadc2543a785ec0d4e69578fb4b77c6433314d13644d3f57",
+    "docres/charles-g03-front/line-01.png": "4c8c6123cb5201e18c38098802e5e0161e4976487c3317b365bb8f5f3701fa09",
+    "docres/charles-g03-front/line-02.png": "670528c52e9962e95722e56f1c63b104516a00d46983b7fb3e99d3722f3ca96f",
+    "docres/charles-g03-front/line-03.png": "3d9b7482707363b393b643eaa1bdcdbe9fc20553d7ae6c9a7f394e7e1635c2ed",
+    "docres/charles-g03-front/line-04.png": "92d9e492a158ca8bde1e999f2f649fde4dac6a9d614673da83b49b9ca7c44079",
+    "docres/charles-g03-front/line-05.png": "887b7e469056647c6dde4fa566b068afc801546f181d28150f837c39e45a9812",
+    "docres/charles-g03-front/line-06.png": "5096af611c245fd6edfe34ffbbc22ba71b43e372e02082b94b8dc25c62e184f2",
+    "docres/charles-g03-front/line-07.png": "f3ede6e6d36c411bd3ed0129da69b5f2adc7a1203e146437efb4e172f481cfad",
+    "docres/charles-g03-front/line-08.png": "e2ec395b3161f14b6dfa320e833218b5805305ed1093a6097d048294bf1d536a",
+    "docres/charles-g03-front/model.json": "e098f6b8583c38bcc988a684097583bacc5f492f5caaa67e66539857a8d33ffd",
+    "docres/charles-g03-front/native-source-support.png": "d8a7f0b9b809d802a17f9a6f028b72a8208b0550fd55ac403fe2670d6fb027e1",
+    "docres/charles-g03-front/neural-debug.npz": "40f32fcc18c5781b3a4cea5aff254028239abedcd8cacc5b9a3ceabae8a24bc3",
+    "docres/charles-g03-front/prompt_mask.png": "e073d4aabf9eab556dfca56d7c679ec72ce6ace3a0399485468aef1590ecbb59",
+    "docres/charles-g03-front/prompt_x.png": "bfd3a113f26d944f814245d24a1ed50a41669378c4c718ac9519f3622933aa1b",
+    "docres/charles-g03-front/prompt_y.png": "2824e5b09241d67fd5c7d7b1705913ec983403b94d92b9a6967163b125d3d6f4",
+    "docres/charles-g03-front/proposals.json": "2718541dd7f318bb2930f6ea0e3e2d1f447683bc31e4ccd040202b64bc4f4d3e",
+    "docres/charles-g03-front/proposals.png": "ef976edc9750842c948d2adc8a3892d98371131910f0f34d829b9c38328b2d46",
+    "docres/charles-g03-front/record.json": "96370d1258468e023d24b5d5706f436a2bdf1716372abac8bb58957290f5c0f4",
+    "docres/charles-g03-front/seams.png": "5c31940c17fe785c4ad1dd3af6a7172c67981a3f15b0e551f1de89f5753c1686",
+    "docres/charles-g03-front/source_support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "docres/charles-g03-tilt-medium/backward_grid.npy": "c1620a4bc4c29fe4f17ed62aac819dac6aa0ae164a9dc698cff7160755fde664",
+    "docres/charles-g03-tilt-medium/body.png": "11665888792bcfe68f577f88e94a38a32db4dd81a094b62ed1548cd4a6da69a1",
+    "docres/charles-g03-tilt-medium/canonical.png": "f5cb521d774c6416c37e26de22e22b374a49288dc142bd4adbcb2b79cbd79592",
+    "docres/charles-g03-tilt-medium/common-source-support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "docres/charles-g03-tilt-medium/common.png": "69a95a1a6fb38da503d1143bd4649b386a95b0273cd739c378af580733647d1a",
+    "docres/charles-g03-tilt-medium/document_mask.png": "a1121689ff880cb75601337cd94f6c208e081e806f23a515727da0db6336e6ea",
+    "docres/charles-g03-tilt-medium/isolation.json": "3ca02dc98347e1d335003b16927ec451887c25b42277558df77577755cd7020b",
+    "docres/charles-g03-tilt-medium/line-01.png": "9c4abfbff5a36789c4ccd572f0cb681f15fffffe447dcea2f92b972d7e4e3c07",
+    "docres/charles-g03-tilt-medium/line-02.png": "5d643908a8e28253458937cfbdd19bf37d22e9cb8ca287711e139ec469e11b87",
+    "docres/charles-g03-tilt-medium/line-03.png": "ea2980a6475e86624c10dcf8b5424232ee7646dc8b60bcc967675bf82fa41830",
+    "docres/charles-g03-tilt-medium/line-04.png": "5bf8e0ceaafeee1e7d16c73adb2f7943b5b0e1e9d8ea1bbbe192b4ceacadfdf3",
+    "docres/charles-g03-tilt-medium/line-05.png": "d61ebe2d29b1f8c10f428bd11b3452d6cd1e0e09e7727c59281f2312b24c6df0",
+    "docres/charles-g03-tilt-medium/line-06.png": "ea0545d61586547a1325fe13edcc3353afaf949be8e776f2bdcec8c4b18705a0",
+    "docres/charles-g03-tilt-medium/line-07.png": "7d043cda1f60a381cb457355474863303d9aa25a7951ef4c6a454e18731f8b36",
+    "docres/charles-g03-tilt-medium/line-08.png": "2fabfa10d88e467fc7bd89cfe228216e35f484a1940d938fcbb98bd002079a05",
+    "docres/charles-g03-tilt-medium/model.json": "ce41f20f07a351ca2059664936aeb9e9ed9169b13846afcffc15e8d1993d988b",
+    "docres/charles-g03-tilt-medium/native-source-support.png": "9ac13e3083695992e39bebd567daa96ee7e3297f99894b72f6e18798a191c0d6",
+    "docres/charles-g03-tilt-medium/neural-debug.npz": "f4252a16e7355f25206bfb49318ac70ac8dd765b21ab13bf7dd7803c110cc0dc",
+    "docres/charles-g03-tilt-medium/prompt_mask.png": "b637229acfa47e54f93ee9b9887e5babea7f8148b9380ec4d74fde1ed4b36f5a",
+    "docres/charles-g03-tilt-medium/prompt_x.png": "bfd3a113f26d944f814245d24a1ed50a41669378c4c718ac9519f3622933aa1b",
+    "docres/charles-g03-tilt-medium/prompt_y.png": "2824e5b09241d67fd5c7d7b1705913ec983403b94d92b9a6967163b125d3d6f4",
+    "docres/charles-g03-tilt-medium/proposals.json": "9b1a7cb5913b53749c8ad314970780b3b6086c4ce97a5fc96ba8a5078f292424",
+    "docres/charles-g03-tilt-medium/proposals.png": "121994716e9eb4b3f43c9765160b62cc079cc3ce3f95616c193e04a647b5d002",
+    "docres/charles-g03-tilt-medium/record.json": "636f1f39e91e1ff26cc37b818530641c7b03e2390239c9f93d425e9404de9397",
+    "docres/charles-g03-tilt-medium/seams.png": "b00c7868b150b36aa5457f7e3d7a672a917aced3c76be58ba8d31dc09bb614d1",
+    "docres/charles-g03-tilt-medium/source_support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "docres/charles-g03-tilt-strong/backward_grid.npy": "615e56570aff4cb9ea7774392aaecf4de78a3bd1b99ff53c1ab1476fc010b48d",
+    "docres/charles-g03-tilt-strong/body.png": "c474ca61f48c6c381e11d3ca1042659db89483c69f641c64e7badcd20da32bd6",
+    "docres/charles-g03-tilt-strong/canonical.png": "9ac70e100ac51de302a43a06c749a7854acfeba4ac8c0e0ae3dd0380ebcb74fb",
+    "docres/charles-g03-tilt-strong/common-source-support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "docres/charles-g03-tilt-strong/common.png": "f1b8823f086491ada55aa5b9a44b5bb6245d94f9188ab5ff19930c9adb3df2ce",
+    "docres/charles-g03-tilt-strong/document_mask.png": "08976caf32e6cc6ea80b891d08217180c1b2b4f335271461240e4b2620651dce",
+    "docres/charles-g03-tilt-strong/isolation.json": "219c4a1869f46659ae15120241261d508c0e78d334e02fa2013735b88caec998",
+    "docres/charles-g03-tilt-strong/line-01.png": "fb0f245cf74742c23e2d19cf771ce2bd7d43ee9bf2a6d9b2482662016ecdc81e",
+    "docres/charles-g03-tilt-strong/line-02.png": "c42b9a9a3d8ad70cdff24d066b6d2a2180059465703c06c9191eb3be208c631f",
+    "docres/charles-g03-tilt-strong/line-03.png": "b45184d46533d98804732df149c59de26ed06183c56a4d9eb60eb472fd146de4",
+    "docres/charles-g03-tilt-strong/line-04.png": "86d0dc46d21366fa00944a18ff54344853bdb923ff1ce4349fd6f6fc6329ffa2",
+    "docres/charles-g03-tilt-strong/line-05.png": "a163402ce9edfa3e5be560399747f1febc27da523ae0bca4b5df55c08904f9a1",
+    "docres/charles-g03-tilt-strong/line-06.png": "21cfec8eb03f47014d677b8ac03af5f9961f8e29a27b0480c398fd24b7e07199",
+    "docres/charles-g03-tilt-strong/line-07.png": "f55eb8d8bbcc9378edb4b67e8451ce937598d8d923565bd96cf3f359fe19c27f",
+    "docres/charles-g03-tilt-strong/line-08.png": "b88a6f151f05c636dcfb33fc1d656a669d0d09773eb8dc780c98d236d5a81297",
+    "docres/charles-g03-tilt-strong/model.json": "2e4ef3a90eb4e686bf3df7d85e11a7a624b2f2b58192a266d74cc1cb7548ebfb",
+    "docres/charles-g03-tilt-strong/native-source-support.png": "78131565e16e66c64eb5efb501731d3a956d73211501c9e5fb72eb9e045a04c2",
+    "docres/charles-g03-tilt-strong/neural-debug.npz": "f0a5bfadff53fb2369dceb260269e09615c436af62738aaf16f609b08a528d21",
+    "docres/charles-g03-tilt-strong/prompt_mask.png": "58390ad9f5d1eaa87207870cfc8d6df9e043936c163062c6aecadca1a93e1512",
+    "docres/charles-g03-tilt-strong/prompt_x.png": "bfd3a113f26d944f814245d24a1ed50a41669378c4c718ac9519f3622933aa1b",
+    "docres/charles-g03-tilt-strong/prompt_y.png": "2824e5b09241d67fd5c7d7b1705913ec983403b94d92b9a6967163b125d3d6f4",
+    "docres/charles-g03-tilt-strong/proposals.json": "3e5c4a3ee527b8fbfcb400c9006b78dff8fee968708c60ca27b8573cf5856f70",
+    "docres/charles-g03-tilt-strong/proposals.png": "3a9a1f4993f6178f23a922fb96b60f7eebd6ac1aa7ca7bd5b68b7c8fb88a65ac",
+    "docres/charles-g03-tilt-strong/record.json": "aab96e2fd82dd18796ab3d328ac4eed8bbd5e96aef7d7fbc59ac941c10e31103",
+    "docres/charles-g03-tilt-strong/seams.png": "59278ddf154eb10f26344edb4e39f36e6f0b511979216dbe8442743e07145f80",
+    "docres/charles-g03-tilt-strong/source_support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "frozen-source/framework/__init__.py": "7c1fc5f1b5d5ce25e4ae67dbf254945c7ea86e24f6f414955532f118b23e2939",
+    "frozen-source/framework/contracts.py": "a16521b4eb745a5297c6e4f28fa11e74657caa468c597f415299e3baf5f18741",
+    "frozen-source/framework/io.py": "c88572c4ca404b3e90f6bb6198f6e72422c7838a68e4186d974e4c24cb439615",
+    "frozen-source/framework/metrics.py": "e7d1e66271b5ce164a46f981a983d479f83fb33b8b0dc6cd53b836153d566fa0",
+    "frozen-source/framework/ocr.py": "f90a0ea5958b064fc18f06a77e5a28926209809ea6d5aa971d2b8480135e56dd",
+    "frozen-source/framework/pipeline.py": "e8c6d3c35811bf50ab597f81a2ba262b247628b7b408fd4aeb212c74a5f40529",
+    "frozen-source/framework/provenance.py": "1c320c6178bc155bf17fb5eacd4bb1afda8a423a2d8bc58aa923c796a7f7d41f",
+    "frozen-source/framework/segmentation.py": "f26825e46a789eb8c9742b9080555fec4e2512be3c9378cfd53496cb68cb5e66",
+    "frozen-source/geometry_correction/api.py": "df8b7f0c2efff97095704c98eddc1be7acb2ce4f5c514c0afc74f98cd420f058",
+    "frozen-source/geometry_correction/automatic_lines.py": "d77dc85a16474f05a8100b29e2dfc1f88faec50a8f00e7d00c641d70b6cfc95a",
+    "frozen-source/geometry_correction/dense_sampling.py": "5cdde50dfe2d115409df886ee8d6015d1796b80d2ccb068edf0a428af603742c",
+    "frozen-source/geometry_correction/detection.py": "044c3fd78b93f09cbdd19bedeea9bc0d400f4583f67dd9080b1fdc379bf234bc",
+    "frozen-source/geometry_correction/docres_geometry.py": "785b9d4357d6d940f5d9a0fd50d1892f2f7cbe5a354acc60e06442ba83c213ee",
+    "frozen-source/geometry_correction/docres_study.py": "edc19f950fa26e7965aec0edc0845c206f2fe07a54c3f648bf73e1cdf365ccaf",
+    "frozen-source/geometry_correction/line_extraction.py": "f7076b4a549337d953c334c5527255756513f699cc0de64920a5ec46993067be",
+    "frozen-source/geometry_correction/line_matching.py": "f5c76acfdad878f50f7bcf9c6dece561b9dff5f2b476280770bb3aa53916ab0d",
+    "frozen-source/geometry_correction/line_sampling.py": "36f9c81130ed5555893877bcd793b4d1dd142f0fe3d4500b00b6398d308a5ef8",
+    "frozen-source/geometry_correction/line_study.py": "bc237e390fc2e359c371fe4e55560d26d4187512dbea14d38f227929cbaa41b3",
+    "frozen-source/geometry_correction/regions.py": "7f57ecd50d9515d06f8e34bef56059adbb029ad922f43da9d5be56911f8e2d44",
+    "frozen-source/geometry_correction/study.py": "5a166ffe605a8da311bbe3266832f4d44b71ae4f851b6973e83ab21adea410de",
+    "frozen-source/geometry_correction/transforms.py": "eed80239b7b558d41ec5135aeacd1ce1aabf24974060e2d1c1b051ff7a074e6d",
+    "plan.json": "a539c36745e37149eaaf26e393d3c81701c71bd30c94c17f92f5a3bb253aea5d",
+    "raw/charles-g01-clear/backward_grid.npy": "2f9448390b532f7dc3de345fdb7f2d1b18d5a4e3d0d134d792b136508ba71ab9",
+    "raw/charles-g01-clear/body.png": "9fa8cadc1dbbb273252fa2d28ba14ea090d838c31afd39c7562a7f9ab337e322",
+    "raw/charles-g01-clear/common-source-support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "raw/charles-g01-clear/common.png": "df73eb50ab5295ebd6ef4046ab6b435f37846a865ef99e8aeb8fe094452c914a",
+    "raw/charles-g01-clear/line-01.png": "78e75d7bcb3eeb83e6c53229ed38d2c790232d68d214ee536c2a9b5497c577d3",
+    "raw/charles-g01-clear/line-02.png": "d2096a424f8ea2a8b3087fd3372c900394586f529a9593a647be0f6f815a5ad8",
+    "raw/charles-g01-clear/line-03.png": "eea7f1db8180b2a75bbca1b1117006ad3a5863926892447abff3e3428a49b678",
+    "raw/charles-g01-clear/line-04.png": "13d0508cf40a6bc9e7a8cad5d8e485f79ebde300a2c82c42e4fda44c8e5e80b4",
+    "raw/charles-g01-clear/line-05.png": "519f7e75f9218867f8470b80121df597270fb59f239a27f2ed5d5aade872a5f8",
+    "raw/charles-g01-clear/line-06.png": "01e6fab6e58f32f4943636b88e78bf7aad3e8ad81072e32b5a9278207f765877",
+    "raw/charles-g01-clear/line-07.png": "33f8d31d7c9fde9228a05f92f2b6181326abb30fc1617f90ef1f0e3ea3559fd8",
+    "raw/charles-g01-clear/line-08.png": "7b0ccd46b1e66aa092700d46e794b9e9dc6cb3b622e742b86fe90b18a31d781c",
+    "raw/charles-g01-clear/line-09.png": "e8483ff482acd665c5eb0394939a46dde9d6c9e3e1ade1680c3e0edc99de9bb0",
+    "raw/charles-g01-clear/line-10.png": "366b29bb6f9c0517fd9c55e810f2cb958b0c5eb99f70cc4c070045e1d08b63c4",
+    "raw/charles-g01-clear/native-source-support.png": "bc2028bcf3c25004ef6302aa1ad9477525fe7befee133208fece141322c01bdc",
+    "raw/charles-g01-clear/proposals.json": "94042016a1e913cb003c30b91ba687beeb8687b06dde5a1e77d66ff7c759cf6b",
+    "raw/charles-g01-clear/proposals.png": "49cd587d3cafc244f9a62aa46fca8bb3cbd8b70fab4596f4b8a6c2a941758fc7",
+    "raw/charles-g01-clear/record.json": "de93f9ed2f32ffcf75d507f2c88154e4b0d9907c03638e0a651c4946ba5a1024",
+    "raw/charles-g01-front/backward_grid.npy": "2f9448390b532f7dc3de345fdb7f2d1b18d5a4e3d0d134d792b136508ba71ab9",
+    "raw/charles-g01-front/body.png": "fd5d6a8ff30b0808f82d9a7f1db9cddd029d99fa9648549111812ab52646d91c",
+    "raw/charles-g01-front/common-source-support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "raw/charles-g01-front/common.png": "b431f2debffa6c50165264a09be48ed671acc4f40bc77aa22226e91740d9958f",
+    "raw/charles-g01-front/isolation.json": "c9c6b5ff5165897649bed31304c272ad1773ee24404260df8934758dad3f5991",
+    "raw/charles-g01-front/line-01.png": "b38264d936ee9f390672d8bcb2f049555feaa72c8d400f8e01d332e97439e61f",
+    "raw/charles-g01-front/line-02.png": "0c48565ce733ab6d77306ac19332db8c18061069c0277d327a972ac73f2d4506",
+    "raw/charles-g01-front/line-03.png": "6a386d447c8057feca1d9a74df66840df3613b6ebb795a51adc527785917e7e0",
+    "raw/charles-g01-front/line-04.png": "36c8e10d7f284e57e61de2d001b8f1808ccd1714315ee284821b9066d1049232",
+    "raw/charles-g01-front/line-05.png": "8cc705061cbbef8ba8d0e72aee0630249a34e67559b252889965563c211bea74",
+    "raw/charles-g01-front/line-06.png": "ecdb25068b71d3d5bb9b0ab125d5da5d6397b9531fd49ae94a4b709a08e54f99",
+    "raw/charles-g01-front/line-07.png": "f18c255ea884ac4503a3bf442d4ebbde7eff047025b95a976a97b5d660ea814e",
+    "raw/charles-g01-front/line-08.png": "3a4a7c9f58716a72e40b7033d0fd15be24d11f2902785d756d6ace924fbd1018",
+    "raw/charles-g01-front/line-09.png": "92b950f8d5c87c6ee0087a2ee5a89931ebeabb764d46b04fcf8682e24778f3bc",
+    "raw/charles-g01-front/native-source-support.png": "7d50850eeb68d1f10959272adb4a0947df1cefb80f590461ad384a706895e985",
+    "raw/charles-g01-front/proposals.json": "3e51c1361e9e816685d6cf1ceaa65b24c953a2bcbb98fb712cae03366ed90bc4",
+    "raw/charles-g01-front/proposals.png": "b4729d7c41cbe3e8bc496057ab3e905d4648aa855269c8fba6642a53a3dfe25e",
+    "raw/charles-g01-front/record.json": "55d943cf84ebbc1bfdce093329a40f2acc94ea074e4f320dda79307178b2e6e7",
+    "raw/charles-g01-front/seams.png": "9718565a986b53ec1a277c42d07c9331fabf0aa805defa09cc5f2fac59390d4b",
+    "raw/charles-g01-tilt-medium/backward_grid.npy": "2f9448390b532f7dc3de345fdb7f2d1b18d5a4e3d0d134d792b136508ba71ab9",
+    "raw/charles-g01-tilt-medium/body.png": "81b35642c8415278f58c5c2c257699cb8c077d40939ad27802abfdb351a75ad2",
+    "raw/charles-g01-tilt-medium/common-source-support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "raw/charles-g01-tilt-medium/common.png": "3f5ecfcc8d5b9558ac47bb0b4f38b9e2e9460546f07d0cf8e3781d6757c6b6bc",
+    "raw/charles-g01-tilt-medium/isolation.json": "33b19f5e6992f6965eb245305b4bf3b54ba98168d2124c5b5070bb24be4fc0bd",
+    "raw/charles-g01-tilt-medium/line-01.png": "e8b56c2f281bf352a3a781e1fa9b922b3d20663560d6de34cdc210d26fd60366",
+    "raw/charles-g01-tilt-medium/line-02.png": "4fda9108e8f9d7b4b11b13b7506e7e17edf25acc3cc647d2288793ef769260ae",
+    "raw/charles-g01-tilt-medium/line-03.png": "a0a42beb8be9760be63d30c1b6f794855b357515b20ecbd63fe4a9a2ad6eacd3",
+    "raw/charles-g01-tilt-medium/line-04.png": "b50ed6886a60feb5e106b6cb4790d21f28831f50a70dd9efa78de7314e9aeffb",
+    "raw/charles-g01-tilt-medium/line-05.png": "1127176941ec4abfcc63becb073fd971c0cbc7e1d0d9ce69dc39f2bc0a098a84",
+    "raw/charles-g01-tilt-medium/line-06.png": "be1ff7e4b3c30bde1c2026f723a95fd96a598e1cd1ae71eab1e3ec98f0ae0cd5",
+    "raw/charles-g01-tilt-medium/line-07.png": "5bc03c466c36c497ad61e8d13683559ef5b45aa6fae79b84eef9a00920ad7cb2",
+    "raw/charles-g01-tilt-medium/line-08.png": "2d989884d869c4b0bde3dd0c97a5401871c023f8b5ed401acfa8c134ddfd3732",
+    "raw/charles-g01-tilt-medium/line-09.png": "c9666a3f5db1ed22d2847f825122f8540fe7e43a85a3acc70c1559e050cad349",
+    "raw/charles-g01-tilt-medium/native-source-support.png": "ca90d5594b8652e1e20c8347050327d8c3e0281c4e82c6facf7fe0ea553c8600",
+    "raw/charles-g01-tilt-medium/proposals.json": "2544f206720361ea5b971eeb14fbf5f4cb439f9e54a03fd5ffd942cc221ebfcd",
+    "raw/charles-g01-tilt-medium/proposals.png": "aeb6c86ba836685cd4b448e343aab03dda17ea328bb5f6ce35546377bbc82d44",
+    "raw/charles-g01-tilt-medium/record.json": "7d5765d19ac63ea316231ea16305b5e145b272e124fc0ed0dd26fe47ac771347",
+    "raw/charles-g01-tilt-medium/seams.png": "ef21bf5e7dfa12af6e7687057b6d92b37beb12391ef319b44a97a1610d353e5e",
+    "raw/charles-g01-tilt-strong/backward_grid.npy": "2f9448390b532f7dc3de345fdb7f2d1b18d5a4e3d0d134d792b136508ba71ab9",
+    "raw/charles-g01-tilt-strong/body.png": "66a56f46cff9f751a434e9516da44b089ec93d7d65b6105c0150bea0549c4903",
+    "raw/charles-g01-tilt-strong/common-source-support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "raw/charles-g01-tilt-strong/common.png": "bebf3a4533b5165419a8e69aed2b38dd820a4200f4e72cd1dd968af0c8d8ad4a",
+    "raw/charles-g01-tilt-strong/isolation.json": "4377184d1d7aadcfcf325e2ed20c39c41deffbc67a5f984880e4a076318dea23",
+    "raw/charles-g01-tilt-strong/line-01.png": "0274a5e917c8963bb5c071461703aab7f2c17bc40e2b71cd28b477e1e58d9440",
+    "raw/charles-g01-tilt-strong/line-02.png": "773156f818056d97d1b63cb4345550ed391d0f09b2388df2676a624d53d799eb",
+    "raw/charles-g01-tilt-strong/line-03.png": "b17238485dd29e7c6bbed313269b67d3ae880ac9381e5cc61859eb779cc1399d",
+    "raw/charles-g01-tilt-strong/line-04.png": "dd195c95893cb26f721578285eeb1f035922b8b5c540e701b409ca8e1070ecdb",
+    "raw/charles-g01-tilt-strong/line-05.png": "ee820eb846b864ef1b6b8c32fbacd310319fa4048e61efc8b41e60f7fcea7c87",
+    "raw/charles-g01-tilt-strong/line-06.png": "adec267bde4c46881f744721712613348588c3817e388d3ff8e50f874749c709",
+    "raw/charles-g01-tilt-strong/line-07.png": "7a1859bf0352ca2d1235348acca2e383ad9b2052120410e2d7c98a7c3be53f97",
+    "raw/charles-g01-tilt-strong/line-08.png": "d2196ba6ab5b23b7c2618e46b09671eb7f211219b618fa9fdac617243fbec939",
+    "raw/charles-g01-tilt-strong/line-09.png": "2e307ff19b445af831c223308d4a135afc7fff9cde2d17578cd13aaeefda8b13",
+    "raw/charles-g01-tilt-strong/native-source-support.png": "60c34db9bd569af4714d4c89d3a06475babfaae7f409e616cffb3b159cfcba21",
+    "raw/charles-g01-tilt-strong/proposals.json": "670d3952676bb127b1efe20fcefd4a456eefd3116cbf818cb9941748c0fe98ec",
+    "raw/charles-g01-tilt-strong/proposals.png": "e1eac7f965e263d04dfad9ca396c7a170f565fa5bc7bca42c3ce140665d6f658",
+    "raw/charles-g01-tilt-strong/record.json": "8a01b6b3adc2262a4c4ec85c65776a9c49b013cc544cb64b841456faded35286",
+    "raw/charles-g01-tilt-strong/seams.png": "403f136e75c3f38c09f648795ae3a92c5d7d9b69e5970ef824285fdb6236546c",
+    "raw/charles-g02-clear/backward_grid.npy": "2f9448390b532f7dc3de345fdb7f2d1b18d5a4e3d0d134d792b136508ba71ab9",
+    "raw/charles-g02-clear/body.png": "53ca259c687cf8649b7829b024d41587f2e73c7f1f23171ff5de9f9633fd0934",
+    "raw/charles-g02-clear/common-source-support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "raw/charles-g02-clear/common.png": "01be0dd87287efa5d4ddf21d93208efa91a61fe879d01c160b148448327a3cdf",
+    "raw/charles-g02-clear/line-01.png": "018e378814f0ada0369a71c84a0d3e7c2d8e7d5af29e8143c543b6b08bc7932c",
+    "raw/charles-g02-clear/line-02.png": "2c0aad43af7ea613c1b1f1399065d46ff3c657c7f910e21cdd3fc083522dab83",
+    "raw/charles-g02-clear/line-03.png": "2699b0bfd735d25e2d5e2d2997138c458a0a7e2212c902f9b94c5c745985169a",
+    "raw/charles-g02-clear/line-04.png": "dd7dfc5d00945f1782f32fd4ea9f392824f1eb92a90cb11d972d40061f35fdef",
+    "raw/charles-g02-clear/line-05.png": "8c1338685cadcfa48b9a3966ea42c5058b231fef4d56f4c13c183a9caaa5be2c",
+    "raw/charles-g02-clear/line-06.png": "5c161e3c2a4c0409ac849a048c366f3ada7b3cc216c45c907a9a1a58033ef1c0",
+    "raw/charles-g02-clear/line-07.png": "d74d651510a1d50e25dcdb45eed11e2227d306c7c0f15eff9c9c64e02337da7d",
+    "raw/charles-g02-clear/line-08.png": "9e98544d330057d2da141888cd8a320a7c15e9ed93a243306b1b1853b89268ef",
+    "raw/charles-g02-clear/line-09.png": "2f8c0a6dbea9eea42a94559c63924584205fd876b25c434e38a102080698bdd6",
+    "raw/charles-g02-clear/native-source-support.png": "6f3cc386d808a790503e7dbd2eb0733b811972a47dea9eafb7f4a1adcdbd7fa6",
+    "raw/charles-g02-clear/proposals.json": "a1007bdbedb34496718f02eaeba5dbef9fd516e43e5c033ed540dc07d9e5f682",
+    "raw/charles-g02-clear/proposals.png": "2299b8c29c80c01a378647cae0ad40db84b16801b183e3524636e77525ab991c",
+    "raw/charles-g02-clear/record.json": "9bc6297f72dee0c657b158b5118f4d676a2459091bd88b04224d3f0880c95ab1",
+    "raw/charles-g02-front/backward_grid.npy": "2f9448390b532f7dc3de345fdb7f2d1b18d5a4e3d0d134d792b136508ba71ab9",
+    "raw/charles-g02-front/body.png": "d13a191698850b076f37c9d54ba7c2f9dd5827e57a41a801b685608ea1b79ef3",
+    "raw/charles-g02-front/common-source-support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "raw/charles-g02-front/common.png": "2e5af7fe58dbc394c1872dc297978ceb59361f5a8f60b157451b3b6512b210e5",
+    "raw/charles-g02-front/isolation.json": "e6f731f0708ad0fcbc900b82a1daa5d53507ff7f344a399520b2a4d2c7cb84db",
+    "raw/charles-g02-front/line-01.png": "80b5249a19b7f3e44fada695f5d8c8a99073135d844d362fa30f8314173c8c8c",
+    "raw/charles-g02-front/line-02.png": "2feb986ea872c15c5dfb0a18e5464a0eb867011cc7a4be4268ea66105b23d5fb",
+    "raw/charles-g02-front/line-03.png": "201ecb5226ee115e74c5afe06feb67cc5b010b3fc1b80ef16075b56ab3c6b54f",
+    "raw/charles-g02-front/line-04.png": "1c2a18d4da33ff803ddc5274bd95becf233e36c017c3f144db4e425a352b0e39",
+    "raw/charles-g02-front/line-05.png": "05cda26096f15ceb3c2165f62199f06cf840d947037e1ec8de5efb9037c37e10",
+    "raw/charles-g02-front/line-06.png": "9a6e166ebdaf3260c4a0b8f3892244d1e13fb24ee653c29ab65f09440a476437",
+    "raw/charles-g02-front/line-07.png": "f0d01e2dad42d9714f21d3a209ee334e04b8e9f745d2dee248705a55dae1db54",
+    "raw/charles-g02-front/line-08.png": "9c18b68563fae7c73d29de16943f5113b6cb2bbe6311d7ea9e5d9890b5dd951a",
+    "raw/charles-g02-front/line-09.png": "f8009b9c0c91af4ce74385ba55afaa375e1841e14ac6438698b785a28d8c83e3",
+    "raw/charles-g02-front/line-10.png": "f5cc98adc75bb35f9f1e12ee00593ba36254475ebddb63f95bfdde7fbc4f1866",
+    "raw/charles-g02-front/line-11.png": "ead7ce599b02f30e4571a60688619b6487deee9c1062315dadbd596a6ddce6a6",
+    "raw/charles-g02-front/line-12.png": "f6edb09349fad3d516bfa4db1ac208d4c814b85ca7fbe7ba659b4c1570f2ca5e",
+    "raw/charles-g02-front/line-13.png": "5a6a9e9e0bbfa09645a9e02978210095bf3b3ce30200d07206fbfd27bd0bd44a",
+    "raw/charles-g02-front/native-source-support.png": "af84a0239ab85c1893543ad366cdaa2d87ff2a8b88259bdbcadc139ecdca1605",
+    "raw/charles-g02-front/proposals.json": "8ec3a64eb257562a7a5d094c61cf7dd3458beb950d789a360ec02fff7c5fc081",
+    "raw/charles-g02-front/proposals.png": "5c689d6c6317b944de22091d7339cc3959b678ac32f7d4cba2d2e3cf3618436a",
+    "raw/charles-g02-front/record.json": "92878b26f4a03bb6df0520dc5720203d02d1bb102e30175657e95740e69a9a42",
+    "raw/charles-g02-front/seams.png": "169ee847d7b6cac81bf7f6852b1f28660d072275cfe7699f29bc922829b10a90",
+    "raw/charles-g02-tilt-medium/backward_grid.npy": "2f9448390b532f7dc3de345fdb7f2d1b18d5a4e3d0d134d792b136508ba71ab9",
+    "raw/charles-g02-tilt-medium/body.png": "168832e1f2fe6729b9232a91097080ff1d533718355f1e7579c7c131bd339d61",
+    "raw/charles-g02-tilt-medium/common-source-support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "raw/charles-g02-tilt-medium/common.png": "3848067a92e0e9cdbaa7c3e7654ce1a0131a595f237f2f24085c90f5884af391",
+    "raw/charles-g02-tilt-medium/line-01.png": "b19a8562b37ff57451cdfd2fe7945abdfcc6291ff6f936947df45b9d293eea8a",
+    "raw/charles-g02-tilt-medium/line-02.png": "0319db8ce3aedc8048abf40ccd924f16fae4b38e557ba6b26eaddb22a1d8ec87",
+    "raw/charles-g02-tilt-medium/line-03.png": "ce0dea9dcf7e8db71683742b4f6769988f7ffbf78865f3ad1e5e96b9ea157444",
+    "raw/charles-g02-tilt-medium/line-04.png": "08e0112948a5adbb376ca5c9cac2cf680c57565aa043479a2bf184bd8ccdb165",
+    "raw/charles-g02-tilt-medium/line-05.png": "589602e61d9f42d4a725b5798cb191f43c4c4dd1186823c6e6664a509920a17b",
+    "raw/charles-g02-tilt-medium/line-06.png": "9edc2828618651b4b2fd4ea25fc9ef3108b01892fc050506f19c728474f3a834",
+    "raw/charles-g02-tilt-medium/line-07.png": "82be7d91be164fd843df3543d2f25806da6e643e4ac8cb5d491db3e7d5cbd903",
+    "raw/charles-g02-tilt-medium/line-08.png": "74475b0f12c5c2e707a4f8f66ff46f8f39996acbd6061c4726408d2f48a83c25",
+    "raw/charles-g02-tilt-medium/line-09.png": "f08358d28b602b2359ddbda99b7fb96253f356eae274e90978ff1f3a83547014",
+    "raw/charles-g02-tilt-medium/line-10.png": "9755da178fd1c9de4c5fcc6a028f66a6730c940a8dc4e24aa6af939c68dc9455",
+    "raw/charles-g02-tilt-medium/native-source-support.png": "de2a20f15d8b1fe19b82f0964fe196367b6df61483aeef20c0cfdcfc2ed4b688",
+    "raw/charles-g02-tilt-medium/proposals.json": "28be15b955066a7127e3c24868f6a8fd1a2c42ce4cd7fe28b97d7921b12063f6",
+    "raw/charles-g02-tilt-medium/proposals.png": "a9ca65e5bfa3f2e19790bac90d844c205f4775706e2941a3948ddc7c8b602791",
+    "raw/charles-g02-tilt-medium/record.json": "31341c85669f13d3a622d1300ee78ff4a5fa80d66f2cb420870726030091081b",
+    "raw/charles-g03-clear/backward_grid.npy": "2f9448390b532f7dc3de345fdb7f2d1b18d5a4e3d0d134d792b136508ba71ab9",
+    "raw/charles-g03-clear/body.png": "31a5231d174c3be5b63d697e429ddbeb545163ae746692048d1df637a416e196",
+    "raw/charles-g03-clear/common-source-support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "raw/charles-g03-clear/common.png": "bf787a2a4cc77619c88f4276440f0a37e2cba802abbfd979ba57f8c35f282dde",
+    "raw/charles-g03-clear/isolation.json": "117ae43637c62487591ead36e6b20f397d81e965a9a493d8b1b010d3dc3f0835",
+    "raw/charles-g03-clear/line-01.png": "54ac7d3c8a18eb92f6335ae9a7524b926bcab91e3044b597798b82c708ea0efa",
+    "raw/charles-g03-clear/line-02.png": "aef792869ad4fdc176c85999ac6b818ae5631e39590d8284ff7feaaefae3367b",
+    "raw/charles-g03-clear/line-03.png": "beff459ec0d463cb4432f42b965ef1d6ef74885546cbc7a7528c43a0c3ecb4df",
+    "raw/charles-g03-clear/line-04.png": "6f31f1f2f71bb91ac71cb6790780f95a1825d50d4857f4fe9850b912f9b53170",
+    "raw/charles-g03-clear/line-05.png": "06880787f475a9ab6efadbd016251f3f4cafc0b6ccabea5fbd07f7a548ac8fb8",
+    "raw/charles-g03-clear/line-06.png": "847801c9ce28c8bee3250afc50a9c4e6f76f45267668244c92a09f79554277f2",
+    "raw/charles-g03-clear/line-07.png": "d14184e767e0c24487b45aba84c2445fdef73362e8e92ebf1f263608cf961a84",
+    "raw/charles-g03-clear/line-08.png": "c268d1f9e2d1425f7f2b1a1e3e5d37230bbe38de25572424439f409793460e77",
+    "raw/charles-g03-clear/native-source-support.png": "5d924be2e97308865ed74e0f7e66a126fbd965f3c679b56e35908c419e365158",
+    "raw/charles-g03-clear/proposals.json": "bf173abe11ecb28afa3694ce5d36954211b883ea4621fa4deb77651213e04f5c",
+    "raw/charles-g03-clear/proposals.png": "6302bdff4f3b90b25d835870a670eaaab948d7cba516a0df3001d7a69a282f6f",
+    "raw/charles-g03-clear/record.json": "f5b1aefa120668e960a719a39c3139ef3108906d25b8b6002a71371262ffb771",
+    "raw/charles-g03-clear/seams.png": "3090e0fdedab371220c575f29680aa8419e622e831c7f1a29308442cbb09dd76",
+    "raw/charles-g03-front/backward_grid.npy": "2f9448390b532f7dc3de345fdb7f2d1b18d5a4e3d0d134d792b136508ba71ab9",
+    "raw/charles-g03-front/body.png": "4c407c2ffbfec9725c2e546ea9ba622a48bdcc4f02ac4d7a51e12e1493c14548",
+    "raw/charles-g03-front/common-source-support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "raw/charles-g03-front/common.png": "4ec5ec994080f1a77c15256674d74eecc7cce603c5119919896606675ec831dc",
+    "raw/charles-g03-front/isolation.json": "1a0bda32350cb5472a29b1ddea6cbf21636044cd2dc945a26b77a5b51faf8985",
+    "raw/charles-g03-front/line-01.png": "19f5aad4a67301b221fc7f5da6a1f5566c3efe6f373288f87db26639eb212a4e",
+    "raw/charles-g03-front/line-02.png": "511c6b0c30c9c414ccdff78588a26b70dd88c98a933f625edee4517221f91416",
+    "raw/charles-g03-front/line-03.png": "bfbcaee1c0159c41529001f281056ae38a08d4965775a2facb229bb3dce3bfd9",
+    "raw/charles-g03-front/line-04.png": "ce71ef4010642e37f26331b8d6bd7ba2c72d9b1ddc54b054b5390d576d090f9a",
+    "raw/charles-g03-front/line-05.png": "bbc35f5903b85d3dcab85be1b05aba5948e3493ff3eb50f72724479e3127ce6e",
+    "raw/charles-g03-front/line-06.png": "b7986d2b4bb959d27eb07ba82d5c20d5613e05f45cec23e13b112dfd0d2c9161",
+    "raw/charles-g03-front/line-07.png": "d8a97178523ca6a6354f1d83342ec7c2bd7bce006cd5e967ad6ae430c74908b3",
+    "raw/charles-g03-front/line-08.png": "7ee28ad8de1806ddc705609df2656d68c9ee9a43edf2a8d5381473878b27a0a1",
+    "raw/charles-g03-front/native-source-support.png": "2c38ed96f607b4fd5fa2b23a720f4651b824cf625fe6aea1855d9920093b0653",
+    "raw/charles-g03-front/proposals.json": "7e25526985fa82cbfd8d7355d28ac70539159fa6d7a11e1591c3b56a35125484",
+    "raw/charles-g03-front/proposals.png": "ae8da6eab3b55cd0e9601860506c2e3ed4bc498718365f8d7d434ae29df7f654",
+    "raw/charles-g03-front/record.json": "2e093acb43f5806bd4fc603c50fcbe5e9b60e426b25b15b0fb7a50fea8785cdf",
+    "raw/charles-g03-front/seams.png": "088fe17245e993253637f7430f81fd4f5aec65d20ad4e62d9e211419e630c376",
+    "raw/charles-g03-tilt-medium/backward_grid.npy": "2f9448390b532f7dc3de345fdb7f2d1b18d5a4e3d0d134d792b136508ba71ab9",
+    "raw/charles-g03-tilt-medium/body.png": "9809bf512443640a65897ce6e6c9c7c9652e35991d7f6304d4cbcd048339ec68",
+    "raw/charles-g03-tilt-medium/common-source-support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "raw/charles-g03-tilt-medium/common.png": "1933cc48caf9859ed120a10e5a9f4be7448a756e603cc4bed69506e0a1432b85",
+    "raw/charles-g03-tilt-medium/isolation.json": "ffde227ee1755d3fa8e5dc196a2db69b827e7856a3f93da858cf1f7acc8cf576",
+    "raw/charles-g03-tilt-medium/line-01.png": "ae7cc85aed9487256e4dfced8e7dbde4ffaff7041719cf453c5ab7a4846a9697",
+    "raw/charles-g03-tilt-medium/line-02.png": "789c2e66d8abec246d4dd9773ee571b3dc05fc92b98810070be10f0273f53261",
+    "raw/charles-g03-tilt-medium/line-03.png": "230ab485b1cb4a36292f769f22e9b6c5c6b556ab0c769b9a14d16c18c1558922",
+    "raw/charles-g03-tilt-medium/line-04.png": "ca972f9f1d0c17898579dbd7362206de75601b7400433e4cbe70eb464e11c8f2",
+    "raw/charles-g03-tilt-medium/line-05.png": "ebbf73700bc90eebf705aa00b569e0ed9aa84b111bf3778b2eb25707ad2bc838",
+    "raw/charles-g03-tilt-medium/line-06.png": "9194a10729887163dbfcee06b6ff76074438fd55abc79a48033f774e192ee45f",
+    "raw/charles-g03-tilt-medium/line-07.png": "7a362399496938fd431fef7d50aa906ce8523ce44e347073d68a46b2926952f6",
+    "raw/charles-g03-tilt-medium/line-08.png": "bccce6d43cbac9d93459f0e2bf5146d72c9552793df0e1db597d8d88bf1f22ea",
+    "raw/charles-g03-tilt-medium/native-source-support.png": "f9918cc935bb23706b0de2833846ac98d00d0909e84e10fa96dea2030f8b14b0",
+    "raw/charles-g03-tilt-medium/proposals.json": "0f180353464d05add307924f483dc72ddd51304f651a254d443945c63ef4e327",
+    "raw/charles-g03-tilt-medium/proposals.png": "9448f3df0bff4781b5cd98a932e25807a4e4311dfb0eff338b77a208ca799faa",
+    "raw/charles-g03-tilt-medium/record.json": "f4dfac081ff130b6ac57c926273ac9b9b2a37ccf2f92f063c5655a178035d5b7",
+    "raw/charles-g03-tilt-medium/seams.png": "cb23eb622a190c7308dc90c428edbc63f692fac804b0dc59d11e3155e1354c5e",
+    "raw/charles-g03-tilt-strong/backward_grid.npy": "2f9448390b532f7dc3de345fdb7f2d1b18d5a4e3d0d134d792b136508ba71ab9",
+    "raw/charles-g03-tilt-strong/body.png": "cbc6a4ea2703f7a3a82d375d12c62452876e50b784fba9e85f5e4358f76c19fa",
+    "raw/charles-g03-tilt-strong/common-source-support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "raw/charles-g03-tilt-strong/common.png": "56ec2b1f5fb6d0d523e9393a12b733b83904581ad21a0986920e186fd22d4fcb",
+    "raw/charles-g03-tilt-strong/isolation.json": "62dfd6a181b1b0cb52889312d177bc4032d050bbf3dd00aff4c2453ad67ff620",
+    "raw/charles-g03-tilt-strong/line-01.png": "828f32d85085a088462bd4b584b337ccb97d258a9d399973217789c18bfca80a",
+    "raw/charles-g03-tilt-strong/line-02.png": "ce362988936c9628687fabe79e57b098576ae0ac93a41aca6b11722ac71a94c1",
+    "raw/charles-g03-tilt-strong/line-03.png": "5960d3a54f4e48b98e82415dc49304f725515803372ed0b3c6de99f757212384",
+    "raw/charles-g03-tilt-strong/line-04.png": "967a91bd061fe39a1628b72c941e5e7b8f8b30bbcd5c9080571e966a81e8e219",
+    "raw/charles-g03-tilt-strong/line-05.png": "efebb1aeedfd01310c848a26c55a7974b09ea19709c282dbe508f39a981364a8",
+    "raw/charles-g03-tilt-strong/line-06.png": "4e24c947a47e338cf0ce022aaca138398238b39a780d60fbf8ec1b506506b718",
+    "raw/charles-g03-tilt-strong/line-07.png": "6083f5c406694e732efcd77bf9c7bf7a5137d44672541db36e54a456d66cb080",
+    "raw/charles-g03-tilt-strong/line-08.png": "e12e7cd91f363d6892c7484546fe9cdb26c5e0ec7481f358b6801a7b28794f5a",
+    "raw/charles-g03-tilt-strong/native-source-support.png": "cabec7102e7d2f0531b81b66d652df504511111949c5f89ecb38b4ba0363e969",
+    "raw/charles-g03-tilt-strong/proposals.json": "9ebe17a79c471732b8fe926fcff0d3a591b5ceb5b71e16bc61d7276be49dab64",
+    "raw/charles-g03-tilt-strong/proposals.png": "f975a2c96b4c258fd21920e92495e841398fd8414d2ee9996e8c3d24dcb478aa",
+    "raw/charles-g03-tilt-strong/record.json": "15a4560e72233d1780d4ba6c045202a31aea0ef74af9ba085cb9b9cb02699181",
+    "raw/charles-g03-tilt-strong/seams.png": "4498397af34439314b92f36c5c4bd6e629ee6ea94ba77a86523b6ebea95f0c1e",
+    "v1/charles-g01-clear/backward_grid.npy": "2f9448390b532f7dc3de345fdb7f2d1b18d5a4e3d0d134d792b136508ba71ab9",
+    "v1/charles-g01-clear/body.png": "9fa8cadc1dbbb273252fa2d28ba14ea090d838c31afd39c7562a7f9ab337e322",
+    "v1/charles-g01-clear/common-source-support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "v1/charles-g01-clear/common.png": "df73eb50ab5295ebd6ef4046ab6b435f37846a865ef99e8aeb8fe094452c914a",
+    "v1/charles-g01-clear/line-01.png": "78e75d7bcb3eeb83e6c53229ed38d2c790232d68d214ee536c2a9b5497c577d3",
+    "v1/charles-g01-clear/line-02.png": "d2096a424f8ea2a8b3087fd3372c900394586f529a9593a647be0f6f815a5ad8",
+    "v1/charles-g01-clear/line-03.png": "eea7f1db8180b2a75bbca1b1117006ad3a5863926892447abff3e3428a49b678",
+    "v1/charles-g01-clear/line-04.png": "13d0508cf40a6bc9e7a8cad5d8e485f79ebde300a2c82c42e4fda44c8e5e80b4",
+    "v1/charles-g01-clear/line-05.png": "519f7e75f9218867f8470b80121df597270fb59f239a27f2ed5d5aade872a5f8",
+    "v1/charles-g01-clear/line-06.png": "01e6fab6e58f32f4943636b88e78bf7aad3e8ad81072e32b5a9278207f765877",
+    "v1/charles-g01-clear/line-07.png": "33f8d31d7c9fde9228a05f92f2b6181326abb30fc1617f90ef1f0e3ea3559fd8",
+    "v1/charles-g01-clear/line-08.png": "7b0ccd46b1e66aa092700d46e794b9e9dc6cb3b622e742b86fe90b18a31d781c",
+    "v1/charles-g01-clear/line-09.png": "e8483ff482acd665c5eb0394939a46dde9d6c9e3e1ade1680c3e0edc99de9bb0",
+    "v1/charles-g01-clear/line-10.png": "366b29bb6f9c0517fd9c55e810f2cb958b0c5eb99f70cc4c070045e1d08b63c4",
+    "v1/charles-g01-clear/native-source-support.png": "bc2028bcf3c25004ef6302aa1ad9477525fe7befee133208fece141322c01bdc",
+    "v1/charles-g01-clear/proposals.json": "94042016a1e913cb003c30b91ba687beeb8687b06dde5a1e77d66ff7c759cf6b",
+    "v1/charles-g01-clear/proposals.png": "49cd587d3cafc244f9a62aa46fca8bb3cbd8b70fab4596f4b8a6c2a941758fc7",
+    "v1/charles-g01-clear/record.json": "e7e5dee683ecba3ddd819bf8473a21c7253136e4099e44c9ba5cef2493463204",
+    "v1/charles-g01-front/backward_grid.npy": "2f9448390b532f7dc3de345fdb7f2d1b18d5a4e3d0d134d792b136508ba71ab9",
+    "v1/charles-g01-front/body.png": "fd5d6a8ff30b0808f82d9a7f1db9cddd029d99fa9648549111812ab52646d91c",
+    "v1/charles-g01-front/common-source-support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "v1/charles-g01-front/common.png": "b431f2debffa6c50165264a09be48ed671acc4f40bc77aa22226e91740d9958f",
+    "v1/charles-g01-front/isolation.json": "c9c6b5ff5165897649bed31304c272ad1773ee24404260df8934758dad3f5991",
+    "v1/charles-g01-front/line-01.png": "b38264d936ee9f390672d8bcb2f049555feaa72c8d400f8e01d332e97439e61f",
+    "v1/charles-g01-front/line-02.png": "0c48565ce733ab6d77306ac19332db8c18061069c0277d327a972ac73f2d4506",
+    "v1/charles-g01-front/line-03.png": "6a386d447c8057feca1d9a74df66840df3613b6ebb795a51adc527785917e7e0",
+    "v1/charles-g01-front/line-04.png": "36c8e10d7f284e57e61de2d001b8f1808ccd1714315ee284821b9066d1049232",
+    "v1/charles-g01-front/line-05.png": "8cc705061cbbef8ba8d0e72aee0630249a34e67559b252889965563c211bea74",
+    "v1/charles-g01-front/line-06.png": "ecdb25068b71d3d5bb9b0ab125d5da5d6397b9531fd49ae94a4b709a08e54f99",
+    "v1/charles-g01-front/line-07.png": "f18c255ea884ac4503a3bf442d4ebbde7eff047025b95a976a97b5d660ea814e",
+    "v1/charles-g01-front/line-08.png": "3a4a7c9f58716a72e40b7033d0fd15be24d11f2902785d756d6ace924fbd1018",
+    "v1/charles-g01-front/line-09.png": "92b950f8d5c87c6ee0087a2ee5a89931ebeabb764d46b04fcf8682e24778f3bc",
+    "v1/charles-g01-front/native-source-support.png": "7d50850eeb68d1f10959272adb4a0947df1cefb80f590461ad384a706895e985",
+    "v1/charles-g01-front/proposals.json": "3e51c1361e9e816685d6cf1ceaa65b24c953a2bcbb98fb712cae03366ed90bc4",
+    "v1/charles-g01-front/proposals.png": "b4729d7c41cbe3e8bc496057ab3e905d4648aa855269c8fba6642a53a3dfe25e",
+    "v1/charles-g01-front/record.json": "d9f8b728ba894e8be8d4d64bfc417f3304adde7471d436f2830d64b8d67f3bba",
+    "v1/charles-g01-front/seams.png": "9718565a986b53ec1a277c42d07c9331fabf0aa805defa09cc5f2fac59390d4b",
+    "v1/charles-g01-tilt-medium/backward_grid.npy": "2f9448390b532f7dc3de345fdb7f2d1b18d5a4e3d0d134d792b136508ba71ab9",
+    "v1/charles-g01-tilt-medium/body.png": "81b35642c8415278f58c5c2c257699cb8c077d40939ad27802abfdb351a75ad2",
+    "v1/charles-g01-tilt-medium/common-source-support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "v1/charles-g01-tilt-medium/common.png": "3f5ecfcc8d5b9558ac47bb0b4f38b9e2e9460546f07d0cf8e3781d6757c6b6bc",
+    "v1/charles-g01-tilt-medium/isolation.json": "33b19f5e6992f6965eb245305b4bf3b54ba98168d2124c5b5070bb24be4fc0bd",
+    "v1/charles-g01-tilt-medium/line-01.png": "e8b56c2f281bf352a3a781e1fa9b922b3d20663560d6de34cdc210d26fd60366",
+    "v1/charles-g01-tilt-medium/line-02.png": "4fda9108e8f9d7b4b11b13b7506e7e17edf25acc3cc647d2288793ef769260ae",
+    "v1/charles-g01-tilt-medium/line-03.png": "a0a42beb8be9760be63d30c1b6f794855b357515b20ecbd63fe4a9a2ad6eacd3",
+    "v1/charles-g01-tilt-medium/line-04.png": "b50ed6886a60feb5e106b6cb4790d21f28831f50a70dd9efa78de7314e9aeffb",
+    "v1/charles-g01-tilt-medium/line-05.png": "1127176941ec4abfcc63becb073fd971c0cbc7e1d0d9ce69dc39f2bc0a098a84",
+    "v1/charles-g01-tilt-medium/line-06.png": "be1ff7e4b3c30bde1c2026f723a95fd96a598e1cd1ae71eab1e3ec98f0ae0cd5",
+    "v1/charles-g01-tilt-medium/line-07.png": "5bc03c466c36c497ad61e8d13683559ef5b45aa6fae79b84eef9a00920ad7cb2",
+    "v1/charles-g01-tilt-medium/line-08.png": "2d989884d869c4b0bde3dd0c97a5401871c023f8b5ed401acfa8c134ddfd3732",
+    "v1/charles-g01-tilt-medium/line-09.png": "c9666a3f5db1ed22d2847f825122f8540fe7e43a85a3acc70c1559e050cad349",
+    "v1/charles-g01-tilt-medium/native-source-support.png": "ca90d5594b8652e1e20c8347050327d8c3e0281c4e82c6facf7fe0ea553c8600",
+    "v1/charles-g01-tilt-medium/proposals.json": "2544f206720361ea5b971eeb14fbf5f4cb439f9e54a03fd5ffd942cc221ebfcd",
+    "v1/charles-g01-tilt-medium/proposals.png": "aeb6c86ba836685cd4b448e343aab03dda17ea328bb5f6ce35546377bbc82d44",
+    "v1/charles-g01-tilt-medium/record.json": "6a8ef9f8a57beba50aaac1f28369e4896f855509831bb8372b2e7e7f98f44286",
+    "v1/charles-g01-tilt-medium/seams.png": "ef21bf5e7dfa12af6e7687057b6d92b37beb12391ef319b44a97a1610d353e5e",
+    "v1/charles-g01-tilt-strong/backward_grid.npy": "2f9448390b532f7dc3de345fdb7f2d1b18d5a4e3d0d134d792b136508ba71ab9",
+    "v1/charles-g01-tilt-strong/body.png": "66a56f46cff9f751a434e9516da44b089ec93d7d65b6105c0150bea0549c4903",
+    "v1/charles-g01-tilt-strong/common-source-support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "v1/charles-g01-tilt-strong/common.png": "bebf3a4533b5165419a8e69aed2b38dd820a4200f4e72cd1dd968af0c8d8ad4a",
+    "v1/charles-g01-tilt-strong/isolation.json": "4377184d1d7aadcfcf325e2ed20c39c41deffbc67a5f984880e4a076318dea23",
+    "v1/charles-g01-tilt-strong/line-01.png": "0274a5e917c8963bb5c071461703aab7f2c17bc40e2b71cd28b477e1e58d9440",
+    "v1/charles-g01-tilt-strong/line-02.png": "773156f818056d97d1b63cb4345550ed391d0f09b2388df2676a624d53d799eb",
+    "v1/charles-g01-tilt-strong/line-03.png": "b17238485dd29e7c6bbed313269b67d3ae880ac9381e5cc61859eb779cc1399d",
+    "v1/charles-g01-tilt-strong/line-04.png": "dd195c95893cb26f721578285eeb1f035922b8b5c540e701b409ca8e1070ecdb",
+    "v1/charles-g01-tilt-strong/line-05.png": "ee820eb846b864ef1b6b8c32fbacd310319fa4048e61efc8b41e60f7fcea7c87",
+    "v1/charles-g01-tilt-strong/line-06.png": "adec267bde4c46881f744721712613348588c3817e388d3ff8e50f874749c709",
+    "v1/charles-g01-tilt-strong/line-07.png": "7a1859bf0352ca2d1235348acca2e383ad9b2052120410e2d7c98a7c3be53f97",
+    "v1/charles-g01-tilt-strong/line-08.png": "d2196ba6ab5b23b7c2618e46b09671eb7f211219b618fa9fdac617243fbec939",
+    "v1/charles-g01-tilt-strong/line-09.png": "2e307ff19b445af831c223308d4a135afc7fff9cde2d17578cd13aaeefda8b13",
+    "v1/charles-g01-tilt-strong/native-source-support.png": "60c34db9bd569af4714d4c89d3a06475babfaae7f409e616cffb3b159cfcba21",
+    "v1/charles-g01-tilt-strong/proposals.json": "670d3952676bb127b1efe20fcefd4a456eefd3116cbf818cb9941748c0fe98ec",
+    "v1/charles-g01-tilt-strong/proposals.png": "e1eac7f965e263d04dfad9ca396c7a170f565fa5bc7bca42c3ce140665d6f658",
+    "v1/charles-g01-tilt-strong/record.json": "b2c913db96dd41ef4f7e3d930ecba0e597c7efdd43073e3f2c5fd49cd06c2951",
+    "v1/charles-g01-tilt-strong/seams.png": "403f136e75c3f38c09f648795ae3a92c5d7d9b69e5970ef824285fdb6236546c",
+    "v1/charles-g02-clear/backward_grid.npy": "d7257bff7163d0f84cc90f2eae38b0b5f43adf3cf9f4f0f3b2ecffecf3463919",
+    "v1/charles-g02-clear/body.png": "e7ad1a073d0175ed97f0f04f9e75959a1ba66c20d6add93d492f64dfcb1f6646",
+    "v1/charles-g02-clear/common-source-support.png": "e4c3dc33859a9f8cf6fd0529e054422045eedf2f9fda9f07b0524f0e2ab0a506",
+    "v1/charles-g02-clear/common.png": "94b02a7dd73f4e57afe96975a968f9bc6ac45114ae25969af1ed391f462aad35",
+    "v1/charles-g02-clear/isolation.json": "6491e1e298ae7cbc5a22a9fa516dacfc897ba61ba124066967b1f37283d83b46",
+    "v1/charles-g02-clear/line-01.png": "627e36f9cf760390d64b89a223cdafa38473fa5d69201e2aa2a88b56a006303d",
+    "v1/charles-g02-clear/line-02.png": "47f4b480d9d1b77cbe60d63ba987471fe374a0a679836887dfff4c624e88db82",
+    "v1/charles-g02-clear/line-03.png": "c9e1ba89a24b4e79212b7e545becb7435f2314d2faba6c517774ef772df09207",
+    "v1/charles-g02-clear/line-04.png": "84249c805cd67428cd6b28f41c625169e12fadb65c9d83b572c092de1d35e9e5",
+    "v1/charles-g02-clear/line-05.png": "290d52c18e7ea27d25416d61fc5d2a061a1d657bf32168268d9c34e39f1058d2",
+    "v1/charles-g02-clear/line-06.png": "0709306d4d07c16c208c60bdb51f6293e236c5ae55cd81534c8ec8632b688795",
+    "v1/charles-g02-clear/line-07.png": "6d40f079e4a2a6146b01d85f70a01963c2ee6f74f5d10e5b63a0a338efccb1a8",
+    "v1/charles-g02-clear/line-08.png": "e181df4d5e5805d4de00d83a53084193d7b48ecc8905cf2073af957d1a76c8e4",
+    "v1/charles-g02-clear/native-source-support.png": "ebf47e68829443b1981c63f88f01c89d54b2d6902acb723047e41a35f7485c3a",
+    "v1/charles-g02-clear/proposals.json": "14ffdd621f71f1eaa0b9129cd8c63e0be22a9ed6ab5a906c1f0158b89698ea0d",
+    "v1/charles-g02-clear/proposals.png": "c1ad91befbf55239eadf316eb66566ebf6fccace50670ea59d5300c9fda3767c",
+    "v1/charles-g02-clear/record.json": "752401aec97c178636f584f429ada1b4f2321deab68b085a0de4438abb7daac4",
+    "v1/charles-g02-clear/seams.png": "6586a7ec5723bf8d89de3e8cbf3e75945e13b1468c25a5f3f9da489685903172",
+    "v1/charles-g02-front/backward_grid.npy": "2f9448390b532f7dc3de345fdb7f2d1b18d5a4e3d0d134d792b136508ba71ab9",
+    "v1/charles-g02-front/body.png": "d13a191698850b076f37c9d54ba7c2f9dd5827e57a41a801b685608ea1b79ef3",
+    "v1/charles-g02-front/common-source-support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "v1/charles-g02-front/common.png": "2e5af7fe58dbc394c1872dc297978ceb59361f5a8f60b157451b3b6512b210e5",
+    "v1/charles-g02-front/isolation.json": "e6f731f0708ad0fcbc900b82a1daa5d53507ff7f344a399520b2a4d2c7cb84db",
+    "v1/charles-g02-front/line-01.png": "80b5249a19b7f3e44fada695f5d8c8a99073135d844d362fa30f8314173c8c8c",
+    "v1/charles-g02-front/line-02.png": "2feb986ea872c15c5dfb0a18e5464a0eb867011cc7a4be4268ea66105b23d5fb",
+    "v1/charles-g02-front/line-03.png": "201ecb5226ee115e74c5afe06feb67cc5b010b3fc1b80ef16075b56ab3c6b54f",
+    "v1/charles-g02-front/line-04.png": "1c2a18d4da33ff803ddc5274bd95becf233e36c017c3f144db4e425a352b0e39",
+    "v1/charles-g02-front/line-05.png": "05cda26096f15ceb3c2165f62199f06cf840d947037e1ec8de5efb9037c37e10",
+    "v1/charles-g02-front/line-06.png": "9a6e166ebdaf3260c4a0b8f3892244d1e13fb24ee653c29ab65f09440a476437",
+    "v1/charles-g02-front/line-07.png": "f0d01e2dad42d9714f21d3a209ee334e04b8e9f745d2dee248705a55dae1db54",
+    "v1/charles-g02-front/line-08.png": "9c18b68563fae7c73d29de16943f5113b6cb2bbe6311d7ea9e5d9890b5dd951a",
+    "v1/charles-g02-front/line-09.png": "f8009b9c0c91af4ce74385ba55afaa375e1841e14ac6438698b785a28d8c83e3",
+    "v1/charles-g02-front/line-10.png": "f5cc98adc75bb35f9f1e12ee00593ba36254475ebddb63f95bfdde7fbc4f1866",
+    "v1/charles-g02-front/line-11.png": "ead7ce599b02f30e4571a60688619b6487deee9c1062315dadbd596a6ddce6a6",
+    "v1/charles-g02-front/line-12.png": "f6edb09349fad3d516bfa4db1ac208d4c814b85ca7fbe7ba659b4c1570f2ca5e",
+    "v1/charles-g02-front/line-13.png": "5a6a9e9e0bbfa09645a9e02978210095bf3b3ce30200d07206fbfd27bd0bd44a",
+    "v1/charles-g02-front/native-source-support.png": "af84a0239ab85c1893543ad366cdaa2d87ff2a8b88259bdbcadc139ecdca1605",
+    "v1/charles-g02-front/proposals.json": "8ec3a64eb257562a7a5d094c61cf7dd3458beb950d789a360ec02fff7c5fc081",
+    "v1/charles-g02-front/proposals.png": "5c689d6c6317b944de22091d7339cc3959b678ac32f7d4cba2d2e3cf3618436a",
+    "v1/charles-g02-front/record.json": "dc549204ec4baf369357ec841681bbdb9489410b276247964e88f87fb8b4f952",
+    "v1/charles-g02-front/seams.png": "169ee847d7b6cac81bf7f6852b1f28660d072275cfe7699f29bc922829b10a90",
+    "v1/charles-g02-tilt-medium/backward_grid.npy": "2f9448390b532f7dc3de345fdb7f2d1b18d5a4e3d0d134d792b136508ba71ab9",
+    "v1/charles-g02-tilt-medium/body.png": "168832e1f2fe6729b9232a91097080ff1d533718355f1e7579c7c131bd339d61",
+    "v1/charles-g02-tilt-medium/common-source-support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "v1/charles-g02-tilt-medium/common.png": "3848067a92e0e9cdbaa7c3e7654ce1a0131a595f237f2f24085c90f5884af391",
+    "v1/charles-g02-tilt-medium/line-01.png": "b19a8562b37ff57451cdfd2fe7945abdfcc6291ff6f936947df45b9d293eea8a",
+    "v1/charles-g02-tilt-medium/line-02.png": "0319db8ce3aedc8048abf40ccd924f16fae4b38e557ba6b26eaddb22a1d8ec87",
+    "v1/charles-g02-tilt-medium/line-03.png": "ce0dea9dcf7e8db71683742b4f6769988f7ffbf78865f3ad1e5e96b9ea157444",
+    "v1/charles-g02-tilt-medium/line-04.png": "08e0112948a5adbb376ca5c9cac2cf680c57565aa043479a2bf184bd8ccdb165",
+    "v1/charles-g02-tilt-medium/line-05.png": "589602e61d9f42d4a725b5798cb191f43c4c4dd1186823c6e6664a509920a17b",
+    "v1/charles-g02-tilt-medium/line-06.png": "9edc2828618651b4b2fd4ea25fc9ef3108b01892fc050506f19c728474f3a834",
+    "v1/charles-g02-tilt-medium/line-07.png": "82be7d91be164fd843df3543d2f25806da6e643e4ac8cb5d491db3e7d5cbd903",
+    "v1/charles-g02-tilt-medium/line-08.png": "74475b0f12c5c2e707a4f8f66ff46f8f39996acbd6061c4726408d2f48a83c25",
+    "v1/charles-g02-tilt-medium/line-09.png": "f08358d28b602b2359ddbda99b7fb96253f356eae274e90978ff1f3a83547014",
+    "v1/charles-g02-tilt-medium/line-10.png": "9755da178fd1c9de4c5fcc6a028f66a6730c940a8dc4e24aa6af939c68dc9455",
+    "v1/charles-g02-tilt-medium/native-source-support.png": "de2a20f15d8b1fe19b82f0964fe196367b6df61483aeef20c0cfdcfc2ed4b688",
+    "v1/charles-g02-tilt-medium/proposals.json": "28be15b955066a7127e3c24868f6a8fd1a2c42ce4cd7fe28b97d7921b12063f6",
+    "v1/charles-g02-tilt-medium/proposals.png": "a9ca65e5bfa3f2e19790bac90d844c205f4775706e2941a3948ddc7c8b602791",
+    "v1/charles-g02-tilt-medium/record.json": "fd4924c9992f5d5dd73658a40fd291f4b470ceebbfc233e33f4dee2e4d77c68b",
+    "v1/charles-g03-clear/backward_grid.npy": "0e589520b362c5691d1f03e2291eec9519240544d01eefed7fb89d391fe19edd",
+    "v1/charles-g03-clear/body.png": "94a2a574eaf31fedbade0457fb3c72b8798f0b2ab195831bc4b45ce4f252d149",
+    "v1/charles-g03-clear/common-source-support.png": "9af92d0b2240e8c3b75b436cf33203a832be847763f4e14c145ad1fd7ff8896e",
+    "v1/charles-g03-clear/common.png": "bf62e86e51ab7a32bb680e78c25614aca4628d06c31441bba7d4cbaa890f1e94",
+    "v1/charles-g03-clear/isolation.json": "971f558cd15385ac67416a1b59438c7fad9652edbca7ece2fff9b4b2f6c4f2cf",
+    "v1/charles-g03-clear/line-01.png": "629d169b6e748173efee00ae862f488da3f10be42fba0ae68b6c06989c370e4a",
+    "v1/charles-g03-clear/line-02.png": "17e35e13e5b7d0ed8f4e2bc76fd199593b69bb2d0044392c6a4a660c12a6f35f",
+    "v1/charles-g03-clear/line-03.png": "1a7cfa55cf37519a03cbd91719239a020d59b503599369158704ef4e7c3eea7e",
+    "v1/charles-g03-clear/line-04.png": "2c9b0e27beddcf1b7e87ffd7e1f616b6e00ef6cd24fcf7986b4a81cca5726457",
+    "v1/charles-g03-clear/line-05.png": "6e20263faf02d0f64f8f6c41374def2ef5db9fba37ff59150a7be5053a7332b6",
+    "v1/charles-g03-clear/line-06.png": "f83d8becd84cfe1441573875cb773d52513322abc050e8aa5fe6afe22d72841e",
+    "v1/charles-g03-clear/line-07.png": "3a7266fef6c80b14de3615d0bdb4e9773d36293d4a6fb954121600c77c8f604c",
+    "v1/charles-g03-clear/line-08.png": "9c17c396b9d37b6da9f89cf72b83396acded34c1edf6b9cf9effdad8a9a94899",
+    "v1/charles-g03-clear/native-source-support.png": "4cf5e5615dd34c8dbbbf8d34b691b63444a7edb31a05388e8858b9e803cf937c",
+    "v1/charles-g03-clear/proposals.json": "08fd12db6fb576d15ec0c99ec1092d32dadda82d1889073cd2f16c673460e101",
+    "v1/charles-g03-clear/proposals.png": "9ee1b8e836a096f92ca6ef9be182e37d42c65ed1811679bd2bbb2bb3afcdbed3",
+    "v1/charles-g03-clear/record.json": "b51000eb719195dbf26385d2f9fa6b2967d0fcf02c742223661694a00d94d6fd",
+    "v1/charles-g03-clear/seams.png": "bf5c297901aa046505908930dd8e85786fe4eea99b964580a7c13fda007422bc",
+    "v1/charles-g03-front/backward_grid.npy": "2f9448390b532f7dc3de345fdb7f2d1b18d5a4e3d0d134d792b136508ba71ab9",
+    "v1/charles-g03-front/body.png": "4c407c2ffbfec9725c2e546ea9ba622a48bdcc4f02ac4d7a51e12e1493c14548",
+    "v1/charles-g03-front/common-source-support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "v1/charles-g03-front/common.png": "4ec5ec994080f1a77c15256674d74eecc7cce603c5119919896606675ec831dc",
+    "v1/charles-g03-front/isolation.json": "1a0bda32350cb5472a29b1ddea6cbf21636044cd2dc945a26b77a5b51faf8985",
+    "v1/charles-g03-front/line-01.png": "19f5aad4a67301b221fc7f5da6a1f5566c3efe6f373288f87db26639eb212a4e",
+    "v1/charles-g03-front/line-02.png": "511c6b0c30c9c414ccdff78588a26b70dd88c98a933f625edee4517221f91416",
+    "v1/charles-g03-front/line-03.png": "bfbcaee1c0159c41529001f281056ae38a08d4965775a2facb229bb3dce3bfd9",
+    "v1/charles-g03-front/line-04.png": "ce71ef4010642e37f26331b8d6bd7ba2c72d9b1ddc54b054b5390d576d090f9a",
+    "v1/charles-g03-front/line-05.png": "bbc35f5903b85d3dcab85be1b05aba5948e3493ff3eb50f72724479e3127ce6e",
+    "v1/charles-g03-front/line-06.png": "b7986d2b4bb959d27eb07ba82d5c20d5613e05f45cec23e13b112dfd0d2c9161",
+    "v1/charles-g03-front/line-07.png": "d8a97178523ca6a6354f1d83342ec7c2bd7bce006cd5e967ad6ae430c74908b3",
+    "v1/charles-g03-front/line-08.png": "7ee28ad8de1806ddc705609df2656d68c9ee9a43edf2a8d5381473878b27a0a1",
+    "v1/charles-g03-front/native-source-support.png": "2c38ed96f607b4fd5fa2b23a720f4651b824cf625fe6aea1855d9920093b0653",
+    "v1/charles-g03-front/proposals.json": "7e25526985fa82cbfd8d7355d28ac70539159fa6d7a11e1591c3b56a35125484",
+    "v1/charles-g03-front/proposals.png": "ae8da6eab3b55cd0e9601860506c2e3ed4bc498718365f8d7d434ae29df7f654",
+    "v1/charles-g03-front/record.json": "86d3dc5a70f7921494e946db1506680e8fe18fb4721de37469eb1df8808109d5",
+    "v1/charles-g03-front/seams.png": "088fe17245e993253637f7430f81fd4f5aec65d20ad4e62d9e211419e630c376",
+    "v1/charles-g03-tilt-medium/backward_grid.npy": "2f9448390b532f7dc3de345fdb7f2d1b18d5a4e3d0d134d792b136508ba71ab9",
+    "v1/charles-g03-tilt-medium/body.png": "9809bf512443640a65897ce6e6c9c7c9652e35991d7f6304d4cbcd048339ec68",
+    "v1/charles-g03-tilt-medium/common-source-support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "v1/charles-g03-tilt-medium/common.png": "1933cc48caf9859ed120a10e5a9f4be7448a756e603cc4bed69506e0a1432b85",
+    "v1/charles-g03-tilt-medium/isolation.json": "ffde227ee1755d3fa8e5dc196a2db69b827e7856a3f93da858cf1f7acc8cf576",
+    "v1/charles-g03-tilt-medium/line-01.png": "ae7cc85aed9487256e4dfced8e7dbde4ffaff7041719cf453c5ab7a4846a9697",
+    "v1/charles-g03-tilt-medium/line-02.png": "789c2e66d8abec246d4dd9773ee571b3dc05fc92b98810070be10f0273f53261",
+    "v1/charles-g03-tilt-medium/line-03.png": "230ab485b1cb4a36292f769f22e9b6c5c6b556ab0c769b9a14d16c18c1558922",
+    "v1/charles-g03-tilt-medium/line-04.png": "ca972f9f1d0c17898579dbd7362206de75601b7400433e4cbe70eb464e11c8f2",
+    "v1/charles-g03-tilt-medium/line-05.png": "ebbf73700bc90eebf705aa00b569e0ed9aa84b111bf3778b2eb25707ad2bc838",
+    "v1/charles-g03-tilt-medium/line-06.png": "9194a10729887163dbfcee06b6ff76074438fd55abc79a48033f774e192ee45f",
+    "v1/charles-g03-tilt-medium/line-07.png": "7a362399496938fd431fef7d50aa906ce8523ce44e347073d68a46b2926952f6",
+    "v1/charles-g03-tilt-medium/line-08.png": "bccce6d43cbac9d93459f0e2bf5146d72c9552793df0e1db597d8d88bf1f22ea",
+    "v1/charles-g03-tilt-medium/native-source-support.png": "f9918cc935bb23706b0de2833846ac98d00d0909e84e10fa96dea2030f8b14b0",
+    "v1/charles-g03-tilt-medium/proposals.json": "0f180353464d05add307924f483dc72ddd51304f651a254d443945c63ef4e327",
+    "v1/charles-g03-tilt-medium/proposals.png": "9448f3df0bff4781b5cd98a932e25807a4e4311dfb0eff338b77a208ca799faa",
+    "v1/charles-g03-tilt-medium/record.json": "aacde453f3036bbfc7ed95fca3c6f45aedeb8fa0aad8c4d576d8cdb13fbf2273",
+    "v1/charles-g03-tilt-medium/seams.png": "cb23eb622a190c7308dc90c428edbc63f692fac804b0dc59d11e3155e1354c5e",
+    "v1/charles-g03-tilt-strong/backward_grid.npy": "2f9448390b532f7dc3de345fdb7f2d1b18d5a4e3d0d134d792b136508ba71ab9",
+    "v1/charles-g03-tilt-strong/body.png": "cbc6a4ea2703f7a3a82d375d12c62452876e50b784fba9e85f5e4358f76c19fa",
+    "v1/charles-g03-tilt-strong/common-source-support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "v1/charles-g03-tilt-strong/common.png": "56ec2b1f5fb6d0d523e9393a12b733b83904581ad21a0986920e186fd22d4fcb",
+    "v1/charles-g03-tilt-strong/isolation.json": "62dfd6a181b1b0cb52889312d177bc4032d050bbf3dd00aff4c2453ad67ff620",
+    "v1/charles-g03-tilt-strong/line-01.png": "828f32d85085a088462bd4b584b337ccb97d258a9d399973217789c18bfca80a",
+    "v1/charles-g03-tilt-strong/line-02.png": "ce362988936c9628687fabe79e57b098576ae0ac93a41aca6b11722ac71a94c1",
+    "v1/charles-g03-tilt-strong/line-03.png": "5960d3a54f4e48b98e82415dc49304f725515803372ed0b3c6de99f757212384",
+    "v1/charles-g03-tilt-strong/line-04.png": "967a91bd061fe39a1628b72c941e5e7b8f8b30bbcd5c9080571e966a81e8e219",
+    "v1/charles-g03-tilt-strong/line-05.png": "efebb1aeedfd01310c848a26c55a7974b09ea19709c282dbe508f39a981364a8",
+    "v1/charles-g03-tilt-strong/line-06.png": "4e24c947a47e338cf0ce022aaca138398238b39a780d60fbf8ec1b506506b718",
+    "v1/charles-g03-tilt-strong/line-07.png": "6083f5c406694e732efcd77bf9c7bf7a5137d44672541db36e54a456d66cb080",
+    "v1/charles-g03-tilt-strong/line-08.png": "e12e7cd91f363d6892c7484546fe9cdb26c5e0ec7481f358b6801a7b28794f5a",
+    "v1/charles-g03-tilt-strong/native-source-support.png": "cabec7102e7d2f0531b81b66d652df504511111949c5f89ecb38b4ba0363e969",
+    "v1/charles-g03-tilt-strong/proposals.json": "9ebe17a79c471732b8fe926fcff0d3a591b5ceb5b71e16bc61d7276be49dab64",
+    "v1/charles-g03-tilt-strong/proposals.png": "f975a2c96b4c258fd21920e92495e841398fd8414d2ee9996e8c3d24dcb478aa",
+    "v1/charles-g03-tilt-strong/record.json": "58ed16b83c4cd536bfcaa3e4a463e685d13fd22b3da475ce22f7018928fedffe",
+    "v1/charles-g03-tilt-strong/seams.png": "4498397af34439314b92f36c5c4bd6e629ee6ea94ba77a86523b6ebea95f0c1e",
+    "v2/charles-g01-clear/backward_grid.npy": "ef5dc18c0deea9fd2c651585510c434dab285ee439a4ac8744219fc451256c65",
+    "v2/charles-g01-clear/body.png": "192d0f186ae656d65e35d9fb9f7ddbd30c578784b73ff14d1ba8ca596b69219b",
+    "v2/charles-g01-clear/common-source-support.png": "9b611fb33cc547fe7d49cf376334a747a95b3a677ae904a6cf6375df3ca85978",
+    "v2/charles-g01-clear/common.png": "c04d666affd999aeb0a7bf15a87e6ac2c0a7c30fa7976cc98eba93c53a20d689",
+    "v2/charles-g01-clear/isolation.json": "b15005ecca7116bc51621210e88f8f36842fb59dbb353c6fa17364d74fb11b8a",
+    "v2/charles-g01-clear/line-01.png": "44a900ad3617c9ef41dfc2a39919cf6618947279dd3e3b9f1c352416900a2fdd",
+    "v2/charles-g01-clear/line-02.png": "1b2af768d390fe5a10b893df17e521be82dfc0dbfca93234fda32c64281b05fc",
+    "v2/charles-g01-clear/line-03.png": "7ba6f109a230ba6300a459eb3e1a47275f64adeddcecaa8fdd37ec281cf4be43",
+    "v2/charles-g01-clear/line-04.png": "8183e93b322cf631e2ca1dd1016caf632cdbdd2d82a0c9b5733caaf7cdc5f798",
+    "v2/charles-g01-clear/line-05.png": "98a633d5ddde5d983b04678c475b2c7d8b2948196a9fc589df5792ecda994b9d",
+    "v2/charles-g01-clear/line-06.png": "df27df2f66ab6840bb3ba29b73d18c82a4d0bab5e4bc843e8692ec9ff5d24357",
+    "v2/charles-g01-clear/line-07.png": "08d1a715c8b014913a4457de3d9f1426ed3b0dafd19aafa0d8d77c76b0addaf2",
+    "v2/charles-g01-clear/line-08.png": "bd8cd77ea11c99d2f78bab9fdea1a52f8a5dc799aefab25d55a8d5238dae4202",
+    "v2/charles-g01-clear/line-09.png": "bd9565d52852e14f7d52e68a4d91e335a743d3179903d47fdfb88dd5cfc43bf1",
+    "v2/charles-g01-clear/native-source-support.png": "9e98cccdcffb46050ef28f90dfede92e35b8501cbaa0d04b8f00cc34de7145c6",
+    "v2/charles-g01-clear/proposals.json": "46c4db2b8535597482373f6c8802b1a6195c384ad186f65a0086c21f66aa1457",
+    "v2/charles-g01-clear/proposals.png": "e23502882c1748cdd85b88421005cb6e196a351add3617e86baef2522e34de7c",
+    "v2/charles-g01-clear/record.json": "030982ab41f16fce3a586de0da056574860541fb3e9beec5c1020d8585b33555",
+    "v2/charles-g01-clear/seams.png": "605a26937da2f8949fcd9b70d829774da2389e6b4426b4833b2faf58415e0c76",
+    "v2/charles-g01-front/backward_grid.npy": "2f9448390b532f7dc3de345fdb7f2d1b18d5a4e3d0d134d792b136508ba71ab9",
+    "v2/charles-g01-front/body.png": "fd5d6a8ff30b0808f82d9a7f1db9cddd029d99fa9648549111812ab52646d91c",
+    "v2/charles-g01-front/common-source-support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "v2/charles-g01-front/common.png": "b431f2debffa6c50165264a09be48ed671acc4f40bc77aa22226e91740d9958f",
+    "v2/charles-g01-front/isolation.json": "c9c6b5ff5165897649bed31304c272ad1773ee24404260df8934758dad3f5991",
+    "v2/charles-g01-front/line-01.png": "b38264d936ee9f390672d8bcb2f049555feaa72c8d400f8e01d332e97439e61f",
+    "v2/charles-g01-front/line-02.png": "0c48565ce733ab6d77306ac19332db8c18061069c0277d327a972ac73f2d4506",
+    "v2/charles-g01-front/line-03.png": "6a386d447c8057feca1d9a74df66840df3613b6ebb795a51adc527785917e7e0",
+    "v2/charles-g01-front/line-04.png": "36c8e10d7f284e57e61de2d001b8f1808ccd1714315ee284821b9066d1049232",
+    "v2/charles-g01-front/line-05.png": "8cc705061cbbef8ba8d0e72aee0630249a34e67559b252889965563c211bea74",
+    "v2/charles-g01-front/line-06.png": "ecdb25068b71d3d5bb9b0ab125d5da5d6397b9531fd49ae94a4b709a08e54f99",
+    "v2/charles-g01-front/line-07.png": "f18c255ea884ac4503a3bf442d4ebbde7eff047025b95a976a97b5d660ea814e",
+    "v2/charles-g01-front/line-08.png": "3a4a7c9f58716a72e40b7033d0fd15be24d11f2902785d756d6ace924fbd1018",
+    "v2/charles-g01-front/line-09.png": "92b950f8d5c87c6ee0087a2ee5a89931ebeabb764d46b04fcf8682e24778f3bc",
+    "v2/charles-g01-front/native-source-support.png": "7d50850eeb68d1f10959272adb4a0947df1cefb80f590461ad384a706895e985",
+    "v2/charles-g01-front/proposals.json": "3e51c1361e9e816685d6cf1ceaa65b24c953a2bcbb98fb712cae03366ed90bc4",
+    "v2/charles-g01-front/proposals.png": "b4729d7c41cbe3e8bc496057ab3e905d4648aa855269c8fba6642a53a3dfe25e",
+    "v2/charles-g01-front/record.json": "abd0cdce71b68b42b74b93d49ad1cac93fc1d13f1f6201113751bed6c9f2dd7f",
+    "v2/charles-g01-front/seams.png": "9718565a986b53ec1a277c42d07c9331fabf0aa805defa09cc5f2fac59390d4b",
+    "v2/charles-g01-tilt-medium/backward_grid.npy": "0392feadca9da38a5fc5bd6a3b6542aa95f9f991f1d1c7be9bbafe39df415f9b",
+    "v2/charles-g01-tilt-medium/body.png": "824dda290b9b8d940819dfef3bf739c836b7894945f57139365625aaef47353a",
+    "v2/charles-g01-tilt-medium/common-source-support.png": "5a862080d03318b930587d3d1d313aa665b5279a88a5f3374e3e552b3e68f5d1",
+    "v2/charles-g01-tilt-medium/common.png": "b2fd45b4f7aee1cda781e53af6078c6bd52e35b632e26d1442ff1bdcff12c025",
+    "v2/charles-g01-tilt-medium/isolation.json": "204d079a4bf23da6f763781a8db5b8b30f73b928d9c551376e5d4d369412b398",
+    "v2/charles-g01-tilt-medium/line-01.png": "cc3a44f28ad53dbf345a0a58d6b37dcfdd5e046acf54c549e2f6ba53da13b367",
+    "v2/charles-g01-tilt-medium/line-02.png": "16df1e2ce054e07ee8dc798908a34ac9c7e5a9ace4c02be39753096b5f58e083",
+    "v2/charles-g01-tilt-medium/line-03.png": "782ecaf628be5f6a2d204e0eae69b1149b08b50527efbddf91d7c0bca0a449a4",
+    "v2/charles-g01-tilt-medium/line-04.png": "9c659ec54ce662fb734b2c06d1e754bc24ad99604cad75b5d52a81c7a9dec155",
+    "v2/charles-g01-tilt-medium/line-05.png": "d3797a2fb6cb26f19509f085c828b724c2f7f9cf5634cdd7559b8b7506543beb",
+    "v2/charles-g01-tilt-medium/line-06.png": "4c6d9f8863b788462fe87ce4daf3a0f3f74f88ef30bbcb1cba84256d423f89d4",
+    "v2/charles-g01-tilt-medium/line-07.png": "223eb0239ccf0a365ec0f93e1922be25d7301b897164b1d2818764bb8320fed7",
+    "v2/charles-g01-tilt-medium/line-08.png": "34b287168f0cf3860055439b5d325eabe8d4170fb60e0f65a2bc88a14436a577",
+    "v2/charles-g01-tilt-medium/line-09.png": "50d0cba7c03c73a6c0c729c8292b678880e6ec22be9b83cc014646002248aadd",
+    "v2/charles-g01-tilt-medium/native-source-support.png": "d01af95e38850a78bd344b82891fecb93bd3a4a43a681143965283421ca74727",
+    "v2/charles-g01-tilt-medium/proposals.json": "f0f1aab2c56cf8297000aff89d72c64b1b8e1c96a2c1817f49aef029fa49d474",
+    "v2/charles-g01-tilt-medium/proposals.png": "d7d6d0996ef45c910f30a4ac00b329f0649142667f24db80241d6ab756c9efdd",
+    "v2/charles-g01-tilt-medium/record.json": "03eab2b4574646c228d509296d7d3547f2625d8985a6dbcf4870316d93dc0527",
+    "v2/charles-g01-tilt-medium/seams.png": "8c6486e87dcdc660bb12be8eb07bfaefe7e4cc9a06f7a74261e6650b2a8cc7f5",
+    "v2/charles-g01-tilt-strong/backward_grid.npy": "f7864b9805a0183481a153718178e26abc0a91c7ab0084bb0d001f5d8ef7adc0",
+    "v2/charles-g01-tilt-strong/body.png": "4634d9c629b3bb79e60b4f97d89e9032d252341e72f60ae3f9e9b29647db8057",
+    "v2/charles-g01-tilt-strong/common-source-support.png": "9abcf416e61f780fe9afa6ba04f6418b8f8e5d4284674ed0034bd2af8ed9417a",
+    "v2/charles-g01-tilt-strong/common.png": "1145f6dc703b4bc669acd8cd2f946cbf619966bb3df0896b914432b92f93f1cb",
+    "v2/charles-g01-tilt-strong/isolation.json": "b0a944b6e21124ae9bed6756d28e493e890ff206187e25530c426ef0f163fb01",
+    "v2/charles-g01-tilt-strong/line-01.png": "ebf28d9cd2d2583a97c969eca7d90f1e20eee940d9cd1fda80747e83b23b140c",
+    "v2/charles-g01-tilt-strong/line-02.png": "156d30bfdc691a0124f21c8fbb34db930d62e3c73e4d10962a0a2b64a3d135d4",
+    "v2/charles-g01-tilt-strong/line-03.png": "8f01cdf653ec20b2d415b894232789107010f6070e8461f1153d9b269e581ba4",
+    "v2/charles-g01-tilt-strong/line-04.png": "a37f745b3d01249d83580ad0e73051869ec828a6a172690c06ff922a15d404fc",
+    "v2/charles-g01-tilt-strong/line-05.png": "2baaa8148ce761e3c35d9a4a34d0fd9d4e57c44db12a234a605c7290ad7c5cfc",
+    "v2/charles-g01-tilt-strong/line-06.png": "d247a9838917a36a8aef0a5674826b38860a3e044b9f22129f6dbb4a83151717",
+    "v2/charles-g01-tilt-strong/line-07.png": "a848d20b6ad7081a30c58bddf049f2a848944a3b82f86389bc57fcdb67351bdc",
+    "v2/charles-g01-tilt-strong/line-08.png": "a0e8894b5e593422e6f5397cfbb23766e8980f9714ff50a1be705cbd035ac8de",
+    "v2/charles-g01-tilt-strong/line-09.png": "5de81c93f4cd7a1549389319fed0a50b9ffc34ea307d3cb1f53be728ac6e39b4",
+    "v2/charles-g01-tilt-strong/native-source-support.png": "0995ed5fb7bdfeda6db6ee87218d1cd5cbc526702ce8545cc9d53ef6b36f8e1a",
+    "v2/charles-g01-tilt-strong/proposals.json": "c126f0753afd0c52d52daaec128aea25853371f0e1db2bc0a429c9e9ae373887",
+    "v2/charles-g01-tilt-strong/proposals.png": "22ed2c0373c5273839594e2c7251ea5773074881eb2078d16546ad38f2c81496",
+    "v2/charles-g01-tilt-strong/record.json": "3a47d861a90fbbc747d88155aa63a3424c1c2656a9732689c8b867d3bbb5f346",
+    "v2/charles-g01-tilt-strong/seams.png": "3c24be8a63fd3b2e258d145b9a6800f94b6e169e558112ba5814f9fdd07dd98b",
+    "v2/charles-g02-clear/backward_grid.npy": "153b71ae826e7fa0ee6b1265c00f6b4dda2ae5ed0e9dfe52e88be2ac880f9cb8",
+    "v2/charles-g02-clear/body.png": "fd4d454a73ce547825ad5ca874652bb81a1a651cebf742f8cdafd0de9ce0ac7f",
+    "v2/charles-g02-clear/common-source-support.png": "09e472f921e43849adf8dcd1c52409d8357690dde87cfcf6367e97abe647d4ff",
+    "v2/charles-g02-clear/common.png": "f97d6feaaac1012cac8e6896382e53d8a8f40e25fc3a3e7de0b976a99c863851",
+    "v2/charles-g02-clear/isolation.json": "6c38bff8d3306d2f9e48b0555358ac50d46313cfd49d96456cccccaf5b3bcce2",
+    "v2/charles-g02-clear/line-01.png": "e01b66ff37eb5e59138c6647669a8b4b1f767458fcd5966b8c5481c2a9a32ec9",
+    "v2/charles-g02-clear/line-02.png": "aeb6b09c6f5f64f8c34ae7d45d43d6d405b8952ab23e483d9d853cd80d1dfe07",
+    "v2/charles-g02-clear/line-03.png": "d9367756cacafdc9e13690aab94891f146705d34e26c30d73de2d2d27e449649",
+    "v2/charles-g02-clear/line-04.png": "8447c5d4f229206f60674640ffd825c8cf023871b2de12fa0fc21708f4360be6",
+    "v2/charles-g02-clear/line-05.png": "b26a97ab93fa9b7e67c6b9c0a4ab9f09429862d7a769f8401621590ee8c75cd6",
+    "v2/charles-g02-clear/line-06.png": "342697ef26f7cb3fb4248c584c3f0f820f905a4bc480fba6d968a96f8ce4a0db",
+    "v2/charles-g02-clear/line-07.png": "ad8de408c03d869b841864fc59a7114a523135bd0f6d6b8aef379ab076d9805e",
+    "v2/charles-g02-clear/line-08.png": "1399a3a181b632c5b26268c3063173d6545e75a8694b8678cb7a1e70fde4c67c",
+    "v2/charles-g02-clear/native-source-support.png": "322945d6d2e2ddb8e8f61bf56c2bfa7fc63e78a3b72e2d1095a2f426fe0d0764",
+    "v2/charles-g02-clear/proposals.json": "af3f7b89f3dbd225a6ab11bf35b23c1e29c5c059a24fe58f48699ab3da82cafd",
+    "v2/charles-g02-clear/proposals.png": "7023aea6465235abd822ff9bd596fcac2ecd760254d89dd20e09624da2d2e0a9",
+    "v2/charles-g02-clear/record.json": "c0d68e84d796e09769c029d789b4beadc7e30bfc336af3bf11b62f37072fea19",
+    "v2/charles-g02-clear/seams.png": "82afb1d3c159a767b331f2832e55d3b17306a6fc2476f762823e62556d060696",
+    "v2/charles-g02-front/backward_grid.npy": "98774ab0de1760ccb488bc24f35701e5b1b9d9571ed07400fd2ab71aa97b21f0",
+    "v2/charles-g02-front/body.png": "4e42c7efcb088d020ea35213765f88320d42a168ced43e459d690e71988af818",
+    "v2/charles-g02-front/common-source-support.png": "35500f93a66face52649af8c47c9d66afc84ecdd9aaa6fb93f3b95625c13e574",
+    "v2/charles-g02-front/common.png": "5261ec7ebe6310e84b49696579492dcb5a19c13e875081756567bab4eb6873eb",
+    "v2/charles-g02-front/isolation.json": "602b0a7bddf2cfee8005173173048f6f828933824f11373a1dc5a1cd77dd6b8f",
+    "v2/charles-g02-front/line-01.png": "dfcc653bc912eb915a79db243bbe2bda5b2c4c41aef55ebfc6909ad1754096ea",
+    "v2/charles-g02-front/line-02.png": "4faeb930c76ff97753b2d7edb5362e5d090e485fc8fc125784b65fe567d51d5e",
+    "v2/charles-g02-front/line-03.png": "ae677a8651168e47b71fbc37b54f372be0b8e04abd972f52aa7147e858159270",
+    "v2/charles-g02-front/line-04.png": "1a9da4c336a4484f75d916ba60aafe3d5d4e7efe5aa8d3a38ba7b26cdc6159e5",
+    "v2/charles-g02-front/line-05.png": "cdf27d8b68f494b234e4ab66b4789d53b19ef8c6c6cc80c97ffbe52c3ee48a1c",
+    "v2/charles-g02-front/line-06.png": "c5b2d402317ecb20ce40909e9caf095b14556b42fbfd0efa877ac94e88a4a49c",
+    "v2/charles-g02-front/line-07.png": "508a29e65583ed7008821cda1645bd0c3d83ff233a088db8d9c0dc4225f6ba68",
+    "v2/charles-g02-front/line-08.png": "34daa3d15a21b07ad8d479c9f15c00f7956dc472d7a3167c2f8c506e9fad5487",
+    "v2/charles-g02-front/native-source-support.png": "9e2ab18fa0a9792bb804f8ef491b83ec4b34315264f65f2d3be6a9b25c4f063e",
+    "v2/charles-g02-front/proposals.json": "eba16ba8e946414565418d9be529c605b322d2257d7c1d381cd5f04be4d0a5eb",
+    "v2/charles-g02-front/proposals.png": "a0dd8236b67643c32423f911cb4855d0363b600cda6d40c0d6b0a6baa9d92e3f",
+    "v2/charles-g02-front/record.json": "bfe8cd4b6e4029c88dc15e380682b378dd0f4d72f1c5e0082c3cfe3b0aae6add",
+    "v2/charles-g02-front/seams.png": "0360e22c97c291d85687164f7845c04a4bb0126ad8d05a9d8a9246b3acaa3dc0",
+    "v2/charles-g02-tilt-medium/backward_grid.npy": "3339413ca5365a094c91c444578aeb90db07bb9f0c6674dbf05210b574e0d19d",
+    "v2/charles-g02-tilt-medium/body.png": "2555a95277ef7219b7995e011e6f42acc10378033611cd6cfa1e1075304fe82a",
+    "v2/charles-g02-tilt-medium/common-source-support.png": "61379573f5a52fc8df4cbdd7cde19ef9bdc8ca9455ba9a808256b6c6934888d8",
+    "v2/charles-g02-tilt-medium/common.png": "19a50511611bc9ed84589522bdc517e8eee53127ab39375b23ca88f425b81cac",
+    "v2/charles-g02-tilt-medium/isolation.json": "b5a5de302a7f03dab71856e64627220e014cd77a0de29e0f220f8a43b76d5624",
+    "v2/charles-g02-tilt-medium/line-01.png": "602878a962bbef41ff48415cb75ee258b8b29fe7c55c9135e5971c10da675a26",
+    "v2/charles-g02-tilt-medium/line-02.png": "f5d36178d72b80a70031b7c5a41c47d2235faafa9f786450ad8317ab03b5812e",
+    "v2/charles-g02-tilt-medium/line-03.png": "9b5f4a2a5e5bc1b77ef9fd260238ab8587cb68c664dfd89343361b402c817233",
+    "v2/charles-g02-tilt-medium/line-04.png": "69d84aab3904e4a2ca07e6a39fe2e309afbd60428744e24aa0896c94ba60fcbb",
+    "v2/charles-g02-tilt-medium/line-05.png": "47e50a7335e0b80737ca72a7e7807bf87ee93f72cb0e05ee69876f1c945d883f",
+    "v2/charles-g02-tilt-medium/line-06.png": "f35cb8b7d7ebc2d1074c0d018e397bea208ae98d18d7332359a7ea9d5500eb04",
+    "v2/charles-g02-tilt-medium/line-07.png": "33a792a1be38dcfbd05b0563eea0c659c46995a83576512051ae872ae83a465a",
+    "v2/charles-g02-tilt-medium/line-08.png": "e5bcb6f8f2cfae6ef23604bf82ba3695792f64d30f44faf4452642ab66eb9bcc",
+    "v2/charles-g02-tilt-medium/native-source-support.png": "9bfc543ea4de42db3008833abfcab5aae63b513239ae96e0df2c89d23e5de27d",
+    "v2/charles-g02-tilt-medium/proposals.json": "753bea042fd314621993ee0bf7ca608d1c852f1fd348667d8a974eac33c325c7",
+    "v2/charles-g02-tilt-medium/proposals.png": "e219b29208c3b0dcbd2ddb0ab7fb0201b14450c3e3ac0f5ecb435b8b1f37ea78",
+    "v2/charles-g02-tilt-medium/record.json": "7281bb306a329064fca35ff83302dcd24fbc3268f7ef2aa29262a72a8ed93cb5",
+    "v2/charles-g02-tilt-medium/seams.png": "b4a7b087d9cb7262e93451dd09ff87c6c63a191f19d30e9b5e289bc92853b514",
+    "v2/charles-g03-clear/backward_grid.npy": "2f9448390b532f7dc3de345fdb7f2d1b18d5a4e3d0d134d792b136508ba71ab9",
+    "v2/charles-g03-clear/body.png": "31a5231d174c3be5b63d697e429ddbeb545163ae746692048d1df637a416e196",
+    "v2/charles-g03-clear/common-source-support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "v2/charles-g03-clear/common.png": "bf787a2a4cc77619c88f4276440f0a37e2cba802abbfd979ba57f8c35f282dde",
+    "v2/charles-g03-clear/isolation.json": "117ae43637c62487591ead36e6b20f397d81e965a9a493d8b1b010d3dc3f0835",
+    "v2/charles-g03-clear/line-01.png": "54ac7d3c8a18eb92f6335ae9a7524b926bcab91e3044b597798b82c708ea0efa",
+    "v2/charles-g03-clear/line-02.png": "aef792869ad4fdc176c85999ac6b818ae5631e39590d8284ff7feaaefae3367b",
+    "v2/charles-g03-clear/line-03.png": "beff459ec0d463cb4432f42b965ef1d6ef74885546cbc7a7528c43a0c3ecb4df",
+    "v2/charles-g03-clear/line-04.png": "6f31f1f2f71bb91ac71cb6790780f95a1825d50d4857f4fe9850b912f9b53170",
+    "v2/charles-g03-clear/line-05.png": "06880787f475a9ab6efadbd016251f3f4cafc0b6ccabea5fbd07f7a548ac8fb8",
+    "v2/charles-g03-clear/line-06.png": "847801c9ce28c8bee3250afc50a9c4e6f76f45267668244c92a09f79554277f2",
+    "v2/charles-g03-clear/line-07.png": "d14184e767e0c24487b45aba84c2445fdef73362e8e92ebf1f263608cf961a84",
+    "v2/charles-g03-clear/line-08.png": "c268d1f9e2d1425f7f2b1a1e3e5d37230bbe38de25572424439f409793460e77",
+    "v2/charles-g03-clear/native-source-support.png": "5d924be2e97308865ed74e0f7e66a126fbd965f3c679b56e35908c419e365158",
+    "v2/charles-g03-clear/proposals.json": "bf173abe11ecb28afa3694ce5d36954211b883ea4621fa4deb77651213e04f5c",
+    "v2/charles-g03-clear/proposals.png": "6302bdff4f3b90b25d835870a670eaaab948d7cba516a0df3001d7a69a282f6f",
+    "v2/charles-g03-clear/record.json": "7b9ba06bf15255c3b13f6c03b7fd474d2203bccb7fedf2384a559aeb0d9a0d8a",
+    "v2/charles-g03-clear/seams.png": "3090e0fdedab371220c575f29680aa8419e622e831c7f1a29308442cbb09dd76",
+    "v2/charles-g03-front/backward_grid.npy": "2f9448390b532f7dc3de345fdb7f2d1b18d5a4e3d0d134d792b136508ba71ab9",
+    "v2/charles-g03-front/body.png": "4c407c2ffbfec9725c2e546ea9ba622a48bdcc4f02ac4d7a51e12e1493c14548",
+    "v2/charles-g03-front/common-source-support.png": "3a63d7c4e387bee88a909198840499bb9b6153dd2691025da17afc00695123dd",
+    "v2/charles-g03-front/common.png": "4ec5ec994080f1a77c15256674d74eecc7cce603c5119919896606675ec831dc",
+    "v2/charles-g03-front/isolation.json": "1a0bda32350cb5472a29b1ddea6cbf21636044cd2dc945a26b77a5b51faf8985",
+    "v2/charles-g03-front/line-01.png": "19f5aad4a67301b221fc7f5da6a1f5566c3efe6f373288f87db26639eb212a4e",
+    "v2/charles-g03-front/line-02.png": "511c6b0c30c9c414ccdff78588a26b70dd88c98a933f625edee4517221f91416",
+    "v2/charles-g03-front/line-03.png": "bfbcaee1c0159c41529001f281056ae38a08d4965775a2facb229bb3dce3bfd9",
+    "v2/charles-g03-front/line-04.png": "ce71ef4010642e37f26331b8d6bd7ba2c72d9b1ddc54b054b5390d576d090f9a",
+    "v2/charles-g03-front/line-05.png": "bbc35f5903b85d3dcab85be1b05aba5948e3493ff3eb50f72724479e3127ce6e",
+    "v2/charles-g03-front/line-06.png": "b7986d2b4bb959d27eb07ba82d5c20d5613e05f45cec23e13b112dfd0d2c9161",
+    "v2/charles-g03-front/line-07.png": "d8a97178523ca6a6354f1d83342ec7c2bd7bce006cd5e967ad6ae430c74908b3",
+    "v2/charles-g03-front/line-08.png": "7ee28ad8de1806ddc705609df2656d68c9ee9a43edf2a8d5381473878b27a0a1",
+    "v2/charles-g03-front/native-source-support.png": "2c38ed96f607b4fd5fa2b23a720f4651b824cf625fe6aea1855d9920093b0653",
+    "v2/charles-g03-front/proposals.json": "7e25526985fa82cbfd8d7355d28ac70539159fa6d7a11e1591c3b56a35125484",
+    "v2/charles-g03-front/proposals.png": "ae8da6eab3b55cd0e9601860506c2e3ed4bc498718365f8d7d434ae29df7f654",
+    "v2/charles-g03-front/record.json": "12317f80c3152fbce584e1599be2aa6116ea02412358c0297d54a642f2c37259",
+    "v2/charles-g03-front/seams.png": "088fe17245e993253637f7430f81fd4f5aec65d20ad4e62d9e211419e630c376",
+    "v2/charles-g03-tilt-medium/backward_grid.npy": "ba1c0e070461b338e02bdc6d0aeb2ec8ee48c919b04fa99ccfe2d7b7a5bab1a7",
+    "v2/charles-g03-tilt-medium/body.png": "50c2fdddc4850933b765f2529e7f5d84c6f7f22cdb04fbc4584865c96beeb9d0",
+    "v2/charles-g03-tilt-medium/common-source-support.png": "5e5f6fa18d2cc2f5f6a3f273f78ef3d4b1ce51b9d14928ce8984a9277d2ba927",
+    "v2/charles-g03-tilt-medium/common.png": "14820425503afd279f61cb9dd45ef9bc6a51229ab12f8644505d7e0be015378d",
+    "v2/charles-g03-tilt-medium/isolation.json": "1d04466b3c634a0ae049daef0295606a674ebf20ff6f4a758c809acc281ddbfb",
+    "v2/charles-g03-tilt-medium/line-01.png": "f0aedf4669e0710f60d0dbd7c72cd4eaae383a41f582a6bf224215f362d0054a",
+    "v2/charles-g03-tilt-medium/line-02.png": "8e80bbeb10915cfe0249d0580cca7e0da1d3390e7d01592f562b3990e3de4367",
+    "v2/charles-g03-tilt-medium/line-03.png": "4c1ee09945c97f0c3eba9b15ba62ecc0820794014474cf631ae9fc4184673461",
+    "v2/charles-g03-tilt-medium/line-04.png": "8f5e2e5e6c466cad37be3666aa85e1f9e5cbf04a9f6c956fd3587c5c53fdf3e6",
+    "v2/charles-g03-tilt-medium/line-05.png": "36a04191cd2809cc237cca54f2931f3baeada0ac3ab7d426037c5c4f5b501917",
+    "v2/charles-g03-tilt-medium/line-06.png": "e9930c3e1cf9a38974abf4b6f4023f4ebf69eb11311a856ea03d66fc80ada3e1",
+    "v2/charles-g03-tilt-medium/line-07.png": "9a462e44c856298c57a831c3c56daa084eb9f64c663339c3e8d64d0f01b57258",
+    "v2/charles-g03-tilt-medium/line-08.png": "bcb4b1bc5743b93ed761ae5de7456307a707a3f06a536d2b32ab5239bf79ea08",
+    "v2/charles-g03-tilt-medium/native-source-support.png": "9132021f22e800ffd156b2c77b46273920b82f2676e1aed376b227b381cc3072",
+    "v2/charles-g03-tilt-medium/proposals.json": "177c03441aebf77b84c245f968f5d2f00c7ba4ada4bf81a1452c66e2143bca2c",
+    "v2/charles-g03-tilt-medium/proposals.png": "bcab45c14f1acf1e93263726f9e8cf51a3c40456dfb862b865838faf86a5e949",
+    "v2/charles-g03-tilt-medium/record.json": "c94ecb04909dfb7d38db0dec921c07bca21ed911122bf8466adde06e62109782",
+    "v2/charles-g03-tilt-medium/seams.png": "8e543d4309a0999548455230c51e475136abc3e2e415541c0d1a45eaf1915280",
+    "v2/charles-g03-tilt-strong/backward_grid.npy": "665cf29dddda63eb23e533b53c411bde519a82b673a0494c5cbbf910b87cea1e",
+    "v2/charles-g03-tilt-strong/body.png": "f2f5096da4d80db0970d0390f55fadc11fbf080b5163fa2e665698356e5baa23",
+    "v2/charles-g03-tilt-strong/common-source-support.png": "72c4f40819504cec3da336d45eaa2f5c5f054368874c97d49349207952d748df",
+    "v2/charles-g03-tilt-strong/common.png": "81d2fd3c76e4ea5a48d81549cfdac79053a650f6807dcb9ee3274dea081c9d96",
+    "v2/charles-g03-tilt-strong/isolation.json": "ce6d99390a6377120fe75408435ea1caa34a9e874a2342a3bff0412b6d5ecf97",
+    "v2/charles-g03-tilt-strong/line-01.png": "df0a36d2d8955ad186af9ed0fa0da14dd39d4ebbd1aaf004e4dee9ab185c3bd5",
+    "v2/charles-g03-tilt-strong/line-02.png": "4db337d2fa29aaafacaccfbef0d15132e2a044135582eab444f1ae292a77cc8f",
+    "v2/charles-g03-tilt-strong/line-03.png": "cd54a340a6d29bccc1d8f4bbeaaefb41cf57648a92ffa027b78f77b48941ecfc",
+    "v2/charles-g03-tilt-strong/line-04.png": "07a19f3d6d1c63d690a9be162ee9d2916f0e2941122a7be0e33629d1d475f597",
+    "v2/charles-g03-tilt-strong/line-05.png": "5095c4a64b02c2efeaeb0a1e0ce1e906bfc5a36aaccc196f971adeab9bf69ca3",
+    "v2/charles-g03-tilt-strong/line-06.png": "db6603cd9176c0860a803213ac5387200f406ec362231f75955ba0a7a2297af2",
+    "v2/charles-g03-tilt-strong/line-07.png": "de5dc7e9177711b236cca7f443ad54a12ad4c1703506cf4934e72858609dbb1c",
+    "v2/charles-g03-tilt-strong/line-08.png": "bc8e846c3b54da39ab1390abcfb2bd549b30022531647ea9dd9bd3503486e181",
+    "v2/charles-g03-tilt-strong/native-source-support.png": "5400461e4203c1085a7825e966336d7cc473c56806136943dfb2cad7f6e50fc1",
+    "v2/charles-g03-tilt-strong/proposals.json": "e5bbff73f1a057fcde0e0c78b3e74b7a5962144d006b2b80e1fda21f2943d683",
+    "v2/charles-g03-tilt-strong/proposals.png": "eb2b672cb5d57b37cf3c95b9fa1d2ff94e5abc17d573b93f88bc3f829e401c0d",
+    "v2/charles-g03-tilt-strong/record.json": "c2d86bbda9c0b279eef0d0da303c312a1872ec89886bab1960e516b5093c260b",
+    "v2/charles-g03-tilt-strong/seams.png": "7ce36f8336a6e4cc166214305fef47456d14270258bdafe4239f3c8db8ccf5e7"
+  }
+}

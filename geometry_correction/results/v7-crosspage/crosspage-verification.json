@@ -1,0 +1,122 @@
+{
+  "status": "passed",
+  "checked_utc": "2026-11-30T07:04:18.938072+00:00",
+  "runner_sha256": "b9b01ccdceba18ccd975cfd5ed22bec367d7d1df4534498a405060602ccc16d4",
+  "freeze_sha256": "4009efcf7339be81c24d42a03beb0e40ea6d6fad55fd8cccd6a7b7715bdbf5d8",
+  "records": 84,
+  "summary_rows": 54,
+  "independent_pages": 4,
+  "captures": 14,
+  "historical_cache_entries": 3078,
+  "new_unique_crop_keys": 501,
+  "cache_entries": 3579,
+  "complete_reference_sha256": "2ebbe7aa53857e0331d9b59e0b4413f40abf77f40124720380898052e47b60bb",
+  "primary_raw_g": {
+    "primary_comparison": "raw versus G, both using exactly frozen V7 row extraction/OCR",
+    "captures": 14,
+    "better": 0,
+    "same": 13,
+    "worse": 1,
+    "records": [
+      {
+        "sample_id": "writer1-p06-clear",
+        "page_id": "writer1-p06",
+        "raw_char_errors": 0,
+        "g_char_errors": 0,
+        "delta_char_errors": 0
+      },
+      {
+        "sample_id": "writer1-p06-shadow-hard",
+        "page_id": "writer1-p06",
+        "raw_char_errors": 168,
+        "g_char_errors": 168,
+        "delta_char_errors": 0
+      },
+      {
+        "sample_id": "writer1-p06-shadow-soft",
+        "page_id": "writer1-p06",
+        "raw_char_errors": 11,
+        "g_char_errors": 11,
+        "delta_char_errors": 0
+      },
+      {
+        "sample_id": "writer1-p07-clear",
+        "page_id": "writer1-p07",
+        "raw_char_errors": 7,
+        "g_char_errors": 7,
+        "delta_char_errors": 0
+      },
+      {
+        "sample_id": "writer1-p07-shadow-hard",
+        "page_id": "writer1-p07",
+        "raw_char_errors": 217,
+        "g_char_errors": 469,
+        "delta_char_errors": 252
+      },
+      {
+        "sample_id": "writer1-p07-shadow-soft",
+        "page_id": "writer1-p07",
+        "raw_char_errors": 23,
+        "g_char_errors": 23,
+        "delta_char_errors": 0
+      },
+      {
+        "sample_id": "writer1-p08-clear",
+        "page_id": "writer1-p08",
+        "raw_char_errors": 110,
+        "g_char_errors": 110,
+        "delta_char_errors": 0
+      },
+      {
+        "sample_id": "writer1-p08-shadow-hard",
+        "page_id": "writer1-p08",
+        "raw_char_errors": 192,
+        "g_char_errors": 192,
+        "delta_char_errors": 0
+      },
+      {
+        "sample_id": "writer1-p08-shadow-hard-dark",
+        "page_id": "writer1-p08",
+        "raw_char_errors": 443,
+        "g_char_errors": 443,
+        "delta_char_errors": 0
+      },
+      {
+        "sample_id": "writer1-p08-shadow-soft",
+        "page_id": "writer1-p08",
+        "raw_char_errors": 228,
+        "g_char_errors": 228,
+        "delta_char_errors": 0
+      },
+      {
+        "sample_id": "writer1-p09-clear",
+        "page_id": "writer1-p09",
+        "raw_char_errors": 21,
+        "g_char_errors": 21,
+        "delta_char_errors": 0
+      },
+      {
+        "sample_id": "writer1-p09-shadow-hard",
+        "page_id": "writer1-p09",
+        "raw_char_errors": 194,
+        "g_char_errors": 194,
+        "delta_char_errors": 0
+      },
+      {
+        "sample_id": "writer1-p09-shadow-hard-dark",
+        "page_id": "writer1-p09",
+        "raw_char_errors": 480,
+        "g_char_errors": 480,
+        "delta_char_errors": 0
+      },
+      {
+        "sample_id": "writer1-p09-shadow-soft",
+        "page_id": "writer1-p09",
+        "raw_char_errors": 412,
+        "g_char_errors": 412,
+        "delta_char_errors": 0
+      }
+    ]
+  },
+  "no_all_module_holdout_claim": true
+}

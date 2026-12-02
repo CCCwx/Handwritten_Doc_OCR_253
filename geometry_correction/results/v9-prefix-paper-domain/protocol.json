@@ -1,0 +1,73 @@
+{
+  "declared_utc": "2026-12-01T05:16:55.106109+00:00",
+  "parent_study": "outputs/geometry-crosspage-v8-20261130",
+  "parent_results_sha256": "cfb541f059be15275111c278e81c9e417c19da2ea7f22c578bc76116874850b5",
+  "objective": [
+    "p09 image-supported prefix recovery",
+    "S paper-corner false-row rejection and retained-crop background control"
+  ],
+  "new_photos": 0,
+  "new_downloads": 0,
+  "new_fresh_holdout": false,
+  "all_seven_physical_pages_are_development": true,
+  "inputs": 28,
+  "records": 168,
+  "methods": [
+    "raw",
+    "g",
+    "gs",
+    "gb",
+    "gsb",
+    "gbs"
+  ],
+  "main_cohorts": {
+    "legacy_real11": {
+      "captures": 11,
+      "physical_pages": 3,
+      "characters": 4044,
+      "words": 726,
+      "reference_line_instances": 92
+    },
+    "extension_real14": {
+      "captures": 14,
+      "physical_pages": 4,
+      "characters": 6449,
+      "words": 1147,
+      "reference_line_instances": 127
+    },
+    "mixed3": {
+      "captures": 3,
+      "physical_pages": "same three legacy pages",
+      "characters": 1103,
+      "words": 199,
+      "reference_line_instances": 25
+    }
+  },
+  "secondary_cohorts": [
+    "legacy_five_tilts",
+    "legacy_medium3",
+    "extension_clear4",
+    "extension_shadow10"
+  ],
+  "summary_rows": 42,
+  "pooled_score_reported": false,
+  "restoration_policy": "V8 exact prepared input/H/output shape/restoration floats+PNGs and G/S/B config/code, all168 reused only after content checks; no new geometry estimation or restoration",
+  "extraction_policy": "Fresh shared image-only extraction on all168 final RGB8 canvases; no filename, expected-count, manual-box, transcript or OCR-prediction routing",
+  "development_policy": "Image-only synthetic+saved-image development, one candidate+actual crop inventory frozen before new OCR; known V8 OCR results motivated diagnosis but V9 predictions not used to select policy",
+  "ocr_policy": {
+    "seed_entries": 4096,
+    "model": "same locally verified8-file TrOCR",
+    "device": "cpu",
+    "dtype": "float32",
+    "torch_threads": 4,
+    "batch_size": 8,
+    "max_new_tokens": 96,
+    "num_beams": 1,
+    "do_sample": false,
+    "exact_RGB_shape_and_bytes_cache_only": true,
+    "one_final_recognition_run": true
+  },
+  "scoring": "Uncapped complete-reference joined-page CER/WER with all extras/missing/unavailable/zero/error records retained; counts not proof of ink coverage",
+  "timing": "Inherited H/restoration clocks not current measurements; fresh extraction and measured recognition body/internal loop separate; UTC and perf_counter retained separately with no assumed equivalence",
+  "report": "All three main groups separate, all paired regressions, actual before/after crops, exact numerical sources including added helpers, source/input/restoration/cache/model identity and independent DP verification"
+}

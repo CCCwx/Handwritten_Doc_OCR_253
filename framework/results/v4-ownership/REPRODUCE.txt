@@ -1,0 +1,49 @@
+Background candidate review and connected-ink ownership revision, 2026-11-29
+
+Repo: /Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253
+Study: /Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v4-ownership-20261129
+Restoration parent: /Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-study-20261128
+Direct comparison/cache parent: /Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v3-curve-20261129
+
+Only extraction changes: automatic_lines_v3 reviews image-supported V2 candidates,
+connected_lines reuses curved geometry and splits only multirow-core components.
+Historical numerical modules remain unchanged. No references, filenames,
+expected count, manual ROI or OCR outputs enter either algorithm. All final
+prediction slots, empty pages, extras and failures remain scored; references
+are never shortened. Same-location final processed RGB or white, no resampling.
+
+For a fresh replay choose an UNUSED absolute directory NEW. Copy inputs/,
+configs/, synthetic/, manifest.json, config-provenance.json and input-review.json
+from the direct parent. Copy parent evaluation/results.json as baseline-results.json,
+evaluation/run.json as historical-run.json and evaluation/ocr-cache.json as
+historical-ocr-cache.json. Update protocol.json with exact ancestry hashes.
+From repo root (replace NEW/ORIGINAL with the above absolute study paths):
+.venv/bin/python -m framework.combination_study --study NEW --reuse-restoration-from ORIGINAL --prepare-only
+.venv/bin/python -m framework.combination_ownership_report --study NEW --contacts-only
+
+Use archived numerical sources under evaluation/frozen-source for exact replay.
+Current working code may later change. Review every actual proposal/crop/contact
+and prior prefixes/short tails, not row count alone. Independent pre-checks must
+pass, and all numerical outputs, configs, sources, model identities and imageQA
+must be frozen before new OCR. Existing restoration float/PNG are byte-copied;
+154 stage diagnostic values and their timings are inherited, not rerun.
+
+.venv/bin/python -m framework.combination_study --study NEW --resume
+.venv/bin/python -m framework.combination_ownership_report --study NEW
+
+Model is the same original local eight-file TrOCR, CPU4threads, greedy/batch8/
+max96. Cache hits require identical RGB shape/bytes, recognizer code, model and
+settings. Complete page CER/WER uses all reference/prediction lines, lowercases,
+removes punctuation and collapses spaces; CER is uncapped. Report11real,
+5overlappingtilts,3medium and3semi groups separately (24 summaries). Only3seen
+physical pages; repeated views/synthetic derivatives are not new independent
+pages. No new held-out generalization or clean-pixel PSNR/SSIM claim. Synthetic
+G was frozen before added shadow/blur; RGB whole-page S/B transfer limits remain.
+
+To avoid known macOS cloud-file I/O errors, actual inference may use a verified
+byte-identical /private/tmp input mirror and the same-byte Transformers4.57.6
+read cache. See replay/runtime/runtime-cache-current.json and io-mirror receipts
+for exact identities and actual command/env. No dependency upgrade or model
+change. All invocations/partial results must be audited if resumed; last-loop
+timing is not end-to-end speed. Full report uses offline link/image checks only,
+not browser-render validation. Previous studies/photos remain preserved.

@@ -1,0 +1,11 @@
+# Combination text-region and line-extent repair
+
+User-approved scope: fix image-only body constraints and row extents, then rerun all six existing branches on this Mac with the same data. No new photographs.
+
+The current failures are background and ruling proposals, plus first/last words visible on the final processed page but outside its automatic row guide. The repair uses only image evidence, never reference text, page identity, expected count, manual guides, or OCR. Candidate approaches are a fixed central crop (too likely to clip tilted text), reusing G-only rows for all branches (would hide branch-specific detection failures), and an image-derived paper/body constraint with component-supported row extents. Use the third, with conservative abstention where evidence is absent. Keep the original detector available for historical consumers; introduce a versioned detector.
+
+All 84 existing final processed arrays and PNGs are reusable: G/S/B and their settings are unchanged. A new study copies these exact images and stage records, reruns the new extraction for every branch including old zero-row failures, then recognizes actual new crops with the unchanged TrOCR. Cache hits require exact RGB shape/bytes and identical model/code/settings. Inherited restoration timing is labeled separately from newly measured extraction timing.
+
+Freeze the detector and inspect every output before new OCR. Keep all failures and all reference lines; report real 11 and semi-synthetic 3 separately, plus the existing overlapping tilt subsets. Both the within-new-protocol six-way comparison and the paired old/new extraction comparison must be shown. This is development on previously seen pages, not a new held-out result.
+
+Reuse existing source-grid isolation unless a separate demonstrated defect requires repair. Crops must contain only final-processed RGB pixels or white; no return to unprocessed source pixels, reconstruction, per-case overrides, or word substitution. Tests cover region abstention, ruling rejection, words outside initial bounds, reading order and failure preservation. Independent verification checks parent image/stage identity, source/config/model freezes, crop lineage, full denominators and every metric. Historical files and source photos remain unchanged.

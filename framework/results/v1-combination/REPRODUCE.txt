@@ -1,0 +1,88 @@
+V2 G/S/B order pilot — 2026-11-28
+
+REPO
+/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253
+EXPERIMENT
+/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-study-20261128
+
+No clone/pull/LFS retrieval/newphoto/modeltraining/install required. All S/B
+restoration is deterministic CPU NumPy/SciPy/skimage. Fixed TrOCR already local.
+205tests passed20.98s before preparation. Numeric source remains frozen during
+preparation and recognition. No old experiment/sourcephoto is overwritten.
+
+INPUTS AND FIXED SETTINGS
+manifest.json:11 existing full-frame preparedPNG copies fromV5 plus3 derived
+medium captures (one perpage). Real and derivedinputs must remain separate.
+Derived: shadow_removal.synthetic.ShadowSpec() defaults (coverage.5,darkness.5,
+softness.025,angle25,gradient.05,noise0,seed253) applied toexistingpreparedRGB,
+then deblurring.psf.blur_image with gaussian_psf(1.2), reflected boundaries;
+keepfloat until one final uint8PNG rounding. No pristinecleanGT. SamepageIDs,
+writtenreference lines and frozenV2 pageH/canvas inherited. Generation arrays,
+illumination/mask/PSF/specification and sourceSHAs are saved under the input
+preparation artifacts. replay/prepare_inputs_used.py is the exact historical
+preparation script; itsabsolute old/current outputpaths need explicitreview
+before use on anothermachine. Prefer the safe new-study copying steps below.
+
+configs/shadow.json: exactselected extension-frozen config, multiplier6, not
+shippeddefault8. configs/deblur.json: exactpilot_selected adaptive_tiled
+384/64,cap35,TV.002,autoPSF. configs/iteration-table.json: exactpilot TV table;
+runner replaces only the configured tablePATH with the absolute studycopy.
+Sameconfigs inbothorders; no true syntheticPSF supplied torestoration.
+PriorB calibration used grayscale/croppedwidth1280; newRGB/fullframe-scale
+transfer is exploratory, not recalibrated. S prior RGBbody calibration also
+transfers to a fullpagecanvas. Adaptive estimates canchange withinputorder.
+
+PIPELINE
+raw; G; G→S; G→B; G→S→B; G→B→S.
+Input wholeframe longestside1280. G usesfrozenV2 H +common dense cubicB-spline/
+white renderer. G isrenderedonce; cachefloatprefixesGS/GB. Every actualfloat32
+stageoutput becomes thenextstageinput, without intermediatePNGquantization.
+Processed-float.npy files and input/outputarraySHA prove stagehandoffs.
+Final processed.png is rounded8bit, thenread for fullimage frozenautomatic
+proposals anddirect V3 isolation onthatSAMEprocessedgrid. NO native/original
+RGB sampling afterS/B. Same detector/normalization/OCR inallbranches. NoGTcount,
+manualROI/corners/text/OCR entersproposals. Keepallfalse/missingrows/failures.
+0rows=emptyfullpage;1=ownbbox; jointisolationrejection=ALLrowbboxfallback.
+
+REPLAY IN A NEW DIRECTORY
+Use Python, changing NEW to an unused absolute path:
+
+from pathlib import Path
+import shutil
+old=Path('/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-study-20261128')
+new=Path('/absolute/path/pipeline-study-REPLAY-NEW')
+new.mkdir(parents=True,exist_ok=False)
+for name in ('inputs','configs'):
+    shutil.copytree(old/name,new/name)
+for name in ('manifest.json','historical-run.json','historical-ocr-cache.json'):
+    shutil.copyfile(old/name,new/name)
+
+Fromrepo root:
+.venv/bin/python -m framework.combination_study --study NEW --prepare-only
+.venv/bin/python -m framework.combination_report --study NEW --contacts-only
+
+InspectALL84cases/sixmethod outputs andactualcrops beforeOCR; recordfailures
+ratherthan tuning/best-case selection. Keep source/config/input/model/cropfreeze.
+Then:
+.venv/bin/python -m framework.combination_study --study NEW --resume
+.venv/bin/python -m framework.combination_report --study NEW
+
+--resume checks frozen sources/configs/allpreparedartifacts/manifest and exact
+8-fileTrOCR/recognizer/settings. Cachecompatibleonlyby exactRGBshape+bytes.
+InterruptedOCR resumesfrom evaluation/ocr-cache.json without rebuildingcrops.
+Fresh independent verification additionally checks actualfloatlineage, PNG
+rounding, finalRGB-or-whitecrops, fixedH, oldarchives/photos and allscores.
+
+SCORES
+PrimaryjoinedpageCER/WERusesALLreference rows andALLpredictedrows inreading
+order. Extrasinsert, missingdelete; CERcanexceed100%. Real11 denominator4044
+chars/726words; fivetilts1838/328; realmedium3 andaddedmixed3 each1103/199.
+Real25distinctwritingrows/3pages; repeated11views/3synthetics notnewpages.
+24weightedsummaryrows =4separategroups×6branches; never pool14inputs into
+one realcapture score. V5 native G2.00% is historical and NOT thisnewGcontrol.
+This round usesdirectprepared1280sampling andreruns allcontrols accordingly.
+
+Savedrun files: evaluation/plan.json,run.json,frozen-source/,results.json,
+allmethod/case stages/crops/predictions. ImageQA andindependentpre/postfreeze
+reports arelinked in REPORT.html. HTMLischeckedofflineforlinks/images/structure;
+noactualbrowserrenderingclaim. No newblind/generalization/pencil/deviceclaim.

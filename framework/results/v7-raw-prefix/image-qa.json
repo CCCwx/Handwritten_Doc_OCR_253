@@ -1,0 +1,62 @@
+{
+  "review_utc": "2026-11-30T04:43:16.273619+00:00",
+  "status": "approved_for_final_six_branch_scoring",
+  "allow_new_OCR": true,
+  "quality_approval": false,
+  "new_OCR_used_for_development": true,
+  "no_OCR_executed_by_this_QA": true,
+  "decision": "允许最终六分支计分，不是质量或泛化认证；本轮已使用 OCR 反馈进行开发。",
+  "primary_baseline": "pipeline-v6-ocr-safe-20261129",
+  "mechanical_evidence_path": "image-review/slice-image-qa.json",
+  "mechanical_evidence_sha256": "525cd2f43c7f3637026cd737ebea8b780b280e81e840390669358d236621232c",
+  "record_count": 84,
+  "crop_slots": 648,
+  "new_slices_relative_to_V6": 2,
+  "total_slices_relative_to_V4_base": 9,
+  "unchanged_V6_crops": 646,
+  "all_V7_crops_exact_V6_source_slices": true,
+  "protected_source_windows": 126,
+  "protected_window_loss": 0,
+  "tail_owned_proxy_retained": 99278,
+  "tail_owned_proxy_baseline": 99278,
+  "split_pixels_uniquely_retained": 1066,
+  "new_discarded_crop_positions_relative_to_V6": 3475,
+  "discarded_positions_are_not_ink_or_nontext_counts": true,
+  "contact_sheets_covered": 14,
+  "freshly_viewed_changed_contacts": [
+    "contact-sheets/charles-g02-front--six-methods.png"
+  ],
+  "unchanged_contacts_inherited_by_SHA": 13,
+  "contact_inheritance_path": "image-review/contact-inheritance.json",
+  "contact_inheritance_sha256": "a70781c556ba842c4a65f1a1559d054f4baad0f3e1a9ceb9a75f24fdd7609292",
+  "fresh_visual_evidence": [
+    "image-review/contact-halves/charles-g02-front--RAW.png",
+    "figures/03-raw-prefix-before-after.png"
+  ],
+  "visual_review_notes": [
+    "The changed g02-front full six-branch contact and native RAW column were viewed, including all eight RAW rows and both newly sliced L2/L5. The isolated I and first A remain visibly intact in these reviewed inputs.",
+    "The prototype safe candidate had already passed the same full source-window checks. Formal pixel checks bind this review to exact primary-V6 source slices and the final file map.",
+    "The seven prior g03 GS slices remain unchanged relative to V6; the figure includes one retained GS control.",
+    "The g02medium RAW negative control is unchanged and still shows clutter; it is not presented as repaired.",
+    "All figure columns use the same source viewport and display scale per row. Hatching represents excluded input area; it does not fabricate whitened pixels. Processor horizontal-scale ratios are reported separately."
+  ],
+  "figure_path": "figures/03-raw-prefix-before-after.png",
+  "figure_sha256": "c3e4590a021593b03854487341fd9cecd1e28d302d40d724e8a64ae1b1df27b4",
+  "figure_provenance_path": "figures/03-raw-prefix-before-after-provenance.json",
+  "additional_processor_horizontal_factor_range": [
+    1.0644444444444445,
+    1.0767754318618041
+  ],
+  "limitations": [
+    "Three seen physical pages; OCR-informed development evidence, not held-out validation or universal ink-preservation certification.",
+    "The126 source-window checks are contrast proxies, including six added after a rejected V5 failure. They are not complete pixel ground truth.",
+    "Current foreground thresholds do not certify arbitrarily faint or undetected prefix marks. The new kept-chain guard nevertheless refuses to classify a text chain as nontext solely because it lies in the paper-edge band.",
+    "Source slicing changes horizontal occupancy under fixed OCR resizing. Any OCR change cannot be attributed solely to removal of cloth or a paper edge.",
+    "Only the changed g02-front contact is freshly reviewed this round; the other thirteen are inherited only if their bytes match the previously reviewed V6 contacts."
+  ],
+  "review_finalizer_sha256": "3545e09fdb23ecca2e64cf4055928a63c5e1d10e31dc35df4d9fd8cec85aae8d",
+  "independent_full_QA_path": "image-review/full-image-qa.json",
+  "independent_full_QA_sha256": "b1f68c7d3e0d116a387e6f8154c32ef3c287d9520b1590a50c485eb8c706f53b",
+  "root_visual_review_path": "image-review/root-visual-review.json",
+  "root_visual_review_sha256": "ccb508563ff3cf3285ddf858e0f7efeb2ed2d55c472fd95a6a21bd474a732eb7"
+}

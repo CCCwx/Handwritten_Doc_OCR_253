@@ -1,0 +1,21 @@
+{
+  "checked_utc": "2026-12-01T19:28:14.958504+00:00",
+  "exit_code": 0,
+  "tests_passed": 13,
+  "helper_sha256": "6e53aa2db58076998af551513211bbb58487913f773a21ea561e5c99dd8cfaca",
+  "test_source_sha256": "4929d3d54c79c19916925bc1b5af631b3c0530f697ed2007e31d3513804d173a",
+  "test_log_sha256": "aeb5d8a0ffc6274393b55c6f40370599ded406eb59a7844d786dea09d04c6f54",
+  "synthetic_temporary_fixtures_only": true,
+  "actual_study_delivery_executed": false,
+  "actual_repository_modified": false,
+  "model_or_pipeline_calls": 0,
+  "default_no_write": true,
+  "pending_proofs_refused_before_publication": true,
+  "complete_frozen_payloads_fresh_SHA_required": true,
+  "missing_or_changed_frozen_payload_refused": true,
+  "all42_saved_summary_pairs_and_counts_reaggregated": true,
+  "normalized_raw_WER_only_regressions_preserved": true,
+  "raw_only_not_claimed_as_format_only": true,
+  "old_progress_history_preserved_byte_for_byte": true,
+  "regression_narrative_source_results_sha256": "fe6e1369a3afe2dfb290bd72ce3c062b5399f5a0e801a4e8ef6275fe4a2ff0e9"
+}

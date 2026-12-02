@@ -1,0 +1,52 @@
+{
+  "review_utc": "2026-11-30T02:59:52.386671+00:00",
+  "allow_new_OCR": true,
+  "quality_approval": false,
+  "new_OCR_used_for_development": false,
+  "decision": "Image-only QA permits scoring ONLY after independent PRE passes and freeze exists. Same84records/648slots/geometry and54sources fixed;12crops changed by oldnonwhite-to-white masks only. Actualall4modifiedrecords/12crops reviewed and126protectedchecks,99278tailproxy/1066splitink preserved. NotcompleteinkGT orheldoutvalidation.",
+  "direct_comparison": "pipeline-v4-ownership-20261129",
+  "records": 84,
+  "crop_slots": 648,
+  "changed_records": 4,
+  "changed_crops": 12,
+  "removed_crop_pixel_instances": 29779,
+  "removed_source_union_pixels_sum_over_records": 29576,
+  "removed_reason_instances": {
+    "outside_padded_paper": 24135,
+    "repeated_margin_punch_hole": 5644
+  },
+  "original_clutter_windows": 25,
+  "clutter_proxy_instances_before_after": [
+    25259,
+    2571
+  ],
+  "original_new_protection_checks": 45,
+  "inherited_word_checks": 75,
+  "post_candidate1_shadow_regression_checks": 6,
+  "protected_proxy_removals": 0,
+  "tail_proxy_retained": [
+    99278,
+    99278
+  ],
+  "split_source_ink_retained": [
+    1066,
+    1066
+  ],
+  "g01mixedraw_crop_byte_keys_identical_to_V4": true,
+  "contact_review_scope": "4changedcontacts freshlyviewed;10contacts SHAidenticaltoalreadyviewedandfrozenV4content; no fresh14visualclaim.",
+  "development": "Candidate1 true faintstroke deletion under shadow-mislocalized paper was rejected beforeOCR. Addedgenericbody-corner veto andglyph/body CCprotection;6failurewindows labeled post-candidate1, notpredeclared/holdout. Oldcandidate/source/HOLD retainedreplay/image-review/development.",
+  "residuals": [
+    "g02mediumrawcloth remains becausebody-cornerveto preservesuncertainregion.",
+    "g02frontthincloth/paperedges and70weakgrayholewindowpixels remain; notcompletebackgroundremoval.",
+    "Fivezero-rowfailures andheavyblur/partialtext failures preserved;no newdetector/cropgeometryfix.",
+    "Only3seenphysicalpages; fixedcontrastwindows areproxycounts, notcompleteinktruth."
+  ],
+  "evidence_sha256": {
+    "image-review/full-image-qa.json": "792bc93da7aada5f5cd9d84b909402f7df46c7dde26bf71d95171299d7c84cdc",
+    "image-review/cleanup-visual-review.json": "b18266825c389ae518c28b8a778e0aa2efa9fd059ea3413fdbdc6a47be8bdab9",
+    "image-review/root-contact-review.json": "1b0b4c524ce93e5eb19461d89be990227cf2403bb21aa63d3fec0916eb1d600c",
+    "figures/03-cleanup-before-after.png": "6ebb2593f496c9618f3c8f574563f3341b9f9053eda74e4d8723697712ac8ff8",
+    "test-results.txt": "4f2b8a3546f6caa29899b17fa8c78e878961b211ad0b51d706840b7452d71dbe",
+    "replay/protocol/timing-scope-clarification.json": "73dcd44b9dfef872ed810504fc18122e12a2363652bfbfe51be884b76564339d"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "created_utc": "2026-11-30T06:41:25.979248+00:00",
+  "blocked_pid": 7746,
+  "blocked_stage": "Model identity hashing after complete combination build; no cross-page OCR started",
+  "original_model_path": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/weights/trocr",
+  "actual_local_model_path": "/private/tmp/ece253-crosspage-v7-local-model",
+  "original_weight_flags": 1073741920,
+  "all_eight_files_equal_V7_expected_hashes": true,
+  "new_weight_download": false,
+  "files": {
+    "config.json": {
+      "sha256": "4c779f24e063c437c3dafd5b2e6c9f59f2fa2bd1dbb4ae6a30153bbbbf19e647",
+      "bytes": 4165,
+      "storage_path": "/private/tmp/ece253-crosspage-v7-local-model/config.json"
+    },
+    "generation_config.json": {
+      "sha256": "41149cdcffec4d657f32dfcddd9b208037f01286c9e07945c724908c58ed0193",
+      "bytes": 190,
+      "storage_path": "/private/tmp/ece253-crosspage-v7-local-model/generation_config.json"
+    },
+    "merges.txt": {
+      "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+      "bytes": 456318,
+      "storage_path": "/private/tmp/ece253-crosspage-v7-local-model/merges.txt"
+    },
+    "model.safetensors": {
+      "sha256": "25a40cddc7e6120140a3d5b9e3dd3878a92ada7b4f312953ab22edc19c2a5acc",
+      "bytes": 1333384464,
+      "storage_path": "/private/tmp/ece253-raw-prefix-model-storage-d1nsvtjw/model.safetensors"
+    },
+    "preprocessor_config.json": {
+      "sha256": "2fcc0da9466ee00be0403b26027373039e032820ebac409e207b32e52e52119d",
+      "bytes": 224,
+      "storage_path": "/private/tmp/ece253-crosspage-v7-local-model/preprocessor_config.json"
+    },
+    "special_tokens_map.json": {
+      "sha256": "c611b1f7d416eb001ee4f293d903ea8c88e703463f1d403f1866a0352743fd00",
+      "bytes": 772,
+      "storage_path": "/private/tmp/ece253-crosspage-v7-local-model/special_tokens_map.json"
+    },
+    "tokenizer_config.json": {
+      "sha256": "5a1356884c6ae736a621841535264ba7c5bebd52f169258add2c48fcbb32d50a",
+      "bytes": 1118,
+      "storage_path": "/private/tmp/ece253-crosspage-v7-local-model/tokenizer_config.json"
+    },
+    "vocab.json": {
+      "sha256": "06b4d46c8e752d410213d9548eb27a54db70fda0319b6271fb8d59dead5e1cab",
+      "bytes": 898822,
+      "storage_path": "/private/tmp/ece253-crosspage-v7-local-model/vocab.json"
+    }
+  },
+  "preserved_original_runner_sha256": "b02f33cca514767451a1669faad9c58669e4a5c1f66e5a7663cb2c3eb387ec76",
+  "preserved_pre_recovery_run_sha256": "8b84794a928501c7f8bc90126b373d7ccbd8fb02f2106023aee38278ad97b290",
+  "preserved_pre_recovery_plan_sha256": "e21f8f1be543480b3d3dbe714f70c0213e3e49d9c1f92cb9d6f136c89b7a508b"
+}

@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "tests": 68,
+  "seconds": 5.21,
+  "suite": [
+    "test_automatic_lines_v2.py",
+    "test_automatic_lines_v3.py",
+    "test_line_extent.py"
+  ],
+  "source_sha256": {
+    "geometry_correction/automatic_lines_v2.py": "6eb2e08ce83a87d94419536799d24440edcf4ea3f673fc1bef8b02cbc4d27a5c",
+    "geometry_correction/line_extent.py": "50aa86a00209d2af1e12cc3372e8e56a6a9f84fc6f1162567c27f03aa088adc6",
+    "geometry_correction/tests/test_automatic_lines_v2.py": "147698393973642438f1ffbc42abffe8af2a9e3d62dfeab1e48f2bcdd4404b31",
+    "geometry_correction/tests/test_line_extent.py": "9542851068f650dbbbf50f89c4fecb26ebc2f75dde973d221d74ec62f7085eee"
+  },
+  "run_by": "target pytest CLI, no model/OCR"
+}

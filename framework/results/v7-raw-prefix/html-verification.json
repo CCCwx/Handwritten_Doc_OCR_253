@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "report": "REPORT.html",
+  "report_sha256": "79796e0b9d9400b08e668a4266567f7adc45f489defadce1b620233da1b576e3",
+  "generator_sha256": "6ff8ef70757b4a10cdcc6c5f9ab65f4facb4bdd9107c2159bc003997c358fa65",
+  "record_count": 84,
+  "data_sha256": "09c45be2a33070cb5266f278115e91c1b598c03ccc132a8ed5a00e1186815b0a",
+  "pre_ocr_image_qa_sha256": "954e599e3790d6bdc5694c928a1b16ee1133b587f8772900e2af16a2e46764cc",
+  "crop_slots": 648,
+  "contact_sheets": 14,
+  "local_links": 1174,
+  "image_references": 910,
+  "unique_images_verified": 910,
+  "unique_figures_embedded": 2,
+  "broken_targets": [],
+  "actual_browser_render_checked": false,
+  "shared_helpers_sha256": "83bdd4c55a88a4920e12feef73fc03dc1a2c9aa3e736bef432851a21eef41a4a",
+  "presentation": {
+    "title": "raw行首漏识修复：六分支对比",
+    "previous_label": "V6 hole-supported framing",
+    "current_label": "Paper-exterior prefix framing",
+    "comparison": "V6 vs paper-exterior prefix framing",
+    "figure_name": "01-ocr-safe-vs-raw-prefix-cer.png",
+    "baseline_description": "V6孔列边距切片；另列V4作为第二基线",
+    "policy_description": "在现有全部安全否决之上，允许拟丢弃前缀中的实际可信纸外杂物支持左边距切片；不要求一定有孔列",
+    "pixel_description": "原检测、隔离和白化不变；最终裁图是V6裁图的精确源像素子片。宽度变化会改变固定OCR处理器内部的文字相对缩放，不合成或改写文字。",
+    "overlay_description": "原白化覆盖图（红色）；实际OCR源坐标框和触发证据另见cleanup.json及下方裁图",
+    "development_description": "本轮明确采用OCR指导的已见数据开发，单候选与全部对照/失败原样保留。开发诊断一次解码2个新RGB输入，最终一次调用重复识别同2个输入；两阶段共解码4张次，不同新RGB输入仍只有2个。诊断和最终六分支的分母、调用及计时分开；没有盲测或新页面验证。",
+    "ocr_scope_label": "最终六分支计分相对V6缓存的新增唯一裁图"
+  }
+}

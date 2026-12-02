@@ -1,0 +1,43 @@
+{
+  "parents": [
+    {
+      "study": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v7-raw-prefix-20261129",
+      "manifest_sha256": "faddab7dd805c9916cfdb606b432ffe9f9e9330ef1e93a7e12d875251351189b",
+      "run_sha256": "70e72fe2bdec19e8929e2fd5ed8e198251160e39b369f5e4732ca46c2ba42c00",
+      "results_sha256": "09c45be2a33070cb5266f278115e91c1b598c03ccc132a8ed5a00e1186815b0a",
+      "cache_sha256": "2890c4ed54fc5091c3c84ddeabd50f3de33f0b94bde43d11f9ee7ee2b837238a"
+    },
+    {
+      "study": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129",
+      "manifest_sha256": "d88ac259ca44080b8c3d024608ee69abf5d7b219bfd2d62e42c81f23ec86279c",
+      "run_sha256": "ca96f4b38745ab6d5749ae3aa9a719879a732a69259913dda94ffdcbc8a2785a",
+      "results_sha256": "5ce399ca54b71a74a66f6cd0c7157536fb30f1d5009f44641b02b50c729e7e9f",
+      "cache_sha256": "60f914e789adb1ba12027992e3f23d3a97f8f18cfdbee8b2969301eee487f982"
+    }
+  ],
+  "latest_seed_entries": 3579,
+  "older_seed_subset_entries": 3078,
+  "model_path_only_rebinding": false,
+  "original_ocr": {
+    "model": "microsoft/trocr-base-handwritten",
+    "path": "/private/tmp/ece253-crosspage-v7-local-model",
+    "device": "cpu",
+    "dtype": "float32",
+    "num_beams": 1,
+    "do_sample": false,
+    "max_new_tokens": 96,
+    "batch_size": 8,
+    "input": "unaltered grayscale/RGB line crops; grayscale replicated to RGB; standard TrOCR processor; no OCR fine tuning"
+  },
+  "actual_ocr": {
+    "model": "microsoft/trocr-base-handwritten",
+    "path": "/private/tmp/ece253-crosspage-v7-local-model",
+    "device": "cpu",
+    "dtype": "float32",
+    "num_beams": 1,
+    "do_sample": false,
+    "max_new_tokens": 96,
+    "batch_size": 8,
+    "input": "unaltered grayscale/RGB line crops; grayscale replicated to RGB; standard TrOCR processor; no OCR fine tuning"
+  }
+}

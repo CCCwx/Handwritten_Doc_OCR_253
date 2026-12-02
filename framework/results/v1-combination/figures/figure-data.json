@@ -1,0 +1,975 @@
+{
+  "results_sha256": "740411aa6d08f2b97828ba17f25ad35517f8fb6cb5cdda4246f68e3463d33ef1",
+  "generator_sha256": "83bdd4c55a88a4920e12feef73fc03dc1a2c9aa3e736bef432851a21eef41a4a",
+  "scope": {
+    "previously_seen_physical_pages": 3,
+    "fresh_heldout": false,
+    "overlap": "five_tilts and medium3 overlap real_all11; added_mixed3 derives from the existing medium3 photos",
+    "character_denominators": {
+      "real_all11": 4044,
+      "real_five_tilts": 1838,
+      "real_medium3": 1103,
+      "synthetic_mixed3": 1103
+    },
+    "pooled14_score_reported": false,
+    "G_fixed_before_added_shadow_blur": true
+  },
+  "summary": [
+    {
+      "subset": "real_all11",
+      "method": "raw",
+      "captures": 11,
+      "char_errors": 1003,
+      "char_count": 4044,
+      "word_errors": 182,
+      "word_count": 726,
+      "cer": 0.2480217606330366,
+      "wer": 0.25068870523415976,
+      "reference_lines": 92,
+      "detected_lines": 101,
+      "usable_crops": 101,
+      "exact_count_captures": 7,
+      "failures": 0,
+      "fallback_captures": 4
+    },
+    {
+      "subset": "real_all11",
+      "method": "g",
+      "captures": 11,
+      "char_errors": 120,
+      "char_count": 4044,
+      "word_errors": 51,
+      "word_count": 726,
+      "cer": 0.02967359050445104,
+      "wer": 0.07024793388429752,
+      "reference_lines": 92,
+      "detected_lines": 92,
+      "usable_crops": 92,
+      "exact_count_captures": 11,
+      "failures": 0,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "real_all11",
+      "method": "gs",
+      "captures": 11,
+      "char_errors": 208,
+      "char_count": 4044,
+      "word_errors": 70,
+      "word_count": 726,
+      "cer": 0.051434223541048464,
+      "wer": 0.09641873278236915,
+      "reference_lines": 92,
+      "detected_lines": 97,
+      "usable_crops": 97,
+      "exact_count_captures": 9,
+      "failures": 0,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "real_all11",
+      "method": "gb",
+      "captures": 11,
+      "char_errors": 143,
+      "char_count": 4044,
+      "word_errors": 60,
+      "word_count": 726,
+      "cer": 0.03536102868447082,
+      "wer": 0.08264462809917356,
+      "reference_lines": 92,
+      "detected_lines": 96,
+      "usable_crops": 96,
+      "exact_count_captures": 9,
+      "failures": 0,
+      "fallback_captures": 1
+    },
+    {
+      "subset": "real_all11",
+      "method": "gsb",
+      "captures": 11,
+      "char_errors": 728,
+      "char_count": 4044,
+      "word_errors": 159,
+      "word_count": 726,
+      "cer": 0.18001978239366964,
+      "wer": 0.2190082644628099,
+      "reference_lines": 92,
+      "detected_lines": 108,
+      "usable_crops": 108,
+      "exact_count_captures": 7,
+      "failures": 0,
+      "fallback_captures": 1
+    },
+    {
+      "subset": "real_all11",
+      "method": "gbs",
+      "captures": 11,
+      "char_errors": 582,
+      "char_count": 4044,
+      "word_errors": 140,
+      "word_count": 726,
+      "cer": 0.14391691394658754,
+      "wer": 0.1928374655647383,
+      "reference_lines": 92,
+      "detected_lines": 106,
+      "usable_crops": 106,
+      "exact_count_captures": 7,
+      "failures": 0,
+      "fallback_captures": 2
+    },
+    {
+      "subset": "real_five_tilts",
+      "method": "raw",
+      "captures": 5,
+      "char_errors": 679,
+      "char_count": 1838,
+      "word_errors": 101,
+      "word_count": 328,
+      "cer": 0.36942328618063114,
+      "wer": 0.3079268292682927,
+      "reference_lines": 42,
+      "detected_lines": 44,
+      "usable_crops": 44,
+      "exact_count_captures": 4,
+      "failures": 0,
+      "fallback_captures": 1
+    },
+    {
+      "subset": "real_five_tilts",
+      "method": "g",
+      "captures": 5,
+      "char_errors": 103,
+      "char_count": 1838,
+      "word_errors": 37,
+      "word_count": 328,
+      "cer": 0.05603917301414581,
+      "wer": 0.11280487804878049,
+      "reference_lines": 42,
+      "detected_lines": 42,
+      "usable_crops": 42,
+      "exact_count_captures": 5,
+      "failures": 0,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "real_five_tilts",
+      "method": "gs",
+      "captures": 5,
+      "char_errors": 79,
+      "char_count": 1838,
+      "word_errors": 29,
+      "word_count": 328,
+      "cer": 0.04298150163220892,
+      "wer": 0.08841463414634146,
+      "reference_lines": 42,
+      "detected_lines": 42,
+      "usable_crops": 42,
+      "exact_count_captures": 5,
+      "failures": 0,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "real_five_tilts",
+      "method": "gb",
+      "captures": 5,
+      "char_errors": 130,
+      "char_count": 1838,
+      "word_errors": 48,
+      "word_count": 328,
+      "cer": 0.07072905331882481,
+      "wer": 0.14634146341463414,
+      "reference_lines": 42,
+      "detected_lines": 46,
+      "usable_crops": 46,
+      "exact_count_captures": 3,
+      "failures": 0,
+      "fallback_captures": 1
+    },
+    {
+      "subset": "real_five_tilts",
+      "method": "gsb",
+      "captures": 5,
+      "char_errors": 596,
+      "char_count": 1838,
+      "word_errors": 126,
+      "word_count": 328,
+      "cer": 0.32426550598476606,
+      "wer": 0.38414634146341464,
+      "reference_lines": 42,
+      "detected_lines": 54,
+      "usable_crops": 54,
+      "exact_count_captures": 3,
+      "failures": 0,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "real_five_tilts",
+      "method": "gbs",
+      "captures": 5,
+      "char_errors": 422,
+      "char_count": 1838,
+      "word_errors": 107,
+      "word_count": 328,
+      "cer": 0.2295973884657236,
+      "wer": 0.32621951219512196,
+      "reference_lines": 42,
+      "detected_lines": 49,
+      "usable_crops": 49,
+      "exact_count_captures": 3,
+      "failures": 0,
+      "fallback_captures": 1
+    },
+    {
+      "subset": "real_medium3",
+      "method": "raw",
+      "captures": 3,
+      "char_errors": 602,
+      "char_count": 1103,
+      "word_errors": 74,
+      "word_count": 199,
+      "cer": 0.5457842248413418,
+      "wer": 0.37185929648241206,
+      "reference_lines": 25,
+      "detected_lines": 27,
+      "usable_crops": 27,
+      "exact_count_captures": 2,
+      "failures": 0,
+      "fallback_captures": 1
+    },
+    {
+      "subset": "real_medium3",
+      "method": "g",
+      "captures": 3,
+      "char_errors": 37,
+      "char_count": 1103,
+      "word_errors": 17,
+      "word_count": 199,
+      "cer": 0.033544877606527655,
+      "wer": 0.08542713567839195,
+      "reference_lines": 25,
+      "detected_lines": 25,
+      "usable_crops": 25,
+      "exact_count_captures": 3,
+      "failures": 0,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "real_medium3",
+      "method": "gs",
+      "captures": 3,
+      "char_errors": 30,
+      "char_count": 1103,
+      "word_errors": 13,
+      "word_count": 199,
+      "cer": 0.027198549410698096,
+      "wer": 0.06532663316582915,
+      "reference_lines": 25,
+      "detected_lines": 25,
+      "usable_crops": 25,
+      "exact_count_captures": 3,
+      "failures": 0,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "real_medium3",
+      "method": "gb",
+      "captures": 3,
+      "char_errors": 67,
+      "char_count": 1103,
+      "word_errors": 29,
+      "word_count": 199,
+      "cer": 0.06074342701722575,
+      "wer": 0.1457286432160804,
+      "reference_lines": 25,
+      "detected_lines": 26,
+      "usable_crops": 26,
+      "exact_count_captures": 2,
+      "failures": 0,
+      "fallback_captures": 1
+    },
+    {
+      "subset": "real_medium3",
+      "method": "gsb",
+      "captures": 3,
+      "char_errors": 451,
+      "char_count": 1103,
+      "word_errors": 94,
+      "word_count": 199,
+      "cer": 0.40888485947416137,
+      "wer": 0.4723618090452261,
+      "reference_lines": 25,
+      "detected_lines": 33,
+      "usable_crops": 33,
+      "exact_count_captures": 2,
+      "failures": 0,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "real_medium3",
+      "method": "gbs",
+      "captures": 3,
+      "char_errors": 115,
+      "char_count": 1103,
+      "word_errors": 38,
+      "word_count": 199,
+      "cer": 0.1042611060743427,
+      "wer": 0.19095477386934673,
+      "reference_lines": 25,
+      "detected_lines": 27,
+      "usable_crops": 27,
+      "exact_count_captures": 2,
+      "failures": 0,
+      "fallback_captures": 1
+    },
+    {
+      "subset": "synthetic_mixed3",
+      "method": "raw",
+      "captures": 3,
+      "char_errors": 973,
+      "char_count": 1103,
+      "word_errors": 191,
+      "word_count": 199,
+      "cer": 0.8821396192203083,
+      "wer": 0.9597989949748744,
+      "reference_lines": 25,
+      "detected_lines": 5,
+      "usable_crops": 5,
+      "exact_count_captures": 0,
+      "failures": 1,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "synthetic_mixed3",
+      "method": "g",
+      "captures": 3,
+      "char_errors": 985,
+      "char_count": 1103,
+      "word_errors": 181,
+      "word_count": 199,
+      "cer": 0.8930190389845875,
+      "wer": 0.9095477386934674,
+      "reference_lines": 25,
+      "detected_lines": 8,
+      "usable_crops": 8,
+      "exact_count_captures": 0,
+      "failures": 2,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "synthetic_mixed3",
+      "method": "gs",
+      "captures": 3,
+      "char_errors": 213,
+      "char_count": 1103,
+      "word_errors": 62,
+      "word_count": 199,
+      "cer": 0.1931097008159565,
+      "wer": 0.31155778894472363,
+      "reference_lines": 25,
+      "detected_lines": 25,
+      "usable_crops": 25,
+      "exact_count_captures": 3,
+      "failures": 0,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "synthetic_mixed3",
+      "method": "gb",
+      "captures": 3,
+      "char_errors": 973,
+      "char_count": 1103,
+      "word_errors": 180,
+      "word_count": 199,
+      "cer": 0.8821396192203083,
+      "wer": 0.9045226130653267,
+      "reference_lines": 25,
+      "detected_lines": 12,
+      "usable_crops": 11,
+      "exact_count_captures": 0,
+      "failures": 2,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "synthetic_mixed3",
+      "method": "gsb",
+      "captures": 3,
+      "char_errors": 233,
+      "char_count": 1103,
+      "word_errors": 58,
+      "word_count": 199,
+      "cer": 0.2112420670897552,
+      "wer": 0.2914572864321608,
+      "reference_lines": 25,
+      "detected_lines": 25,
+      "usable_crops": 25,
+      "exact_count_captures": 3,
+      "failures": 0,
+      "fallback_captures": 0
+    },
+    {
+      "subset": "synthetic_mixed3",
+      "method": "gbs",
+      "captures": 3,
+      "char_errors": 187,
+      "char_count": 1103,
+      "word_errors": 54,
+      "word_count": 199,
+      "cer": 0.16953762466001812,
+      "wer": 0.271356783919598,
+      "reference_lines": 25,
+      "detected_lines": 25,
+      "usable_crops": 25,
+      "exact_count_captures": 3,
+      "failures": 0,
+      "fallback_captures": 0
+    }
+  ],
+  "order_per_case": [
+    {
+      "sample_id": "charles-g01-clear",
+      "group": "real_existing",
+      "method": "g",
+      "cer": 0.010810810810810811,
+      "char_errors": 4,
+      "char_count": 370
+    },
+    {
+      "sample_id": "charles-g01-clear",
+      "group": "real_existing",
+      "method": "gsb",
+      "cer": 0.013513513513513514,
+      "char_errors": 5,
+      "char_count": 370
+    },
+    {
+      "sample_id": "charles-g01-clear",
+      "group": "real_existing",
+      "method": "gbs",
+      "cer": 0.005405405405405406,
+      "char_errors": 2,
+      "char_count": 370
+    },
+    {
+      "sample_id": "charles-g01-front",
+      "group": "real_existing",
+      "method": "g",
+      "cer": 0.002702702702702703,
+      "char_errors": 1,
+      "char_count": 370
+    },
+    {
+      "sample_id": "charles-g01-front",
+      "group": "real_existing",
+      "method": "gsb",
+      "cer": 0.005405405405405406,
+      "char_errors": 2,
+      "char_count": 370
+    },
+    {
+      "sample_id": "charles-g01-front",
+      "group": "real_existing",
+      "method": "gbs",
+      "cer": 0.0,
+      "char_errors": 0,
+      "char_count": 370
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium",
+      "group": "real_existing",
+      "method": "g",
+      "cer": 0.005405405405405406,
+      "char_errors": 2,
+      "char_count": 370
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium",
+      "group": "real_existing",
+      "method": "gsb",
+      "cer": 0.005405405405405406,
+      "char_errors": 2,
+      "char_count": 370
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium",
+      "group": "real_existing",
+      "method": "gbs",
+      "cer": 0.005405405405405406,
+      "char_errors": 2,
+      "char_count": 370
+    },
+    {
+      "sample_id": "charles-g01-tilt-strong",
+      "group": "real_existing",
+      "method": "g",
+      "cer": 0.0,
+      "char_errors": 0,
+      "char_count": 370
+    },
+    {
+      "sample_id": "charles-g01-tilt-strong",
+      "group": "real_existing",
+      "method": "gsb",
+      "cer": 0.008108108108108109,
+      "char_errors": 3,
+      "char_count": 370
+    },
+    {
+      "sample_id": "charles-g01-tilt-strong",
+      "group": "real_existing",
+      "method": "gbs",
+      "cer": 0.008108108108108109,
+      "char_errors": 3,
+      "char_count": 370
+    },
+    {
+      "sample_id": "charles-g02-clear",
+      "group": "real_existing",
+      "method": "g",
+      "cer": 0.010869565217391304,
+      "char_errors": 4,
+      "char_count": 368
+    },
+    {
+      "sample_id": "charles-g02-clear",
+      "group": "real_existing",
+      "method": "gsb",
+      "cer": 0.008152173913043478,
+      "char_errors": 3,
+      "char_count": 368
+    },
+    {
+      "sample_id": "charles-g02-clear",
+      "group": "real_existing",
+      "method": "gbs",
+      "cer": 0.008152173913043478,
+      "char_errors": 3,
+      "char_count": 368
+    },
+    {
+      "sample_id": "charles-g02-front",
+      "group": "real_existing",
+      "method": "g",
+      "cer": 0.016304347826086956,
+      "char_errors": 6,
+      "char_count": 368
+    },
+    {
+      "sample_id": "charles-g02-front",
+      "group": "real_existing",
+      "method": "gsb",
+      "cer": 0.008152173913043478,
+      "char_errors": 3,
+      "char_count": 368
+    },
+    {
+      "sample_id": "charles-g02-front",
+      "group": "real_existing",
+      "method": "gbs",
+      "cer": 0.010869565217391304,
+      "char_errors": 4,
+      "char_count": 368
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium",
+      "group": "real_existing",
+      "method": "g",
+      "cer": 0.057065217391304345,
+      "char_errors": 21,
+      "char_count": 368
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium",
+      "group": "real_existing",
+      "method": "gsb",
+      "cer": 0.04619565217391304,
+      "char_errors": 17,
+      "char_count": 368
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium",
+      "group": "real_existing",
+      "method": "gbs",
+      "cer": 0.04619565217391304,
+      "char_errors": 17,
+      "char_count": 368
+    },
+    {
+      "sample_id": "charles-g03-clear",
+      "group": "real_existing",
+      "method": "g",
+      "cer": 0.005479452054794521,
+      "char_errors": 2,
+      "char_count": 365
+    },
+    {
+      "sample_id": "charles-g03-clear",
+      "group": "real_existing",
+      "method": "gsb",
+      "cer": 0.25753424657534246,
+      "char_errors": 94,
+      "char_count": 365
+    },
+    {
+      "sample_id": "charles-g03-clear",
+      "group": "real_existing",
+      "method": "gbs",
+      "cer": 0.25753424657534246,
+      "char_errors": 94,
+      "char_count": 365
+    },
+    {
+      "sample_id": "charles-g03-front",
+      "group": "real_existing",
+      "method": "g",
+      "cer": 0.0,
+      "char_errors": 0,
+      "char_count": 365
+    },
+    {
+      "sample_id": "charles-g03-front",
+      "group": "real_existing",
+      "method": "gsb",
+      "cer": 0.0684931506849315,
+      "char_errors": 25,
+      "char_count": 365
+    },
+    {
+      "sample_id": "charles-g03-front",
+      "group": "real_existing",
+      "method": "gbs",
+      "cer": 0.15616438356164383,
+      "char_errors": 57,
+      "char_count": 365
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium",
+      "group": "real_existing",
+      "method": "g",
+      "cer": 0.038356164383561646,
+      "char_errors": 14,
+      "char_count": 365
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium",
+      "group": "real_existing",
+      "method": "gsb",
+      "cer": 1.1835616438356165,
+      "char_errors": 432,
+      "char_count": 365
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium",
+      "group": "real_existing",
+      "method": "gbs",
+      "cer": 0.26301369863013696,
+      "char_errors": 96,
+      "char_count": 365
+    },
+    {
+      "sample_id": "charles-g03-tilt-strong",
+      "group": "real_existing",
+      "method": "g",
+      "cer": 0.18082191780821918,
+      "char_errors": 66,
+      "char_count": 365
+    },
+    {
+      "sample_id": "charles-g03-tilt-strong",
+      "group": "real_existing",
+      "method": "gsb",
+      "cer": 0.38904109589041097,
+      "char_errors": 142,
+      "char_count": 365
+    },
+    {
+      "sample_id": "charles-g03-tilt-strong",
+      "group": "real_existing",
+      "method": "gbs",
+      "cer": 0.8328767123287671,
+      "char_errors": 304,
+      "char_count": 365
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium-added-mixed",
+      "group": "synthetic_added_mixed",
+      "method": "g",
+      "cer": 0.6810810810810811,
+      "char_errors": 252,
+      "char_count": 370
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium-added-mixed",
+      "group": "synthetic_added_mixed",
+      "method": "gsb",
+      "cer": 0.0,
+      "char_errors": 0,
+      "char_count": 370
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium-added-mixed",
+      "group": "synthetic_added_mixed",
+      "method": "gbs",
+      "cer": 0.008108108108108109,
+      "char_errors": 3,
+      "char_count": 370
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium-added-mixed",
+      "group": "synthetic_added_mixed",
+      "method": "g",
+      "cer": 1.0,
+      "char_errors": 368,
+      "char_count": 368
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium-added-mixed",
+      "group": "synthetic_added_mixed",
+      "method": "gsb",
+      "cer": 0.5896739130434783,
+      "char_errors": 217,
+      "char_count": 368
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium-added-mixed",
+      "group": "synthetic_added_mixed",
+      "method": "gbs",
+      "cer": 0.45652173913043476,
+      "char_errors": 168,
+      "char_count": 368
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium-added-mixed",
+      "group": "synthetic_added_mixed",
+      "method": "g",
+      "cer": 1.0,
+      "char_errors": 365,
+      "char_count": 365
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium-added-mixed",
+      "group": "synthetic_added_mixed",
+      "method": "gsb",
+      "cer": 0.043835616438356165,
+      "char_errors": 16,
+      "char_count": 365
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium-added-mixed",
+      "group": "synthetic_added_mixed",
+      "method": "gbs",
+      "cer": 0.043835616438356165,
+      "char_errors": 16,
+      "char_count": 365
+    }
+  ],
+  "negative_case_selection": [
+    {
+      "sample_id": "charles-g01-tilt-strong",
+      "methods": [
+        "gs",
+        "gsb",
+        "gbs"
+      ],
+      "issue": "processing_changes_autoquad_terminal_word_truncation",
+      "details": "Detection6 full processed frames retain terminal the, but S-bearing automatic quads stop early and their actual crops retain only t, clipping he. G and GB detection6 retain the full word. Nine detections do not establish ink completeness; this is processing-to-proposal interaction, not a source-grid sampling bug. Identified before any new OCR.",
+      "artifacts": [
+        "evaluation/g/charles-g01-tilt-strong/processed.png",
+        "evaluation/g/charles-g01-tilt-strong/proposals.png",
+        "evaluation/g/charles-g01-tilt-strong/line-06.png",
+        "evaluation/gb/charles-g01-tilt-strong/processed.png",
+        "evaluation/gb/charles-g01-tilt-strong/proposals.png",
+        "evaluation/gb/charles-g01-tilt-strong/line-06.png",
+        "evaluation/gs/charles-g01-tilt-strong/processed.png",
+        "evaluation/gs/charles-g01-tilt-strong/proposals.png",
+        "evaluation/gs/charles-g01-tilt-strong/line-06.png",
+        "evaluation/gsb/charles-g01-tilt-strong/processed.png",
+        "evaluation/gsb/charles-g01-tilt-strong/proposals.png",
+        "evaluation/gsb/charles-g01-tilt-strong/line-06.png",
+        "evaluation/gbs/charles-g01-tilt-strong/processed.png",
+        "evaluation/gbs/charles-g01-tilt-strong/proposals.png",
+        "evaluation/gbs/charles-g01-tilt-strong/line-06.png"
+      ]
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium",
+      "methods": [
+        "gb",
+        "gsb",
+        "gbs"
+      ],
+      "issue": "processing_changes_autoquad_leading_word_loss",
+      "details": "The full frames retain the leading The on the fourth physical row. B-bearing detection4 crops omit it, while G/GS retain it. The previously known A/Three omissions in detections2/3 also remain in the G branches. All eight detections are retained without reference-assisted repair.",
+      "artifacts": [
+        "evaluation/g/charles-g02-tilt-medium/proposals.png",
+        "evaluation/g/charles-g02-tilt-medium/line-04.png",
+        "evaluation/gs/charles-g02-tilt-medium/proposals.png",
+        "evaluation/gs/charles-g02-tilt-medium/line-04.png",
+        "evaluation/gb/charles-g02-tilt-medium/proposals.png",
+        "evaluation/gb/charles-g02-tilt-medium/line-04.png",
+        "evaluation/gsb/charles-g02-tilt-medium/proposals.png",
+        "evaluation/gsb/charles-g02-tilt-medium/line-04.png",
+        "evaluation/gbs/charles-g02-tilt-medium/proposals.png",
+        "evaluation/gbs/charles-g02-tilt-medium/line-04.png"
+      ]
+    },
+    {
+      "sample_id": "charles-g03-clear",
+      "methods": [
+        "gs",
+        "gsb",
+        "gbs"
+      ],
+      "issue": "enhanced_nontext_texture_false_rows_and_uniform_fallback",
+      "details": "Frozen G is skipped/identity here, so full-frame mat and paper-edge texture remain. S raises this nontext contrast: GS12 has two proposals above the page and two below it, around eight text rows. GSB11/GBS11 retain top/bottom nontext and use the uniform all-row bbox fallback (No feasible bounded seam). Punch holes and surrounding mat enter several crops. Raw/G/GB detect8. No false row is deleted.",
+      "artifacts": [
+        "evaluation/g/charles-g03-clear/processed.png",
+        "evaluation/g/charles-g03-clear/proposals.png",
+        "evaluation/gs/charles-g03-clear/processed.png",
+        "evaluation/gs/charles-g03-clear/proposals.png",
+        "evaluation/gsb/charles-g03-clear/processed.png",
+        "evaluation/gsb/charles-g03-clear/proposals.png",
+        "evaluation/gbs/charles-g03-clear/processed.png",
+        "evaluation/gbs/charles-g03-clear/proposals.png"
+      ]
+    },
+    {
+      "sample_id": "charles-g03-front",
+      "methods": [
+        "gs",
+        "gsb",
+        "gbs"
+      ],
+      "issue": "enhanced_mat_hole_ruling_false_rows",
+      "details": "G is skipped/identity and retains the surrounding mat. GS/GSB detect9 with an extra top mat/page-edge proposal; GBS detects12 with that top proposal plus three lower punch-hole/ruling/texture proposals. Raw/G/GB detect8. These contrast-induced false detections and their crops remain included.",
+      "artifacts": [
+        "evaluation/gs/charles-g03-front/processed.png",
+        "evaluation/gs/charles-g03-front/proposals.png",
+        "evaluation/gsb/charles-g03-front/processed.png",
+        "evaluation/gsb/charles-g03-front/proposals.png",
+        "evaluation/gbs/charles-g03-front/processed.png",
+        "evaluation/gbs/charles-g03-front/proposals.png"
+      ]
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium",
+      "methods": [
+        "gb",
+        "gsb",
+        "gbs"
+      ],
+      "issue": "dotted_ruling_false_rows_and_inherited_leading_word_loss",
+      "details": "Raw/G/GS detect8, GB9, GSB16 and GBS10. Extra proposals cover lower dotted ruling rather than new writing. GB and GBS use all-row bbox fallback and some crops include neighboring text. Known leading-word/capital omissions persist and some B-bearing quads narrow further. Cancelled ink is visible; no claim of complete stroke retention is made.",
+      "artifacts": [
+        "evaluation/g/charles-g03-tilt-medium/processed.png",
+        "evaluation/g/charles-g03-tilt-medium/proposals.png",
+        "evaluation/gb/charles-g03-tilt-medium/processed.png",
+        "evaluation/gb/charles-g03-tilt-medium/proposals.png",
+        "evaluation/gsb/charles-g03-tilt-medium/processed.png",
+        "evaluation/gsb/charles-g03-tilt-medium/proposals.png",
+        "evaluation/gbs/charles-g03-tilt-medium/processed.png",
+        "evaluation/gbs/charles-g03-tilt-medium/proposals.png"
+      ]
+    },
+    {
+      "sample_id": "charles-g03-tilt-strong",
+      "methods": [
+        "raw",
+        "g",
+        "gs",
+        "gb",
+        "gsb",
+        "gbs"
+      ],
+      "issue": "known_curved_row_guide_failure_plus_dotted_ruling_false_rows",
+      "details": "Leading-word losses and neighboring-row fragments in the frozen straight-guide baseline remain visible. Raw/G/GS detect8; GB11/GSB12/GBS13 add lower dotted-ruling and punch-hole fragments. All six full frames retain the same geometry; this is not the separate historical DocRes folded-field case. False rows and incomplete crops are retained.",
+      "artifacts": [
+        "contact-sheets/charles-g03-tilt-strong--six-methods.png"
+      ]
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium-added-mixed",
+      "methods": [
+        "raw",
+        "g",
+        "gb",
+        "gs",
+        "gsb",
+        "gbs"
+      ],
+      "issue": "added_mixed_partial_rows_and_one_unsupported_detection",
+      "details": "The declared shadow remains visible in raw/G/GB and excludes much dark-side text from automatic proposals: raw4, G8, GB12. S-bearing branches remove much of the visible illumination boundary and detect9. GB detection12(index11) is in-bounds but has zero assigned-ink support in frozen isolation; its crop remains unavailable and its prediction slot must stay empty. No missing row or word was repaired from references.",
+      "artifacts": [
+        "evaluation/g/charles-g01-tilt-medium-added-mixed/processed.png",
+        "evaluation/g/charles-g01-tilt-medium-added-mixed/proposals.png",
+        "evaluation/gb/charles-g01-tilt-medium-added-mixed/processed.png",
+        "evaluation/gb/charles-g01-tilt-medium-added-mixed/proposals.png",
+        "evaluation/gs/charles-g01-tilt-medium-added-mixed/processed.png",
+        "evaluation/gs/charles-g01-tilt-medium-added-mixed/proposals.png",
+        "evaluation/gsb/charles-g01-tilt-medium-added-mixed/processed.png",
+        "evaluation/gsb/charles-g01-tilt-medium-added-mixed/proposals.png",
+        "evaluation/gbs/charles-g01-tilt-medium-added-mixed/processed.png",
+        "evaluation/gbs/charles-g01-tilt-medium-added-mixed/proposals.png"
+      ]
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium-added-mixed",
+      "methods": [
+        "raw",
+        "g",
+        "gb",
+        "gs",
+        "gsb",
+        "gbs"
+      ],
+      "issue": "added_mixed_zero_text_detections_and_residual_quad_loss",
+      "details": "Raw detects one cloth fragment; G and GB detect zero rows despite text still visible in the final frames. GS/GSB/GBS detect8 after illumination normalization, but the initial A/Three remain excluded from their second/third crops. All zero-row branches retain the full unchanged reference denominator; count8 is not complete text recovery.",
+      "artifacts": [
+        "contact-sheets/charles-g02-tilt-medium-added-mixed--six-methods.png",
+        "evaluation/raw/charles-g02-tilt-medium-added-mixed/processed.png",
+        "evaluation/raw/charles-g02-tilt-medium-added-mixed/proposals.png",
+        "evaluation/g/charles-g02-tilt-medium-added-mixed/processed.png",
+        "evaluation/g/charles-g02-tilt-medium-added-mixed/proposals.png",
+        "evaluation/gb/charles-g02-tilt-medium-added-mixed/processed.png",
+        "evaluation/gb/charles-g02-tilt-medium-added-mixed/proposals.png",
+        "evaluation/gs/charles-g02-tilt-medium-added-mixed/processed.png",
+        "evaluation/gs/charles-g02-tilt-medium-added-mixed/proposals.png",
+        "evaluation/gsb/charles-g02-tilt-medium-added-mixed/processed.png",
+        "evaluation/gsb/charles-g02-tilt-medium-added-mixed/proposals.png",
+        "evaluation/gbs/charles-g02-tilt-medium-added-mixed/processed.png",
+        "evaluation/gbs/charles-g02-tilt-medium-added-mixed/proposals.png"
+      ]
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium-added-mixed",
+      "methods": [
+        "raw",
+        "g",
+        "gb",
+        "gs",
+        "gsb",
+        "gbs"
+      ],
+      "issue": "added_mixed_zero_detections_and_inherited_leading_word_loss",
+      "details": "Raw/G/GB detect zero rows with the imposed shadow/blur still visible. GS/GSB/GBS detect8, while the first rows still clip some leading words. Cancelled ink and dots remain visibly represented in these processed crops; this is an image-only observation, not a pixelwise ink-completeness guarantee. All three empty branches remain scored with full references.",
+      "artifacts": [
+        "contact-sheets/charles-g03-tilt-medium-added-mixed--six-methods.png",
+        "evaluation/g/charles-g03-tilt-medium-added-mixed/processed.png",
+        "evaluation/g/charles-g03-tilt-medium-added-mixed/proposals.png",
+        "evaluation/gs/charles-g03-tilt-medium-added-mixed/processed.png",
+        "evaluation/gs/charles-g03-tilt-medium-added-mixed/proposals.png",
+        "evaluation/gb/charles-g03-tilt-medium-added-mixed/processed.png",
+        "evaluation/gb/charles-g03-tilt-medium-added-mixed/proposals.png",
+        "evaluation/gsb/charles-g03-tilt-medium-added-mixed/processed.png",
+        "evaluation/gsb/charles-g03-tilt-medium-added-mixed/proposals.png",
+        "evaluation/gbs/charles-g03-tilt-medium-added-mixed/processed.png",
+        "evaluation/gbs/charles-g03-tilt-medium-added-mixed/proposals.png"
+      ]
+    }
+  ],
+  "image_qa_sha256": "6a99de06533dcdfd4fec163178d280493de7aaee9d8fc52dde996ae218f68e35",
+  "focused_negative_figure": {
+    "sample_id": "charles-g01-tilt-strong",
+    "detection_index": 6,
+    "selection": "pre-OCR image finding, not score selection"
+  }
+}

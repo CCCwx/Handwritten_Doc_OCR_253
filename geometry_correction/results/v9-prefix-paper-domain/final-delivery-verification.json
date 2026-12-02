@@ -1,0 +1,89 @@
+{
+  "status": "passed",
+  "checked_utc": "2026-12-01T19:29:48.579754+00:00",
+  "original_delivery_proof_sha256": "deda155e33a1003f221195b1faa6d4ed9601ff1b611ab63f1cdab7e5d60f7229",
+  "all_original_delivery_files_fresh_SHA": 54,
+  "extra_source_and_inventory_copies": [
+    {
+      "source": "/private/tmp/ece253-v9-tools/run_study.py",
+      "destination": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/geometry_correction/results/v9-prefix-paper-domain/replay/run_study.py",
+      "sha256": "1d3717d98ecfea3c3b48a971a72021718e223a305e38aa78cd7d7c25b5a8f0b3",
+      "bytes": 27123
+    },
+    {
+      "source": "/private/tmp/ece253-v9-tools/run_study.py",
+      "destination": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/verified-execution/replay/run_study.py",
+      "sha256": "1d3717d98ecfea3c3b48a971a72021718e223a305e38aa78cd7d7c25b5a8f0b3",
+      "bytes": 27123
+    },
+    {
+      "source": "/private/tmp/ece253-v9-tools/verify_study.py",
+      "destination": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/geometry_correction/results/v9-prefix-paper-domain/replay/verify_study.py",
+      "sha256": "57fa15afb692fda18ca28f66b646da7d5066aa404b4d6fbd8370b0b93ae9f54a",
+      "bytes": 22947
+    },
+    {
+      "source": "/private/tmp/ece253-v9-tools/verify_study.py",
+      "destination": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/verified-execution/replay/verify_study.py",
+      "sha256": "57fa15afb692fda18ca28f66b646da7d5066aa404b4d6fbd8370b0b93ae9f54a",
+      "bytes": 22947
+    },
+    {
+      "source": "/private/tmp/ece253-v9-tools/storage_launch.py",
+      "destination": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/geometry_correction/results/v9-prefix-paper-domain/replay/storage_launch.py",
+      "sha256": "dc61f6802b421d9ac99e72aec2fbee125dca066d9f495dfce83a49b38e3f554a",
+      "bytes": 4308
+    },
+    {
+      "source": "/private/tmp/ece253-v9-tools/storage_launch.py",
+      "destination": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/verified-execution/replay/storage_launch.py",
+      "sha256": "dc61f6802b421d9ac99e72aec2fbee125dca066d9f495dfce83a49b38e3f554a",
+      "bytes": 4308
+    },
+    {
+      "source": "/private/tmp/ece253-v9-tools/finish_prepare.py",
+      "destination": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/geometry_correction/results/v9-prefix-paper-domain/replay/finish_prepare.py",
+      "sha256": "5b9b41e6c8b2a0ad6606a3a6f1ffa8233370382fa10ff4242877641c14a5220f",
+      "bytes": 17385
+    },
+    {
+      "source": "/private/tmp/ece253-v9-tools/finish_prepare.py",
+      "destination": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/verified-execution/replay/finish_prepare.py",
+      "sha256": "5b9b41e6c8b2a0ad6606a3a6f1ffa8233370382fa10ff4242877641c14a5220f",
+      "bytes": 17385
+    },
+    {
+      "source": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/plan_materialization.py",
+      "destination": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/geometry_correction/results/v9-prefix-paper-domain/replay/plan_materialization.py",
+      "sha256": "60793266d9d83bcc1f7667f98ed027b7c37d8742fe5bf8c87151d11d1cd1c3bd",
+      "bytes": 10924
+    },
+    {
+      "source": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/plan_materialization.py",
+      "destination": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/verified-execution/replay/plan_materialization.py",
+      "sha256": "60793266d9d83bcc1f7667f98ed027b7c37d8742fe5bf8c87151d11d1cd1c3bd",
+      "bytes": 10924
+    },
+    {
+      "source": "/private/tmp/ece253-v9-materialize.mjs",
+      "destination": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/geometry_correction/results/v9-prefix-paper-domain/replay/materialize.mjs",
+      "sha256": "4bf65e1d9e76fc7bb03003c2a949af3b6def0df1b37b78a0fb42cdb913cb94e7",
+      "bytes": 4457
+    },
+    {
+      "source": "/private/tmp/ece253-v9-recovery-meta/extension-inventory.json",
+      "destination": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/geometry_correction/results/v9-prefix-paper-domain/audit/main-extension-inventory.json",
+      "sha256": "dc2f55a9b1406e42fff02b28f60ef2608bd37c39d8391f2789283a781c999907",
+      "bytes": 577475
+    }
+  ],
+  "final_local_document_links_checked": 17,
+  "results_sha256": "fe6e1369a3afe2dfb290bd72ce3c062b5399f5a0e801a4e8ef6275fe4a2ff0e9",
+  "independent_POST_sha256": "f1e362f5680520e9db81fd948922073db6f5dd18c84c802d464b17fa26053cdf",
+  "report_sha256": "2113930c9c2d6345472190cc35f487321b807a945166bab976ef595577e4236c",
+  "figure_review_sha256": "6622f67b13a57b1463c71ad8ad9bd218bbc07b31f30e1cd45591ad4ad60620c2",
+  "project_tests": 409,
+  "report_helper_tests": 11,
+  "delivery_helper_tests": 13,
+  "no_new_OCR_or_numerical_algorithms": true
+}

@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "numerical_source_files_unchanged": 47,
+  "result_markdown_links_resolve": true,
+  "compact_records": 84,
+  "compact_summaries": 24,
+  "prediction_slots": 700,
+  "figures": {
+    "01-group-cer.png": "2935e422cf7e971b1444619df148c7ebbd4d628dce62a46e4c2e3f665de1d03c",
+    "02-paired-order-per-case.png": "12f99d9e415eca6029de4563b52ead628a1e01f73f1e4f98a22d417330f3045b",
+    "03-real-vs-added-mixed.png": "a9006e1f44e6fb3f1192a9ecd1b9e33e4477a6f1734160ffe859fa7917442208",
+    "04-pre-ocr-negative-cases.png": "f079fda9ca8e885d76c2f9af9797a8a4aaed809d152aa3ed86f0dd0ed23b9fb3"
+  },
+  "figure_repo_copies_identical": true,
+  "report_sha256": "54a582a672e71e58d975ab3ad64df592ce86bdfd6b8123636352970d13f58d0f"
+}

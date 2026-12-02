@@ -1,0 +1,5 @@
+{
+  "role": "Document known nonblocking O(n^2) limitation; comment only, identical AST",
+  "source_sha256": "26d57ba4afcdd70c8b4538514ca1225605e42fa92b450ba3368cbb45260aa457",
+  "ast_unchanged_by_comment": true
+}

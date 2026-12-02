@@ -1,0 +1,89 @@
+{
+  "status": "selected_before_final_suite_and_formal_preparation",
+  "selected_utc": "2026-12-02T00:17:10.982068+00:00",
+  "all_source_sha256": {
+    "deblurring/__init__.py": "fec65107bd58adb42883ee642a0a0e03097d85b7b7b615d59c3452f3a5d64a80",
+    "deblurring/__main__.py": "3129adff95e0f38b87ab34cddfc27082c7892bcaec267ff5d40f160fdf55b44a",
+    "deblurring/api.py": "4db52bd177d87d1cf691c4787142cdf9c1f3bc08d663888d98db3da133b8c008",
+    "deblurring/cli.py": "e8009d9db9a8b4d7a8f92db3535eed67b4807592ff63424684a1987dc82e0562",
+    "deblurring/collection.py": "6e2b26ecc4a87ae3729ecbd92824af94fefcab3a9a00ee9297b5041a4ccda0ae",
+    "deblurring/docres.py": "57e67ca9dbe4745ce96485870ad52b58da8a9b4f46420341a7a5945b4e4ca4e4",
+    "deblurring/estimation.py": "9ec57263200ee3ed4934d47c2f9f078e8a2e11bb06815973fa72399baf280ceb",
+    "deblurring/experiments.py": "4b69f008d8b9462dc28ca917c8581b1a0b7dfe2cf0fe67ab77ccb2165908434a",
+    "deblurring/models.py": "2145931a38cf149ee5f9664d37d27b555b422d3819a7b30f2cafed56ee95a342",
+    "deblurring/preparation.py": "ba56d31e9b540ee5e7e6fb097aea1147a864ceed0a1a87617cc161bd1c9cc289",
+    "deblurring/psf.py": "e1b2001c2c4b65593dba8977e821bb990976dd7a11f10e719ccca0b6819939f2",
+    "deblurring/setup_models.py": "8c114962432e0512300d2b2e074f2ea658a37ebc5cb4b93e54dbfd80c774b285",
+    "deblurring/smoke.py": "717368c11c0808821f4cb08efe87221e358df5c77fe911b3054cca371e8f142b",
+    "deblurring/solvers.py": "16dfbfe74e55285a9fb110261e4f1ffee9aedc1b066d7212f5f2aed0c7fe649d",
+    "deblurring/study.py": "5cd6bdadd1fb96bf92bd80cef0f6d1b352d384d1ea4f4774e18755e708ca1d19",
+    "deblurring/verify_model.py": "60475a2723da9a9f7edb932191f7e00940f08c2e3455733a0e32df660430da67",
+    "framework/combination_study.py": "2261b2d337bdf88207fd59b2fa314408d1e2e3971c05b9d92b5b2ceaaf1ff458",
+    "framework/contracts.py": "a16521b4eb745a5297c6e4f28fa11e74657caa468c597f415299e3baf5f18741",
+    "framework/io.py": "c88572c4ca404b3e90f6bb6198f6e72422c7838a68e4186d974e4c24cb439615",
+    "framework/ocr.py": "f90a0ea5958b064fc18f06a77e5a28926209809ea6d5aa971d2b8480135e56dd",
+    "framework/pipeline.py": "e8c6d3c35811bf50ab597f81a2ba262b247628b7b408fd4aeb212c74a5f40529",
+    "geometry_correction/__init__.py": "1cae4706687412aec3863eaaef03b13be84ebbf1be83808327ff30ff5485748c",
+    "geometry_correction/__main__.py": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+    "geometry_correction/api.py": "df8b7f0c2efff97095704c98eddc1be7acb2ce4f5c514c0afc74f98cd420f058",
+    "geometry_correction/automatic_lines.py": "d77dc85a16474f05a8100b29e2dfc1f88faec50a8f00e7d00c641d70b6cfc95a",
+    "geometry_correction/automatic_lines_v2.py": "6eb2e08ce83a87d94419536799d24440edcf4ea3f673fc1bef8b02cbc4d27a5c",
+    "geometry_correction/automatic_lines_v3.py": "6a588925b9dd17730897868f4a3d0002995d212ff07a11458cca64beeefc28d3",
+    "geometry_correction/cli.py": "ce0dc6fb993c3bb0afad013960231d43f0aef228cd6f9be3f695e7ebb8f08556",
+    "geometry_correction/connected_lines.py": "c157476b808e9064bd22cb3f500abf1d6a998c9670482a4cf15ced732791fc85",
+    "geometry_correction/curved_lines.py": "32a705117292e32d85d2a4ea79bec19bda39e3cfe2dd0cebd453f70155d0ea7f",
+    "geometry_correction/dense_sampling.py": "5cdde50dfe2d115409df886ee8d6015d1796b80d2ccb068edf0a428af603742c",
+    "geometry_correction/detection.py": "5581c1ee13783533d03d39053d387864ae55cd453ac0eb56179d77b5c1dd9d98",
+    "geometry_correction/docres_geometry.py": "785b9d4357d6d940f5d9a0fd50d1892f2f7cbe5a354acc60e06442ba83c213ee",
+    "geometry_correction/docres_study.py": "edc19f950fa26e7965aec0edc0845c206f2fe07a54c3f648bf73e1cdf365ccaf",
+    "geometry_correction/line_extent.py": "79b51919fd381fefa1e31f99b86d8fcc5ef037b2572fe079ac7e73b5792efa96",
+    "geometry_correction/line_extraction.py": "f7076b4a549337d953c334c5527255756513f699cc0de64920a5ec46993067be",
+    "geometry_correction/line_matching.py": "f5c76acfdad878f50f7bcf9c6dece561b9dff5f2b476280770bb3aa53916ab0d",
+    "geometry_correction/line_sampling.py": "36f9c81130ed5555893877bcd793b4d1dd142f0fe3d4500b00b6398d308a5ef8",
+    "geometry_correction/line_study.py": "bc237e390fc2e359c371fe4e55560d26d4187512dbea14d38f227929cbaa41b3",
+    "geometry_correction/margin_lobes.py": "493af40a9a75faab83a2d054352214ac458b76e28922c332e2eab83d0a84685b",
+    "geometry_correction/margin_objects.py": "c2a12d2c13311160934b42fa2c9c18323ab28d3f2817a24892ebddac49ad0f53",
+    "geometry_correction/paper_domain.py": "aa19eb4fa136f57b3bf3d9dd9d3fd7e3cbd617ef767289523052ecf3973ef993",
+    "geometry_correction/regions.py": "26d57ba4afcdd70c8b4538514ca1225605e42fa92b450ba3368cbb45260aa457",
+    "geometry_correction/row_cleanup.py": "60a55afb09581c16eea5d00cddef9c5d173da3b7583d83fb33f2ccc9ad57c60b",
+    "geometry_correction/study.py": "5a166ffe605a8da311bbe3266832f4d44b71ae4f851b6973e83ab21adea410de",
+    "geometry_correction/text_region.py": "27b5ac9a258e11e200caa8915fca49b7c025634d95d11e361d30f56a016a32ea",
+    "geometry_correction/transforms.py": "eed80239b7b558d41ec5135aeacd1ce1aabf24974060e2d1c1b051ff7a074e6d",
+    "shadow_removal/__init__.py": "a4eb5867bf71457894b9e83490e6601b5f4782ee38acc41fc15c5f03be9b15ad",
+    "shadow_removal/__main__.py": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+    "shadow_removal/api.py": "dd1a2448753185332f6071420eda033cc20506ddcea54cc3f90342aeb2d22dde",
+    "shadow_removal/cli.py": "2cc3a56b298cf0d2e7be9c5a45d379d89dcb8a6ba361e8289727ff2caaa09506",
+    "shadow_removal/collection.py": "80fc520be32adf858e2963a668b9941c77de05a82b4e8c709b7b8f4d4c177bd7",
+    "shadow_removal/docres.py": "e0e788c02978ed1180438ba08293789b91fabb064661708f98f8635fd37d43c7",
+    "shadow_removal/smoke.py": "95a17abc074e5462b575390adab9e16c0d65dbcadcc33ee7ebb9ea54db3f78fb",
+    "shadow_removal/study.py": "9c1dd9a98748d09849e2787060c166d41c4025fe4cf97ed426b6ff5155e906d6",
+    "shadow_removal/synthetic.py": "af6c0ebf6b659984481762ccfe1ec448f5bd83b5c561776a2e84de15fee5e607",
+    "shadow_removal/verify_model.py": "e8393db92b405a793649dc4e00203850a526fdd64b8fc6aceeb073276678682f"
+  },
+  "source_count": 57,
+  "changed_sources": {
+    "geometry_correction/automatic_lines_v3.py": {
+      "before": "68168aae7bdd5cc08e9357693edfa7373a520d80398ad2e9388c55ae66340427",
+      "after": "6a588925b9dd17730897868f4a3d0002995d212ff07a11458cca64beeefc28d3"
+    },
+    "geometry_correction/margin_lobes.py": {
+      "before": null,
+      "after": "493af40a9a75faab83a2d054352214ac458b76e28922c332e2eab83d0a84685b"
+    },
+    "geometry_correction/margin_objects.py": {
+      "before": null,
+      "after": "c2a12d2c13311160934b42fa2c9c18323ab28d3f2817a24892ebddac49ad0f53"
+    },
+    "geometry_correction/paper_domain.py": {
+      "before": "e2cc279648bf7ca9eae923391c2b43f4b99262a8d7ac47af1789b72d2dc0fc5a",
+      "after": "aa19eb4fa136f57b3bf3d9dd9d3fd7e3cbd617ef767289523052ecf3973ef993"
+    },
+    "geometry_correction/row_cleanup.py": {
+      "before": "52eb56c520bab137c856bf99a606b58d183bdebfc050c769a2cc4209cb10d4d5",
+      "after": "60a55afb09581c16eea5d00cddef9c5d173da3b7583d83fb33f2ccc9ad57c60b"
+    }
+  },
+  "selection_without_candidate_OCR": true,
+  "basis": "Actual native-image and counterexample review; old reliable paper rules preserved; uncertainty abstains. Full suite and final168 image QA still required before OCR.",
+  "implementation": "Bounded paper-border and separately typed physical margin-object evidence may reject whole false candidates only. Observed terminal lobes never authorize whitening. Original source-component writing guards and safe weak-stroke halo protection remain. No image IDs, reference counts or OCR are inputs."
+}

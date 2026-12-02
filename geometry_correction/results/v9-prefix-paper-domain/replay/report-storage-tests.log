@@ -1,0 +1,16 @@
+test_changed_parent_metadata_is_refused (__main__.StorageTests.test_changed_parent_metadata_is_refused) ... ok
+test_cli_help_without_model_import (__main__.StorageTests.test_cli_help_without_model_import) ... ok
+test_current_alias_and_delivery_are_separate (__main__.StorageTests.test_current_alias_and_delivery_are_separate) ... ok
+test_current_run_must_match_frozen_expected (__main__.StorageTests.test_current_run_must_match_frozen_expected) ... ok
+test_metadata_copied_without_changes_and_conflict_refused (__main__.StorageTests.test_metadata_copied_without_changes_and_conflict_refused) ... ok
+test_missing_current_key_has_no_fallback (__main__.StorageTests.test_missing_current_key_has_no_fallback) ... ok
+test_missing_parent_alias_has_no_canonical_fallback (__main__.StorageTests.test_missing_parent_alias_has_no_canonical_fallback) ... ok
+test_numeric_aggregate_and_table_code_unchanged (__main__.StorageTests.test_numeric_aggregate_and_table_code_unchanged) ... ok
+test_parent_alias_keeps_declared_history_and_exact_bytes (__main__.StorageTests.test_parent_alias_keeps_declared_history_and_exact_bytes) ... ok
+test_parent_identity_and_path_escape_refused (__main__.StorageTests.test_parent_identity_and_path_escape_refused) ... ok
+test_tampered_aliases_and_output_refused (__main__.StorageTests.test_tampered_aliases_and_output_refused) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.060s
+
+OK

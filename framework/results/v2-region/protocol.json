@@ -1,0 +1,34 @@
+{
+  "study": "combination_v2_body_region_line_extent",
+  "restoration_parent": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-study-20261128",
+  "manifest_policy": "Exact V1 input manifest copied; its original provenance metadata remains historical",
+  "restoration_policy": "All84 exact final float arrays and PNGs plus actual stage diagnostics copied unchanged, no G/S/B rerun",
+  "extraction_policy": "Versioned image-only paper/body/ruling constraints and component-supported extents; final processed pixels directly into unchanged source-grid isolation",
+  "evaluation_policy": "All6 branches on all14 inputs; full unchanged reference and extra/missing predictions; no expected count/manual guides/OCR for detection; no CER selection",
+  "group_policy": "11 existing real captures and3 existing semi-synthetic additions separately, only3 seen physical pages",
+  "historical_cache_sha256": "06b1684166c164023c77f24e37eca2dffb51e80f84ddc9f657380f63640c8e07",
+  "baseline_results_sha256": "740411aa6d08f2b97828ba17f25ad35517f8fb6cb5cdda4246f68e3463d33ef1",
+  "parent_run_sha256": "a139ea22e2819771da9f04c663b989008c6a52c8e5b08308a206269cb3b23ea9",
+  "model_policy": "Identical8-file local TrOCR, recognizer source/settings and exactRGB keys; no downloads or training",
+  "timing_policy": "Inherited restoration timings; newly measured detection/isolation and OCR timings labeled separately",
+  "independent_before_inventory": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/pipeline-v2-region/protocol/before.json",
+  "new_photos": 0,
+  "fresh_heldout": false,
+  "unscored_development_trials": [
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/pipeline-v2-region/development-draft1-evaluation",
+      "finding": "Large upper glyph scale merged close raw-image rows; stopped before OCR; density resolution separated."
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/pipeline-v2-region/development-draft2-study",
+      "finding": "Unconditional dominant-word-chain choice dropped valid prefix/suffix groups; full14-sheet visual QA HOLD despite correct pixel provenance. Entire unscored study including pre-check and HOLD retained."
+    }
+  ],
+  "new_ocr_predictions_used_to_choose_extraction": false,
+  "test_suite": {
+    "passed": 248,
+    "elapsed_seconds": 21.76,
+    "log": "test-results.txt"
+  },
+  "detector_source_sha256": "ccc323fe36793d08d0a566fccaaac6a5a41caddc6f74d1699712c058dd853c8c"
+}

@@ -1,0 +1,168 @@
+{
+  "status": "passed",
+  "written_utc": "2026-12-02T00:44:59.349531+00:00",
+  "role": "Read-only actual168 V10-versus-immutableV9 paired interpretation; no source tuning, model calls or study writes.",
+  "results_sha256": "dec83deba9122f20430a6c756e6d770fd0e7139b36273272a20790ded247c993",
+  "baseline_results_sha256": "fe6e1369a3afe2dfb290bd72ce3c062b5399f5a0e801a4e8ef6275fe4a2ff0e9",
+  "freeze_sha256": "0cbf197484ad356b6351610efdf8df55ddc6fcf010b93d8751c8adabb4e5a3b0",
+  "independent_POST_sha256": "2848d59076a900192179a270915b7080e98bcf9e85b19759345d2a15813ea064",
+  "completed_model_receipt_sha256": "fae7db0a8c28f2ee9122f0a0754ab8f780c95b835318bdab903b3579cb9b447a",
+  "pair_count": 168,
+  "summary_count": 42,
+  "all_four_metric_regression_count": 0,
+  "all_four_metric_regression_lists": {
+    "cer": [],
+    "wer": [],
+    "raw_cer": [],
+    "raw_wer": []
+  },
+  "per_metric_counts": {
+    "cer": {
+      "improved": 2,
+      "same": 166,
+      "worse": 0
+    },
+    "wer": {
+      "improved": 2,
+      "same": 166,
+      "worse": 0
+    },
+    "raw_cer": {
+      "improved": 2,
+      "same": 166,
+      "worse": 0
+    },
+    "raw_wer": {
+      "improved": 1,
+      "same": 167,
+      "worse": 0
+    }
+  },
+  "prediction_changed_pairs": 2,
+  "crop_sequence_changed_pairs": 3,
+  "failures_before": 0,
+  "failures_after": 0,
+  "main_changed_extension_summaries": [
+    {
+      "subset": "extension_real14",
+      "method": "gs",
+      "before": {
+        "captures": 14,
+        "physical_pages": 4,
+        "char_errors": 189,
+        "char_count": 6449,
+        "word_errors": 85,
+        "word_count": 1147,
+        "raw_char_errors": 425,
+        "raw_char_count": 6623,
+        "raw_word_errors": 390,
+        "raw_word_count": 1147,
+        "cer": 0.029306869282059233,
+        "wer": 0.07410636442894507,
+        "raw_cer": 0.0641703155669636,
+        "raw_wer": 0.3400174367916303,
+        "reference_lines": 127,
+        "detected_lines": 129,
+        "usable_crops": 129,
+        "exact_count_captures": 12,
+        "failures": 0
+      },
+      "after": {
+        "captures": 14,
+        "physical_pages": 4,
+        "char_errors": 145,
+        "char_count": 6449,
+        "word_errors": 77,
+        "word_count": 1147,
+        "raw_char_errors": 382,
+        "raw_char_count": 6623,
+        "raw_word_errors": 383,
+        "raw_word_count": 1147,
+        "cer": 0.0224841060629555,
+        "wer": 0.06713164777680906,
+        "raw_cer": 0.05767778952136494,
+        "raw_wer": 0.33391455972101136,
+        "reference_lines": 127,
+        "detected_lines": 128,
+        "usable_crops": 128,
+        "exact_count_captures": 13,
+        "failures": 0
+      },
+      "improved": 1,
+      "same": 13,
+      "worse": 0,
+      "delta": {
+        "cer": -0.006822763219103734,
+        "wer": -0.006974716652136004,
+        "raw_cer": -0.006492526045598669,
+        "raw_wer": -0.006102877070618962
+      }
+    },
+    {
+      "subset": "extension_real14",
+      "method": "gbs",
+      "before": {
+        "captures": 14,
+        "physical_pages": 4,
+        "char_errors": 365,
+        "char_count": 6449,
+        "word_errors": 114,
+        "word_count": 1147,
+        "raw_char_errors": 628,
+        "raw_char_count": 6623,
+        "raw_word_errors": 434,
+        "raw_word_count": 1147,
+        "cer": 0.05659792215847418,
+        "wer": 0.0993897122929381,
+        "raw_cer": 0.09482107806130152,
+        "raw_wer": 0.3783783783783784,
+        "reference_lines": 127,
+        "detected_lines": 132,
+        "usable_crops": 132,
+        "exact_count_captures": 9,
+        "failures": 0
+      },
+      "after": {
+        "captures": 14,
+        "physical_pages": 4,
+        "char_errors": 359,
+        "char_count": 6449,
+        "word_errors": 113,
+        "word_count": 1147,
+        "raw_char_errors": 626,
+        "raw_char_count": 6623,
+        "raw_word_errors": 434,
+        "raw_word_count": 1147,
+        "cer": 0.055667545355869125,
+        "wer": 0.0985178727114211,
+        "raw_cer": 0.09451910010569228,
+        "raw_wer": 0.3783783783783784,
+        "reference_lines": 127,
+        "detected_lines": 131,
+        "usable_crops": 131,
+        "exact_count_captures": 10,
+        "failures": 0
+      },
+      "improved": 1,
+      "same": 13,
+      "worse": 0,
+      "delta": {
+        "cer": -0.0009303768026050555,
+        "wer": -0.0008718395815170005,
+        "raw_cer": -0.00030197795560923946,
+        "raw_wer": 0.0
+      }
+    }
+  ],
+  "interpretation": [
+    "Only writer1-p09-shadow-soft GS/GBS page scores improve. Their false top crop is removed and all eight actual body rows were visible in frozen image QA.",
+    "GS normalized page errors fall59\u219215characters and14\u21926words; GBS30\u219224characters and8\u21927words. GBS raw word errors remain35: different errors offset. The local pocket\u2192packer error appears despite net page improvement.",
+    "writer1-p08-shadow-soft GBS has two changed crop inputs but exactly unchanged prediction and all four metrics. No OCR gain is claimed for this pixel change.",
+    "All legacy11 and mixed3 predictions/metrics are unchanged; source restoration RGB/float keys are unchanged for all168.",
+    "Some in-row holes/mat, p08clear blank last-row/tail, and deep-shadow paper/C-hole interference remain. Seven development pages are not a fresh blind holdout."
+  ],
+  "full_analysis_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v10/paired-analysis.json",
+  "full_analysis_sha256": "afab7d26640897e82e0b4d524afc55a06fcb45fff9d85fb026a63b937546efc0",
+  "implementation_summary_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v10/background/frozen-implementation-summary.json",
+  "implementation_summary_sha256": "4f27f222e4a609bcc1f93a74f732149dc69f3467d5466ab89afdcf28ffb0dbf1"
+}

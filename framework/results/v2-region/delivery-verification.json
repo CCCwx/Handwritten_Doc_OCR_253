@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "records": 84,
+  "summaries": 24,
+  "prediction_slots": 657,
+  "start_freeze_files_unchanged": 66,
+  "report_sha256": "f4b620514f1bcbe7e1239d0810f6c5f19cec50817cb8c5c0f3f18b88f468d405",
+  "compact_summary_exact": true,
+  "all_three_figures_and_data_identical": true,
+  "new_document_links_resolve": true,
+  "html_verification": {
+    "status": "PASS",
+    "report": "REPORT.html",
+    "report_sha256": "f4b620514f1bcbe7e1239d0810f6c5f19cec50817cb8c5c0f3f18b88f468d405",
+    "generator_sha256": "277ece38c5221577fc8651efc9c52a9a13d30da02301aeb0b6d9069c72d02bb7",
+    "record_count": 84,
+    "data_sha256": "4e2496420891e1b2a017841f4cee69779dd77645de5506ba73f4f7ae0baa621c",
+    "pre_ocr_image_qa_sha256": "c6017d2e1253a829c2e878db8de73411eac34547167549028dbe9008a030aceb",
+    "crop_slots": 657,
+    "contact_sheets": 14,
+    "local_links": 771,
+    "image_references": 758,
+    "unique_images_verified": 758,
+    "unique_figures_embedded": 3,
+    "broken_targets": [],
+    "actual_browser_render_checked": false,
+    "shared_helpers_sha256": "83bdd4c55a88a4920e12feef73fc03dc1a2c9aa3e736bef432851a21eef41a4a"
+  },
+  "compact_run_configs_protocol_included": true,
+  "plan_complete": true
+}

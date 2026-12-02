@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "report": "REPORT.html",
+  "report_sha256": "20d8c1fdffc2f6e1a00d64592358867a15f82e9f7d75a060a8292009d5cee4e1",
+  "generator_sha256": "52c19fd2c03684372bc2d0c6d2d371496bc53d1c3f0eaa883a67ec336c6af8f0",
+  "record_count": 84,
+  "data_sha256": "3685d8d930f9e5290e3cff9542a7285977b9fb8202606d6b68a423e7e5757d19",
+  "pre_ocr_image_qa_sha256": "229a871c9b499143a831a46fe3d107b5dea90575b22d3ee1fb281ed0c46e6a73",
+  "crop_slots": 648,
+  "contact_sheets": 14,
+  "local_links": 1173,
+  "image_references": 910,
+  "unique_images_verified": 910,
+  "unique_figures_embedded": 2,
+  "broken_targets": [],
+  "actual_browser_render_checked": false,
+  "shared_helpers_sha256": "83bdd4c55a88a4920e12feef73fc03dc1a2c9aa3e736bef432851a21eef41a4a",
+  "presentation": {
+    "title": "G→S 清理退化修复：六分支对比",
+    "previous_label": "V5 white cleanup",
+    "current_label": "Supported margin framing",
+    "comparison": "V5 white cleanup vs image-supported margin framing",
+    "figure_name": "01-cleanrows-vs-ocr-safe-cer.png",
+    "baseline_description": "V5行框内桌垫和孔洞清理；另列V4作为第二基线",
+    "policy_description": "保留V5清理，对可信纸面上有重复孔列且与正文安全分离的左边距作图像支持的切片；检测及隔离不变，裁图宽度会改变",
+    "pixel_description": "输出保留原V5裁图的精确矩形子片，不插值、不合成文字；原框与输出源坐标框分开记录。OCR处理器不变，但裁幅变窄会改变其内部文字缩放，收益不能只归因为去孔。",
+    "overlay_description": "原V5白化覆盖图（红色）；实际OCR裁幅另见cleanup.json的ocr_source_bbox_xyxy及下方裁图，宽度可改变",
+    "development_description": "本轮明确使用了开发性OCR诊断。所有失败变体均保留；最终策略由已见数据的诊断结果选定，不是盲测或独立泛化验证。最终六分支从V5兼容缓存重新计分，诊断不加入主表分母。",
+    "ocr_scope_label": "最终六分支计分相对V5缓存的新增唯一裁图"
+  }
+}

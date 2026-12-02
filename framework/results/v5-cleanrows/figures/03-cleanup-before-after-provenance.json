@@ -1,0 +1,249 @@
+{
+  "selection_before_candidate_review_and_new_OCR": true,
+  "selection_sha256": "ccbba6d76103fcd9a9d33756e4a06d38b55edf972f08b0adf37793c53ecb384b",
+  "same_source_viewport_and_scale": true,
+  "resizing": "display-only nearest pixels",
+  "figure_sha256": "6ebb2593f496c9618f3c8f574563f3341b9f9053eda74e4d8723697712ac8ff8",
+  "entries": [
+    {
+      "sample_id": "charles-g03-front",
+      "method": "gs",
+      "row_index": 0,
+      "source_viewport_xyxy": [
+        0,
+        139,
+        320,
+        225
+      ],
+      "display_scale": 1.3953488372093024,
+      "versions": [
+        {
+          "version": "previous",
+          "original_study": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v4-ownership-20261129",
+          "read_location": "/private/tmp/ece253-ownership-inference-20261129-acpt1j50/evaluation/gs/charles-g03-front/line-01.png",
+          "sha256": "801fbbcee277ed532724167224d4904154cb8b56003df07315679a6ef987ef40",
+          "self_contained_crop": "figures/source-crops-cleanup/previous/gs/charles-g03-front/line-01.png",
+          "bbox_xyxy": [
+            0,
+            139,
+            661,
+            225
+          ]
+        },
+        {
+          "version": "new",
+          "original_study": "outputs/pipeline-v5-cleanrows-20261129",
+          "read_location": "outputs/pipeline-v5-cleanrows-20261129/evaluation/gs/charles-g03-front/line-01.png",
+          "sha256": "bd44751833755248f3c881e8db730fafe585de408bca76ba2d7537a9180df469",
+          "self_contained_crop": "figures/source-crops-cleanup/new/gs/charles-g03-front/line-01.png",
+          "bbox_xyxy": [
+            0,
+            139,
+            661,
+            225
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "charles-g03-front",
+      "method": "gs",
+      "row_index": 3,
+      "source_viewport_xyxy": [
+        0,
+        273,
+        320,
+        348
+      ],
+      "display_scale": 1.6,
+      "versions": [
+        {
+          "version": "previous",
+          "original_study": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v4-ownership-20261129",
+          "read_location": "/private/tmp/ece253-ownership-inference-20261129-acpt1j50/evaluation/gs/charles-g03-front/line-04.png",
+          "sha256": "cedaede16ba938153757352d70c59844c3986414be70934654c7960a97b2fed5",
+          "self_contained_crop": "figures/source-crops-cleanup/previous/gs/charles-g03-front/line-04.png",
+          "bbox_xyxy": [
+            0,
+            273,
+            683,
+            348
+          ]
+        },
+        {
+          "version": "new",
+          "original_study": "outputs/pipeline-v5-cleanrows-20261129",
+          "read_location": "outputs/pipeline-v5-cleanrows-20261129/evaluation/gs/charles-g03-front/line-04.png",
+          "sha256": "f0fa185701a2e4bf48a4f543bf74202d4579d056790a4dda7ec859f4cbcdcdd4",
+          "self_contained_crop": "figures/source-crops-cleanup/new/gs/charles-g03-front/line-04.png",
+          "bbox_xyxy": [
+            0,
+            273,
+            683,
+            348
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "charles-g02-front",
+      "method": "raw",
+      "row_index": 4,
+      "source_viewport_xyxy": [
+        10,
+        270,
+        220,
+        322
+      ],
+      "display_scale": 2.3076923076923075,
+      "versions": [
+        {
+          "version": "previous",
+          "original_study": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v4-ownership-20261129",
+          "read_location": "/private/tmp/ece253-ownership-inference-20261129-acpt1j50/evaluation/raw/charles-g02-front/line-05.png",
+          "sha256": "12ff85190738afab72a7480fba20116af2e3b80ff13166f7c8e3be6f63b4b69f",
+          "self_contained_crop": "figures/source-crops-cleanup/previous/raw/charles-g02-front/line-05.png",
+          "bbox_xyxy": [
+            16,
+            275,
+            577,
+            322
+          ]
+        },
+        {
+          "version": "new",
+          "original_study": "outputs/pipeline-v5-cleanrows-20261129",
+          "read_location": "outputs/pipeline-v5-cleanrows-20261129/evaluation/raw/charles-g02-front/line-05.png",
+          "sha256": "25887865cb7f0c3df0d8eea341f05132eb3e29043a8564df49bcc1b25cb8d252",
+          "self_contained_crop": "figures/source-crops-cleanup/new/raw/charles-g02-front/line-05.png",
+          "bbox_xyxy": [
+            16,
+            275,
+            577,
+            322
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium",
+      "method": "raw",
+      "row_index": 1,
+      "source_viewport_xyxy": [
+        155,
+        372,
+        310,
+        411
+      ],
+      "display_scale": 2.8,
+      "versions": [
+        {
+          "version": "previous",
+          "original_study": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v4-ownership-20261129",
+          "read_location": "/private/tmp/ece253-ownership-inference-20261129-acpt1j50/evaluation/raw/charles-g02-tilt-medium/line-02.png",
+          "sha256": "eda4e8a6f5afef3cc08359b475eb1944d51c0b4ba0573488d75240baf2dc2804",
+          "self_contained_crop": "figures/source-crops-cleanup/previous/raw/charles-g02-tilt-medium/line-02.png",
+          "bbox_xyxy": [
+            161,
+            372,
+            793,
+            411
+          ]
+        },
+        {
+          "version": "new",
+          "original_study": "outputs/pipeline-v5-cleanrows-20261129",
+          "read_location": "outputs/pipeline-v5-cleanrows-20261129/evaluation/raw/charles-g02-tilt-medium/line-02.png",
+          "sha256": "eda4e8a6f5afef3cc08359b475eb1944d51c0b4ba0573488d75240baf2dc2804",
+          "self_contained_crop": "figures/source-crops-cleanup/new/raw/charles-g02-tilt-medium/line-02.png",
+          "bbox_xyxy": [
+            161,
+            372,
+            793,
+            411
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium",
+      "method": "raw",
+      "row_index": 1,
+      "source_viewport_xyxy": [
+        745,
+        372,
+        799,
+        411
+      ],
+      "display_scale": 2.8,
+      "versions": [
+        {
+          "version": "previous",
+          "original_study": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v4-ownership-20261129",
+          "read_location": "/private/tmp/ece253-ownership-inference-20261129-acpt1j50/evaluation/raw/charles-g02-tilt-medium/line-02.png",
+          "sha256": "eda4e8a6f5afef3cc08359b475eb1944d51c0b4ba0573488d75240baf2dc2804",
+          "self_contained_crop": "figures/source-crops-cleanup/previous/raw/charles-g02-tilt-medium/line-02.png",
+          "bbox_xyxy": [
+            161,
+            372,
+            793,
+            411
+          ]
+        },
+        {
+          "version": "new",
+          "original_study": "outputs/pipeline-v5-cleanrows-20261129",
+          "read_location": "outputs/pipeline-v5-cleanrows-20261129/evaluation/raw/charles-g02-tilt-medium/line-02.png",
+          "sha256": "eda4e8a6f5afef3cc08359b475eb1944d51c0b4ba0573488d75240baf2dc2804",
+          "self_contained_crop": "figures/source-crops-cleanup/new/raw/charles-g02-tilt-medium/line-02.png",
+          "bbox_xyxy": [
+            161,
+            372,
+            793,
+            411
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium",
+      "method": "raw",
+      "row_index": 6,
+      "source_viewport_xyxy": [
+        125,
+        491,
+        295,
+        541
+      ],
+      "display_scale": 2.4,
+      "versions": [
+        {
+          "version": "previous",
+          "original_study": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v4-ownership-20261129",
+          "read_location": "/private/tmp/ece253-ownership-inference-20261129-acpt1j50/evaluation/raw/charles-g02-tilt-medium/line-07.png",
+          "sha256": "82b263271e5ba79aff22547ffa39792c75274fc6f8f82f76a7982aa9d3a49f21",
+          "self_contained_crop": "figures/source-crops-cleanup/previous/raw/charles-g02-tilt-medium/line-07.png",
+          "bbox_xyxy": [
+            130,
+            491,
+            502,
+            541
+          ]
+        },
+        {
+          "version": "new",
+          "original_study": "outputs/pipeline-v5-cleanrows-20261129",
+          "read_location": "outputs/pipeline-v5-cleanrows-20261129/evaluation/raw/charles-g02-tilt-medium/line-07.png",
+          "sha256": "82b263271e5ba79aff22547ffa39792c75274fc6f8f82f76a7982aa9d3a49f21",
+          "self_contained_crop": "figures/source-crops-cleanup/new/raw/charles-g02-tilt-medium/line-07.png",
+          "bbox_xyxy": [
+            130,
+            491,
+            502,
+            541
+          ]
+        }
+      ]
+    }
+  ]
+}

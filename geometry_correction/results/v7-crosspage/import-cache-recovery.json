@@ -1,0 +1,11 @@
+{
+  "created_utc": "2026-11-30T06:49:24.953874+00:00",
+  "stopped_importer_pid": 10982,
+  "exit_code": 143,
+  "observed_open_file": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/.venv/lib/python3.13/site-packages/torch/utils/data/datapipes/map/__pycache__/__init__.cpython-313.pyc",
+  "stopped_before_torch_import_returned": true,
+  "model_constructed": false,
+  "OCR_predictions_produced": 0,
+  "no_recognition_attempt_or_cache_result_files": true,
+  "continuation": "Same frozen runner, sources, local8filemodel, settings; new temporary Python bytecode cache and direct local execution. No restoration/extraction rerun."
+}

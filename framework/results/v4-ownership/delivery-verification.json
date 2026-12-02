@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "checked_utc": "2026-11-29T19:38:15.076797+00:00",
+  "records": 84,
+  "summary_rows": 24,
+  "prediction_slots": 648,
+  "paired_CER_improved_same_worse": [
+    8,
+    76,
+    0
+  ],
+  "freeze_files_unchanged": 154,
+  "current_numerical_sources_unchanged": 53,
+  "numerical_artifact_count_attested_by_post": 1292,
+  "compact_exact_files": {
+    "summary.json": "evaluation/results.json",
+    "run.json": "evaluation/run.json",
+    "verification.json": "verification.json",
+    "pre-ocr-verification.json": "pre-ocr-verification.json",
+    "image-qa.json": "image-qa.json",
+    "ocr-start-freeze.json": "ocr-start-freeze.json",
+    "html-verification.json": "html-verification.json",
+    "test-results.txt": "test-results.txt",
+    "REPRODUCE.txt": "REPRODUCE.txt",
+    "protocol.json": "protocol.json",
+    "io-mirror-before.json": "io-mirror-before.json",
+    "io-mirror-completion.json": "io-mirror-completion.json"
+  },
+  "all_figure_config_files_copied_exactly": true,
+  "embedded_figures": 3,
+  "new_markdown_links_checked": 11,
+  "actual_browser_render_checked": false,
+  "independent_post_sha256": "dd50b814e2bc9980a6543bc5b82aba279cb530b400f653892e377d1de7bbd262",
+  "report_sha256": "5dccdc4c3d8ff2105d560c5c77fb6e0c5a4d6dca815727f846be023ddc0b1b30",
+  "result_doc_sha256": "a6e6daaadca2e379e9a3ad69a8451266d59b5632981037ee6305a1c836e05e8f",
+  "single_invocation_new_unique_OCR": 46,
+  "decode_loop_seconds_not_total": 24.5558297499083,
+  "numerical_code_or_model_setting_changed_after_freeze": false
+}

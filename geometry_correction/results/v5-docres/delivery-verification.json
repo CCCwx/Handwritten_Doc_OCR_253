@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "figures": {
+    "01-common-protocol-cer.png": "3cbac52668dfb12eabe0861e600b0ad8fb0211c4855a6ba6d02a263af8896674",
+    "02-g01-medium-common.png": "ce91f21c614a74351193e61e1569bf272ea3332e839029400d508ce6849cb176",
+    "03-g02-clear-framing-loss.png": "fd7ea00f221aa8acfc93133a19dfce979eaba0f5f18cb95def1e6d60d238f67d",
+    "04-g03-strong-fold.png": "d8f87a008189e1ff69f9c52c805d0a61f9e2be82a835b864b410cec9004e932a"
+  },
+  "repo_copy_sha_matches": true,
+  "result_markdown_local_links_resolve": true,
+  "compact_summary_and385_predictions_match": true,
+  "numerical_source_unchanged_after_final_experiment": true
+}

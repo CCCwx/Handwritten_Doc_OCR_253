@@ -1,0 +1,52 @@
+{
+  "status": "passed",
+  "reviewed_utc": "2026-12-02T00:43:01.804935+00:00",
+  "report_sha256": "8e1267ac237e53bac5574a7ffcf86d13a4fe098bff5c8250222a623d9d0c5e82",
+  "report_source_sha256": "950f2f86dbfa106f65952f607ffdd28a8840db70df965be06acb982ef3b34d54",
+  "browser_render_checked": false,
+  "method": "Root personally viewed all seven actual saved PNGs with local image viewer; HTML links and linked PNG CRC were separately checked by report tool.",
+  "figures": [
+    {
+      "path": "/private/tmp/ece253-v10-report/figures/01-legacy_real11-cer.png",
+      "sha256": "9d31f8afbe30014fdc1a61b5da23846e6d365077a9f4f06f0fd5d57a1a5d7d6f",
+      "personally_viewed": true,
+      "observation": "Legacy11/3pages: all6 before/after CER bars overlap and labels/units are legible."
+    },
+    {
+      "path": "/private/tmp/ece253-v10-report/figures/02-extension_real14-cer.png",
+      "sha256": "d43251aff69d6003f89eeb02223c954a38c9560add3efe33b0f7e8333be0dbb7",
+      "personally_viewed": true,
+      "observation": "Extension14/4pages: GS2.9307\u21922.2484 andGBS5.6598\u21925.5668; six branches present with no pooled/holdout claim."
+    },
+    {
+      "path": "/private/tmp/ece253-v10-report/figures/03-mixed3-cer.png",
+      "sha256": "2ed0ebafc43a77318bbb90a0c9671387818d54cb33fe5128e7b744aaef56bc54",
+      "personally_viewed": true,
+      "observation": "Mixed3derived: before/after unchanged and large Raw/G errors remain visible."
+    },
+    {
+      "path": "/private/tmp/ece253-v10-report/figures/04-p09-soft-paper-edge.png",
+      "sha256": "93ca549def4b84f0c1273dd1f41f923b4900b43c0461e9b6ad2a2c86bfde884d",
+      "personally_viewed": true,
+      "observation": "Actual whole-width upper-quarter context, V9 false firstcrop and V10 firstbody crop displayed; automaticindices explicitly notGT alignment."
+    },
+    {
+      "path": "/private/tmp/ece253-v10-report/figures/05-S-full-proposals.png",
+      "sha256": "1760605952b8a1dfe505eabf26a2372114db4904505679cc0d6eca10de1b88d7",
+      "personally_viewed": true,
+      "observation": "Full actual proposals show softGS9\u21928 and remaining p08clearGBS9\u21929 with false bottom candidate."
+    },
+    {
+      "path": "/private/tmp/ece253-v10-report/figures/06-S-all-current-crops.png",
+      "sha256": "3eb5c0cce57753c2e437e1561b82c9ac57169a19b0878380d8b33b5a6807000e",
+      "personally_viewed": true,
+      "observation": "All actual softGS8 bodycrops and p08clearGBS9 crops shown, including oversized eighthblanktail andninthbackgroundcrop."
+    },
+    {
+      "path": "/private/tmp/ece253-v10-report/figures/07-old-I-deep-guards-p09-holes.png",
+      "sha256": "87754036452d6bf08ae0ed24b7e27afe430ad58067ee6ab19cde403537848820",
+      "personally_viewed": true,
+      "observation": "Actual oldI/deep Rawguards andp09clearGBSfirsttwo before/after preservevisible words; physicalhole/mat residuals remain explicit."
+    }
+  ]
+}

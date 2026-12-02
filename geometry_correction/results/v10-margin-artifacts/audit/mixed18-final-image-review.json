@@ -1,0 +1,202 @@
+{
+  "status": "passed",
+  "written_utc": "2026-12-02T00:37:48.241630+00:00",
+  "reviewer": "v9_background",
+  "role": "Read-only formal mixed3 subset QA; no source edits, models, OCR, or score-based selection",
+  "freeze_sha256": "0cbf197484ad356b6351610efdf8df55ddc6fcf010b93d8751c8adabb4e5a3b0",
+  "source_count": 57,
+  "source_snapshot_sha256": "8972263dc22b86503f969524d8bac3933b6dab65b6ef44ad3b7db11afbb77ef6",
+  "source57_map_exact": true,
+  "record_count": 18,
+  "crop_count": 145,
+  "changed_records": 0,
+  "new_manual_contact_count": 0,
+  "visual_scope": "All18 crop sequences, guides, statuses and145 actual crop PNGs are byte/RGB identical to V9. No newly changed image exists to inspect; no new human word/curve review claimed.",
+  "official_inventory_path": "/private/tmp/ece253-v10-prepared-image-review/inventory.json",
+  "official_inventory_sha256": "756c3d72166022076dddc91954f2a23bf63c53d85f49f2b77d82a36eea464cd6",
+  "live_review_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v10/live-mixed-QA/live-review.json",
+  "live_review_sha256": "7e6103826913518536379b8b516acddfca6d16b900bfa06f167c2aaec54aad9d",
+  "source_binding_sha256": "efd9ba68c79db9638d93455289b52439046468ebf712e324c48572b7e4ed5789",
+  "records": [
+    {
+      "sample_id": "charles-g01-tilt-medium-added-mixed",
+      "method": "raw",
+      "record_sha256": "87b1ba3a86cf6cd4c199f03fddc25cb5accbe7eee1e5c87cd1caafcccc3e6d86",
+      "official_row_sha256": "2c7941b06f05016bc94f2e28cd6ec69e762f3f86521f5d6a287828c1b87c83db",
+      "crop_count": 4,
+      "source_snapshot_sha256": "8972263dc22b86503f969524d8bac3933b6dab65b6ef44ad3b7db11afbb77ef6",
+      "exact_before_after_crops_guides_and_status": true,
+      "official_inventory_equal": true
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium-added-mixed",
+      "method": "g",
+      "record_sha256": "bf4e3087beb2e98aa8ee6b168f4d8c6fa0c8d892f1f692d599c1318cc3477bc3",
+      "official_row_sha256": "9284e2c37e1aee1050f29a941597b15ac908104c8d841d35caaace372779106e",
+      "crop_count": 9,
+      "source_snapshot_sha256": "8972263dc22b86503f969524d8bac3933b6dab65b6ef44ad3b7db11afbb77ef6",
+      "exact_before_after_crops_guides_and_status": true,
+      "official_inventory_equal": true
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium-added-mixed",
+      "method": "gs",
+      "record_sha256": "77ae0a49069ca1613967fe6e6cfc168df939aa5253803eaaf3b96a182a31545f",
+      "official_row_sha256": "2a881a8eda228c05febd6c37866b6993504e688b5b44bf5b673e1821dcc9eb82",
+      "crop_count": 9,
+      "source_snapshot_sha256": "8972263dc22b86503f969524d8bac3933b6dab65b6ef44ad3b7db11afbb77ef6",
+      "exact_before_after_crops_guides_and_status": true,
+      "official_inventory_equal": true
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium-added-mixed",
+      "method": "gb",
+      "record_sha256": "b8ed444ba185e9994c852494989b09f94ee7288670ea6554d98b1121119ac02a",
+      "official_row_sha256": "4ee226f2c0868ce93eef7f96cf6ad64b175cc01bac55450eba43ec5d3599b808",
+      "crop_count": 9,
+      "source_snapshot_sha256": "8972263dc22b86503f969524d8bac3933b6dab65b6ef44ad3b7db11afbb77ef6",
+      "exact_before_after_crops_guides_and_status": true,
+      "official_inventory_equal": true
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium-added-mixed",
+      "method": "gsb",
+      "record_sha256": "7b3f58e49b0730f34d3f7ee1f3970714a8e961cf04129f868622cf68f4310c9a",
+      "official_row_sha256": "2ec14042173977c3aada16ed109519e11e6f73203a2573f4e2510772fd313930",
+      "crop_count": 9,
+      "source_snapshot_sha256": "8972263dc22b86503f969524d8bac3933b6dab65b6ef44ad3b7db11afbb77ef6",
+      "exact_before_after_crops_guides_and_status": true,
+      "official_inventory_equal": true
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium-added-mixed",
+      "method": "gbs",
+      "record_sha256": "497a90948193a581e1710c185e300ef42bf740f5ea99de38e271d6bf496c8a89",
+      "official_row_sha256": "d7e97c4ecbe5bd573ff82d06039e8d9f12e849b422adeca6291756603f209370",
+      "crop_count": 9,
+      "source_snapshot_sha256": "8972263dc22b86503f969524d8bac3933b6dab65b6ef44ad3b7db11afbb77ef6",
+      "exact_before_after_crops_guides_and_status": true,
+      "official_inventory_equal": true
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium-added-mixed",
+      "method": "raw",
+      "record_sha256": "4e268de0243c2c5470ce37c6ad7a0c76bd3fe6eb1d8086f3cf850952d58d11f2",
+      "official_row_sha256": "ea0312f47c80060aab9b2d23e5b68c5624ddf5631ee9b239e69f62e12f479071",
+      "crop_count": 8,
+      "source_snapshot_sha256": "8972263dc22b86503f969524d8bac3933b6dab65b6ef44ad3b7db11afbb77ef6",
+      "exact_before_after_crops_guides_and_status": true,
+      "official_inventory_equal": true
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium-added-mixed",
+      "method": "g",
+      "record_sha256": "3d024764b3e5bffaef57872089940a77362416bf4c83295c01a50f1ffca82603",
+      "official_row_sha256": "7ffcb6f5e0d06cb96bd671e83fee907fc2ee3851f75c1259d6e6ca48d631ca4a",
+      "crop_count": 8,
+      "source_snapshot_sha256": "8972263dc22b86503f969524d8bac3933b6dab65b6ef44ad3b7db11afbb77ef6",
+      "exact_before_after_crops_guides_and_status": true,
+      "official_inventory_equal": true
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium-added-mixed",
+      "method": "gs",
+      "record_sha256": "0b3e61a680314725e97402b23e1b15a9f6f86a38eb9848932f852e56655cc451",
+      "official_row_sha256": "8773a79a9f3a5ad10832615c430bbcd92e92dd50ff6ea716e3ede22cc15e71e8",
+      "crop_count": 8,
+      "source_snapshot_sha256": "8972263dc22b86503f969524d8bac3933b6dab65b6ef44ad3b7db11afbb77ef6",
+      "exact_before_after_crops_guides_and_status": true,
+      "official_inventory_equal": true
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium-added-mixed",
+      "method": "gb",
+      "record_sha256": "3969ccd5cf9b08f44c39fb8b3c77fbc7e3e71effe458508710f914ef23aeaeb6",
+      "official_row_sha256": "f915621ea2be6edff2834621aa0dac668faaa0e6a76de7002b0bbe782ae63e6a",
+      "crop_count": 8,
+      "source_snapshot_sha256": "8972263dc22b86503f969524d8bac3933b6dab65b6ef44ad3b7db11afbb77ef6",
+      "exact_before_after_crops_guides_and_status": true,
+      "official_inventory_equal": true
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium-added-mixed",
+      "method": "gsb",
+      "record_sha256": "47d45798107fb28daa79959f2153571ad957eac5137a449c8ad75532115a5b04",
+      "official_row_sha256": "3d6d858c31b643e3a805f9e0e640003c32b3d9e1aaac689233ee91bc8c28a19e",
+      "crop_count": 8,
+      "source_snapshot_sha256": "8972263dc22b86503f969524d8bac3933b6dab65b6ef44ad3b7db11afbb77ef6",
+      "exact_before_after_crops_guides_and_status": true,
+      "official_inventory_equal": true
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium-added-mixed",
+      "method": "gbs",
+      "record_sha256": "a5f79b4fa47ad73d039bb414f039f1cf777b74cc29bb8332ff4bafc6da478516",
+      "official_row_sha256": "fc2f0c7ba67cb0855240d198c48f0b7352ef44ac04083ff62a009c459ff4eb5c",
+      "crop_count": 8,
+      "source_snapshot_sha256": "8972263dc22b86503f969524d8bac3933b6dab65b6ef44ad3b7db11afbb77ef6",
+      "exact_before_after_crops_guides_and_status": true,
+      "official_inventory_equal": true
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium-added-mixed",
+      "method": "raw",
+      "record_sha256": "a07e5966fd69fc70a1006c9851a5b11552a4c7bf0aadc887514499c7a00f8b46",
+      "official_row_sha256": "62da17ead6dca59b3bf611d56e786a6c1ff377cc4bd54172eb00254a30e25a24",
+      "crop_count": 8,
+      "source_snapshot_sha256": "8972263dc22b86503f969524d8bac3933b6dab65b6ef44ad3b7db11afbb77ef6",
+      "exact_before_after_crops_guides_and_status": true,
+      "official_inventory_equal": true
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium-added-mixed",
+      "method": "g",
+      "record_sha256": "e7e7765e2693bdf3393f16874ac23bf24bf355e828f9fd9c3b9c1274f3d1628c",
+      "official_row_sha256": "88f6b2f60ac10bc8615c5846012312c27f85381c4a3cd1882534ab059af28c5a",
+      "crop_count": 8,
+      "source_snapshot_sha256": "8972263dc22b86503f969524d8bac3933b6dab65b6ef44ad3b7db11afbb77ef6",
+      "exact_before_after_crops_guides_and_status": true,
+      "official_inventory_equal": true
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium-added-mixed",
+      "method": "gs",
+      "record_sha256": "e697273e351f9a965139379b50f98a5fec806d963031035e4e3c912883e4e110",
+      "official_row_sha256": "11389cf45d6d79dfc6f96ebea428966e8000573fc2d1c59d774c4b25f62d9a00",
+      "crop_count": 8,
+      "source_snapshot_sha256": "8972263dc22b86503f969524d8bac3933b6dab65b6ef44ad3b7db11afbb77ef6",
+      "exact_before_after_crops_guides_and_status": true,
+      "official_inventory_equal": true
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium-added-mixed",
+      "method": "gb",
+      "record_sha256": "139b3d8d5686e2d238c572a8a23c4457abab0c83fe77bd25bb88e82c736746a3",
+      "official_row_sha256": "f063f1b41f56adbd5754b3791c35d6f2184563d7f4fee85188ee07bddbc32874",
+      "crop_count": 8,
+      "source_snapshot_sha256": "8972263dc22b86503f969524d8bac3933b6dab65b6ef44ad3b7db11afbb77ef6",
+      "exact_before_after_crops_guides_and_status": true,
+      "official_inventory_equal": true
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium-added-mixed",
+      "method": "gsb",
+      "record_sha256": "74917298dccf6b2e853342c6f4ae9320d8f4f7f57215d9bb54a83f86a371fb08",
+      "official_row_sha256": "12b77d750016ed55b279c266f802c4fe99432b6927866d5ae85a4624e9612a6a",
+      "crop_count": 8,
+      "source_snapshot_sha256": "8972263dc22b86503f969524d8bac3933b6dab65b6ef44ad3b7db11afbb77ef6",
+      "exact_before_after_crops_guides_and_status": true,
+      "official_inventory_equal": true
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium-added-mixed",
+      "method": "gbs",
+      "record_sha256": "b1716112535201896b0b66006e886f91a714edc3877474d198926eb1b8b91b25",
+      "official_row_sha256": "2950d1c8f2a8707f38eec9415794142b9257012774c74c9ef72bcdbd3bcb609b",
+      "crop_count": 8,
+      "source_snapshot_sha256": "8972263dc22b86503f969524d8bac3933b6dab65b6ef44ad3b7db11afbb77ef6",
+      "exact_before_after_crops_guides_and_status": true,
+      "official_inventory_equal": true
+    }
+  ]
+}

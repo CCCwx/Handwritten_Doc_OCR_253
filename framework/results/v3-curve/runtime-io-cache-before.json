@@ -1,0 +1,39 @@
+{
+  "created_utc": "2026-11-29T18:53:25.263568+00:00",
+  "reason": "One mirror startup stalled while Cloud-backed Transformers scanned unrelated model source files. It was stopped before any new model prediction/cache update. Use identical verified package bytes from local I/O cache.",
+  "temp_study": "/private/tmp/ece253-curve-inference-20261129-vtsh3i4u",
+  "mirror_before_sha256": "4f5b3d96f07d354d24a20ba02bf693d8493557006d26a3187de8ecd6c237110e",
+  "resume_freeze_sha256": "f1886464a8aef2716cf483a74be18f6082c8807ceeeab7c4afa0bd12e92c4052",
+  "zero_output_startup_log": "replay/runtime/zero-output-startup/recognize.log",
+  "zero_output_startup_log_sha256": "219ed6adaa3f2796a835c25d7038d43213974f767271ef8f552904b9b41deb47",
+  "zero_output_cache_snapshot": "replay/runtime/zero-output-startup/unchanged-partial-cache.json",
+  "zero_output_cache_sha256": "05d6a38f150649cc99e06d87168f76e35690f309eee310caed31502b1019da03",
+  "zero_output_new_unique": 0,
+  "first_completed_new_unique": 296,
+  "remaining_new_unique": 332,
+  "cumulative_expected_new_unique": 628,
+  "package_cache_receipt": "replay/runtime/runtime-tf-cache.json",
+  "package_cache_receipt_sha256": "50b68694b5f64bea630d9f2c67fbda116ae1f81346758202daf2c76252e807ae",
+  "original_package_observed_SHA_receipt": "replay/runtime/observed-transformers-before-original-OCR.json",
+  "original_package_observed_SHA_receipt_sha256": "34f2b6f7fb08d7ee3cfc6bbc47c1a33e273c723f7983f182c79b90ccd740eb95",
+  "python_sources_matched_actual_original_before_first_OCR": 2214,
+  "package_files_matched_original_installed_RECORD": 2240,
+  "actual_execution_env": {
+    "PYTHONPATH": "/private/tmp/ece253-transformers-identical-y02hocnv/site-packages",
+    "OPENBLAS_NUM_THREADS": "4",
+    "OMP_NUM_THREADS": "4"
+  },
+  "execution_command": [
+    ".venv/bin/python",
+    "-m",
+    "framework.combination_study",
+    "--study",
+    "/private/tmp/ece253-curve-inference-20261129-vtsh3i4u",
+    "--model",
+    "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/weights/trocr",
+    "--resume"
+  ],
+  "original_environment_or_numerical_source_modified": false,
+  "fixed_model_path": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/weights/trocr",
+  "model_or_OCR_settings_changed": false
+}

@@ -12,7 +12,10 @@ from framework.io import write_json
 
 def download(url: str, target: Path) -> str:
     target.parent.mkdir(parents=True, exist_ok=True)
-    if not target.is_file():
+    # A tracked LFS pointer is a locator, not a downloaded model payload.
+    pointer = (target.is_file() and target.stat().st_size < 1024
+               and target.read_bytes().startswith(b"version https://git-lfs.github.com/spec/v1"))
+    if not target.is_file() or pointer:
         partial = target.with_suffix(target.suffix + ".part")
         for attempt in range(3):
             try:
@@ -78,7 +81,8 @@ def replay(sources: str, output: str) -> Path:
     """Re-download the exact URLs/revisions recorded in an existing source file."""
     record=json.loads(Path(sources).read_text(encoding='utf-8'))
     root=Path(output).resolve()
-    folders={'microsoft/trocr-base-handwritten':'trocr','DaVinciCode/doctra-docres-main':'docres'}
+    folders={'microsoft/trocr-base-handwritten':'trocr','DaVinciCode/doctra-docres-main':'docres',
+             'DaVinciCode/doctra-docres-mbd':'mbd'}
     for entry in record['files']:
         name=entry['file']
         if Path(name).name!=name or entry['repo'] not in folders:

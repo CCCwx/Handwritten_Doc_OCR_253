@@ -1,0 +1,34 @@
+{
+  "status": "completed",
+  "completed_utc": "2026-11-29T19:34:52.068691+00:00",
+  "temp_study": "/private/tmp/ece253-ownership-inference-20261129-acpt1j50",
+  "original_study": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v4-ownership-20261129",
+  "mirror_before_sha256": "25827f1dded259e3894f5d9bc289968092649b2190c2b0df75aadb903ae18138",
+  "command": [
+    ".venv/bin/python",
+    "-m",
+    "framework.combination_study",
+    "--study",
+    "/private/tmp/ece253-ownership-inference-20261129-acpt1j50",
+    "--model",
+    "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/weights/trocr",
+    "--resume"
+  ],
+  "execution_env": {
+    "PYTHONPATH": "/private/tmp/ece253-transformers-identical-y02hocnv/site-packages",
+    "OPENBLAS_NUM_THREADS": "4",
+    "OMP_NUM_THREADS": "4"
+  },
+  "copied_output_sha256": {
+    "run.json": "8e8098db110f86339c555f42138ff99a837ad22f3a3b61924638b16800c67911",
+    "ocr-cache.json": "1cca0893b430f00fa1195c0492c845fba45230b40d5889932644ecdaffdb86b1",
+    "results.json": "93c7f1dbb43619207502c36b84582a099350bbf6765e185379c30c0a21a094b0"
+  },
+  "log_sha256": "0a5c5c0afe6c589960c2ed2a312d7f76ba5c66a5ed1926e8d405ab3e43ccdec1",
+  "process_exit_code": 0,
+  "invocation_new_unique": 46,
+  "cumulative_new_unique": 46,
+  "decode_loop_seconds_this_invocation": 24.5558297499083,
+  "timing_scope": "Actual single invocation decoding loop; excludes model load/mirror/extraction/GSB; not full experiment latency",
+  "process_starts": 1
+}

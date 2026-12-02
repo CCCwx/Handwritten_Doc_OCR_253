@@ -1,0 +1,102 @@
+{
+  "status": "final_source_contract_review_passed_formal168_images_pending",
+  "updated_utc": "2026-12-02T00:18:45.043776+00:00",
+  "scope": "Read-only numerical API/coordinate/protection review plus a few small synthetic image/consumer probes. No numerical source edits, full test loops, model, OCR or large prepare.",
+  "findings": [
+    {
+      "id": "short_three_component_prefix",
+      "state": "owner_fixed_independently_confirmed",
+      "before": "margin26f15b7a C+two near U components:349 removed pixels",
+      "after": "margin08a497fe:0 removed pixels",
+      "evidence": [
+        "three-component-probe.json",
+        "three-component-after-owner-v3/three-component-probe.json"
+      ]
+    },
+    {
+      "id": "full_width_weak_body_crossing_footprint",
+      "state": "owner_fixed_independently_confirmed",
+      "before": "marginf4dc815c C+true.055 weak U body with1px bridge:349 removed pixels",
+      "after": "margin08a497fe ENTIRE certified-column vertical-network restriction:0 removed pixels",
+      "evidence": [
+        "wide-weak-body-before-owner-v2/observed-before-result.json",
+        "wide-weak-body-after-owner-v3/wide-weak-body-probe.json"
+      ]
+    },
+    {
+      "id": "whole_row_shared_object_protection",
+      "state": "owner_fixed_consumer_contract_confirmed",
+      "note": "Intermediate local whole-row path did not consume helper complete protection. Owner added object_protection plus native weak CC anchors. Four small consumer cases passed.",
+      "evidence": [
+        "whole-row-protection-probe-before-dense-schema.json"
+      ]
+    },
+    {
+      "id": "numpy_int32_audit_serialization",
+      "state": "owner_fixed_independently_confirmed",
+      "note": "protected_labels contained np.int32 and blocked ordinaryJSON; owner explicitint cast passed same consumer probe.",
+      "evidence": [
+        "whole-row-protection-probe-before-json-cast.log",
+        "whole-row-protection-probe-before-dense-schema.json"
+      ]
+    },
+    {
+      "id": "cache_source_identity_and_RGBA",
+      "state": "independently_confirmed",
+      "note": "RGB8 identical but float32 subLSB changed -> fresh; changed shape -> fresh; exact source -> reuse; RGBA rejected by helper and cleanup.",
+      "evidence": [
+        "cleanup-cache-probe.json"
+      ]
+    },
+    {
+      "id": "uncomputed_dense_mask_shadows_certified_local_dense",
+      "state": "owner_fixed_NOT_EVALUATED_vs_authoritative_empty_semantics",
+      "note": "Actual no-seed helper early return emits zero denseRLE without analyzing text; v3 .get preferszero over nonempty certified local dense, disables localreview. Conservative false retain, not unsafe deletion.",
+      "evidence": [
+        "no-seed-dense-shadowing-probe.json"
+      ],
+      "final_owner_source": "6a588925b9dd17730897868f4a3d0002995d212ff07a11458cca64beeefc28d3"
+    }
+  ],
+  "static_scope_checks": [
+    "Paper raster nearest-resize and half-open chain boxes use aligned pixel-center edge mapping; local source/analysis frames are declared.",
+    "Local exterior/refined lines are supplied for whole-row review only. They do not enter selected paper candidates, G/S/B restoration, whitening masks or gutter source slices.",
+    "Cleanup applies complete positive writing mask to legacy/new hole connected-component veto, paper removal mask, and gutter bbox veto.",
+    "Accepted repeated-object masks are bounded footprints; new vertical-network exception is limited to the ENTIRE CC in certified-column span, vertical aspect and multiple certified seeds.",
+    "Final source-contract review binds exactly c2a12d2c /6a588925 /aa19eb4f /60a55afb /493af40a; no remaining concrete source-contract blockers. Formal168 image QA and root model approval are still pending."
+  ],
+  "superseded_scope": "The generic f2ca5370 full whitening/cleanup implementation was superseded by root. Its prior probe passes are historical safety evidence and do not approve the current V10 default.",
+  "current_scope": "V9 default cleanup plus bounded body/weak-halo guards; separately ROW-REVIEW physical seed/observed-lobe authority with all writing vetoes.",
+  "current_source_witnesses": "row-lobe-witnesses/source-witnesses.json",
+  "current_actual_lower_hole_diagnosis": "p08-clear-gbs-terminal/source-components.json",
+  "current_numerical_source_edits_by_reviewer": 0,
+  "current_source_sha256": {
+    "margin_objects": "c2a12d2c13311160934b42fa2c9c18323ab28d3f2817a24892ebddac49ad0f53",
+    "row_cleanup": "60a55afb09581c16eea5d00cddef9c5d173da3b7583d83fb33f2ccc9ad57c60b",
+    "margin_lobes": "493af40a9a75faab83a2d054352214ac458b76e28922c332e2eab83d0a84685b",
+    "paper_domain": "aa19eb4fa136f57b3bf3d9dd9d3fd7e3cbd617ef767289523052ecf3973ef993",
+    "automatic_lines_v3": "6a588925b9dd17730897868f4a3d0002995d212ff07a11458cca64beeefc28d3"
+  },
+  "source_contract_remaining_blockers": [],
+  "formal168_image_review_pending": true,
+  "evaluation_assignment": "After root formal prepare and review_prepared inventory: manually inspect extension_real14 changed complete contacts and critical native prefixes; no candidate OCR.",
+  "reviewer_authored_margin_lobes": true,
+  "review_independence_note": "Other owners authored role/v3/paper/cleanup; this reviewer authored lobe observer and its15focused tests. Source-contract review does not replace root fullsuite or actual-image QA.",
+  "final_checks": {
+    "cut_fragment_vs_original_zigzag4_vs_original2x2": "final-dot-identity-after.json",
+    "shortword_and_wideweak_role_veto": "final-two-writing-role-cases.log",
+    "old_V9_policy_scope": "old-policy-scope-after.json",
+    "global_object_and_antialias_contracts": "final-consumer-review.json",
+    "lobe_native_source_witnesses": "row-lobe-witnesses/lobe-native-witness-results.json",
+    "lobe15focused": "row-lobe-witnesses/focused-after.log"
+  },
+  "final_checks_sha256": {
+    "cut_fragment_vs_original_zigzag4_vs_original2x2": "5ad20aaf469a5a2700789999f8f421a5172665e8f8287df67aad8f1cd482b8ae",
+    "shortword_and_wideweak_role_veto": "cd1b9f16b1054b9ce79591aa6b83e2c61a55c24b440c16589366dfb8f9027bb4",
+    "old_V9_policy_scope": "f3a0d03a235306dc108b025202defc0f73bd64015588e41fbcb29bf4d08f0dbc",
+    "global_object_and_antialias_contracts": "2fae5c215543e963b560a888a3d7b90a6e88984a28a0ad3ba0de38b3cc7a9bd4",
+    "lobe_native_source_witnesses": "0f8a37560e926bf60d52a56b4e6cfbe0ff88c58c68c7417a12b8a8283242401c",
+    "lobe15focused": "fdc6e14bfbd51164f7fb39c2d65c1b079f8e054e9f9425bf2655806e29f336aa"
+  },
+  "scope_approval": "Source contracts only. Not a final168image approval, model-launch approval, universal handwriting-retention claim or metric success claim."
+}

@@ -1,0 +1,48 @@
+{
+  "completed_utc": "2026-11-29T18:57:22.519133+00:00",
+  "temp_study": "/private/tmp/ece253-curve-inference-20261129-vtsh3i4u",
+  "original_study": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v3-curve-20261129",
+  "mirror_before_sha256": "4f5b3d96f07d354d24a20ba02bf693d8493557006d26a3187de8ecd6c237110e",
+  "resume_freeze_sha256": "f1886464a8aef2716cf483a74be18f6082c8807ceeeab7c4afa0bd12e92c4052",
+  "command": [
+    ".venv/bin/python",
+    "-m",
+    "framework.combination_study",
+    "--study",
+    "/private/tmp/ece253-curve-inference-20261129-vtsh3i4u",
+    "--model",
+    "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/weights/trocr",
+    "--resume"
+  ],
+  "runtime_io_cache_before_sha256": "c39ec24790626bba5f582b109afa9d03e2eac9502005f9a198f45c70c5705eba",
+  "actual_execution_env": {
+    "PYTHONPATH": "/private/tmp/ece253-transformers-identical-y02hocnv/site-packages",
+    "OPENBLAS_NUM_THREADS": "4",
+    "OMP_NUM_THREADS": "4"
+  },
+  "zero_output_startups": 1,
+  "copied_output_sha256": {
+    "run.json": {
+      "temp_sha256": "cf5d671c488215f47089972c12b7b9e991663e306c7367f02ec25105a500294f",
+      "original_sha256": "cf5d671c488215f47089972c12b7b9e991663e306c7367f02ec25105a500294f",
+      "bytes": 178491
+    },
+    "ocr-cache.json": {
+      "temp_sha256": "875f4669ba4f2f2de6ed1fba2022e19d9f3cfe0100ae123b4ecd69b7b2d1341d",
+      "original_sha256": "875f4669ba4f2f2de6ed1fba2022e19d9f3cfe0100ae123b4ecd69b7b2d1341d",
+      "bytes": 357881
+    },
+    "results.json": {
+      "temp_sha256": "3e067bde2a725253db76787708bcde4d4f1a50f33c7c8cb7fb39feb36ecdebbf",
+      "original_sha256": "3e067bde2a725253db76787708bcde4d4f1a50f33c7c8cb7fb39feb36ecdebbf",
+      "bytes": 13231392
+    }
+  },
+  "resume_invocation_log": "replay/runtime/ocr-attempt2-recognize.log",
+  "resume_invocation_log_sha256": "26761227b7a8a81e9ad3b5b9939acd4e05d2891a38012265bb980117b37e5891",
+  "last_invocation_new_unique": 332,
+  "prior_new_unique_reused": 296,
+  "cumulative_new_unique": 628,
+  "source_or_input_bytes_changed": false,
+  "timing_scope": "Raw results timing/count are last invocation only. Earlier failed invocation and all mirror preparation are excluded; no total latency/speed claim."
+}

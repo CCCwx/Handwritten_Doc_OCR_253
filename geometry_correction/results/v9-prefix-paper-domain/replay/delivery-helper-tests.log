@@ -1,0 +1,18 @@
+test_POST_results_mismatch_refused (__main__.DeliveryTests.test_POST_results_mismatch_refused) ... ok
+test_changed_before_summary_refused (__main__.DeliveryTests.test_changed_before_summary_refused) ... ok
+test_changed_frozen_payload_refused_before_publication (__main__.DeliveryTests.test_changed_frozen_payload_refused_before_publication) ... ok
+test_complete_synthetic_gate_and_no_write_default (__main__.DeliveryTests.test_complete_synthetic_gate_and_no_write_default) ... ok
+test_conflicting_existing_artifact_refused_before_any_write (__main__.DeliveryTests.test_conflicting_existing_artifact_refused_before_any_write) ... ok
+test_every_cohort_and_secondary_subset_remains_separate (__main__.DeliveryTests.test_every_cohort_and_secondary_subset_remains_separate) ... ok
+test_fixture_only_execute_delivers_all_records_and_preserves_history (__main__.DeliveryTests.test_fixture_only_execute_delivers_all_records_and_preserves_history) ... ok
+test_freeze_source_and_test_proof_must_agree (__main__.DeliveryTests.test_freeze_source_and_test_proof_must_agree) ... ok
+test_incomplete_receipt_and_failed_POST_refused (__main__.DeliveryTests.test_incomplete_receipt_and_failed_POST_refused) ... ok
+test_missing_frozen_payload_refused_before_publication (__main__.DeliveryTests.test_missing_frozen_payload_refused_before_publication) ... ok
+test_missing_or_unreviewed_figure_refused (__main__.DeliveryTests.test_missing_or_unreviewed_figure_refused) ... ok
+test_progress_prepending_preserves_history_and_is_idempotent (__main__.DeliveryTests.test_progress_prepending_preserves_history_and_is_idempotent) ... ok
+test_raw_and_WER_only_regressions_not_hidden (__main__.DeliveryTests.test_raw_and_WER_only_regressions_not_hidden) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.138s
+
+OK

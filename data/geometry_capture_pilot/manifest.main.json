@@ -1,0 +1,2524 @@
+{
+  "status": "main_annotations_reviewed_challenges_separate",
+  "description": "11 manually reviewed full-page pilot inputs; geometry-only development is ready, OCR annotations still pending. g01/g02 tuning, g03 test. No truth corners supplied.",
+  "capture_root": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/data/geometry_capture_pilot",
+  "split_policy": "Every variant of g01/g02 is tuning; every variant of g03 is test.",
+  "expected_total_photos": 15,
+  "records": [
+    {
+      "sample_id": "charles-g01-clear",
+      "page_id": "charles-g01",
+      "split": "tuning",
+      "input": "charles-g01/retakes/clear_v2.jpg",
+      "kind": "real",
+      "planned_condition": "clear",
+      "capture_condition": "clear",
+      "capture_status": "received_usable_pilot",
+      "planned_view_direction": null,
+      "writer": "writer01",
+      "phone": "LIO-AN00",
+      "paper_mm": null,
+      "writing_instrument": null,
+      "expected_line_count": 9,
+      "transcript_verified": true,
+      "transcript_draft": "charles-g01/transcript.draft.txt",
+      "copy_text": "charles-g01/copy_text.txt",
+      "qc_note": "四角和整页文字完整，可作清晰参考；装订边弯曲、横线与轻微光照不均仍保留。",
+      "original_sha256": "2a3cfe02bceecc4acdae01b082f2e13b628a45caf1652168e4699ee53c06f7bd",
+      "writer_source": "user_report_three_distinct_writers",
+      "phone_source": "EXIF",
+      "observed_line_count": 9,
+      "paper_format_reported": "non_A4",
+      "paper_format_confirmation": "user_confirmed_non_A4",
+      "paper_size_note": "用户确认不是A4，实际宽高未知；不使用A4固定比例。",
+      "paper_format_source": "user_message_2026-11-22",
+      "superseded_input": "charles-g01/clear.jpg",
+      "superseded_sha256": "a441a08c9e814d0bc764dfe17f815506a29e5ab05848a3e5655c9cc816953064",
+      "qc_status": "usable_pilot",
+      "oriented_size": [
+        2736,
+        3648
+      ],
+      "benchmark_group": "main_full_page",
+      "lines": [
+        "Morning light filled the quiet reading room.",
+        "I placed a notebook beside the open window.",
+        "The first page contained a short list of tasks.",
+        "We recorded 24 samples before the lunch",
+        "break. Each label matched one entry in the",
+        "notebook. A small change in angel altered the",
+        "page shape. I checked every line and kept",
+        "the original notes. The results were saved",
+        "for another careful review."
+      ],
+      "line_polygons": [
+        [
+          [
+            468.325,
+            804.625
+          ],
+          [
+            2326.525,
+            838.825
+          ],
+          [
+            2326.525,
+            949.975
+          ],
+          [
+            468.325,
+            932.875
+          ]
+        ],
+        [
+          [
+            465.475,
+            921.475
+          ],
+          [
+            2329.375,
+            952.825
+          ],
+          [
+            2329.375,
+            1061.125
+          ],
+          [
+            465.475,
+            1026.925
+          ]
+        ],
+        [
+          [
+            459.77500000000003,
+            1046.875
+          ],
+          [
+            2335.0750000000003,
+            1078.2250000000001
+          ],
+          [
+            2335.0750000000003,
+            1169.425
+          ],
+          [
+            459.77500000000003,
+            1143.775
+          ]
+        ],
+        [
+          [
+            454.075,
+            1155.175
+          ],
+          [
+            2241.025,
+            1183.675
+          ],
+          [
+            2241.025,
+            1274.875
+          ],
+          [
+            454.075,
+            1249.2250000000001
+          ]
+        ],
+        [
+          [
+            445.52500000000003,
+            1257.775
+          ],
+          [
+            2246.725,
+            1291.9750000000001
+          ],
+          [
+            2246.725,
+            1386.025
+          ],
+          [
+            445.52500000000003,
+            1351.825
+          ]
+        ],
+        [
+          [
+            442.675,
+            1366.075
+          ],
+          [
+            2315.125,
+            1397.425
+          ],
+          [
+            2315.125,
+            1494.325
+          ],
+          [
+            442.675,
+            1457.275
+          ]
+        ],
+        [
+          [
+            439.825,
+            1482.925
+          ],
+          [
+            2212.525,
+            1517.125
+          ],
+          [
+            2212.525,
+            1611.175
+          ],
+          [
+            439.825,
+            1574.125
+          ]
+        ],
+        [
+          [
+            439.825,
+            1591.2250000000001
+          ],
+          [
+            2192.5750000000003,
+            1622.575
+          ],
+          [
+            2192.5750000000003,
+            1716.625
+          ],
+          [
+            439.825,
+            1682.425
+          ]
+        ],
+        [
+          [
+            442.675,
+            1693.825
+          ],
+          [
+            1653.925,
+            1716.625
+          ],
+          [
+            1653.925,
+            1813.525
+          ],
+          [
+            442.675,
+            1796.425
+          ]
+        ]
+      ],
+      "corners": [
+        [
+          422.725,
+          391.375
+        ],
+        [
+          2440.525,
+          354.325
+        ],
+        [
+          2380.675,
+          3267.025
+        ],
+        [
+          377.125,
+          3235.675
+        ]
+      ],
+      "transcript": "charles-g01/transcript.verified.txt",
+      "annotation_coordinate_convention": "Original EXIF-oriented photo, pixel centers. Converted from independent manually reviewed 1280max-side annotations using inverse pixel-cell resize transform.",
+      "annotation_prepared_sha256": "df73eb50ab5295ebd6ef4046ab6b435f37846a865ef99e8aeb8fe094452c914a",
+      "annotation_source_oriented_size": [
+        2736,
+        3648
+      ],
+      "annotation_prepared_size": [
+        960,
+        1280
+      ],
+      "corner_truth_kind": "manual_visible_page_corner_approximation",
+      "corner_uncertainty_prepared_px": 12
+    },
+    {
+      "sample_id": "charles-g01-front",
+      "page_id": "charles-g01",
+      "split": "tuning",
+      "input": "charles-g01/front.jpg",
+      "kind": "real",
+      "planned_condition": "front",
+      "capture_condition": "front",
+      "capture_status": "received_usable_pilot",
+      "planned_view_direction": null,
+      "writer": "writer01",
+      "phone": "LIO-AN00",
+      "paper_mm": null,
+      "writing_instrument": null,
+      "expected_line_count": 9,
+      "transcript_verified": true,
+      "transcript_draft": "charles-g01/transcript.draft.txt",
+      "copy_text": "charles-g01/copy_text.txt",
+      "qc_note": "整页基本入镜、文字可读；有横线和装订处卷曲，需按实际笔记本页面记录。",
+      "original_sha256": "d9d9c35cbf8affeff93a64d48d5754c5a1a01ec23127bc5c2173bd705e1fc654",
+      "writer_source": "user_report_three_distinct_writers",
+      "phone_source": "EXIF",
+      "observed_line_count": 9,
+      "paper_format_reported": "non_A4",
+      "paper_format_confirmation": "user_confirmed_non_A4",
+      "paper_size_note": "用户确认不是A4，实际宽高未知；不使用A4固定比例。",
+      "paper_format_source": "user_message_2026-11-22",
+      "qc_status": "usable_pilot",
+      "benchmark_group": "main_full_page",
+      "lines": [
+        "Morning light filled the quiet reading room.",
+        "I placed a notebook beside the open window.",
+        "The first page contained a short list of tasks.",
+        "We recorded 24 samples before the lunch",
+        "break. Each label matched one entry in the",
+        "notebook. A small change in angel altered the",
+        "page shape. I checked every line and kept",
+        "the original notes. The results were saved",
+        "for another careful review."
+      ],
+      "line_polygons": [
+        [
+          [
+            311.575,
+            659.275
+          ],
+          [
+            2443.375,
+            684.9250000000001
+          ],
+          [
+            2443.375,
+            796.075
+          ],
+          [
+            311.575,
+            781.825
+          ]
+        ],
+        [
+          [
+            311.575,
+            790.375
+          ],
+          [
+            2443.375,
+            818.875
+          ],
+          [
+            2443.375,
+            927.1750000000001
+          ],
+          [
+            311.575,
+            907.225
+          ]
+        ],
+        [
+          [
+            305.875,
+            921.475
+          ],
+          [
+            2451.925,
+            944.275
+          ],
+          [
+            2451.925,
+            1049.7250000000001
+          ],
+          [
+            305.875,
+            1029.775
+          ]
+        ],
+        [
+          [
+            308.725,
+            1049.7250000000001
+          ],
+          [
+            2346.475,
+            1066.825
+          ],
+          [
+            2346.475,
+            1172.275
+          ],
+          [
+            308.725,
+            1155.175
+          ]
+        ],
+        [
+          [
+            305.875,
+            1172.275
+          ],
+          [
+            2352.175,
+            1195.075
+          ],
+          [
+            2352.175,
+            1309.075
+          ],
+          [
+            305.875,
+            1286.275
+          ]
+        ],
+        [
+          [
+            303.02500000000003,
+            1303.375
+          ],
+          [
+            2426.275,
+            1320.4750000000001
+          ],
+          [
+            2426.275,
+            1431.625
+          ],
+          [
+            303.02500000000003,
+            1414.525
+          ]
+        ],
+        [
+          [
+            300.175,
+            1428.775
+          ],
+          [
+            2315.125,
+            1445.875
+          ],
+          [
+            2315.125,
+            1559.875
+          ],
+          [
+            300.175,
+            1542.775
+          ]
+        ],
+        [
+          [
+            300.175,
+            1557.025
+          ],
+          [
+            2298.025,
+            1574.125
+          ],
+          [
+            2298.025,
+            1685.275
+          ],
+          [
+            300.175,
+            1671.025
+          ]
+        ],
+        [
+          [
+            300.175,
+            1685.275
+          ],
+          [
+            1688.125,
+            1696.675
+          ],
+          [
+            1688.125,
+            1810.675
+          ],
+          [
+            300.175,
+            1796.425
+          ]
+        ]
+      ],
+      "corners": [
+        [
+          260.27500000000003,
+          163.375
+        ],
+        [
+          2560.225,
+          120.625
+        ],
+        [
+          2577.3250000000003,
+          3446.5750000000003
+        ],
+        [
+          231.775,
+          3495.025
+        ]
+      ],
+      "transcript": "charles-g01/transcript.verified.txt",
+      "annotation_coordinate_convention": "Original EXIF-oriented photo, pixel centers. Converted from independent manually reviewed 1280max-side annotations using inverse pixel-cell resize transform.",
+      "annotation_prepared_sha256": "b431f2debffa6c50165264a09be48ed671acc4f40bc77aa22226e91740d9958f",
+      "annotation_source_oriented_size": [
+        2736,
+        3648
+      ],
+      "annotation_prepared_size": [
+        960,
+        1280
+      ],
+      "corner_truth_kind": "manual_visible_page_corner_approximation",
+      "corner_uncertainty_prepared_px": 12
+    },
+    {
+      "sample_id": "charles-g01-tilt-medium",
+      "page_id": "charles-g01",
+      "split": "tuning",
+      "input": "charles-g01/retakes/tilt_medium_v2.jpg",
+      "kind": "real",
+      "planned_condition": "tilt_medium",
+      "capture_condition": "tilt_medium",
+      "capture_status": "received_usable_pilot",
+      "planned_view_direction": "右侧",
+      "writer": "writer01",
+      "phone": "LIO-AN00",
+      "paper_mm": null,
+      "writing_instrument": null,
+      "expected_line_count": 9,
+      "transcript_verified": true,
+      "transcript_draft": "charles-g01/transcript.draft.txt",
+      "copy_text": "charles-g01/copy_text.txt",
+      "qc_note": "四角完整、透视可见，文字可读；装订和纸边弯曲须记录，不是严格平面。",
+      "original_sha256": "f92fab76a798bdddec0f2dbb40d40d8113ad09710441d49bda86150ecde51430",
+      "writer_source": "user_report_three_distinct_writers",
+      "phone_source": "EXIF",
+      "observed_line_count": 9,
+      "paper_format_reported": "non_A4",
+      "paper_format_confirmation": "user_confirmed_non_A4",
+      "paper_size_note": "用户确认不是A4，实际宽高未知；不使用A4固定比例。",
+      "paper_format_source": "user_message_2026-11-22",
+      "superseded_input": "charles-g01/tilt_medium.jpg",
+      "superseded_sha256": "a5e7e1dca16a7ce5848c001826dd217f3724641c00f2358503eb11b57e60d375",
+      "qc_status": "usable_pilot",
+      "oriented_size": [
+        2736,
+        3648
+      ],
+      "benchmark_group": "main_full_page",
+      "lines": [
+        "Morning light filled the quiet reading room.",
+        "I placed a notebook beside the open window.",
+        "The first page contained a short list of tasks.",
+        "We recorded 24 samples before the lunch",
+        "break. Each label matched one entry in the",
+        "notebook. A small change in angel altered the",
+        "page shape. I checked every line and kept",
+        "the original notes. The results were saved",
+        "for another careful review."
+      ],
+      "line_polygons": [
+        [
+          [
+            590.875,
+            687.775
+          ],
+          [
+            2212.525,
+            696.325
+          ],
+          [
+            2212.525,
+            787.525
+          ],
+          [
+            590.875,
+            787.525
+          ]
+        ],
+        [
+          [
+            579.475,
+            776.125
+          ],
+          [
+            2226.775,
+            778.975
+          ],
+          [
+            2226.775,
+            861.625
+          ],
+          [
+            579.475,
+            853.075
+          ]
+        ],
+        [
+          [
+            565.225,
+            855.9250000000001
+          ],
+          [
+            2246.725,
+            858.775
+          ],
+          [
+            2246.725,
+            941.4250000000001
+          ],
+          [
+            565.225,
+            930.025
+          ]
+        ],
+        [
+          [
+            550.975,
+            935.725
+          ],
+          [
+            2175.475,
+            938.575
+          ],
+          [
+            2175.475,
+            1024.075
+          ],
+          [
+            550.975,
+            1009.825
+          ]
+        ],
+        [
+          [
+            536.725,
+            1009.825
+          ],
+          [
+            2184.025,
+            1015.525
+          ],
+          [
+            2184.025,
+            1106.7250000000001
+          ],
+          [
+            536.725,
+            1095.325
+          ]
+        ],
+        [
+          [
+            525.325,
+            1098.175
+          ],
+          [
+            2266.675,
+            1103.875
+          ],
+          [
+            2266.675,
+            1195.075
+          ],
+          [
+            525.325,
+            1172.275
+          ]
+        ],
+        [
+          [
+            513.9250000000001,
+            1180.825
+          ],
+          [
+            2181.175,
+            1192.2250000000001
+          ],
+          [
+            2181.175,
+            1274.875
+          ],
+          [
+            513.9250000000001,
+            1260.625
+          ]
+        ],
+        [
+          [
+            499.675,
+            1263.4750000000001
+          ],
+          [
+            2181.175,
+            1277.7250000000001
+          ],
+          [
+            2181.175,
+            1363.2250000000001
+          ],
+          [
+            499.675,
+            1346.125
+          ]
+        ],
+        [
+          [
+            488.27500000000003,
+            1368.925
+          ],
+          [
+            1656.775,
+            1380.325
+          ],
+          [
+            1656.775,
+            1451.575
+          ],
+          [
+            488.27500000000003,
+            1451.575
+          ]
+        ]
+      ],
+      "corners": [
+        [
+          582.325,
+          431.27500000000003
+        ],
+        [
+          2258.125,
+          320.125
+        ],
+        [
+          2642.875,
+          2964.925
+        ],
+        [
+          228.925,
+          2987.725
+        ]
+      ],
+      "transcript": "charles-g01/transcript.verified.txt",
+      "annotation_coordinate_convention": "Original EXIF-oriented photo, pixel centers. Converted from independent manually reviewed 1280max-side annotations using inverse pixel-cell resize transform.",
+      "annotation_prepared_sha256": "3f5ecfcc8d5b9558ac47bb0b4f38b9e2e9460546f07d0cf8e3781d6757c6b6bc",
+      "annotation_source_oriented_size": [
+        2736,
+        3648
+      ],
+      "annotation_prepared_size": [
+        960,
+        1280
+      ],
+      "corner_truth_kind": "manual_visible_page_corner_approximation",
+      "corner_uncertainty_prepared_px": 12
+    },
+    {
+      "sample_id": "charles-g01-tilt-strong",
+      "page_id": "charles-g01",
+      "split": "tuning",
+      "input": "charles-g01/retakes/tilt_strong_v2.jpg",
+      "kind": "real",
+      "planned_condition": "tilt_strong",
+      "capture_condition": "tilt_strong",
+      "capture_status": "received_usable_pilot",
+      "planned_view_direction": "右侧",
+      "writer": "writer01",
+      "phone": "LIO-AN00",
+      "paper_mm": null,
+      "writing_instrument": null,
+      "expected_line_count": 9,
+      "transcript_verified": true,
+      "transcript_draft": "charles-g01/transcript.draft.txt",
+      "copy_text": "charles-g01/copy_text.txt",
+      "qc_note": "整页已入镜，较强透视可见；纸张存在弯曲，角度未实测。",
+      "original_sha256": "35269aa8b47267e8b063fe0a1c752c607c3c8362f499382a382e361f0335a744",
+      "writer_source": "user_report_three_distinct_writers",
+      "phone_source": "EXIF",
+      "observed_line_count": 9,
+      "paper_format_reported": "non_A4",
+      "paper_format_confirmation": "user_confirmed_non_A4",
+      "paper_size_note": "用户确认不是A4，实际宽高未知；不使用A4固定比例。",
+      "paper_format_source": "user_message_2026-11-22",
+      "superseded_input": "charles-g01/tilt_strong.jpg",
+      "superseded_sha256": "cf14347619c3f0823cd994d89ec34c66e225be131b57775e2a8afee5647fead3",
+      "qc_status": "usable_pilot",
+      "oriented_size": [
+        2736,
+        3648
+      ],
+      "benchmark_group": "main_full_page",
+      "lines": [
+        "Morning light filled the quiet reading room.",
+        "I placed a notebook beside the open window.",
+        "The first page contained a short list of tasks.",
+        "We recorded 24 samples before the lunch",
+        "break. Each label matched one entry in the",
+        "notebook. A small change in angel altered the",
+        "page shape. I checked every line and kept",
+        "the original notes. The results were saved",
+        "for another careful review."
+      ],
+      "line_polygons": [
+        [
+          [
+            605.125,
+            810.325
+          ],
+          [
+            2084.275,
+            833.125
+          ],
+          [
+            2084.275,
+            895.825
+          ],
+          [
+            605.125,
+            875.875
+          ]
+        ],
+        [
+          [
+            590.875,
+            867.325
+          ],
+          [
+            2098.525,
+            898.6750000000001
+          ],
+          [
+            2098.525,
+            955.6750000000001
+          ],
+          [
+            590.875,
+            930.025
+          ]
+        ],
+        [
+          [
+            576.625,
+            924.325
+          ],
+          [
+            2127.025,
+            961.375
+          ],
+          [
+            2127.025,
+            1018.375
+          ],
+          [
+            576.625,
+            984.1750000000001
+          ]
+        ],
+        [
+          [
+            562.375,
+            995.575
+          ],
+          [
+            2064.3250000000003,
+            1026.925
+          ],
+          [
+            2064.3250000000003,
+            1083.925
+          ],
+          [
+            562.375,
+            1058.275
+          ]
+        ],
+        [
+          [
+            548.125,
+            1061.125
+          ],
+          [
+            2078.5750000000003,
+            1095.325
+          ],
+          [
+            2078.5750000000003,
+            1155.175
+          ],
+          [
+            548.125,
+            1123.825
+          ]
+        ],
+        [
+          [
+            536.725,
+            1120.9750000000001
+          ],
+          [
+            2161.225,
+            1160.875
+          ],
+          [
+            2161.225,
+            1223.575
+          ],
+          [
+            536.725,
+            1189.375
+          ]
+        ],
+        [
+          [
+            516.775,
+            1200.775
+          ],
+          [
+            2078.5750000000003,
+            1234.9750000000001
+          ],
+          [
+            2078.5750000000003,
+            1306.2250000000001
+          ],
+          [
+            516.775,
+            1269.175
+          ]
+        ],
+        [
+          [
+            502.52500000000003,
+            1272.025
+          ],
+          [
+            2087.125,
+            1297.675
+          ],
+          [
+            2087.125,
+            1363.2250000000001
+          ],
+          [
+            502.52500000000003,
+            1340.425
+          ]
+        ],
+        [
+          [
+            488.27500000000003,
+            1343.275
+          ],
+          [
+            1602.625,
+            1366.075
+          ],
+          [
+            1602.625,
+            1428.775
+          ],
+          [
+            488.27500000000003,
+            1414.525
+          ]
+        ]
+      ],
+      "corners": [
+        [
+          585.1750000000001,
+          633.625
+        ],
+        [
+          2101.375,
+          533.875
+        ],
+        [
+          2645.725,
+          2779.675
+        ],
+        [
+          166.225,
+          2811.025
+        ]
+      ],
+      "transcript": "charles-g01/transcript.verified.txt",
+      "annotation_coordinate_convention": "Original EXIF-oriented photo, pixel centers. Converted from independent manually reviewed 1280max-side annotations using inverse pixel-cell resize transform.",
+      "annotation_prepared_sha256": "bebf3a4533b5165419a8e69aed2b38dd820a4200f4e72cd1dd968af0c8d8ad4a",
+      "annotation_source_oriented_size": [
+        2736,
+        3648
+      ],
+      "annotation_prepared_size": [
+        960,
+        1280
+      ],
+      "corner_truth_kind": "manual_visible_page_corner_approximation",
+      "corner_uncertainty_prepared_px": 12
+    },
+    {
+      "sample_id": "charles-g02-clear",
+      "page_id": "charles-g02",
+      "split": "tuning",
+      "input": "charles-g02/clear.jpg",
+      "kind": "real",
+      "planned_condition": "clear",
+      "capture_condition": "clear",
+      "capture_status": "received_usable_pilot",
+      "planned_view_direction": null,
+      "writer": "writer02",
+      "phone": null,
+      "paper_mm": null,
+      "writing_instrument": null,
+      "expected_line_count": 8,
+      "transcript_verified": true,
+      "transcript_draft": "charles-g02/transcript.draft.txt",
+      "copy_text": "charles-g02/copy_text.txt",
+      "qc_note": "完整纸张和边界可见，文字能读；纸面略弯、文字集中于上部，可以用于试采。",
+      "original_sha256": "ba3e29ee461bc4d119036eae5d3e9b185da595834f2e4d86482b52488feafb3b",
+      "writer_source": "user_report_three_distinct_writers",
+      "phone_source": "unknown",
+      "observed_line_count": 8,
+      "paper_format_reported": "probably_A4",
+      "paper_format_confirmation": "unconfirmed",
+      "paper_size_note": "用户表示应该是A4，尚未确认或测量；实际宽高留空，不按已知A4比例处理。",
+      "paper_format_source": "user_message_2026-11-22",
+      "qc_status": "usable_pilot",
+      "benchmark_group": "main_full_page",
+      "lines": [
+        "After class, we walked through the public garden",
+        "A narrow path curved around the shallow pond.",
+        "Three wooden benches stood beside a maple tree.",
+        "The next bus expected to arrive at 4 pm.",
+        "I drew a simple map and marked the nearest gate.",
+        "My friend compared the map with a street sign",
+        "We returned before the clouds covered the sun.",
+        "The quiet walk gave us time to discuss our plans"
+      ],
+      "line_polygons": [
+        [
+          [
+            101.875,
+            231.025
+          ],
+          [
+            1588.675,
+            253.075
+          ],
+          [
+            1588.675,
+            353.875
+          ],
+          [
+            101.875,
+            338.125
+          ]
+        ],
+        [
+          [
+            105.02499999999999,
+            375.925
+          ],
+          [
+            1585.5249999999999,
+            404.275
+          ],
+          [
+            1585.5249999999999,
+            505.075
+          ],
+          [
+            105.02499999999999,
+            483.025
+          ]
+        ],
+        [
+          [
+            101.875,
+            508.22499999999997
+          ],
+          [
+            1598.125,
+            533.425
+          ],
+          [
+            1598.125,
+            634.225
+          ],
+          [
+            101.875,
+            612.175
+          ]
+        ],
+        [
+          [
+            114.475,
+            653.125
+          ],
+          [
+            1554.0249999999999,
+            678.3249999999999
+          ],
+          [
+            1554.0249999999999,
+            775.975
+          ],
+          [
+            114.475,
+            753.925
+          ]
+        ],
+        [
+          [
+            111.325,
+            801.175
+          ],
+          [
+            1824.925,
+            832.675
+          ],
+          [
+            1824.925,
+            936.625
+          ],
+          [
+            111.325,
+            908.275
+          ]
+        ],
+        [
+          [
+            117.625,
+            949.225
+          ],
+          [
+            1670.575,
+            983.875
+          ],
+          [
+            1670.575,
+            1084.675
+          ],
+          [
+            117.625,
+            1056.325
+          ]
+        ],
+        [
+          [
+            136.525,
+            1141.375
+          ],
+          [
+            1645.375,
+            1169.725
+          ],
+          [
+            1645.375,
+            1267.375
+          ],
+          [
+            136.525,
+            1242.175
+          ]
+        ],
+        [
+          [
+            145.975,
+            1295.725
+          ],
+          [
+            1705.225,
+            1320.925
+          ],
+          [
+            1705.225,
+            1421.725
+          ],
+          [
+            145.975,
+            1396.5249999999999
+          ]
+        ]
+      ],
+      "corners": [
+        [
+          45.175,
+          133.375
+        ],
+        [
+          2914.825,
+          227.875
+        ],
+        [
+          2842.375,
+          3847.225
+        ],
+        [
+          149.125,
+          3727.525
+        ]
+      ],
+      "transcript": "charles-g02/transcript.verified.txt",
+      "annotation_coordinate_convention": "Original EXIF-oriented photo, pixel centers. Converted from independent manually reviewed 1280max-side annotations using inverse pixel-cell resize transform.",
+      "annotation_prepared_sha256": "54892a79aba323e675936f56239f4e03d0dffb0be869f77503de5dfeaeec61ae",
+      "annotation_source_oriented_size": [
+        3024,
+        4032
+      ],
+      "annotation_prepared_size": [
+        960,
+        1280
+      ],
+      "corner_truth_kind": "manual_visible_page_corner_approximation",
+      "corner_uncertainty_prepared_px": 8
+    },
+    {
+      "sample_id": "charles-g02-front",
+      "page_id": "charles-g02",
+      "split": "tuning",
+      "input": "charles-g02/retakes/clear_v2.jpg",
+      "kind": "real",
+      "planned_condition": "front",
+      "capture_condition": "front",
+      "capture_status": "received_usable_pilot",
+      "planned_view_direction": null,
+      "writer": "writer02",
+      "phone": null,
+      "paper_mm": null,
+      "writing_instrument": null,
+      "expected_line_count": 8,
+      "transcript_verified": true,
+      "transcript_draft": "charles-g02/transcript.draft.txt",
+      "copy_text": "charles-g02/copy_text.txt",
+      "qc_note": "四角完整，可作为近正面控制；实际名为clear_v2，不因名称重拍。图像1279×1706，原画质版本待补传。",
+      "original_sha256": "9b4627b8f38079ee693f47aee170a9943282e8b92f4e89e7afc2f9ec0b759100",
+      "writer_source": "user_report_three_distinct_writers",
+      "phone_source": "unknown",
+      "observed_line_count": 8,
+      "paper_format_reported": "probably_A4",
+      "paper_format_confirmation": "unconfirmed",
+      "paper_size_note": "用户表示应该是A4，尚未确认或测量；实际宽高留空，不按已知A4比例处理。",
+      "paper_format_source": "user_message_2026-11-22",
+      "superseded_input": "charles-g02/front.jpg",
+      "superseded_sha256": "c4469fc2f6ac2e91cc8279dde30c1e64fb2f7ea96304932a209fc83e0dd74d38",
+      "qc_status": "usable_pilot",
+      "oriented_size": [
+        1279,
+        1706
+      ],
+      "benchmark_group": "main_full_page",
+      "resolution_note": "1279×1706, no EXIF; transfer/processing history unknown, original-quality version requested.",
+      "lines": [
+        "After class, we walked through the public garden",
+        "A narrow path curved around the shallow pond.",
+        "Three wooden benches stood beside a maple tree.",
+        "The next bus expected to arrive at 4 pm.",
+        "I drew a simple map and marked the nearest gate.",
+        "My friend compared the map with a street sign",
+        "We returned before the clouds covered the sun.",
+        "The quiet walk gave us time to discuss our plans"
+      ],
+      "line_polygons": [
+        [
+          [
+            73.4421875,
+            140.11171875
+          ],
+          [
+            675.6380208333334,
+            149.44140625
+          ],
+          [
+            675.6380208333334,
+            185.42734375
+          ],
+          [
+            73.4421875,
+            177.43046875
+          ]
+        ],
+        [
+          [
+            72.10989583333333,
+            194.75703124999998
+          ],
+          [
+            671.6411458333333,
+            204.08671875
+          ],
+          [
+            671.6411458333333,
+            242.73828125
+          ],
+          [
+            72.10989583333333,
+            233.40859375
+          ]
+        ],
+        [
+          [
+            72.10989583333333,
+            250.73515625
+          ],
+          [
+            675.6380208333334,
+            262.73046875
+          ],
+          [
+            675.6380208333334,
+            301.38203125
+          ],
+          [
+            72.10989583333333,
+            290.71953125
+          ]
+        ],
+        [
+          [
+            74.77447916666667,
+            309.37890625
+          ],
+          [
+            660.9828125,
+            317.37578125
+          ],
+          [
+            660.9828125,
+            358.69296875
+          ],
+          [
+            74.77447916666667,
+            349.36328125
+          ]
+        ],
+        [
+          [
+            74.77447916666667,
+            368.02265625
+          ],
+          [
+            771.5630208333333,
+            381.35078125
+          ],
+          [
+            771.5630208333333,
+            420.00234374999997
+          ],
+          [
+            74.77447916666667,
+            409.33984375
+          ]
+        ],
+        [
+          [
+            76.10677083333333,
+            430.66484375
+          ],
+          [
+            707.6130208333333,
+            445.32578125
+          ],
+          [
+            707.6130208333333,
+            483.97734375
+          ],
+          [
+            76.10677083333333,
+            471.98203125
+          ]
+        ],
+        [
+          [
+            85.4328125,
+            502.63671875
+          ],
+          [
+            703.6161458333333,
+            515.96484375
+          ],
+          [
+            703.6161458333333,
+            551.95078125
+          ],
+          [
+            85.4328125,
+            542.62109375
+          ]
+        ],
+        [
+          [
+            86.76510416666666,
+            567.94453125
+          ],
+          [
+            719.6036458333333,
+            582.60546875
+          ],
+          [
+            719.6036458333333,
+            621.25703125
+          ],
+          [
+            86.76510416666666,
+            606.59609375
+          ]
+        ]
+      ],
+      "corners": [
+        [
+          53.4578125,
+          106.79140625
+        ],
+        [
+          1207.2223958333334,
+          141.44453124999998
+        ],
+        [
+          1173.9151041666667,
+          1611.5367187499999
+        ],
+        [
+          84.10052083333333,
+          1548.89453125
+        ]
+      ],
+      "transcript": "charles-g02/transcript.verified.txt",
+      "annotation_coordinate_convention": "Original EXIF-oriented photo, pixel centers. Converted from independent manually reviewed 1280max-side annotations using inverse pixel-cell resize transform.",
+      "annotation_prepared_sha256": "2a3f540a6a8152d6af71dbc1417d3167efdcb60db72cb9affc3f1671358b6663",
+      "annotation_source_oriented_size": [
+        1279,
+        1706
+      ],
+      "annotation_prepared_size": [
+        960,
+        1280
+      ],
+      "corner_truth_kind": "manual_visible_page_corner_approximation",
+      "corner_uncertainty_prepared_px": 8
+    },
+    {
+      "sample_id": "charles-g02-tilt-medium",
+      "page_id": "charles-g02",
+      "split": "tuning",
+      "input": "charles-g02/retakes/tilt_medium_v2.jpg",
+      "kind": "real",
+      "planned_condition": "tilt_medium",
+      "capture_condition": "tilt_medium",
+      "capture_status": "received_usable_pilot",
+      "planned_view_direction": "纸张下方（靠近最后一行的一侧）",
+      "writer": "writer02",
+      "phone": null,
+      "paper_mm": null,
+      "writing_instrument": null,
+      "expected_line_count": 8,
+      "transcript_verified": true,
+      "transcript_draft": "charles-g02/transcript.draft.txt",
+      "copy_text": "charles-g02/copy_text.txt",
+      "qc_note": "四角可见，右下余量很小，作为边缘余量较小的先导样本保留；1279×1706，原画质版本待补传。",
+      "original_sha256": "a5ee3748c347823e0795fb86baaa943a73b388bcbbc16d8ac47eeeca6cb423f6",
+      "writer_source": "user_report_three_distinct_writers",
+      "phone_source": "unknown",
+      "observed_line_count": 8,
+      "paper_format_reported": "probably_A4",
+      "paper_format_confirmation": "unconfirmed",
+      "paper_size_note": "用户表示应该是A4，尚未确认或测量；实际宽高留空，不按已知A4比例处理。",
+      "paper_format_source": "user_message_2026-11-22",
+      "superseded_input": "charles-g02/title_medium.jpg",
+      "superseded_sha256": "934d4205a9617b2f620b95f149dd3717928d75e38528d14b99b8c11f7582ffde",
+      "qc_status": "usable_pilot",
+      "oriented_size": [
+        1279,
+        1706
+      ],
+      "benchmark_group": "main_full_page",
+      "resolution_note": "1279×1706, no EXIF; transfer/processing history unknown, original-quality version requested.",
+      "lines": [
+        "After class, we walked through the public garden",
+        "A narrow path curved around the shallow pond.",
+        "Three wooden benches stood beside a maple tree.",
+        "The next bus expected to arrive at 4 pm.",
+        "I drew a simple map and marked the nearest gate.",
+        "My friend compared the map with a street sign",
+        "We returned before the clouds covered the sun.",
+        "The quiet walk gave us time to discuss our plans"
+      ],
+      "line_polygons": [
+        [
+          [
+            257.2984375,
+            475.98046875
+          ],
+          [
+            656.9859375,
+            481.31171875
+          ],
+          [
+            656.9859375,
+            506.63515624999997
+          ],
+          [
+            257.2984375,
+            503.96953125
+          ]
+        ],
+        [
+          [
+            251.96927083333333,
+            506.63515624999997
+          ],
+          [
+            658.3182291666667,
+            511.96640625
+          ],
+          [
+            658.3182291666667,
+            538.62265625
+          ],
+          [
+            251.96927083333333,
+            535.95703125
+          ]
+        ],
+        [
+          [
+            246.64010416666667,
+            535.95703125
+          ],
+          [
+            660.9828125,
+            541.28828125
+          ],
+          [
+            660.9828125,
+            569.27734375
+          ],
+          [
+            246.64010416666667,
+            565.27890625
+          ]
+        ],
+        [
+          [
+            241.3109375,
+            566.61171875
+          ],
+          [
+            652.9890625,
+            573.27578125
+          ],
+          [
+            652.9890625,
+            601.26484375
+          ],
+          [
+            241.3109375,
+            595.93359375
+          ]
+        ],
+        [
+          [
+            234.64947916666665,
+            598.59921875
+          ],
+          [
+            730.2619791666666,
+            606.59609375
+          ],
+          [
+            730.2619791666666,
+            635.91796875
+          ],
+          [
+            234.64947916666665,
+            629.25390625
+          ]
+        ],
+        [
+          [
+            226.65572916666667,
+            634.58515625
+          ],
+          [
+            687.6286458333333,
+            639.91640625
+          ],
+          [
+            687.6286458333333,
+            671.90390625
+          ],
+          [
+            226.65572916666667,
+            665.23984375
+          ]
+        ],
+        [
+          [
+            219.99427083333333,
+            674.56953125
+          ],
+          [
+            687.6286458333333,
+            674.56953125
+          ],
+          [
+            687.6286458333333,
+            706.55703125
+          ],
+          [
+            219.99427083333333,
+            707.88984375
+          ]
+        ],
+        [
+          [
+            213.3328125,
+            714.55390625
+          ],
+          [
+            703.6161458333333,
+            709.22265625
+          ],
+          [
+            703.6161458333333,
+            746.54140625
+          ],
+          [
+            213.3328125,
+            746.54140625
+          ]
+        ]
+      ],
+      "corners": [
+        [
+          250.63697916666666,
+          462.65234375
+        ],
+        [
+          1014.0401041666667,
+          467.98359375
+        ],
+        [
+          1264.5109375,
+          1618.2007812499999
+        ],
+        [
+          30.808854166666666,
+          1610.20390625
+        ]
+      ],
+      "transcript": "charles-g02/transcript.verified.txt",
+      "annotation_coordinate_convention": "Original EXIF-oriented photo, pixel centers. Converted from independent manually reviewed 1280max-side annotations using inverse pixel-cell resize transform.",
+      "annotation_prepared_sha256": "46845ec53fdedfe3ab864728b408e74ed49bf9234c580c866cdc9577e51460cc",
+      "annotation_source_oriented_size": [
+        1279,
+        1706
+      ],
+      "annotation_prepared_size": [
+        960,
+        1280
+      ],
+      "corner_truth_kind": "manual_visible_page_corner_approximation",
+      "corner_uncertainty_prepared_px": 8
+    },
+    {
+      "sample_id": "charles-g03-clear",
+      "page_id": "charles-g03",
+      "split": "test",
+      "input": "charles-g03/clear.JPG",
+      "kind": "real",
+      "planned_condition": "clear",
+      "capture_condition": "clear",
+      "capture_status": "received_usable_pilot",
+      "planned_view_direction": null,
+      "writer": "writer03",
+      "phone": "iPhone 16 Pro",
+      "paper_mm": null,
+      "writing_instrument": null,
+      "expected_line_count": 8,
+      "transcript_verified": true,
+      "transcript_draft": "charles-g03/transcript.draft.txt",
+      "copy_text": "charles-g03/copy_text.txt",
+      "qc_note": "完整纸张和文字可见；横线、打孔和花纹背景需保留为真实条件；第5、6行有涂改。",
+      "original_sha256": "86d1af308ef8277d3fb95d584ebaa1457c975bee9b989700e81339a2c26cca3d",
+      "writer_source": "user_report_three_distinct_writers",
+      "phone_source": "EXIF",
+      "observed_line_count": 8,
+      "paper_format_reported": "probably_A4",
+      "paper_format_confirmation": "unconfirmed",
+      "paper_size_note": "用户表示应该是A4，尚未确认或测量；实际宽高留空，不按已知A4比例处理。",
+      "paper_format_source": "user_message_2026-11-22",
+      "qc_status": "usable_pilot",
+      "benchmark_group": "main_full_page",
+      "lines": [
+        "On Friday, our group prepared a small display.",
+        "We arranged the cards in two straight rows.",
+        "One student checked the names on every card.",
+        "Another counted 18 tickets near the entrance.",
+        "A visitor asked how the experiment would work.",
+        "We explained the steps without changing the setup.",
+        "The final photograph showed the complete table.",
+        "We left a clear record for the following team."
+      ],
+      "line_polygons": [
+        [
+          [
+            460.97499999999997,
+            404.275
+          ],
+          [
+            2026.5249999999999,
+            460.97499999999997
+          ],
+          [
+            2026.5249999999999,
+            593.275
+          ],
+          [
+            460.97499999999997,
+            546.025
+          ]
+        ],
+        [
+          [
+            460.97499999999997,
+            546.025
+          ],
+          [
+            1957.225,
+            580.675
+          ],
+          [
+            1957.225,
+            700.375
+          ],
+          [
+            460.97499999999997,
+            659.425
+          ]
+        ],
+        [
+          [
+            464.125,
+            672.025
+          ],
+          [
+            2073.775,
+            709.8249999999999
+          ],
+          [
+            2073.775,
+            823.225
+          ],
+          [
+            464.125,
+            766.525
+          ]
+        ],
+        [
+          [
+            470.425,
+            804.3249999999999
+          ],
+          [
+            2086.375,
+            838.975
+          ],
+          [
+            2086.375,
+            924.025
+          ],
+          [
+            470.425,
+            898.8249999999999
+          ]
+        ],
+        [
+          [
+            473.575,
+            936.625
+          ],
+          [
+            2196.625,
+            961.8249999999999
+          ],
+          [
+            2196.625,
+            1062.625
+          ],
+          [
+            473.575,
+            1037.425
+          ]
+        ],
+        [
+          [
+            470.425,
+            1068.925
+          ],
+          [
+            2310.025,
+            1090.975
+          ],
+          [
+            2310.025,
+            1207.5249999999999
+          ],
+          [
+            470.425,
+            1176.0249999999999
+          ]
+        ],
+        [
+          [
+            495.625,
+            1198.075
+          ],
+          [
+            2155.6749999999997,
+            1213.825
+          ],
+          [
+            2155.6749999999997,
+            1314.625
+          ],
+          [
+            495.625,
+            1302.0249999999999
+          ]
+        ],
+        [
+          [
+            483.025,
+            1317.7749999999999
+          ],
+          [
+            2092.6749999999997,
+            1333.5249999999999
+          ],
+          [
+            2092.6749999999997,
+            1456.375
+          ],
+          [
+            483.025,
+            1424.875
+          ]
+        ]
+      ],
+      "corners": [
+        [
+          199.525,
+          158.575
+        ],
+        [
+          2735.275,
+          278.275
+        ],
+        [
+          2757.325,
+          3781.075
+        ],
+        [
+          256.22499999999997,
+          3781.075
+        ]
+      ],
+      "transcript": "charles-g03/transcript.verified.txt",
+      "annotation_coordinate_convention": "Original EXIF-oriented photo, pixel centers. Converted from independent manually reviewed 1280max-side annotations using inverse pixel-cell resize transform.",
+      "annotation_prepared_sha256": "25d8e2d2d313b78b6a26cae5be040748c6862d7b2c5aab7cd3ff6007b99037b2",
+      "annotation_source_oriented_size": [
+        3024,
+        4032
+      ],
+      "annotation_prepared_size": [
+        960,
+        1280
+      ],
+      "corner_truth_kind": "manual_visible_page_corner_approximation",
+      "corner_uncertainty_prepared_px": 8,
+      "transcription_convention": "Final legible words; visibly cancelled illegible fragments on lines5/6 excluded as non-text, while all ink remains in source pixels and polygons."
+    },
+    {
+      "sample_id": "charles-g03-front",
+      "page_id": "charles-g03",
+      "split": "test",
+      "input": "charles-g03/front.JPG",
+      "kind": "real",
+      "planned_condition": "front",
+      "capture_condition": "front",
+      "capture_status": "received_usable_pilot",
+      "planned_view_direction": null,
+      "writer": "writer03",
+      "phone": "iPhone 16 Pro",
+      "paper_mm": null,
+      "writing_instrument": null,
+      "expected_line_count": 8,
+      "transcript_verified": true,
+      "transcript_draft": "charles-g03/transcript.draft.txt",
+      "copy_text": "charles-g03/copy_text.txt",
+      "qc_note": "完整页基本可见，文字可读；与清晰参考是不同文件。",
+      "original_sha256": "bfe8205f0ab8062d2a9254b744c1de549384cd13fa23a2b07130f3521e3ee5b0",
+      "writer_source": "user_report_three_distinct_writers",
+      "phone_source": "EXIF",
+      "observed_line_count": 8,
+      "paper_format_reported": "probably_A4",
+      "paper_format_confirmation": "unconfirmed",
+      "paper_size_note": "用户表示应该是A4，尚未确认或测量；实际宽高留空，不按已知A4比例处理。",
+      "paper_format_source": "user_message_2026-11-22",
+      "qc_status": "usable_pilot",
+      "benchmark_group": "main_full_page",
+      "lines": [
+        "On Friday, our group prepared a small display.",
+        "We arranged the cards in two straight rows.",
+        "One student checked the names on every card.",
+        "Another counted 18 tickets near the entrance.",
+        "A visitor asked how the experiment would work.",
+        "We explained the steps without changing the setup.",
+        "The final photograph showed the complete table.",
+        "We left a clear record for the following team."
+      ],
+      "line_polygons": [
+        [
+          [
+            460.97499999999997,
+            473.575
+          ],
+          [
+            2076.9249999999997,
+            549.175
+          ],
+          [
+            2076.9249999999997,
+            675.175
+          ],
+          [
+            460.97499999999997,
+            612.175
+          ]
+        ],
+        [
+          [
+            464.125,
+            634.225
+          ],
+          [
+            2020.225,
+            684.625
+          ],
+          [
+            2020.225,
+            791.725
+          ],
+          [
+            464.125,
+            753.925
+          ]
+        ],
+        [
+          [
+            467.275,
+            769.675
+          ],
+          [
+            2136.775,
+            810.625
+          ],
+          [
+            2136.775,
+            927.175
+          ],
+          [
+            467.275,
+            873.625
+          ]
+        ],
+        [
+          [
+            470.425,
+            892.525
+          ],
+          [
+            2136.775,
+            949.225
+          ],
+          [
+            2136.775,
+            1037.425
+          ],
+          [
+            470.425,
+            996.475
+          ]
+        ],
+        [
+          [
+            470.425,
+            1034.2749999999999
+          ],
+          [
+            2250.1749999999997,
+            1068.925
+          ],
+          [
+            2250.1749999999997,
+            1185.475
+          ],
+          [
+            470.425,
+            1131.925
+          ]
+        ],
+        [
+          [
+            470.425,
+            1166.575
+          ],
+          [
+            2357.275,
+            1207.5249999999999
+          ],
+          [
+            2357.275,
+            1330.375
+          ],
+          [
+            470.425,
+            1286.2749999999999
+          ]
+        ],
+        [
+          [
+            486.175,
+            1305.175
+          ],
+          [
+            2218.6749999999997,
+            1336.675
+          ],
+          [
+            2218.6749999999997,
+            1440.625
+          ],
+          [
+            486.175,
+            1424.875
+          ]
+        ],
+        [
+          [
+            483.025,
+            1453.225
+          ],
+          [
+            2130.475,
+            1472.125
+          ],
+          [
+            2130.475,
+            1585.5249999999999
+          ],
+          [
+            483.025,
+            1560.325
+          ]
+        ]
+      ],
+      "corners": [
+        [
+          186.92499999999998,
+          234.17499999999998
+        ],
+        [
+          2829.775,
+          363.325
+        ],
+        [
+          2817.1749999999997,
+          4014.1749999999997
+        ],
+        [
+          227.875,
+          3995.275
+        ]
+      ],
+      "transcript": "charles-g03/transcript.verified.txt",
+      "annotation_coordinate_convention": "Original EXIF-oriented photo, pixel centers. Converted from independent manually reviewed 1280max-side annotations using inverse pixel-cell resize transform.",
+      "annotation_prepared_sha256": "6730c4d3741ae487fb1072028a9f36e92674b858bd384a800c8d9c70ea46139a",
+      "annotation_source_oriented_size": [
+        3024,
+        4032
+      ],
+      "annotation_prepared_size": [
+        960,
+        1280
+      ],
+      "corner_truth_kind": "manual_visible_page_corner_approximation",
+      "corner_uncertainty_prepared_px": 8,
+      "transcription_convention": "Final legible words; visibly cancelled illegible fragments on lines5/6 excluded as non-text, while all ink remains in source pixels and polygons."
+    },
+    {
+      "sample_id": "charles-g03-tilt-medium",
+      "page_id": "charles-g03",
+      "split": "test",
+      "input": "charles-g03/tilt_medium.JPG",
+      "kind": "real",
+      "planned_condition": "tilt_medium",
+      "capture_condition": "tilt_medium",
+      "capture_status": "received_usable_pilot",
+      "planned_view_direction": "左侧",
+      "writer": "writer03",
+      "phone": "iPhone 16 Pro",
+      "paper_mm": null,
+      "writing_instrument": null,
+      "expected_line_count": 8,
+      "transcript_verified": true,
+      "transcript_draft": "charles-g03/transcript.draft.txt",
+      "copy_text": "charles-g03/copy_text.txt",
+      "qc_note": "四角基本完整，透视及文字可见；可作中等透视试采。",
+      "original_sha256": "ad6fb91be2c1f88ced7ed6b6c0367210ca2e523d33c946a087238d317b5d0e3d",
+      "writer_source": "user_report_three_distinct_writers",
+      "phone_source": "EXIF",
+      "observed_line_count": 8,
+      "paper_format_reported": "probably_A4",
+      "paper_format_confirmation": "unconfirmed",
+      "paper_size_note": "用户表示应该是A4，尚未确认或测量；实际宽高留空，不按已知A4比例处理。",
+      "paper_format_source": "user_message_2026-11-22",
+      "qc_status": "usable_pilot",
+      "benchmark_group": "main_full_page",
+      "lines": [
+        "On Friday, our group prepared a small display.",
+        "We arranged the cards in two straight rows.",
+        "One student checked the names on every card.",
+        "Another counted 18 tickets near the entrance.",
+        "A visitor asked how the experiment would work.",
+        "We explained the steps without changing the setup.",
+        "The final photograph showed the complete table.",
+        "We left a clear record for the following team."
+      ],
+      "line_polygons": [
+        [
+          [
+            624.775,
+            438.925
+          ],
+          [
+            1916.2749999999999,
+            498.775
+          ],
+          [
+            1916.2749999999999,
+            612.175
+          ],
+          [
+            624.775,
+            549.175
+          ]
+        ],
+        [
+          [
+            612.175,
+            536.5749999999999
+          ],
+          [
+            1906.825,
+            577.525
+          ],
+          [
+            1906.825,
+            681.475
+          ],
+          [
+            612.175,
+            646.8249999999999
+          ]
+        ],
+        [
+          [
+            596.425,
+            640.525
+          ],
+          [
+            2061.1749999999997,
+            675.175
+          ],
+          [
+            2061.1749999999997,
+            779.125
+          ],
+          [
+            596.425,
+            738.175
+          ]
+        ],
+        [
+          [
+            590.125,
+            741.3249999999999
+          ],
+          [
+            1966.675,
+            769.675
+          ],
+          [
+            1966.675,
+            864.175
+          ],
+          [
+            590.125,
+            835.8249999999999
+          ]
+        ],
+        [
+          [
+            583.8249999999999,
+            851.5749999999999
+          ],
+          [
+            2086.375,
+            873.625
+          ],
+          [
+            2086.375,
+            964.975
+          ],
+          [
+            583.8249999999999,
+            946.0749999999999
+          ]
+        ],
+        [
+          [
+            577.525,
+            955.525
+          ],
+          [
+            2187.1749999999997,
+            961.8249999999999
+          ],
+          [
+            2187.1749999999997,
+            1059.475
+          ],
+          [
+            577.525,
+            1043.725
+          ]
+        ],
+        [
+          [
+            586.975,
+            1046.875
+          ],
+          [
+            2061.1749999999997,
+            1046.875
+          ],
+          [
+            2061.1749999999997,
+            1157.125
+          ],
+          [
+            586.975,
+            1144.5249999999999
+          ]
+        ],
+        [
+          [
+            577.525,
+            1153.975
+          ],
+          [
+            1991.875,
+            1141.375
+          ],
+          [
+            1991.875,
+            1254.7749999999999
+          ],
+          [
+            577.525,
+            1242.175
+          ]
+        ]
+      ],
+      "corners": [
+        [
+          438.925,
+          262.525
+        ],
+        [
+          2473.825,
+          391.675
+        ],
+        [
+          2914.825,
+          3592.075
+        ],
+        [
+          73.52499999999999,
+          3595.225
+        ]
+      ],
+      "transcript": "charles-g03/transcript.verified.txt",
+      "annotation_coordinate_convention": "Original EXIF-oriented photo, pixel centers. Converted from independent manually reviewed 1280max-side annotations using inverse pixel-cell resize transform.",
+      "annotation_prepared_sha256": "c6a3c0fa81ef8adfc718aa5eece16bfe9c20cba431654555cf820321e9ada48e",
+      "annotation_source_oriented_size": [
+        3024,
+        4032
+      ],
+      "annotation_prepared_size": [
+        960,
+        1280
+      ],
+      "corner_truth_kind": "manual_visible_page_corner_approximation",
+      "corner_uncertainty_prepared_px": 8,
+      "transcription_convention": "Final legible words; visibly cancelled illegible fragments on lines5/6 excluded as non-text, while all ink remains in source pixels and polygons."
+    },
+    {
+      "sample_id": "charles-g03-tilt-strong",
+      "page_id": "charles-g03",
+      "split": "test",
+      "input": "charles-g03/retakes/tilt_strong_v2.JPG",
+      "kind": "real",
+      "planned_condition": "tilt_strong",
+      "capture_condition": "tilt_strong",
+      "capture_status": "received_usable_pilot",
+      "planned_view_direction": "左侧",
+      "writer": "writer03",
+      "phone": "iPhone 16 Pro",
+      "paper_mm": null,
+      "writing_instrument": null,
+      "expected_line_count": 8,
+      "transcript_verified": true,
+      "transcript_draft": "charles-g03/transcript.draft.txt",
+      "copy_text": "charles-g03/copy_text.txt",
+      "qc_note": "四角、整页与文字完整，强透视可见，可以进入先导主样本；保留test，仅做采集质量检查，未跑算法。",
+      "original_sha256": "c18cc1e015924818214440c788227ea0b61772dcd55f847c80ffda06c1b3b9d4",
+      "writer_source": "user_report_three_distinct_writers",
+      "phone_source": "EXIF",
+      "observed_line_count": 8,
+      "paper_format_reported": "probably_A4",
+      "paper_format_confirmation": "unconfirmed",
+      "paper_size_note": "用户表示应该是A4，尚未确认或测量；实际宽高留空，不按已知A4比例处理。",
+      "paper_format_source": "user_message_2026-11-22",
+      "superseded_input": "charles-g03/tilt_strong.JPG",
+      "superseded_sha256": "b1a9abcebcd8cb599f1504c388eb63ab30bf2e1e49cbfc6cf58300fc5299c624",
+      "qc_status": "usable_pilot",
+      "oriented_size": [
+        3024,
+        4032
+      ],
+      "benchmark_group": "main_full_page",
+      "lines": [
+        "On Friday, our group prepared a small display.",
+        "We arranged the cards in two straight rows.",
+        "One student checked the names on every card.",
+        "Another counted 18 tickets near the entrance.",
+        "A visitor asked how the experiment would work.",
+        "We explained the steps without changing the setup.",
+        "The final photograph showed the complete table.",
+        "We left a clear record for the following team."
+      ],
+      "line_polygons": [
+        [
+          [
+            961.8249999999999,
+            1491.0249999999999
+          ],
+          [
+            1812.325,
+            1513.075
+          ],
+          [
+            1812.325,
+            1579.225
+          ],
+          [
+            961.8249999999999,
+            1541.425
+          ]
+        ],
+        [
+          [
+            936.625,
+            1522.5249999999999
+          ],
+          [
+            1831.225,
+            1544.575
+          ],
+          [
+            1831.225,
+            1601.2749999999999
+          ],
+          [
+            936.625,
+            1582.375
+          ]
+        ],
+        [
+          [
+            924.025,
+            1563.475
+          ],
+          [
+            1906.825,
+            1582.375
+          ],
+          [
+            1906.825,
+            1645.375
+          ],
+          [
+            924.025,
+            1626.475
+          ]
+        ],
+        [
+          [
+            914.5749999999999,
+            1607.575
+          ],
+          [
+            1916.2749999999999,
+            1617.0249999999999
+          ],
+          [
+            1916.2749999999999,
+            1680.0249999999999
+          ],
+          [
+            914.5749999999999,
+            1673.725
+          ]
+        ],
+        [
+          [
+            905.125,
+            1645.375
+          ],
+          [
+            2004.475,
+            1648.5249999999999
+          ],
+          [
+            2004.475,
+            1717.825
+          ],
+          [
+            905.125,
+            1717.825
+          ]
+        ],
+        [
+          [
+            892.525,
+            1689.475
+          ],
+          [
+            2067.475,
+            1692.625
+          ],
+          [
+            2067.475,
+            1768.225
+          ],
+          [
+            892.525,
+            1758.7749999999999
+          ]
+        ],
+        [
+          [
+            876.775,
+            1733.575
+          ],
+          [
+            1972.975,
+            1730.425
+          ],
+          [
+            1972.975,
+            1812.325
+          ],
+          [
+            876.775,
+            1809.175
+          ]
+        ],
+        [
+          [
+            857.875,
+            1774.5249999999999
+          ],
+          [
+            1935.175,
+            1768.225
+          ],
+          [
+            1935.175,
+            1850.125
+          ],
+          [
+            857.875,
+            1850.125
+          ]
+        ]
+      ],
+      "corners": [
+        [
+          870.475,
+          1428.0249999999999
+        ],
+        [
+          2180.875,
+          1487.875
+        ],
+        [
+          2914.825,
+          3179.4249999999997
+        ],
+        [
+          133.375,
+          3214.075
+        ]
+      ],
+      "transcript": "charles-g03/transcript.verified.txt",
+      "annotation_coordinate_convention": "Original EXIF-oriented photo, pixel centers. Converted from independent manually reviewed 1280max-side annotations using inverse pixel-cell resize transform.",
+      "annotation_prepared_sha256": "36c689411ea3b4052fa04771e0dadef1bd1616b9a63c5c04edb23ae3c1c9db23",
+      "annotation_source_oriented_size": [
+        3024,
+        4032
+      ],
+      "annotation_prepared_size": [
+        960,
+        1280
+      ],
+      "corner_truth_kind": "manual_visible_page_corner_approximation",
+      "corner_uncertainty_prepared_px": 8,
+      "transcription_convention": "Final legible words; visibly cancelled illegible fragments on lines5/6 excluded as non-text, while all ink remains in source pixels and polygons."
+    }
+  ],
+  "device_note": "User unsure about devices; g01 Huawei LIO-AN00 and g03 iPhone 16 Pro from EXIF; g02 unknown.",
+  "review_date": "2026-11-23",
+  "received_total_photos": 22,
+  "main_full_page_count": 11,
+  "challenge_count": 4,
+  "physical_paper_note": "All actual paper dimensions remain unknown. g01 confirmed non-A4; g02/g03 only reported probably A4. Do not impose an A4 aspect ratio.",
+  "selection_protocol": "Manual framing/readability review only, before detector/OCR results. All page splits retained. g03 inference not run.",
+  "capture_status": "closed_for_pilot",
+  "capture_decision_note": "2026-11-23：用户决定不再补拍g02强透视；11张整页主样本和4张挑战图的质量划分不变。g02缺少完整强透视对照，转录及行框仍待审核。",
+  "annotation_note": "11 full-page inputs have verified physical-line text, manual approximate corners and fixed line quadrilaterals. Four challenges remain without verified line crops; source photos unchanged."
+}

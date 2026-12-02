@@ -1,0 +1,81 @@
+{
+  "created_utc": "2026-12-01T05:45:40.452701+00:00",
+  "entries": [
+    {
+      "candidate": "v1",
+      "diagnostic": "domain-v1-checks.json",
+      "source_snapshot": "paper-domain-v1.py",
+      "result": "Four clear cases accepted; soft multiscale disagreement, deep weak fabric groups/union boundary fail. Closing-based weak foreground rejected.",
+      "diagnostic_sha256": "135b7e818facda01a9f913f830a501953b5c6993ca8df48f3207aa2b01eb7e84",
+      "source_sha256": "a75c4a4bf301dddc9083bde222b3f6ba44d0a0b0658fc34fef39e470cd0f11a4"
+    },
+    {
+      "candidate": "v2",
+      "diagnostic": "domain-v2-checks.json",
+      "source_snapshot": "paper-domain-v2.py",
+      "result": "Coarse5/10sigma does not repair soft, crops deep edge glyph; global weak font scale gate rejected in favor of mixed-size safety.",
+      "diagnostic_sha256": "2ee44e5a4717a3cc9536d8052934545bb80430c3fb547afa477556208b65c70a",
+      "source_sha256": "39f80a702f7dc54a888591c1b10fb35d8e907285ecb7c8c94cf2be7dff1f75ea"
+    },
+    {
+      "candidate": "v3",
+      "diagnostic": "domain-v3-checks.json",
+      "source_snapshot": "paper-domain-v3.py",
+      "result": "Median .04/.02 weak texture link exclusion improves deep but conservative exterior chains cause several clear abstentions.",
+      "diagnostic_sha256": "ede71e79c67d87c3e5ad1ea3a1a106ab58ac3cfac781f4f5a253af8fcb2a5dca",
+      "source_sha256": "b0bc6f14cbf838e1155acb980310264f364cc949c1583ae3a988bf550efe05fb"
+    },
+    {
+      "candidate": "v4",
+      "diagnostic": "domain-v4-checks.json",
+      "source_snapshot": null,
+      "result": "Independent local row concentration separates many mat fragments; near-boundary compact components still need complete support propagation.",
+      "diagnostic_sha256": "4f108c5d0ec69f8f0ed67b082c7ef0b4733ac432e9c2e51a587fa8408f8dfa45"
+    },
+    {
+      "candidate": "v5",
+      "diagnostic": "domain-v5-checks.json",
+      "source_snapshot": null,
+      "result": "Immutable padded-component protection accepts6/7domains; soft retained as disagreement.",
+      "diagnostic_sha256": "d4364fdf6d40623fc2b986c166f65a88ffddebf832bb7ca27ed99c03b33388e1"
+    },
+    {
+      "candidate": "fixed_dual_seed_v6",
+      "diagnostic": "domain-v6-checks.json",
+      "source_snapshot": null,
+      "result": "Fixed center+upper-quarter seed only changes softIoU .557->.571 without acceptance, so reverted.",
+      "diagnostic_sha256": "81c49812d84c08b9785b2c7569f1ec91f727b478417f8cb6aa93bdabc137a39c"
+    },
+    {
+      "candidate": "pre_ruling_safety",
+      "diagnostic": "final-image-checks/checks.json",
+      "source_snapshot": "paper-domain-pre-ruling-repair.py",
+      "result": "10 actual extractions reviewed. Synthetic peer review proves .025 ruling can connect a .055 true weak row to frame; external-frame veto unsafe.",
+      "diagnostic_sha256": "5338aa878049fb4500e91e486ff19a68712a0016fbab0aea5df2b6bfe987c7b0",
+      "source_sha256": "b27c078010b1376c345ae6e1d592803bf9cc1e961b5f5169808575c1574ed53c"
+    },
+    {
+      "candidate": "ruling_safety_repair_v7",
+      "diagnostic": "domain-v7-safety-checks.json",
+      "source_snapshot": "paper-domain-after-ruling-safety.py",
+      "result": "Remove external-connected weak rejection;40targettests pass. Six of7domain acceptances remain; all outputs still require final fresh study extraction.",
+      "diagnostic_sha256": "5c257c86013d01931260b5c717af16b0e20417bfcd09900da8bdac130460777e",
+      "source_sha256": "e2cc279648bf7ca9eae923391c2b43f4b99262a8d7ac47af1789b72d2dc0fc5a"
+    }
+  ],
+  "all_interim_full_source_snapshots_preserved": false,
+  "snapshot_limitation": "v4/v5 and dual-seed temporary source states were not copied in full. Saved settings and diagnostics remain; do not claim every failed policy is exactly replayable.",
+  "no_new_OCR_or_policy_selection_from_OCR": true,
+  "safety_findings": [
+    {
+      "issue": "weak raster prefix preserved by whitening but deleted by gutter",
+      "proof": "cross-review/weak-gutter-probe.json",
+      "fixed": "Protected component bboxes join existing gutter veto; cross-review/fixed proof passes."
+    },
+    {
+      "issue": "weak .055 row omitted after .025 rule connects to frame",
+      "proof": "cross-review/weak-ruling-coverage-probe.json",
+      "fixed": "Removedweakexternalconnectivityveto; new with/without ruling regression."
+    }
+  ]
+}

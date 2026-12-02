@@ -1,0 +1,602 @@
+{
+  "review": "independent_fixed_V7_crosspage_pre_OCR_protocol_and_GT_review",
+  "created_utc": "2026-11-30T06:24:04.905213+00:00",
+  "status": "protocol_pass_with_known_algorithm_failure_preserved_for_scoring",
+  "scope": "Preparation/source/selection/Geometry-H provenance and p08/p09 full-original GT review. No OCR run, no algorithm/data/transcript change. This review wrote only this JSON.",
+  "reviewed_files": {
+    "work/geometry-crosspage-v7/prepare_inputs.py": "a06e2e99cb02e2635737f2b88e9fc67f1694b4fa2b3b41d73c137b1c45f64695",
+    "work/geometry-crosspage-v7/fetch_existing_data.py": "bcb0f13ecae5a6d49f0d02206184743bda08750fc261d1775a889073ce628f8f",
+    "outputs/geometry-crosspage-v7-20261129/protocol.json": "6f5c8bdb185b5c3071f9fe2b7133b81873025a6c5ee338fa337faf952b7d7e63",
+    "outputs/geometry-crosspage-v7-20261129/manifest.json": "d88ac259ca44080b8c3d024608ee69abf5d7b219bfd2d62e42c81f23ec86279c",
+    "outputs/geometry-crosspage-v7-20261129/preprocessing-freeze.json": "cdedd8af9c59bbe00c86df2dd428b95b4dccbb868a944dca9c1ee468b2ba0bb9",
+    "outputs/geometry-crosspage-v7-20261129/source-acquisition.json": "8990f77c578a39748af0c8f09d1c842278e7bf21b491c833c6cf80a8bc1c548c"
+  },
+  "fixed_V7_sources": {
+    "checked": 54,
+    "all_byte_identical_to_V7": true,
+    "sha256_matches": {
+      "framework/combination_study.py": true,
+      "framework/contracts.py": true,
+      "framework/io.py": true,
+      "framework/ocr.py": true,
+      "framework/pipeline.py": true,
+      "deblurring/__init__.py": true,
+      "deblurring/__main__.py": true,
+      "deblurring/api.py": true,
+      "deblurring/cli.py": true,
+      "deblurring/collection.py": true,
+      "deblurring/docres.py": true,
+      "deblurring/estimation.py": true,
+      "deblurring/experiments.py": true,
+      "deblurring/models.py": true,
+      "deblurring/preparation.py": true,
+      "deblurring/psf.py": true,
+      "deblurring/setup_models.py": true,
+      "deblurring/smoke.py": true,
+      "deblurring/solvers.py": true,
+      "deblurring/study.py": true,
+      "deblurring/verify_model.py": true,
+      "shadow_removal/__init__.py": true,
+      "shadow_removal/__main__.py": true,
+      "shadow_removal/api.py": true,
+      "shadow_removal/cli.py": true,
+      "shadow_removal/collection.py": true,
+      "shadow_removal/docres.py": true,
+      "shadow_removal/smoke.py": true,
+      "shadow_removal/study.py": true,
+      "shadow_removal/synthetic.py": true,
+      "shadow_removal/verify_model.py": true,
+      "geometry_correction/__init__.py": true,
+      "geometry_correction/__main__.py": true,
+      "geometry_correction/api.py": true,
+      "geometry_correction/automatic_lines.py": true,
+      "geometry_correction/automatic_lines_v2.py": true,
+      "geometry_correction/automatic_lines_v3.py": true,
+      "geometry_correction/cli.py": true,
+      "geometry_correction/connected_lines.py": true,
+      "geometry_correction/curved_lines.py": true,
+      "geometry_correction/dense_sampling.py": true,
+      "geometry_correction/detection.py": true,
+      "geometry_correction/docres_geometry.py": true,
+      "geometry_correction/docres_study.py": true,
+      "geometry_correction/line_extent.py": true,
+      "geometry_correction/line_extraction.py": true,
+      "geometry_correction/line_matching.py": true,
+      "geometry_correction/line_sampling.py": true,
+      "geometry_correction/line_study.py": true,
+      "geometry_correction/regions.py": true,
+      "geometry_correction/row_cleanup.py": true,
+      "geometry_correction/study.py": true,
+      "geometry_correction/text_region.py": true,
+      "geometry_correction/transforms.py": true
+    }
+  },
+  "sources": {
+    "commit": "00ddab3dcbc5f4144f8b0bc9ed605deda9c4484b",
+    "acquired_files": 19,
+    "all_acquired_bytes_match_recorded_SHA256": true,
+    "photographs": 14,
+    "photograph_bytes": 24729513,
+    "new_photos": 0,
+    "download_scope": "14 original main real photos plus original collection/transcripts; no weights, no clone/pull, no excluded old photos"
+  },
+  "selection": {
+    "exact_original_collection_main_list": true,
+    "physical_pages": [
+      "writer1-p06",
+      "writer1-p07",
+      "writer1-p08",
+      "writer1-p09"
+    ],
+    "real_inputs": 14,
+    "conditions": {
+      "clear": 4,
+      "shadow_soft": 4,
+      "shadow_hard": 4,
+      "shadow_hard_dark": 2
+    },
+    "historical_shadow_roles": {
+      "p06_p07": "S tuning (6 inputs)",
+      "p08_p09": "S original test already scored (8 inputs)"
+    },
+    "preserved_exclusions": [
+      {
+        "page_id": "writer1-p06",
+        "writer": "Qianli Ma",
+        "split": "tuning",
+        "condition": "shadow_hard_dark",
+        "path": "data\\shadow_capture_extension\\writer1-p06\\shadow_hard_dark_p1.jpg",
+        "status": "provenance_pending_exclude_from_primary_real_result"
+      },
+      {
+        "page_id": "writer1-p07",
+        "writer": "Qianli Ma",
+        "split": "tuning",
+        "condition": "shadow_hard_dark",
+        "path": "data\\shadow_capture_extension\\writer1-p07\\shadow_hard_dark_p2.jpg",
+        "status": "provenance_pending_exclude_from_primary_real_result"
+      }
+    ],
+    "superseded_p08_p09_hard_variants": "Not in original selected main list and not in acquired/manifest inputs.",
+    "no_output_or_OCR_conditioned_selection_in_preparation_script": true
+  },
+  "geometry_novelty": {
+    "candidate_page_ids_absent_from_audited_historical_Geometry_manifests": true,
+    "candidate_photo_hashes_absent_from_audited_history_and_all22_original_Geometry_photos": true,
+    "historical_page_ids": [
+      "artificial-marks-01",
+      "blank_dark",
+      "blank_white",
+      "charles-g01",
+      "charles-g02",
+      "charles-g03"
+    ],
+    "historic_manifest_count": 19,
+    "historic_manifest_inventory": [
+      {
+        "manifest": "outputs/geometry-auto-study-20261128/manifest.json",
+        "sha256": "bfd1c2f115f14777e5e6a0078ddb233b6f3f60ae6fc454a4e4b68151af3f0ae9",
+        "record_count": 11,
+        "page_ids": [
+          "charles-g01",
+          "charles-g02",
+          "charles-g03"
+        ]
+      },
+      {
+        "manifest": "outputs/geometry-capture-audit-20261122/manifest.review.json",
+        "sha256": "fbf41cc0c2ae962391767fb9335dd3976b3af43f01a999accd8212fe84cca6e0",
+        "record_count": 15,
+        "page_ids": [
+          "charles-g01",
+          "charles-g02",
+          "charles-g03"
+        ]
+      },
+      {
+        "manifest": "outputs/geometry-capture-kit-20261119/manifest.template.json",
+        "sha256": "f93aa46e1e77e417dcfea993ec3d89c58ed0ab4534760ca0687e3131e7a8dd77",
+        "record_count": 15,
+        "page_ids": [
+          "charles-g01",
+          "charles-g02",
+          "charles-g03"
+        ]
+      },
+      {
+        "manifest": "outputs/geometry-docres-study-20261128/manifest.json",
+        "sha256": "982a70766894f95cd74ff66281f6f688e73496e8f9475d06bb52bd40bf81b067",
+        "record_count": 11,
+        "page_ids": [
+          "charles-g01",
+          "charles-g02",
+          "charles-g03"
+        ]
+      },
+      {
+        "manifest": "outputs/geometry-numerical-20261119/manifest.json",
+        "sha256": "d7109ff5a70c5b5db87b63439d045e9e0e29848680d167d88c187202af40d16a",
+        "record_count": 8,
+        "page_ids": [
+          "artificial-marks-01",
+          "blank_dark",
+          "blank_white"
+        ]
+      },
+      {
+        "manifest": "outputs/geometry-real-development-20261123/manifest.prepared.json",
+        "sha256": "ac4326dec27cd21f1c829f87bc95601dca5ccb516f54b3b720a105fde952b958",
+        "record_count": 7,
+        "page_ids": [
+          "charles-g01",
+          "charles-g02"
+        ]
+      },
+      {
+        "manifest": "outputs/geometry-retake-audit-20261123/manifest.before-retakes.json",
+        "sha256": "293703e8e1c114f32da461dfcf371abd6b089e2ab52763b4a45c3f45c08f956b",
+        "record_count": 15,
+        "page_ids": [
+          "charles-g01",
+          "charles-g02",
+          "charles-g03"
+        ]
+      },
+      {
+        "manifest": "outputs/geometry-retake-audit-20261123/manifest.challenges.json",
+        "sha256": "f7cfe0cff7bce1e4f75fed252ae2378a8b8332919a36fe70a3a6f0c8b41b2ce3",
+        "record_count": 4,
+        "page_ids": [
+          "charles-g01",
+          "charles-g02",
+          "charles-g03"
+        ]
+      },
+      {
+        "manifest": "outputs/geometry-retake-audit-20261123/manifest.json",
+        "sha256": "1b150f232bbea26531eaaa7b1f0227d3230eca00a26f777423cfa68be1e0892c",
+        "record_count": 15,
+        "page_ids": [
+          "charles-g01",
+          "charles-g02",
+          "charles-g03"
+        ]
+      },
+      {
+        "manifest": "outputs/geometry-retake-audit-20261123/manifest.main.json",
+        "sha256": "27b7bf9616b5b46f067cd284ad7795592f2bc0dbe47f4225907271bc9333189b",
+        "record_count": 11,
+        "page_ids": [
+          "charles-g01",
+          "charles-g02",
+          "charles-g03"
+        ]
+      },
+      {
+        "manifest": "outputs/geometry-study-20261123/manifest.challenges.json",
+        "sha256": "31562fa0da5ed971af3ccd183b09341a6c38f55ff6956c224e0936354325144b",
+        "record_count": 4,
+        "page_ids": [
+          "charles-g01",
+          "charles-g02",
+          "charles-g03"
+        ]
+      },
+      {
+        "manifest": "outputs/geometry-study-20261123/manifest.test.json",
+        "sha256": "ada65f56df0a79656fb34525d6c307c3507fa2503cbafa22b23abc5eac78bd26",
+        "record_count": 4,
+        "page_ids": [
+          "charles-g03"
+        ]
+      },
+      {
+        "manifest": "outputs/geometry-study-20261123/manifest.tuning.json",
+        "sha256": "47846199e43859bb4b97fa6fe28e88bd9f10c6d8f2c0abe2ba087523d5c4d2e3",
+        "record_count": 7,
+        "page_ids": [
+          "charles-g01",
+          "charles-g02"
+        ]
+      },
+      {
+        "manifest": "outputs/geometry-study-20261123/numerical/manifest.json",
+        "sha256": "d7109ff5a70c5b5db87b63439d045e9e0e29848680d167d88c187202af40d16a",
+        "record_count": 8,
+        "page_ids": [
+          "artificial-marks-01",
+          "blank_dark",
+          "blank_white"
+        ]
+      },
+      {
+        "manifest": "outputs/geometry-study-v2-20261123/manifest.challenges.json",
+        "sha256": "a071c0718df55d8ab3cf55759695f14ac1ddb1ae7cf296253a40bd6259310e7c",
+        "record_count": 4,
+        "page_ids": [
+          "charles-g01",
+          "charles-g02",
+          "charles-g03"
+        ]
+      },
+      {
+        "manifest": "outputs/geometry-study-v2-20261123/manifest.test.json",
+        "sha256": "21a571ade77360a5a4ce8764dc98e32bb59200f4380fd6af810d605e96b2bc18",
+        "record_count": 4,
+        "page_ids": [
+          "charles-g03"
+        ]
+      },
+      {
+        "manifest": "outputs/geometry-study-v2-20261123/manifest.tuning.json",
+        "sha256": "51399a1b0be6ba31b63ed4dacb3d3a733042e09f70ae0a1809ba449c4ca54dd6",
+        "record_count": 7,
+        "page_ids": [
+          "charles-g01",
+          "charles-g02"
+        ]
+      },
+      {
+        "manifest": "outputs/geometry-study-v2-20261123/numerical/manifest.json",
+        "sha256": "d7109ff5a70c5b5db87b63439d045e9e0e29848680d167d88c187202af40d16a",
+        "record_count": 8,
+        "page_ids": [
+          "artificial-marks-01",
+          "blank_dark",
+          "blank_white"
+        ]
+      },
+      {
+        "manifest": "outputs/geometry-study-v3-20261123/manifest.json",
+        "sha256": "0e880b4967cf065eeca838625c5221423373878ad0219ec86fae131607610de6",
+        "record_count": 11,
+        "page_ids": [
+          "charles-g01",
+          "charles-g02",
+          "charles-g03"
+        ]
+      }
+    ],
+    "claim_limit": "New physical pages relative to recorded local Geometry development only. These same four pages were used/scored for S; not fully blind G/S/B or independent-writer isolation."
+  },
+  "preparation": {
+    "whole_original_EXIF_oriented_frame": true,
+    "max_side": 1280,
+    "bicubic_RGB_pixels_independently_reconstructed_exact_for_all14": true,
+    "legacy_crop_or_line_boxes_used": false,
+    "per_input": [
+      {
+        "sample_id": "writer1-p06-clear",
+        "prepared_size": [
+          960,
+          1280
+        ],
+        "wholeframe_resized_RGB_exact": true,
+        "geometry_status": "skipped",
+        "geometry_reason": "ambiguous_boundary",
+        "geometry_source": "region",
+        "input_sha256": "783261cb568ca96273088946f7b3d88acb05a596146ebfff780ab0cc2b46ff8d"
+      },
+      {
+        "sample_id": "writer1-p06-shadow-soft",
+        "prepared_size": [
+          960,
+          1280
+        ],
+        "wholeframe_resized_RGB_exact": true,
+        "geometry_status": "skipped",
+        "geometry_reason": "no_quad",
+        "geometry_source": null,
+        "input_sha256": "1431f3184018f348bbff10fa941a4cac3404159b834f9347158870765663c508"
+      },
+      {
+        "sample_id": "writer1-p06-shadow-hard",
+        "prepared_size": [
+          960,
+          1280
+        ],
+        "wholeframe_resized_RGB_exact": true,
+        "geometry_status": "skipped",
+        "geometry_reason": "ambiguous_boundary",
+        "geometry_source": "region",
+        "input_sha256": "1cb7657eb6b5b8297fe0ed4404ef4cdd8b99d22f9a9044d3ade9a793d9332086"
+      },
+      {
+        "sample_id": "writer1-p07-clear",
+        "prepared_size": [
+          960,
+          1280
+        ],
+        "wholeframe_resized_RGB_exact": true,
+        "geometry_status": "skipped",
+        "geometry_reason": "no_quad",
+        "geometry_source": null,
+        "input_sha256": "8a81749575a8c6ab5df6189e84193bda8a1b9712de882f67f767698c995dc04d"
+      },
+      {
+        "sample_id": "writer1-p07-shadow-soft",
+        "prepared_size": [
+          960,
+          1280
+        ],
+        "wholeframe_resized_RGB_exact": true,
+        "geometry_status": "skipped",
+        "geometry_reason": "ambiguous_boundary",
+        "geometry_source": "region",
+        "input_sha256": "3752470be0b29d1329c361baee6bb58a2d2b41dd72fe80ff324b0683be2c8ac1"
+      },
+      {
+        "sample_id": "writer1-p07-shadow-hard",
+        "prepared_size": [
+          960,
+          1280
+        ],
+        "wholeframe_resized_RGB_exact": true,
+        "geometry_status": "rectified",
+        "geometry_reason": "accepted",
+        "geometry_source": "region",
+        "input_sha256": "0087c8b4c56b1f8f591790666e8d149c3621ac395aa8019cbd4e1e2b81509fb7"
+      },
+      {
+        "sample_id": "writer1-p08-clear",
+        "prepared_size": [
+          960,
+          1280
+        ],
+        "wholeframe_resized_RGB_exact": true,
+        "geometry_status": "skipped",
+        "geometry_reason": "ambiguous_boundary",
+        "geometry_source": "contour_weak",
+        "input_sha256": "4dc3f808a72a2d27732c649e19b970b7c01e805df706626d582afb233cd5b2db"
+      },
+      {
+        "sample_id": "writer1-p08-shadow-soft",
+        "prepared_size": [
+          960,
+          1280
+        ],
+        "wholeframe_resized_RGB_exact": true,
+        "geometry_status": "skipped",
+        "geometry_reason": "no_quad",
+        "geometry_source": null,
+        "input_sha256": "a08e74ba292099ca8232bd776a8236a63d19e4298af1653434bab56ed9f9df95"
+      },
+      {
+        "sample_id": "writer1-p08-shadow-hard",
+        "prepared_size": [
+          960,
+          1280
+        ],
+        "wholeframe_resized_RGB_exact": true,
+        "geometry_status": "skipped",
+        "geometry_reason": "no_quad",
+        "geometry_source": null,
+        "input_sha256": "b1ba3b37d3e4d6f0582005178a755b914d182c23049fda766407fb2acc38b685"
+      },
+      {
+        "sample_id": "writer1-p08-shadow-hard-dark",
+        "prepared_size": [
+          960,
+          1280
+        ],
+        "wholeframe_resized_RGB_exact": true,
+        "geometry_status": "skipped",
+        "geometry_reason": "no_quad",
+        "geometry_source": null,
+        "input_sha256": "be1e2e8c1d2138365cedc89bea051bb1e048a86708bba9735f1b7bbc2db5be85"
+      },
+      {
+        "sample_id": "writer1-p09-clear",
+        "prepared_size": [
+          960,
+          1280
+        ],
+        "wholeframe_resized_RGB_exact": true,
+        "geometry_status": "skipped",
+        "geometry_reason": "ambiguous_boundary",
+        "geometry_source": "contour_weak",
+        "input_sha256": "bd9bf058bde80f221919eb8e23da2c0dc66e4d72e1fda82f8bd035a7eb89feca"
+      },
+      {
+        "sample_id": "writer1-p09-shadow-soft",
+        "prepared_size": [
+          960,
+          1280
+        ],
+        "wholeframe_resized_RGB_exact": true,
+        "geometry_status": "skipped",
+        "geometry_reason": "no_quad",
+        "geometry_source": null,
+        "input_sha256": "d6a88fd7ac38ad3469986a37296eb0a6a4506095f6f2b722792cde2bfe543272"
+      },
+      {
+        "sample_id": "writer1-p09-shadow-hard",
+        "prepared_size": [
+          960,
+          1280
+        ],
+        "wholeframe_resized_RGB_exact": true,
+        "geometry_status": "skipped",
+        "geometry_reason": "no_quad",
+        "geometry_source": null,
+        "input_sha256": "9dcd32ad0fd94b1f19cf4ab78abcc22bad6a61a96371ad5cb2bd49b646e5b34c"
+      },
+      {
+        "sample_id": "writer1-p09-shadow-hard-dark",
+        "prepared_size": [
+          960,
+          1280
+        ],
+        "wholeframe_resized_RGB_exact": true,
+        "geometry_status": "skipped",
+        "geometry_reason": "no_quad",
+        "geometry_source": null,
+        "input_sha256": "24e55340128e459be1e44c5bb933335ac50cb8c4a6f54810fa4300abe53d7ec7"
+      }
+    ]
+  },
+  "geometry_maps": {
+    "new_image_only_default_GeometryModule_calls_confirmed_by_script_review": true,
+    "GT_references_corner_truth_or_expected_counts_passed_to_Geometry": false,
+    "manifest_matches_all_new_saved_diagnostics": true,
+    "all_H_finite_invertible_with_matching_inverse": true,
+    "skips_have_identity_H": true,
+    "status_counts": {
+      "skipped": 13,
+      "rectified": 1
+    },
+    "actual_G_sampler": "Unchanged combination_study dense renderer; preparation preview discarded.",
+    "timing_limit": "Preparation geometry timer includes detection, canvas/H setup, discarded preview warp and overlays; not pure detector time."
+  },
+  "configs_and_cache": {
+    "S_B_three_config_files_identical_to_V7": {
+      "shadow.json": true,
+      "deblur.json": true,
+      "iteration-table.json": true
+    },
+    "historical_run_and_cache_byte_identical_to_V7": true,
+    "OCR_model_weights_reread_by_this_review": false
+  },
+  "GT": {
+    "every_manifest_reference_exactly_matches_original_transcript": true,
+    "physical_line_counts_per_clear_page": {
+      "writer1-p06": 10,
+      "writer1-p07": 11,
+      "writer1-p08": 8,
+      "writer1-p09": 8
+    },
+    "repeated_capture_reference_line_instances": 127,
+    "wholepage_normalized_reference_characters": 6449,
+    "wholepage_normalized_reference_words": 1147,
+    "independent_visual_reviews": [
+      {
+        "page_id": "writer1-p08",
+        "image": "sources/shadow_capture_extension/writer1-p08/clear_p3.JPG",
+        "image_sha256": "37d45498ae1d447d8e117b45538fd0e38086e6835ef714b246ea36c71274330e",
+        "transcript": "sources/shadow_capture_extension/writer1-p08/transcript.txt",
+        "transcript_sha256": "a4825405b7e8460638ea8712d9b2f220d6e552745f4bb098258c3dfec804debb",
+        "method": "Direct visual inspection of the full original clear image using view_image; no OCR/model/processed output used.",
+        "physical_body_lines_seen": 8,
+        "reference_lines": 8,
+        "complete_body_text_matches": true,
+        "omitted_body_lines_or_sections": false,
+        "text_below_body": "Remaining visible ruled paper is blank.",
+        "discrepancies": [],
+        "note": "Matched all eight handwritten lines including leading/trailing words, names, numbers and times. No original transcript changed."
+      },
+      {
+        "page_id": "writer1-p09",
+        "image": "sources/shadow_capture_extension/writer1-p09/clear_p4.JPG",
+        "image_sha256": "b578e20c03374f711b8161656e99aa2afd84c62955e883016a95315958a4c140",
+        "transcript": "sources/shadow_capture_extension/writer1-p09/transcript.txt",
+        "transcript_sha256": "7fc91f4015ea051cf9c4e8b506235974d7a98bc8341f1136be12616c6e5f3cc5",
+        "method": "Direct visual inspection of the full original clear image using view_image; no OCR/model/processed output used.",
+        "physical_body_lines_seen": 8,
+        "reference_lines": 8,
+        "complete_body_text_matches": true,
+        "omitted_body_lines_or_sections": false,
+        "text_below_body": "Remaining visible ruled paper is blank.",
+        "discrepancies": [],
+        "note": "Matched all eight handwritten lines including leading/trailing words, names, numbers and times. No original transcript changed."
+      }
+    ],
+    "p06_p07_visual_review": "Root separately reported full-frame 10/11-line agreement and retention of written lables; not independently claimed by this reviewer."
+  },
+  "known_pre_OCR_algorithm_failure": {
+    "sample_id": "writer1-p07-shadow-hard",
+    "saved_status": "rectified",
+    "reviewed_artifact": "geometry/writer1-p07-shadow-hard/detection-overlay.png",
+    "visual_assessment": "False accepted boundary: red quad follows a shadow patch/internal boundary rather than the sheet; first handwritten body line is wholly outside, much of second line and right-hand body text is excluded.",
+    "corners_input_xy": [
+      [
+        79.39516605492449,
+        326.9330377253007
+      ],
+      [
+        348.31910647137994,
+        264.8383636028925
+      ],
+      [
+        714.2898005552112,
+        904.1618152763896
+      ],
+      [
+        62.80448738894233,
+        907.7160810865806
+      ]
+    ],
+    "region_fit": 0.9812418228534497,
+    "successful_page_rectification_claim_allowed": false,
+    "action": "Preserve frozen algorithm and all14 samples. Carry this failure into full-reference automatic page scoring and visual error report; do not tune, bypass, manually repair H, or exclude the capture."
+  },
+  "pre_OCR_scoring_conditions": [
+    "Use raw versus G as primary; retain all four fixed secondary branches with no per-page winner selection.",
+    "Keep every full reference, extra automatic row, empty/unavailable crop and stage failure in uncapped joined-page CER/WER.",
+    "Keep Geometry skip count distinct from successful accepted boundary; 1 accepted here is already a visible false boundary.",
+    "Treat count agreement as a diagnostic, not line recall or ink preservation; no manual-polygon main score or pixel-GT claim.",
+    "Keep all14/clear4/shadow10/per-page and historical-S-role summaries explicit; repeated captures are correlated.",
+    "Final preparation/extraction artifacts and evaluation driver still require an independent PRE freeze check before OCR. This review did not audit a not-yet-created evaluation plan."
+  ],
+  "unresolved_protocol_violations": [],
+  "no_OCR_run_by_reviewer": true
+}

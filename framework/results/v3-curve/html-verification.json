@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "report": "REPORT.html",
+  "report_sha256": "25553de3d3de3c7a0bb3e110f1f48a0852d19ac43173a59022d52894b2c5322e",
+  "generator_sha256": "143fdee7cae636ad65a7128f074bc9ad25bbb0da520014864440bd9a220a411c",
+  "record_count": 84,
+  "data_sha256": "3e067bde2a725253db76787708bcde4d4f1a50f33c7c8cb7fb39feb36ecdebbf",
+  "pre_ocr_image_qa_sha256": "6cf34d7f98359e7c7eaed5ffbc5b1cec02b3009a89a6657195725f4f00c065c6",
+  "crop_slots": 657,
+  "contact_sheets": 14,
+  "local_links": 1015,
+  "image_references": 835,
+  "unique_images_verified": 835,
+  "unique_figures_embedded": 2,
+  "broken_targets": [],
+  "actual_browser_render_checked": false,
+  "shared_helpers_sha256": "83bdd4c55a88a4920e12feef73fc03dc1a2c9aa3e736bef432851a21eef41a4a"
+}

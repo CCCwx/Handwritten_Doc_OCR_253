@@ -1,0 +1,12 @@
+{
+  "actual_recognizer_pid": 11148,
+  "actual_torch_source_root": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/.venv/lib/python3.13/site-packages/torch",
+  "actual_transformers_source_root": "/private/tmp/ece253-transformers-identical-y02hocnv/site-packages/transformers",
+  "actual_model_root": "/private/tmp/ece253-crosspage-v7-local-model",
+  "torch_wheel_backup": "/private/tmp/ece253-crosspage-v7-torch",
+  "torch_wheel_backup_used_by_actual_OCR": false,
+  "extra_source_read_jobs_constructed_models_or_ran_OCR": false,
+  "recognize_process_starts": 2,
+  "first_process_stopped_during_torch_import_before_any_model_or_prediction": true,
+  "actual_model_and_decode_invocations_authority": "recognition-attempt-001.json and final results; source warmer/backup extraction do not count as inference"
+}

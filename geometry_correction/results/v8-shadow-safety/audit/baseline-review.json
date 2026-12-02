@@ -1,0 +1,58 @@
+{
+  "status": "passed",
+  "checked_utc": "2026-11-30T23:43:35.366546+00:00",
+  "scope": "Only the two consumed parent full result files and their existing delivery/execution/independent-post hash anchors; no model or detector execution and no unrelated-history scan",
+  "parents": [
+    {
+      "parent": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v7-raw-prefix-20261129",
+      "full_results_sha256": "09c45be2a33070cb5266f278115e91c1b598c03ccc132a8ed5a00e1186815b0a",
+      "explicit_hash_anchors": [
+        {
+          "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-v7-raw-prefix-20261129/io-mirror-completion.json",
+          "field": "copied_output_sha256.results.json",
+          "file_sha256": "b98b3cc92bd239eab08beba7a0d4618cd7a331b1d79e319cf0de9a00d33c61ca"
+        },
+        {
+          "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/pipeline-v7-raw-prefix/review/independent-metric-review.json",
+          "field": "three_studies[study=pipeline-v7-raw-prefix-20261129].result_sha256",
+          "file_sha256": "560b5ca809920a27c131d7432fec2c2ae426c40c8563c1ded616d165531dc81f"
+        }
+      ],
+      "delivery_linked_exact_compact": {
+        "path": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/framework/results/v7-raw-prefix/summary.json",
+        "sha256": "09c45be2a33070cb5266f278115e91c1b598c03ccc132a8ed5a00e1186815b0a",
+        "association": "evaluation/results.json"
+      },
+      "delivery_binds_independent_post": {
+        "post_sha256": "4c4fac1c29ad6977519cace1d5dd7ea61f465717bd68b150e570c015b6cf95ca",
+        "delivery_sha256": "c3c219660bcacb099255acfec726b0338248416ca3b150cf117fe6487667c3cc"
+      },
+      "receipt_note": "The small work/recognize-exit receipt attests exit0 but contains no result digest; explicit output digest is in its associated io-mirror-completion record, independently matched above."
+    },
+    {
+      "parent": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129",
+      "full_results_sha256": "5ce399ca54b71a74a66f6cd0c7157536fb30f1d5009f44641b02b50c729e7e9f",
+      "explicit_hash_anchors": [
+        {
+          "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/delivery-verification.json",
+          "field": "full_results_sha256",
+          "file_sha256": "ba8b7910585c68901fa6a56d4368c8c444b9aec0d5c74ae5ce577770f365f888"
+        },
+        {
+          "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/recognition-attempt-001.json",
+          "field": "results_sha256",
+          "file_sha256": "251b2272592a4f9fe0360a8e1fcef04b15d834ec16d30256fc7424d4b3291006"
+        },
+        {
+          "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/audit/postflight-review.json",
+          "field": "results_sha256",
+          "file_sha256": "4e48912eae330ecb8ce4e5346e72b2686c99f7796ed0a973e5b942c282c826c9"
+        }
+      ],
+      "delivery_binds_independent_post": {
+        "post_sha256": "4e48912eae330ecb8ce4e5346e72b2686c99f7796ed0a973e5b942c282c826c9",
+        "delivery_sha256": "ba8b7910585c68901fa6a56d4368c8c444b9aec0d5c74ae5ce577770f365f888"
+      }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "recorded_utc": "2026-11-30T05:01:56.801000+00:00",
+  "reason": "Original model safetensors mapping waited in kernel mmap; native sample and file flags showed compressed,dataless. Dependency import reads were also slow.",
+  "first_and_only_inference_session": 65166,
+  "original_pid": 95044,
+  "natural_completion": true,
+  "process_starts": 1,
+  "process_terminated_or_restarted": false,
+  "original_weight_file_replaced": false,
+  "new_model_or_package_downloaded": false,
+  "numerical_sources_or_frozen_files_changed": false,
+  "observed_original_inode": 184555836,
+  "final_original_flags": 64,
+  "stream_copy_receipt": {
+    "original": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/weights/trocr/model.safetensors",
+    "regular_byte_copy": "/private/tmp/ece253-raw-prefix-model-storage-d1nsvtjw/model.safetensors",
+    "expected_sha256": "25a40cddc7e6120140a3d5b9e3dd3878a92ada7b4f312953ab22edc19c2a5acc",
+    "copy_sha256": "25a40cddc7e6120140a3d5b9e3dd3878a92ada7b4f312953ab22edc19c2a5acc",
+    "bytes": 1333384464,
+    "source_dev": 16777233,
+    "target_dev": 16777233,
+    "source_inode": 184555836,
+    "source_flags": 64,
+    "target_flags": 0,
+    "source_mtime_ns": 1795487508080150604,
+    "regular_copy_mmap_seconds": 0.012152125127613544,
+    "mmap_samples": {
+      "0": "08e90000000000007b225f5f6d657461646174615f5f223a7b22666f726d6174223a227074227d2c226465636f6465722e6d6f64656c2e6465636f6465722e65",
+      "1024": "65636f6465722e6d6f64656c2e6465636f6465722e6c61796572732e302e656e636f6465725f6174746e2e715f70726f6a2e62696173223a7b22647479706522",
+      "666692232": "0080ae3c0000753c00808fbc00e0ed3c000030bd00201f3c00a04c3d0080eeba00e0bc3c00804d3d0080443d00000dbd00e0203c0040f63c0000ca3c00a04ebd",
+      "1333380368": "0060e2bb00a01d3c0080743b0060863a0000cab900c029bc00c0573c00004f3b006094bc002087bb0060a23c00a00abc00009ebb00a047bc0080e4bb00e0c6bb"
+    },
+    "numerical_content_changed": false,
+    "initial_copy_verification_note": "Stream copy/source digest succeeded; systemPython3.9 lacked file_digest for second hash. This completed check uses the existing project Python3.13; no recopy or source change."
+  },
+  "import_only_probe_loaded_model_or_ran_OCR": false,
+  "read_only_prefetch_import_and_mmap_diagnostics_not_in_decode_timer": true
+}

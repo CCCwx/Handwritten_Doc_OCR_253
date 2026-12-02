@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "created_utc": "2026-12-01T05:06:42.534042+00:00",
+  "records": 168,
+  "summary_rows": 42,
+  "cohorts_separate": true,
+  "pooled_CER_reported": false,
+  "new_model_or_pipeline_calls": 0,
+  "links": 1659,
+  "unique_images": 1653,
+  "broken_links": 0,
+  "all_linked_png_crc_checked": true,
+  "browser_render_checked": false,
+  "figures_visually_reviewed": true,
+  "report_sha256": "152396be4ae38ac8c0eb296d6defc291da505368a6b07be0d9103b2e874f6663",
+  "report_source_sha256": "436a2a9f9b3194646d1f27e7fc9d8e5064e29131a388f528bd80b76d422a8788",
+  "baseline_evidence_files": 8,
+  "figure_review_sha256": "0fd310ad70ebba2e70ef8f406e79e52466c5d9318b5bc759397967cd505751d9",
+  "all_six_figure_hashes_unchanged_after_text_rebuild": true
+}

@@ -1,0 +1,1 @@
+See [written results](../../CROSS_PAGE_V10_RESULTS.md). Full verified frozen study: /Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v10-20261201/verified-execution

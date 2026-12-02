@@ -1,0 +1,25 @@
+{
+  "role": "Pure helper/diagnostic trace rename after20-image check; all numeric logic AST-identical",
+  "files": {
+    "geometry_correction/automatic_lines_v2.py": {
+      "before_sha256": "8e8a9a4d3184b55175c781321885842099f5f34a8845c91a3518613a72c1efac",
+      "after_sha256": "6eb2e08ce83a87d94419536799d24440edcf4ea3f673fc1bef8b02cbc4d27a5c",
+      "normalized_AST_equal": true
+    },
+    "geometry_correction/line_extent.py": {
+      "before_sha256": "3b1736f16a2d15384635736205dd6a73dc5ef66a07cf110cc911859c5f39b35e",
+      "after_sha256": "50aa86a00209d2af1e12cc3372e8e56a6a9f84fc6f1162567c27f03aa088adc6",
+      "normalized_AST_equal": true
+    },
+    "geometry_correction/tests/test_automatic_lines_v2.py": {
+      "before_sha256": "d559f54ac4ed5adec1e893493b0ad6a98acddf9670efe38f730272d689f2e133",
+      "after_sha256": "147698393973642438f1ffbc42abffe8af2a9e3d62dfeab1e48f2bcdd4404b31",
+      "normalized_AST_equal": true
+    },
+    "geometry_correction/tests/test_line_extent.py": {
+      "before_sha256": "9542851068f650dbbbf50f89c4fecb26ebc2f75dde973d221d74ec62f7085eee",
+      "after_sha256": "9542851068f650dbbbf50f89c4fecb26ebc2f75dde973d221d74ec62f7085eee",
+      "normalized_AST_equal": true
+    }
+  }
+}

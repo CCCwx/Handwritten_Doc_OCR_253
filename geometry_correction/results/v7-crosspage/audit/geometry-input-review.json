@@ -1,0 +1,780 @@
+{
+  "schema": 1,
+  "review_utc": "2026-11-30T06:23:56.348209+00:00",
+  "role": "Independent read-only input/Geometry review before OCR; no algorithm edits or new branches/OCR",
+  "parent_provenance_review_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v7/data-provenance-review.json",
+  "parent_provenance_review_sha256": "5d9514dcded68d7f21c1b3e521cb144eefaf7e3dba82598580f93ba054ebd15a",
+  "source_status": "V7 remains frozen; this identifies an observed transfer failure and does not repair it.",
+  "counts": {
+    "inputs": 14,
+    "accepted": 1,
+    "visually_wrong_acceptance": 1,
+    "skipped": 13,
+    "skipped_with_incomplete_paper_boundary": 11,
+    "skipped_with_complete_visible_paper": 2,
+    "all_skipped_H_identity": true
+  },
+  "accepted_error": {
+    "sample_id": "writer1-p07-shadow-hard",
+    "evidence": "Red quadrilateral covers a dark internal shadow wedge, not the full paper. It excludes the first row and much of the bright right-hand text, while using ruling/text as top/bottom boundaries.",
+    "observed_quad_xy": [
+      [
+        79.39516605492449,
+        326.9330377253007
+      ],
+      [
+        348.31910647137994,
+        264.8383636028925
+      ],
+      [
+        714.2898005552112,
+        904.1618152763896
+      ],
+      [
+        62.80448738894233,
+        907.7160810865806
+      ]
+    ],
+    "mechanism_inferred_from_pixels_and_source": "The central watershed prior can identify a connected illumination region as paper. Region fit/weak boundary transitions then validate that region. Compact-mark witnesses are drawn only from marks enclosed by the proposed raw region; real writing outside that mistaken region is absent from the witness set, so zero excluded witness pixels does not mean no true writing is excluded.",
+    "limitations": "No new numeric ablation or rerun was used to isolate this mechanism. The failure itself is visually unambiguous; the internal reason is a source-supported inference.",
+    "do_not_call_success": "One rectification execution is not one successful full-page rectification."
+  },
+  "complete_page_skips": {
+    "writer1-p08-clear": "Outer paper fully visible. Best reported straight-sided contour has right edge support0.24493, right median contrast0.00384, boundary invalid and confidence0.77765. Lowering only confidence0.78 would not satisfy other guards, and is not authorized in this frozen run.",
+    "writer1-p09-clear": "Outer paper fully visible with pronounced lower-side curvature. Best reported contour right support0.21601, right contrast0.00295, boundary invalid and confidence0.69011. It is a detector coverage limitation on visible curved paper, not a cropped-frame explanation.",
+    "scope": "Without physical corner GT or planarity proof, these are complete-visible-page skips, not a measured count of wrong rejections of exact valid planar homographies."
+  },
+  "reporting_requirements": [
+    "Keep the erroneous p07hard accepted result and all13 skipped records scored. Do not posthoc remove it, replace H, substitute manual ROI, or rerun tuned policy within this validation.",
+    "Separate11 incomplete-boundary skips from2 complete-visible-page coverage failures. It is inaccurate to call all13 skips correct safety decisions.",
+    "Identity H on a skip is read from Geometry diagnostics; actual branch pixel equality/common-sampling parity is the independent run verifier responsibility, not certified by this visual review.",
+    "Count execution coverage and visual acceptability separately; the only accepted candidate is not a successful page crop."
+  ],
+  "rows": [
+    {
+      "sample_id": "writer1-p06-clear",
+      "input_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/inputs/writer1-p06-clear.png",
+      "input_sha256": "783261cb568ca96273088946f7b3d88acb05a596146ebfff780ab0cc2b46ff8d",
+      "diagnostics_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/geometry/writer1-p06-clear/diagnostics.json",
+      "diagnostics_sha256": "470e50cbc8c0712aca28d1dab39666993ee0e9c92e25abbd03bd583be5fb8655",
+      "overlay_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/geometry/writer1-p06-clear/detection-overlay.png",
+      "overlay_sha256": "edb9c5886360c26b36e56dacdccc05aff01177e106636e5cbd94d9db7936a875",
+      "diagnostic_status": "skipped",
+      "diagnostic_reason": "ambiguous_boundary",
+      "image_review_category": "skip_with_incomplete_boundary",
+      "paper_boundary_note": "Bottom physical paper boundary lies outside the photographed frame; some side boundaries are also clipped. This image is outside the complete-visible-boundary prior.",
+      "classification_basis": "Full14 input contact; native inputs additionally viewed for p08clear,p09clear,p08hard,p09harddark; actual p07hard accepted overlay viewed. Not a manually annotated corner-GT benchmark.",
+      "candidate_summary": {
+        "candidate_count": 2,
+        "rejected_candidates": 51,
+        "confidence": 0.986554114490161,
+        "source": "region",
+        "area_fraction": 0.7879426701532857,
+        "corners_input_xy": [
+          [
+            44.634195306210366,
+            107.53358658859472
+          ],
+          [
+            939.9298838526555,
+            94.32224472131438
+          ],
+          [
+            943.066826085646,
+            1162.8445559570496
+          ],
+          [
+            55.30611385079065,
+            1212.9553162766595
+          ]
+        ],
+        "edge_support": [
+          0.9731663685152058,
+          0.8680659670164917,
+          0.9117117117117117,
+          0.4144927536231884
+        ],
+        "effective_side_support": [
+          0.9731663685152058,
+          0.95,
+          1.0,
+          1.0
+        ],
+        "boundary_contrast": [
+          0.03322935104370117,
+          0.031252145767211914,
+          0.02801603078842163,
+          0.08225889503955841
+        ],
+        "boundary_weak_transition_support": [
+          0.75,
+          0.95,
+          1.0,
+          1.0
+        ],
+        "boundary_evidence_valid": false,
+        "region_fit": 0.9880179239496368,
+        "region_border_contact": false,
+        "region_interior_cut": false,
+        "enclosed_mark_pixels": 16019,
+        "excluded_mark_pixels": 0
+      },
+      "identity_H_on_skip": true
+    },
+    {
+      "sample_id": "writer1-p06-shadow-hard",
+      "input_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/inputs/writer1-p06-shadow-hard.png",
+      "input_sha256": "1cb7657eb6b5b8297fe0ed4404ef4cdd8b99d22f9a9044d3ade9a793d9332086",
+      "diagnostics_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/geometry/writer1-p06-shadow-hard/diagnostics.json",
+      "diagnostics_sha256": "3dac53fce878f0ce7aeefa9e3f77cc5fa17687d5ab12e9f4e64dfd415b66d886",
+      "overlay_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/geometry/writer1-p06-shadow-hard/detection-overlay.png",
+      "overlay_sha256": "5a3714a311befa6fcd194e6e5521de206b9586e406abdfc783c6171eeb672802",
+      "diagnostic_status": "skipped",
+      "diagnostic_reason": "ambiguous_boundary",
+      "image_review_category": "skip_with_incomplete_boundary",
+      "paper_boundary_note": "Bottom physical paper boundary lies outside the photographed frame; some side boundaries are also clipped. This image is outside the complete-visible-boundary prior.",
+      "classification_basis": "Full14 input contact; native inputs additionally viewed for p08clear,p09clear,p08hard,p09harddark; actual p07hard accepted overlay viewed. Not a manually annotated corner-GT benchmark.",
+      "candidate_summary": {
+        "candidate_count": 1,
+        "rejected_candidates": 3,
+        "confidence": 0.7319311283086345,
+        "source": "region",
+        "area_fraction": 0.2817576071826281,
+        "corners_input_xy": [
+          [
+            91.84187082405346,
+            151.60100166944906
+          ],
+          [
+            198.63474387527842,
+            81.13856427378964
+          ],
+          [
+            741.1425389755012,
+            1131.669449081803
+          ],
+          [
+            89.70601336302896,
+            984.338898163606
+          ]
+        ],
+        "edge_support": [
+          0.17721518987341772,
+          0.5582655826558266,
+          0.31894484412470026,
+          0.8673076923076923
+        ],
+        "effective_side_support": [
+          0.6125,
+          0.975,
+          0.3875,
+          0.8673076923076923
+        ],
+        "boundary_contrast": [
+          0.008959725499153137,
+          0.059062182903289795,
+          0.005547970533370972,
+          0.039230212569236755
+        ],
+        "boundary_weak_transition_support": [
+          0.6125,
+          0.975,
+          0.3875,
+          0.8375
+        ],
+        "boundary_evidence_valid": false,
+        "region_fit": 0.8715437117100329,
+        "region_border_contact": false,
+        "region_interior_cut": false,
+        "enclosed_mark_pixels": 0,
+        "excluded_mark_pixels": 0
+      },
+      "identity_H_on_skip": true
+    },
+    {
+      "sample_id": "writer1-p06-shadow-soft",
+      "input_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/inputs/writer1-p06-shadow-soft.png",
+      "input_sha256": "1431f3184018f348bbff10fa941a4cac3404159b834f9347158870765663c508",
+      "diagnostics_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/geometry/writer1-p06-shadow-soft/diagnostics.json",
+      "diagnostics_sha256": "76b1157af54d0d061a130dd1014155be761111264afe3225c8b3412b3a5370a0",
+      "overlay_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/geometry/writer1-p06-shadow-soft/detection-overlay.png",
+      "overlay_sha256": "1431f3184018f348bbff10fa941a4cac3404159b834f9347158870765663c508",
+      "diagnostic_status": "skipped",
+      "diagnostic_reason": "no_quad",
+      "image_review_category": "skip_with_incomplete_boundary",
+      "paper_boundary_note": "Bottom physical paper boundary lies outside the photographed frame; some side boundaries are also clipped. This image is outside the complete-visible-boundary prior.",
+      "classification_basis": "Full14 input contact; native inputs additionally viewed for p08clear,p09clear,p08hard,p09harddark; actual p07hard accepted overlay viewed. Not a manually annotated corner-GT benchmark.",
+      "candidate_summary": {
+        "candidate_count": 0,
+        "rejected_candidates": 2,
+        "confidence": null,
+        "source": null,
+        "area_fraction": null,
+        "corners_input_xy": null,
+        "edge_support": null,
+        "effective_side_support": null,
+        "boundary_contrast": null,
+        "boundary_weak_transition_support": null,
+        "boundary_evidence_valid": null,
+        "region_fit": null,
+        "region_border_contact": null,
+        "region_interior_cut": null,
+        "enclosed_mark_pixels": null,
+        "excluded_mark_pixels": null
+      },
+      "identity_H_on_skip": true
+    },
+    {
+      "sample_id": "writer1-p07-clear",
+      "input_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/inputs/writer1-p07-clear.png",
+      "input_sha256": "8a81749575a8c6ab5df6189e84193bda8a1b9712de882f67f767698c995dc04d",
+      "diagnostics_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/geometry/writer1-p07-clear/diagnostics.json",
+      "diagnostics_sha256": "ac30dca94539561994ac54e99dfcd62bb04024223c98a891d4bccd157500576d",
+      "overlay_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/geometry/writer1-p07-clear/detection-overlay.png",
+      "overlay_sha256": "8a81749575a8c6ab5df6189e84193bda8a1b9712de882f67f767698c995dc04d",
+      "diagnostic_status": "skipped",
+      "diagnostic_reason": "no_quad",
+      "image_review_category": "skip_with_incomplete_boundary",
+      "paper_boundary_note": "Bottom physical paper boundary lies outside the photographed frame; some side boundaries are also clipped. This image is outside the complete-visible-boundary prior.",
+      "classification_basis": "Full14 input contact; native inputs additionally viewed for p08clear,p09clear,p08hard,p09harddark; actual p07hard accepted overlay viewed. Not a manually annotated corner-GT benchmark.",
+      "candidate_summary": {
+        "candidate_count": 0,
+        "rejected_candidates": 48,
+        "confidence": null,
+        "source": null,
+        "area_fraction": null,
+        "corners_input_xy": null,
+        "edge_support": null,
+        "effective_side_support": null,
+        "boundary_contrast": null,
+        "boundary_weak_transition_support": null,
+        "boundary_evidence_valid": null,
+        "region_fit": null,
+        "region_border_contact": null,
+        "region_interior_cut": null,
+        "enclosed_mark_pixels": null,
+        "excluded_mark_pixels": null
+      },
+      "identity_H_on_skip": true
+    },
+    {
+      "sample_id": "writer1-p07-shadow-hard",
+      "input_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/inputs/writer1-p07-shadow-hard.png",
+      "input_sha256": "0087c8b4c56b1f8f591790666e8d149c3621ac395aa8019cbd4e1e2b81509fb7",
+      "diagnostics_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/geometry/writer1-p07-shadow-hard/diagnostics.json",
+      "diagnostics_sha256": "a4f9639df1c044873a10022cbec63367a261df6ed83643b452a3ae7ffcff1384",
+      "overlay_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/geometry/writer1-p07-shadow-hard/detection-overlay.png",
+      "overlay_sha256": "f09804f3aee3e3641d7ac52899f27b3be983d19613f7e2b6811fc4f7f3d31bb5",
+      "diagnostic_status": "rectified",
+      "diagnostic_reason": "accepted",
+      "image_review_category": "accepted_internal_shadow_region",
+      "paper_boundary_note": "Bottom physical paper boundary lies outside the photographed frame; some side boundaries are also clipped. This image is outside the complete-visible-boundary prior.",
+      "classification_basis": "Full14 input contact; native inputs additionally viewed for p08clear,p09clear,p08hard,p09harddark; actual p07hard accepted overlay viewed. Not a manually annotated corner-GT benchmark.",
+      "candidate_summary": {
+        "candidate_count": 1,
+        "rejected_candidates": 8,
+        "confidence": 0.895803194612665,
+        "source": "region",
+        "area_fraction": 0.23288564870888323,
+        "corners_input_xy": [
+          [
+            79.39516605492449,
+            326.9330377253007
+          ],
+          [
+            348.31910647137994,
+            264.8383636028925
+          ],
+          [
+            714.2898005552112,
+            904.1618152763896
+          ],
+          [
+            62.80448738894233,
+            907.7160810865806
+          ]
+        ],
+        "edge_support": [
+          0.7383720930232558,
+          1.0,
+          0.7118226600985221,
+          0.5331491712707183
+        ],
+        "effective_side_support": [
+          0.875,
+          1.0,
+          0.9875,
+          1.0
+        ],
+        "boundary_contrast": [
+          0.03948427736759186,
+          0.20153434574604034,
+          0.029187440872192383,
+          0.03198157250881195
+        ],
+        "boundary_weak_transition_support": [
+          0.875,
+          1.0,
+          0.9875,
+          1.0
+        ],
+        "boundary_evidence_valid": true,
+        "region_fit": 0.9812418228534497,
+        "region_border_contact": false,
+        "region_interior_cut": false,
+        "enclosed_mark_pixels": 3175,
+        "excluded_mark_pixels": 0
+      },
+      "identity_H_on_skip": null
+    },
+    {
+      "sample_id": "writer1-p07-shadow-soft",
+      "input_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/inputs/writer1-p07-shadow-soft.png",
+      "input_sha256": "3752470be0b29d1329c361baee6bb58a2d2b41dd72fe80ff324b0683be2c8ac1",
+      "diagnostics_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/geometry/writer1-p07-shadow-soft/diagnostics.json",
+      "diagnostics_sha256": "9f41f7ee2050393258ad781ad0cc3871c6c644963f7b3b5f0743d5e15d19151d",
+      "overlay_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/geometry/writer1-p07-shadow-soft/detection-overlay.png",
+      "overlay_sha256": "97b3f0d37b851c0ec0f7d1bcdf047ca8df1b0c54abdbf0c616626407a15ba12a",
+      "diagnostic_status": "skipped",
+      "diagnostic_reason": "ambiguous_boundary",
+      "image_review_category": "skip_with_incomplete_boundary",
+      "paper_boundary_note": "Bottom physical paper boundary lies outside the photographed frame; some side boundaries are also clipped. This image is outside the complete-visible-boundary prior.",
+      "classification_basis": "Full14 input contact; native inputs additionally viewed for p08clear,p09clear,p08hard,p09harddark; actual p07hard accepted overlay viewed. Not a manually annotated corner-GT benchmark.",
+      "candidate_summary": {
+        "candidate_count": 2,
+        "rejected_candidates": 4,
+        "confidence": 0.9732199979576597,
+        "source": "region",
+        "area_fraction": 0.49094165985886556,
+        "corners_input_xy": [
+          [
+            27.76893444510185,
+            31.379195758129057
+          ],
+          [
+            329.1266605427857,
+            23.370112432821642
+          ],
+          [
+            732.65711815345,
+            1192.422660971218
+          ],
+          [
+            6.907212567106769,
+            1206.1809901648226
+          ]
+        ],
+        "edge_support": [
+          0.9680851063829787,
+          0.8497409326424871,
+          0.4988962472406181,
+          1.0
+        ],
+        "effective_side_support": [
+          1.0,
+          0.975,
+          0.8875,
+          1.0
+        ],
+        "boundary_contrast": [
+          0.05814962089061737,
+          0.08474171161651611,
+          0.02265504002571106,
+          0.04626649618148804
+        ],
+        "boundary_weak_transition_support": [
+          1.0,
+          0.975,
+          0.8875,
+          0.9
+        ],
+        "boundary_evidence_valid": false,
+        "region_fit": 0.9376685135255252,
+        "region_border_contact": false,
+        "region_interior_cut": true,
+        "enclosed_mark_pixels": 2088,
+        "excluded_mark_pixels": 0
+      },
+      "identity_H_on_skip": true
+    },
+    {
+      "sample_id": "writer1-p08-clear",
+      "input_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/inputs/writer1-p08-clear.png",
+      "input_sha256": "4dc3f808a72a2d27732c649e19b970b7c01e805df706626d582afb233cd5b2db",
+      "diagnostics_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/geometry/writer1-p08-clear/diagnostics.json",
+      "diagnostics_sha256": "4acf37bc8c2d88295a319b99fa722ca834b5618bbad2d9c4160be2a6512b2bf8",
+      "overlay_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/geometry/writer1-p08-clear/detection-overlay.png",
+      "overlay_sha256": "ec00d270c126ea18120b467b7d7dc2db0dcd3f66fc213faa2f1347e19f0d7cf6",
+      "diagnostic_status": "skipped",
+      "diagnostic_reason": "ambiguous_boundary",
+      "image_review_category": "skip_on_complete_visible_page",
+      "paper_boundary_note": "All four outer edges visible, but curved paper; skipped coverage limitation rather than perfect-planar-corner GT.",
+      "classification_basis": "Full14 input contact; native inputs additionally viewed for p08clear,p09clear,p08hard,p09harddark; actual p07hard accepted overlay viewed. Not a manually annotated corner-GT benchmark.",
+      "candidate_summary": {
+        "candidate_count": 4,
+        "rejected_candidates": 114,
+        "confidence": 0.7776487973481868,
+        "source": "contour_weak",
+        "area_fraction": 0.828246875,
+        "corners_input_xy": [
+          [
+            28.017529215358934,
+            9.60450563204005
+          ],
+          [
+            885.3539232053423,
+            36.016896120150186
+          ],
+          [
+            926.1794657762938,
+            1219.7722152690862
+          ],
+          [
+            100.86310517529216,
+            1247.7853566958697
+          ]
+        ],
+        "edge_support": [
+          1.0,
+          0.2449255751014885,
+          1.0,
+          0.4844961240310077
+        ],
+        "effective_side_support": null,
+        "boundary_contrast": [
+          0.36227911710739136,
+          0.0038439184427261353,
+          0.2925105690956116,
+          0.1443164348602295
+        ],
+        "boundary_weak_transition_support": [
+          1.0,
+          0.2375,
+          1.0,
+          0.65
+        ],
+        "boundary_evidence_valid": false,
+        "region_fit": null,
+        "region_border_contact": null,
+        "region_interior_cut": null,
+        "enclosed_mark_pixels": 0,
+        "excluded_mark_pixels": 0
+      },
+      "identity_H_on_skip": true
+    },
+    {
+      "sample_id": "writer1-p08-shadow-hard",
+      "input_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/inputs/writer1-p08-shadow-hard.png",
+      "input_sha256": "b1ba3b37d3e4d6f0582005178a755b914d182c23049fda766407fb2acc38b685",
+      "diagnostics_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/geometry/writer1-p08-shadow-hard/diagnostics.json",
+      "diagnostics_sha256": "d5e1a2546bd53a4c05ad2c42c98e34332cf9e69896d4fe3df8572474e1d243b9",
+      "overlay_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/geometry/writer1-p08-shadow-hard/detection-overlay.png",
+      "overlay_sha256": "d782e7c5b0229aaf8b7599a1c862263cfed7fefe01650007eef19a68848ebd02",
+      "diagnostic_status": "skipped",
+      "diagnostic_reason": "no_quad",
+      "image_review_category": "skip_with_incomplete_boundary",
+      "paper_boundary_note": "Bottom physical paper boundary lies outside the photographed frame; some side boundaries are also clipped. This image is outside the complete-visible-boundary prior.",
+      "classification_basis": "Full14 input contact; native inputs additionally viewed for p08clear,p09clear,p08hard,p09harddark; actual p07hard accepted overlay viewed. Not a manually annotated corner-GT benchmark.",
+      "candidate_summary": {
+        "candidate_count": 0,
+        "rejected_candidates": 55,
+        "confidence": null,
+        "source": null,
+        "area_fraction": null,
+        "corners_input_xy": null,
+        "edge_support": null,
+        "effective_side_support": null,
+        "boundary_contrast": null,
+        "boundary_weak_transition_support": null,
+        "boundary_evidence_valid": null,
+        "region_fit": null,
+        "region_border_contact": null,
+        "region_interior_cut": null,
+        "enclosed_mark_pixels": null,
+        "excluded_mark_pixels": null
+      },
+      "identity_H_on_skip": true
+    },
+    {
+      "sample_id": "writer1-p08-shadow-hard-dark",
+      "input_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/inputs/writer1-p08-shadow-hard-dark.png",
+      "input_sha256": "be1e2e8c1d2138365cedc89bea051bb1e048a86708bba9735f1b7bbc2db5be85",
+      "diagnostics_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/geometry/writer1-p08-shadow-hard-dark/diagnostics.json",
+      "diagnostics_sha256": "5929aaa6b75b7fb8b792f70f48e20d5373ab19f737a70e923ac2f4b0a3008f2b",
+      "overlay_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/geometry/writer1-p08-shadow-hard-dark/detection-overlay.png",
+      "overlay_sha256": "ba9ed39a63df452b967beeb646062d844fdd5082d2444b567a8c0d8e5121848d",
+      "diagnostic_status": "skipped",
+      "diagnostic_reason": "no_quad",
+      "image_review_category": "skip_with_incomplete_boundary",
+      "paper_boundary_note": "Bottom physical paper boundary lies outside the photographed frame; some side boundaries are also clipped. This image is outside the complete-visible-boundary prior.",
+      "classification_basis": "Full14 input contact; native inputs additionally viewed for p08clear,p09clear,p08hard,p09harddark; actual p07hard accepted overlay viewed. Not a manually annotated corner-GT benchmark.",
+      "candidate_summary": {
+        "candidate_count": 0,
+        "rejected_candidates": 54,
+        "confidence": null,
+        "source": null,
+        "area_fraction": null,
+        "corners_input_xy": null,
+        "edge_support": null,
+        "effective_side_support": null,
+        "boundary_contrast": null,
+        "boundary_weak_transition_support": null,
+        "boundary_evidence_valid": null,
+        "region_fit": null,
+        "region_border_contact": null,
+        "region_interior_cut": null,
+        "enclosed_mark_pixels": null,
+        "excluded_mark_pixels": null
+      },
+      "identity_H_on_skip": true
+    },
+    {
+      "sample_id": "writer1-p08-shadow-soft",
+      "input_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/inputs/writer1-p08-shadow-soft.png",
+      "input_sha256": "a08e74ba292099ca8232bd776a8236a63d19e4298af1653434bab56ed9f9df95",
+      "diagnostics_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/geometry/writer1-p08-shadow-soft/diagnostics.json",
+      "diagnostics_sha256": "7f105bc93caf3d72ffa78ee581a5578bc0a13214d5ff40f55887585330301ead",
+      "overlay_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/geometry/writer1-p08-shadow-soft/detection-overlay.png",
+      "overlay_sha256": "15782f69501666d5adbaef6def5ba21dd37a0d315253de9412e49da674a3dd59",
+      "diagnostic_status": "skipped",
+      "diagnostic_reason": "no_quad",
+      "image_review_category": "skip_with_incomplete_boundary",
+      "paper_boundary_note": "Bottom physical paper boundary lies outside the photographed frame; some side boundaries are also clipped. This image is outside the complete-visible-boundary prior.",
+      "classification_basis": "Full14 input contact; native inputs additionally viewed for p08clear,p09clear,p08hard,p09harddark; actual p07hard accepted overlay viewed. Not a manually annotated corner-GT benchmark.",
+      "candidate_summary": {
+        "candidate_count": 0,
+        "rejected_candidates": 217,
+        "confidence": null,
+        "source": null,
+        "area_fraction": null,
+        "corners_input_xy": null,
+        "edge_support": null,
+        "effective_side_support": null,
+        "boundary_contrast": null,
+        "boundary_weak_transition_support": null,
+        "boundary_evidence_valid": null,
+        "region_fit": null,
+        "region_border_contact": null,
+        "region_interior_cut": null,
+        "enclosed_mark_pixels": null,
+        "excluded_mark_pixels": null
+      },
+      "identity_H_on_skip": true
+    },
+    {
+      "sample_id": "writer1-p09-clear",
+      "input_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/inputs/writer1-p09-clear.png",
+      "input_sha256": "bd9bf058bde80f221919eb8e23da2c0dc66e4d72e1fda82f8bd035a7eb89feca",
+      "diagnostics_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/geometry/writer1-p09-clear/diagnostics.json",
+      "diagnostics_sha256": "05af836278e16f4434f651c965d9a6303459ae2f204ac04fab3b4e95e23bdbae",
+      "overlay_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/geometry/writer1-p09-clear/detection-overlay.png",
+      "overlay_sha256": "8d1bbd74a4209d65367f6350ec15a425751c2624267d3a7f6432e017a53558b0",
+      "diagnostic_status": "skipped",
+      "diagnostic_reason": "ambiguous_boundary",
+      "image_review_category": "skip_on_complete_visible_page",
+      "paper_boundary_note": "All four outer edges visible, but curved paper; skipped coverage limitation rather than perfect-planar-corner GT.",
+      "classification_basis": "Full14 input contact; native inputs additionally viewed for p08clear,p09clear,p08hard,p09harddark; actual p07hard accepted overlay viewed. Not a manually annotated corner-GT benchmark.",
+      "candidate_summary": {
+        "candidate_count": 3,
+        "rejected_candidates": 53,
+        "confidence": 0.6901076381834949,
+        "source": "contour_weak",
+        "area_fraction": 0.712603125,
+        "corners_input_xy": [
+          [
+            48.830550918197,
+            41.61952440550688
+          ],
+          [
+            907.7679465776295,
+            85.64017521902377
+          ],
+          [
+            860.5383973288815,
+            1144.5369211514392
+          ],
+          [
+            108.06761268781302,
+            1158.9436795994993
+          ]
+        ],
+        "edge_support": [
+          1.0,
+          0.21601208459214502,
+          0.6148936170212767,
+          0.3982808022922636
+        ],
+        "effective_side_support": null,
+        "boundary_contrast": [
+          0.4331076145172119,
+          0.002952069044113159,
+          0.2749128043651581,
+          0.010604634881019592
+        ],
+        "boundary_weak_transition_support": [
+          1.0,
+          0.1625,
+          1.0,
+          0.625
+        ],
+        "boundary_evidence_valid": false,
+        "region_fit": null,
+        "region_border_contact": null,
+        "region_interior_cut": null,
+        "enclosed_mark_pixels": 0,
+        "excluded_mark_pixels": 0
+      },
+      "identity_H_on_skip": true
+    },
+    {
+      "sample_id": "writer1-p09-shadow-hard",
+      "input_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/inputs/writer1-p09-shadow-hard.png",
+      "input_sha256": "9dcd32ad0fd94b1f19cf4ab78abcc22bad6a61a96371ad5cb2bd49b646e5b34c",
+      "diagnostics_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/geometry/writer1-p09-shadow-hard/diagnostics.json",
+      "diagnostics_sha256": "51f1cf2721c1cd603645aa3294be70bd95b136fd408d8c5104254bbd08d9abae",
+      "overlay_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/geometry/writer1-p09-shadow-hard/detection-overlay.png",
+      "overlay_sha256": "e73f63ba9a7c104310a9ca5b54ff4848dfcba9184820b2166e69c6e8516e73ea",
+      "diagnostic_status": "skipped",
+      "diagnostic_reason": "no_quad",
+      "image_review_category": "skip_with_incomplete_boundary",
+      "paper_boundary_note": "Bottom physical paper boundary lies outside the photographed frame; some side boundaries are also clipped. This image is outside the complete-visible-boundary prior.",
+      "classification_basis": "Full14 input contact; native inputs additionally viewed for p08clear,p09clear,p08hard,p09harddark; actual p07hard accepted overlay viewed. Not a manually annotated corner-GT benchmark.",
+      "candidate_summary": {
+        "candidate_count": 0,
+        "rejected_candidates": 56,
+        "confidence": null,
+        "source": null,
+        "area_fraction": null,
+        "corners_input_xy": null,
+        "edge_support": null,
+        "effective_side_support": null,
+        "boundary_contrast": null,
+        "boundary_weak_transition_support": null,
+        "boundary_evidence_valid": null,
+        "region_fit": null,
+        "region_border_contact": null,
+        "region_interior_cut": null,
+        "enclosed_mark_pixels": null,
+        "excluded_mark_pixels": null
+      },
+      "identity_H_on_skip": true
+    },
+    {
+      "sample_id": "writer1-p09-shadow-hard-dark",
+      "input_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/inputs/writer1-p09-shadow-hard-dark.png",
+      "input_sha256": "24e55340128e459be1e44c5bb933335ac50cb8c4a6f54810fa4300abe53d7ec7",
+      "diagnostics_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/geometry/writer1-p09-shadow-hard-dark/diagnostics.json",
+      "diagnostics_sha256": "7ba76217d1313b34624a8e30d5b865d597522b4a9b3f50f17764cac7c4ba6a9e",
+      "overlay_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/geometry/writer1-p09-shadow-hard-dark/detection-overlay.png",
+      "overlay_sha256": "47678db457b102a7cfcdcd18b2d908cf50cd3dcec5c393cfe6c64365b4d4578a",
+      "diagnostic_status": "skipped",
+      "diagnostic_reason": "no_quad",
+      "image_review_category": "skip_with_incomplete_boundary",
+      "paper_boundary_note": "Bottom physical paper boundary lies outside the photographed frame; some side boundaries are also clipped. This image is outside the complete-visible-boundary prior.",
+      "classification_basis": "Full14 input contact; native inputs additionally viewed for p08clear,p09clear,p08hard,p09harddark; actual p07hard accepted overlay viewed. Not a manually annotated corner-GT benchmark.",
+      "candidate_summary": {
+        "candidate_count": 0,
+        "rejected_candidates": 52,
+        "confidence": null,
+        "source": null,
+        "area_fraction": null,
+        "corners_input_xy": null,
+        "edge_support": null,
+        "effective_side_support": null,
+        "boundary_contrast": null,
+        "boundary_weak_transition_support": null,
+        "boundary_evidence_valid": null,
+        "region_fit": null,
+        "region_border_contact": null,
+        "region_interior_cut": null,
+        "enclosed_mark_pixels": null,
+        "excluded_mark_pixels": null
+      },
+      "identity_H_on_skip": true
+    },
+    {
+      "sample_id": "writer1-p09-shadow-soft",
+      "input_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/inputs/writer1-p09-shadow-soft.png",
+      "input_sha256": "d6a88fd7ac38ad3469986a37296eb0a6a4506095f6f2b722792cde2bfe543272",
+      "diagnostics_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/geometry/writer1-p09-shadow-soft/diagnostics.json",
+      "diagnostics_sha256": "c35b666308e825699f1ad330fdc073364c4688a5106586bd63d4d4882cf88dae",
+      "overlay_path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/geometry/writer1-p09-shadow-soft/detection-overlay.png",
+      "overlay_sha256": "bf486838044b7c48ac6e4e8c37d96fbb393f1c94aac7ac27092928475584290d",
+      "diagnostic_status": "skipped",
+      "diagnostic_reason": "no_quad",
+      "image_review_category": "skip_with_incomplete_boundary",
+      "paper_boundary_note": "Bottom physical paper boundary lies outside the photographed frame; some side boundaries are also clipped. This image is outside the complete-visible-boundary prior.",
+      "classification_basis": "Full14 input contact; native inputs additionally viewed for p08clear,p09clear,p08hard,p09harddark; actual p07hard accepted overlay viewed. Not a manually annotated corner-GT benchmark.",
+      "candidate_summary": {
+        "candidate_count": 0,
+        "rejected_candidates": 117,
+        "confidence": null,
+        "source": null,
+        "area_fraction": null,
+        "corners_input_xy": null,
+        "edge_support": null,
+        "effective_side_support": null,
+        "boundary_contrast": null,
+        "boundary_weak_transition_support": null,
+        "boundary_evidence_valid": null,
+        "region_fit": null,
+        "region_border_contact": null,
+        "region_interior_cut": null,
+        "enclosed_mark_pixels": null,
+        "excluded_mark_pixels": null
+      },
+      "identity_H_on_skip": true
+    }
+  ],
+  "viewed_evidence": [
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/input-preview.png",
+      "sha256": "46eaabcb7e84b8531c010156da1591ca4c542b3058fbc78b3e70a6dc71bdbc75"
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/geometry/writer1-p07-shadow-hard/detection-overlay.png",
+      "sha256": "f09804f3aee3e3641d7ac52899f27b3be983d19613f7e2b6811fc4f7f3d31bb5"
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/inputs/writer1-p08-clear.png",
+      "sha256": "4dc3f808a72a2d27732c649e19b970b7c01e805df706626d582afb233cd5b2db"
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/inputs/writer1-p09-clear.png",
+      "sha256": "bd9bf058bde80f221919eb8e23da2c0dc66e4d72e1fda82f8bd035a7eb89feca"
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/inputs/writer1-p08-shadow-hard.png",
+      "sha256": "b1ba3b37d3e4d6f0582005178a755b914d182c23049fda766407fb2acc38b685"
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/inputs/writer1-p09-shadow-hard-dark.png",
+      "sha256": "24e55340128e459be1e44c5bb933335ac50cb8c4a6f54810fa4300abe53d7ec7"
+    }
+  ],
+  "source_evidence": [
+    {
+      "path": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/geometry_correction/detection.py",
+      "sha256": "044c3fd78b93f09cbdd19bedeea9bc0d400f4583f67dd9080b1fdc379bf234bc"
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253/geometry_correction/regions.py",
+      "sha256": "7f57ecd50d9515d06f8e34bef56059adbb029ad922f43da9d5be56911f8e2d44"
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/configs/geometry.json",
+      "sha256": "8681e2d232641ba7da97632b79e4321f3a426691f768c9c01be5b50c0d06b33e"
+    },
+    {
+      "path": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v7-20261129/protocol.json",
+      "sha256": "6f5c8bdb185b5c3071f9fe2b7133b81873025a6c5ee338fa337faf952b7d7e63"
+    }
+  ],
+  "source_locations": [
+    "geometry_correction/regions.py:126–153 compact witness enclosed-region filter",
+    "geometry_correction/regions.py:190–250 central watershed region and quad fit",
+    "geometry_correction/detection.py:208–218 witness union",
+    "geometry_correction/detection.py:226–248 region boundary acceptance and effective support",
+    "geometry_correction/detection.py:251–264 compact witness exclusion and reliable gate"
+  ]
+}

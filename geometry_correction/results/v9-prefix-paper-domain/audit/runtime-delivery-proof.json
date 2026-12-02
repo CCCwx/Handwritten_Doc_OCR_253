@@ -1,0 +1,110 @@
+{
+  "status": "completed",
+  "created_utc": "2026-12-01T19:23:40.892318+00:00",
+  "files": [
+    {
+      "source": "/private/tmp/ece253-v9-final-study/evaluation/run.json",
+      "destination": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/verified-execution/evaluation/run.json",
+      "sha256": "2106038336af19afdf371545c99052be70d0e5707b3a2d326c4ee4900111979e",
+      "bytes": 625077
+    },
+    {
+      "source": "/private/tmp/ece253-v9-final-study/evaluation/results.json",
+      "destination": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/verified-execution/evaluation/results.json",
+      "sha256": "fe6e1369a3afe2dfb290bd72ce3c062b5399f5a0e801a4e8ef6275fe4a2ff0e9",
+      "bytes": 42391583
+    },
+    {
+      "source": "/private/tmp/ece253-v9-final-study/evaluation/ocr-cache.json",
+      "destination": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/verified-execution/evaluation/ocr-cache.json",
+      "sha256": "8f839730db0ddbdd849373baaaf576474f07460a4ff8ccb9ea48053834330e12",
+      "bytes": 519971
+    },
+    {
+      "source": "/private/tmp/ece253-v9-final-study/recognition-attempt-001.json",
+      "destination": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/verified-execution/recognition-attempt-001.json",
+      "sha256": "9cf1fe829c1a7cbdfc9c3037284ee0f8068f393bb27dc703a5a0b235fee33e60",
+      "bytes": 1463
+    },
+    {
+      "source": "/private/tmp/ece253-v9-final-study/verification.json",
+      "destination": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/verified-execution/verification.json",
+      "sha256": "1a6a6677a2c74db451abce78a3d72e1e6d3703968923379534af9cbcae13bec9",
+      "bytes": 496
+    },
+    {
+      "source": "/private/tmp/ece253-v9-final-study/storage-launch-recognize.json",
+      "destination": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/verified-execution/storage-launch-recognize.json",
+      "sha256": "1d79b0ea5c2905b5ff52ffbd48017e2a733f8c7205db2f4dbbf6a9dd855b653b",
+      "bytes": 1092
+    },
+    {
+      "source": "/private/tmp/ece253-v9-final-study/recognition.log",
+      "destination": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/verified-execution/recognition.log",
+      "sha256": "20236fc22acab49bca9ccd4458e6b6c6f9a755b0c424e5738c496ab55d3ee6e8",
+      "bytes": 2007
+    },
+    {
+      "source": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/main-extension-visual-review.json",
+      "destination": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/verified-execution/audit/main-extension-visual-review.json",
+      "sha256": "f3c15d496d9fd989e4833b577aec1646919f3181990bdb9a02a4a3f3a0fd3201",
+      "bytes": 56243
+    },
+    {
+      "source": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/root-pre-ocr-image-review.json",
+      "destination": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/verified-execution/audit/root-pre-ocr-image-review.json",
+      "sha256": "e04e6c40191c2f358ca8ec7394c2bb4889a03458a7e3fd52660470b8165fd7b2",
+      "bytes": 2527
+    },
+    {
+      "source": "/private/tmp/ece253-v9-recovery-meta/extension-inventory.json",
+      "destination": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/verified-execution/audit/main-extension-inventory.json",
+      "sha256": "dc2f55a9b1406e42fff02b28f60ef2608bd37c39d8391f2789283a781c999907",
+      "bytes": 577475
+    },
+    {
+      "source": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/prefix/storage-recovery-review.json",
+      "destination": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/verified-execution/audit/storage-recovery-review.json",
+      "sha256": "5a882135791f2494cd3e38f881f827bdeb8b60363d140a528d5919b20a671840",
+      "bytes": 2944
+    },
+    {
+      "source": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/prefix/v8-parent-role-correction.json",
+      "destination": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/verified-execution/audit/v8-parent-role-correction.json",
+      "sha256": "c5f1b39ba8dd76da21d4612f475f516d7c7a0d75d7232e4dbaf59f6285b4b172",
+      "bytes": 16273
+    },
+    {
+      "source": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/prefix/durable-frozen-materialization-proof.json",
+      "destination": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/verified-execution/audit/durable-frozen-materialization-proof.json",
+      "sha256": "48e884c1ea8a932535f9f53e9f80dae786ae1daf6e2ebc695675e630ade91fd8",
+      "bytes": 2552569
+    },
+    {
+      "source": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/work/geometry-crosspage-v9/prefix/durable-frozen-verification.json",
+      "destination": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/verified-execution/audit/durable-frozen-verification.json",
+      "sha256": "3c971d009359da746cb17f443dc395099fa5521a927661a5f7d1534ce258ee51",
+      "bytes": 792
+    },
+    {
+      "source": "/private/tmp/ece253-v9-parent-v8/storage-proof.json",
+      "destination": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/verified-execution/audit/parent-storage-proof.json",
+      "sha256": "9f18c3d47d1566e4469c954b40a0e10f3cf7ffc9ae4c780bfcc200713f919087",
+      "bytes": 67557
+    },
+    {
+      "source": "/private/tmp/ece253-v9-tools/preflight-storage-error.log",
+      "destination": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/verified-execution/audit/preflight-storage-error.log",
+      "sha256": "fe5a9baf55df638daa451538c430b2ba3be838fc8268d96ab05e1190c184f62c",
+      "bytes": 347
+    },
+    {
+      "source": "/private/tmp/ece253-v9-tools/storage_launch.py",
+      "destination": "/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v9-20261130/verified-execution/replay/storage_launch.py",
+      "sha256": "dc61f6802b421d9ac99e72aec2fbee125dca066d9f495dfce83a49b38e3f554a",
+      "bytes": 4308
+    }
+  ],
+  "actual_OCR_receipts": 1,
+  "no_new_OCR_or_algorithm_called": true
+}
