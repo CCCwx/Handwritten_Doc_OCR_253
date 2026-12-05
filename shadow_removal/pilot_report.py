@@ -18,7 +18,7 @@ from .study import load_manifest
 
 
 CORE = ("none", "fixed", "stroke_aware", "docres")
-LABELS = {"none": "原图", "fixed": "固定窗口", "stroke_aware": "笔画保护改进版", "docres": "DocRes"}
+LABELS = {"none": "Input", "fixed": "Fixed window", "stroke_aware": "Stroke-aware", "docres": "DocRes"}
 
 
 def aggregate(rows, fields):
@@ -120,9 +120,9 @@ def generate(root):
     context = json.loads(context_path.read_text(encoding="utf-8")) if context_path.exists() else {}
     manifest = load_manifest(root / context.get("manifest_path", "synthetic/records.json"))
     inputs = {r["sample_id"]: r for r in manifest}
-    title = context.get("title", "去阴影：三页墨水笔先导实验")
-    scope = context.get("scope", "3 张清晰参考、9 张真实阴影照片、21 张合成阴影图。前两页调参，第 3 页留出测试。")
-    limitations = context.get("limitations", "仅 1 位作者、1 张独立留出页面，且该页曾用于去模糊先导实验。拍摄设备为 Sony α7C II + Tamron 28–200；不据此宣称手机、铅笔或跨作者泛化。第 1 页阴影图尺寸较小，压缩历史未知。s1/s2/s3 为拍摄意图标签，不保证实测暗度递增。曝光与白平衡也与旧参考不同。")
+    title = context.get("title", "Shadow removal on three handwritten ink pages")
+    scope = context.get("scope", "Three clear references, nine shadow photographs and 21 synthetic variants. Two pages were used for tuning and page 3 for testing.")
+    limitations = context.get("limitations", "One writer contributed one independent test page, also used in the deblurring pilot. Photographs were taken with a Sony α7C II and Tamron 28–200 lens. Page 1 shadow photos have lower resolution and unknown compression history. The s1/s2/s3 labels describe intended severity. Exposure and white balance differ from the earlier references. Pencil and cross-writer performance remain untested.")
     groups = aggregate(rows, ("split", "kind", "method"))
     by_page = aggregate([r for r in rows if r["kind"] == "real_shadow"], ("split", "page_id", "method"))
     real_rows = [dict(r, condition=inputs[r["sample_id"]].get("condition") or "unspecified",
@@ -136,34 +136,34 @@ def generate(root):
                                          "real_by_condition": by_capture_condition, "real_by_domain": by_domain,
                                          "synthetic_by_condition": by_condition,
                                          "note": "CER/WER from edit counts; variants are not independent pages."})
-    content = ["<!doctype html><html lang='zh-CN'><meta charset='utf-8'><title>" + html.escape(title) + "</title>",
+    content = ["<!doctype html><html lang='en'><meta charset='utf-8'><title>" + html.escape(title) + "</title>",
                "<style>body{font:16px/1.65 system-ui,sans-serif;color:#20313e;background:#f5f7fa;max-width:1320px;margin:32px auto;padding:0 20px}h1,h2,h3{line-height:1.3}section{background:white;padding:22px;margin:20px 0;border-radius:12px}table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:8px 12px;border-bottom:1px solid #dce3ea;text-align:left;white-space:nowrap}th{background:#edf3f7}.scroll{overflow:auto}img{width:100%;height:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}details{margin:16px 0}.note{border-left:4px solid #367f9c;padding-left:16px}a{color:#236d94}</style>",
                "<h1>" + html.escape(title) + "</h1>",
-               "<p class='note'>" + html.escape(scope) + "所有真实照片都在下面展示；测试结果不用于重新选参。</p>",
-               "<section><h2>阅读口径</h2><p>CER/WER 越低越好，按编辑错误总数汇总。真实图未配准，PSNR/SSIM 留空；合成图严格配对计算。行框经原图目视检查并固定，因此这是修复方法配合审核行框的评测，不是完全自动切行成绩。耗时只含修复步骤，不含 OCR 与模型加载，未做独立计时重复实验。</p>",
+               "<p class='note'>" + html.escape(scope) + " All real shadow captures are shown below. Parameters were fixed before testing.</p>",
+               "<section><h2>Metrics and scope</h2><p>CER and WER pool edit counts over reference characters and words. Lower values are better. PSNR and SSIM use paired synthetic inputs. Each method uses the same line boxes reviewed on the input photograph. Timings cover restoration only and exclude model loading and OCR. Each timing was measured once.</p>",
                "<p>" + html.escape(limitations) + "</p></section>"]
-    titles = context.get("split_titles", {"test": "留出测试：第 3 页", "tuning": "调参集与消融：前两页"})
+    titles = context.get("split_titles", {"test": "Held-out test (page 3)", "tuning": "Tuning and ablations (pages 1–2)"})
     for split, title in (("test", titles["test"]), ("tuning", titles["tuning"])):
         content.append("<section><h2>" + title + "</h2>")
-        for kind, subtitle in (("real_shadow", "真实阴影"), ("synthetic", "合成阴影"), ("clear", "清晰参考上的误处理检查")):
+        for kind, subtitle in (("real_shadow", "Real shadows"), ("synthetic", "Synthetic shadows"), ("clear", "Clear reference controls")):
             content.append("<h3>" + subtitle + "</h3>")
             selected_groups = [r for r in groups if r["split"] == split and r["kind"] == kind]
             content.append(table([r for r in selected_groups if r["method"] in CORE],
                                  ("method", "pages", "photos", "cer", "wer", "psnr_db", "ssim", "elapsed_ms")))
             ablations = [r for r in selected_groups if r["method"] not in CORE]
             if ablations:
-                content.append("<details><summary>预先声明的消融对照（不根据测试结果回调参数）</summary>" +
+                content.append("<details><summary>Prespecified ablation comparisons</summary>" +
                                table(ablations, ("method", "pages", "photos", "cer", "wer", "psnr_db", "ssim")) + "</details>")
         content.append("</section>")
-    content.append("<section><h2>真实阴影：逐页汇总</h2>")
+    content.append("<section><h2>Real shadows by page</h2>")
     content.append(table(by_page, ("split", "page_id", "method", "photos", "cer", "wer")))
     content.append("</section>")
-    content.append("<section><h2>真实图：按拍摄条件</h2>" + table([r for r in by_capture_condition if r["method"] in CORE],
+    content.append("<section><h2>Real shadows by capture condition</h2>" + table([r for r in by_capture_condition if r["method"] in CORE],
                    ("split", "condition", "method", "pages", "photos", "cer", "wer")) + "</section>")
-    content.append("<section><h2>真实图：作者与手机组合</h2>" + table([r for r in by_domain if r["method"] in CORE],
+    content.append("<section><h2>Real shadows by writer and device</h2>" + table([r for r in by_domain if r["method"] in CORE],
                    ("split", "writer", "device_model", "method", "pages", "photos", "cer", "wer")) + "</section>")
     for split in ("test", "tuning"):
-        content.append("<section><h2>" + split + "：合成阴影单因素扫描</h2>" + inline_image(sweep_figure(rows, inputs, split, target)) + "</section>")
+        content.append("<section><h2>" + split + " synthetic one-factor sweeps</h2>" + inline_image(sweep_figure(rows, inputs, split, target)) + "</section>")
     config = ShadowConfig(**evaluations["test"][1]["provenance"]["config"])
     for record in (r for r in manifest if r["kind"] == "real_shadow"):
         sample = record["sample_id"]
@@ -208,8 +208,8 @@ def generate(root):
             line_board.paste(patch, (0, index * line_height + 26))
         line_path = target / (sample + "-dark-line.jpg")
         line_board.save(line_path, quality=95)
-        content.append("<details><summary>暗区文字局部：原图均值最低的第 " + str(dark_line + 1) + " 行</summary>")
-        content.append("<p>仅由原图选择位置，四种方法使用相同坐标；此图用于目视诊断，不是额外的笔画保留真值指标。</p>" + inline_image(line_path) + "</details>")
+        content.append("<details><summary>Darkest input line (line " + str(dark_line + 1) + ")</summary>")
+        content.append("<p>The input determines the line with the lowest mean intensity. All four crops use identical coordinates. These are visual diagnostics.</p>" + inline_image(line_path) + "</details>")
         _, artifacts = ShadowModule(config).run_with_artifacts(image)
         artifact_folder = target / "diagnostics" / sample
         diagnostic_images = []
@@ -224,11 +224,11 @@ def generate(root):
             artifact_path = artifact_folder / (name + ".png")
             write_image(artifact_path, np.clip(array, 0, 1).astype(np.float32))
             diagnostic_images.append((name, artifact_path))
-        content.append("<details><summary>改进版诊断：背景、文字遮罩、相对增益</summary>")
+        content.append("<details><summary>Stroke-aware diagnostics: background, text mask and relative gain</summary>")
         for name, path in diagnostic_images:
             content.append("<h3>" + name + "</h3>" + inline_image(path, width=640))
-        content.append("<p>增益预览按本图最大值归一化；原始数值保存在 diagnostics 中的 gain.npy。</p></details>")
-        content.append("<details><summary>逐行 OCR：参考与四种方法</summary>")
+        content.append("<p>The display normalizes gain by the maximum for this image. The original array is gain.npy in the sample diagnostics directory.</p></details>")
+        content.append("<details><summary>Line recognition: transcript and four methods</summary>")
         content.append("<pre>" + html.escape("REFERENCE\n" + "\n".join(record["lines"])) + "</pre>")
         for method in CORE:
             value = json.loads((folder / "restored" / sample / (method + ".json")).read_text(encoding="utf-8"))
@@ -242,9 +242,9 @@ def generate(root):
                 content.append("<section><h2>" + split + " · " + kind + "</h2>" + inline_image(path) + "</section>")
     protocol = root / "audit/protocol-before-evaluation.json"
     if protocol.exists():
-        content.append("<section><details><summary>评测前记录的实验协议</summary><pre>" + html.escape(protocol.read_text(encoding="utf-8")) + "</pre></details></section>")
+        content.append("<section><details><summary>Protocol recorded before evaluation</summary><pre>" + html.escape(protocol.read_text(encoding="utf-8")) + "</pre></details></section>")
     for split, (_, value) in evaluations.items():
-        content.append("<section><details><summary>" + split + " · 模型、配置与来源记录</summary><pre>" + html.escape(json.dumps(value["provenance"], ensure_ascii=False, indent=2)) + "</pre></details></section>")
+        content.append("<section><details><summary>" + split + " · Model, configuration and provenance</summary><pre>" + html.escape(json.dumps(value["provenance"], ensure_ascii=False, indent=2)) + "</pre></details></section>")
     content.append("</html>")
     (target / "REPORT.html").write_text("\n".join(content), encoding="utf-8")
     return target / "REPORT.html"

@@ -1,43 +1,14 @@
-# 新增四页照片：仅检查，实验未启动
+# Initial inspection of the phone shadow extension
 
-检查日期：2026-11-15。用户要求先检查并告知，不运行实验。本次只读取文件/EXIF、校验 SHA-256、生成原图缩略图与文字区域预览，并人工核对文本。没有运行图像修复、合成退化、参数搜索、DocRes、TrOCR 或任何性能评测；原始照片、正式转录和 collection.json 未修改。
+The first delivery contained 16 distinct JPEGs. Images were 2736 × 3648 or 4032 × 3024 before EXIF orientation correction. This November 15 inspection compared the photographs, metadata and handwriting before restoration or OCR.
 
-## 文件与作者
+| Pages | Writer | Camera evidence | Physical text lines | Original split |
+| --- | --- | --- | --- | --- |
+| p06, p07 | Qianli Ma | Huawei LIO-AN00 where EXIF is available | 10, 11 | Tuning |
+| p08, p09 | Qile Zhang | iPhone 16 Pro in the original capture group | 8, 8 | Test |
 
-16 张 JPG 均可读取，无字节完全相同的重复文件。原图尺寸为 2736×3648 或 4032×3024；后者按 EXIF 转正后为 3024×4032。
+The `writer1` directory prefix reflects the original template. Writer, device, paper and environment varied together across the split. The p06/p07 deep-hard files lacked EXIF and were much smaller than the other photographs. Their source remained uncertain and they were excluded from primary real-image results. On the original p08/p09 hard-shadow images, the most visible boundary lay below the writing. Four retakes were requested to put the boundary across the text.
 
-| 现有目录 | 用户确认的作者 | EXIF 设备 | 实际文字行数 | 原定 split |
-|---|---|---|---:|---|
-| writer1-p06 | Qianli Ma | HUAWEI LIO-AN00，深硬阴影图无 EXIF | 10 | tuning |
-| writer1-p07 | Qianli Ma | HUAWEI LIO-AN00，深硬阴影图无 EXIF | 11 | tuning |
-| writer1-p08 | Qile Zhang | iPhone 16 Pro | 8 | test |
-| writer1-p09 | Qile Zhang | iPhone 16 Pro | 8 | test |
+The review used the observed physical rows and preserved the handwritten spelling `lables` on p07. Ruled lines, punched holes and large margins required capture-specific line boxes.
 
-用户确认手机、环境、纸张发生变化。目录中的 writer1 是旧模板名称，不表示四页实际来自同一作者。正式实验前需要记录真实 writer，不应仅凭路径猜作者。当前作者、设备和纸张与 split 同时变化，能形成跨场景测试，但不能单独分离设备或作者的影响。
-
-## 可用性与问题
-
-1. p06/p07 的文字清楚，软边阴影和穿过文字的较锐利阴影均可辨认，适合继续准备去阴影实验。
-2. p06/p07 的 shadow_hard_dark 文件体积约 0.37–0.40 MB，缺 EXIF，其余同页图约 1.7–2.0 MB。用户目前无法确认是否单独实拍。不能仅凭这些特征断言后期编辑；在来源确认前，不把这两张计入主要真实深阴影结论。原图保留。
-3. p08/p09 文字清楚、内容完整，但正文区域未见明确锐利的阴影交界；主要可见阴影边界位于下方空白区域，深阴影图正文更像整体变暗。这些图可留作照明/弱阴影样本，目前不足以验证“硬边穿过笔画”的预定条件。
-4. 如要补足预定硬边测试，建议只重拍 p08/p09 各自的 shadow_hard 和 shadow_hard_dark，共 4 张。继续用同一张纸，保持手机位置与对焦，使明显硬边斜穿几行正文；暗处字仍可读。已有图不要删除，新图另存，例如文件名加 `_retake1`，以便追踪。
-5. 实际文件名带 `_p1` 至 `_p4` 后缀，且后两页为大写 `.JPG`。当前配置仍指向无后缀的模板名，因此直接运行现有 inspect 会报告缺图。应适配配置路径，无需改名或重拍照片。
-6. p06/p07 没有按模板保持 8 个物理行，分别是 10 行和 11 行；无需重写，按实际换行修正转录即可。p07 可见 `lables` 的拼写，应按实际笔迹保留，不能自动改成 `labels`。人工草稿保存在 `transcript-drafts/`，尚未替换正式转录。
-7. 新增样本有横线、打孔、少量倾斜及较大空白区。正式准备时需逐图选择正文区域、检查行框，不能套用旧三页裁剪参数；本次尚未进行行切分。
-
-## 启动前应告知的实验方案
-
-- 保留 p06/p07 调参、p08/p09 留出，不因为阴影类型不理想而把测试页移入调参集。
-- 根据实际文件名、作者与换行准备新清单；两张来源不明的深阴影图独立标记。
-- 普通照明样本与经确认的真实硬边样本分别报告，不把文件名 hard 当成实际硬边证据。
-- 在调参页确定参数后冻结，再对留出页比较原图、固定窗口、笔画保护改进版与 DocRes，保持 OCR 设置和行框一致。真实图未可靠配准时不算 PSNR/SSIM。
-- 使用新的输出目录并适配多作者/多手机报告，保留已有三页先导结果。用户尚未授权启动，任何上述实验都未执行。
-
-## 检查证据
-
-- [全部原图缩略图](all-photos.jpg)
-- [p06 文字区域](writer1-p06-text-review.jpg)
-- [p07 文字区域](writer1-p07-text-review.jpg)
-- [p08 文字区域](writer1-p08-text-review.jpg)
-- [p09 文字区域](writer1-p09-text-review.jpg)
-- [文件、EXIF、哈希及人工检查记录](file-audit.json)
+[Source files and hashes](file-audit.json) · [Original contact sheet](all-photos.jpg) · [Retake review](../shadow-extension-retake-check-20261115/INSPECTION.md) · [Final study](../../shadow_removal/EXTENSION_RESULTS.md)

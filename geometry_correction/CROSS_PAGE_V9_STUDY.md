@@ -1,6 +1,6 @@
 # V9 prefix and paper-background regression protocol
 
-The user requested p09 prefix recovery and S-branch paper-corner/background repair using existing data, followed by another six-branch comparison. The fixed parent is V8 (`geometry-crosspage-v8-20261130`), whose completed result SHA-256 is `cfb541f059be15275111c278e81c9e417c19da2ea7f22c578bc76116874850b5`. V8 and earlier evidence remain unchanged. No new capture, model training, repository clone/pull or weight download is required.
+This study evaluates line-start recovery on p09 and rejection of background and paper corners in branches that apply shadow removal. The fixed parent is V8 (`geometry-crosspage-v8-20261130`), whose completed result SHA-256 is `cfb541f059be15275111c278e81c9e417c19da2ea7f22c578bc76116874850b5`. V8 and earlier evidence remain unchanged. All comparisons use the existing photographs and frozen model weights.
 
 ## Fixed controls
 
@@ -38,7 +38,7 @@ Independently recompute all168 normalized/raw metrics and42 grouped summaries wi
 
 ## Completed execution and storage recovery
 
-The completed run is dated December1,2026; `geometry-crosspage-v9-20261130` remains its stable study identifier. The full persistent, independently verified execution is `outputs/geometry-crosspage-v9-20261130/verified-execution` in the chat workspace. The parent directory retains the original prepared outputs and the display report; use the `verified-execution` child for frozen-file verification.
+The completed run is dated December1,2026; `geometry-crosspage-v9-20261130` remains its stable study identifier. The full persistent, independently verified execution is `outputs/geometry-crosspage-v9-20261130/verified-execution` in the original local archive. The parent directory retains the original prepared outputs and the display report; use the `verified-execution` child for frozen-file verification.
 
 All168 extractions finished before the original process was interrupted while hashing artifacts. Recovery copied existing outputs and checked their identities without rerunning extraction or selecting policies from new OCR. It retained3095 frozen artifacts,55 numerical sources,168 PNG/float pairs and1466 actual crop RGB keys. Among storage aliases,495 crop files were verified by exact decoded RGB shape/bytes and selected payload SHA; equality to the original PNG encoding is not claimed where no original encoded digest was available. The original total preparation timer remains unknown; recovery checks are timed separately.
 

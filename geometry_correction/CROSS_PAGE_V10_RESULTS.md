@@ -1,22 +1,20 @@
-# p09柔影假行与GBS孔洞背景：V10开发回归
+# V10 · Paper corners, punch holes and page-level OCR
 
-2026-12-01完成固定V9恢复像素上的重新切行、识别和独立核对。扩展14张CER：Raw 2.62%→2.62%、G 2.62%→2.62%、G→S 2.93%→2.25%、G→B 2.26%→2.26%、G→S→B 1.81%→1.81%、G→B→S 5.66%→5.57%。七张实体页全部已见，未补拍，不是新盲测。
+V10 removed a paper corner that both G→S and G→B→S had mistaken for a ninth line on p09 in soft shadow. Both branches retained the eight handwritten lines. On the 14 extension photographs, G→S improved from 2.9307% to 2.2484% CER, and G→B→S from 5.6598% to 5.5668%. G→S→B kept the lowest CER on this cohort at 1.8142%. On the original 11 photos and the three semi-synthetic inputs, all six branches kept their V9 scores.
 
-三组主结果分别计分，不池化总CER；同页多拍相关。完整参考与全部预测按实际顺序连接，额外行、漏行、缺失裁图、零行和失败均保留，不依据文件名、转录、识别文本或预期行数筛选，也不逐图选择最优分支。
+## Protocol and interpretation
 
-## 实现与固定控制
+G denotes page geometry correction, S shadow removal and B deblurring. Raw omits page restoration but uses the same row extraction, isolation, cleanup and OCR. CER and WER sum character and word edits across complete pages, divided by their corresponding reference lengths. All predictions are joined in reading order, including extra detections. Missing lines, empty pages and processing failures retain their reference text. No branch was selected using the transcript or expected row count.
 
-新增局部纸边与独立重复孔洞证据，只用于排除整条非正文候选；末端孔洞观测不能授权涂白或裁切。保留原始连通笔画、短词、字点与弱文字保护，以及 V9 已有效的纸域拒绝规则。像素清理沿用 V9，仅增加弱笔画的膨胀边缘保护。
+The original pilot has 4,044 reference characters, 726 words and 92 lines across captures. The extension has 6,449 characters, 1,147 words and 127 lines. The three semi-synthetic inputs have 1,103 characters, 199 words and 25 lines. They derive from the same three original sheets. Each cohort was scored separately. Multiple captures of one sheet are correlated, and the four secondary subsets reuse these inputs.
 
-28份输入、H/output shape、168份G/S/B恢复PNG/float、S/B配置及固定八文件TrOCR控制继承V9；Raw也使用同一套当前切行、隔离和清理。新增/变化数值源以冻结run为准：geometry_correction/automatic_lines_v3.py, geometry_correction/margin_lobes.py, geometry_correction/margin_objects.py, geometry_correction/paper_domain.py, geometry_correction/row_cleanup.py。
+All seven sheets had been seen in development. Twenty-eight input images and page transforms, 168 restored RGB and float outputs, S/B settings and the eight-file TrOCR model were fixed from V9. We reran all 168 row extractions. The new rule rejects an entire proposed line when the local paper edge and margin objects account for it. Evidence for a hole at a row tip does not authorize cutting or whitening handwriting. Pixel cleanup retained the V9 rules with extra protection around weak strokes.
 
-## 三组主结果
+The final V10 comparison had zero processing failures. Two records improved in both normalized CER and WER and 166 were unchanged. No record had worse normalized or raw page CER/WER. At word level the p09 soft-shadow G→B→S prediction changed *pocket* to *packer* even as total page edits fell from 30 to 24. The reference, both predictions and all four metrics are available for every pair. [168 paired records](results/v10-margin-artifacts/records.json) · [42 summaries](results/v10-margin-artifacts/report-summary.json) · [Paired regressions](results/v10-margin-artifacts/paired-regressions.json)
 
-旧真实11张来自3页，4044字符/726词/92参考行；扩展真实14张来自4页，6449字符/1147词/127参考行；半合成3张仍来自旧3页，1103字符/199词/25参考行，不新增实体页。
+## Original pilot: 11 real photographs from three pages
 
-### 旧三页：11张真实照片
-
-| 分支 | CER V9→V10 | WER V9→V10 | 字符错误/分母 | 词错误/分母 | 行数/参考 | 失败数 | CER改善/相同/退化 |
+| Branch | CER V9→V10 | WER V9→V10 | Character edits / reference | Word edits / reference | Detected / reference rows | Failures | CER better / equal / worse |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Raw | 3.09%→3.09% | 7.44%→7.44% | 125→125/4044 | 54→54/726 | 92→92/92 | 0→0 | 0/11/0 |
 | G | 0.91%→0.91% | 3.03%→3.03% | 37→37/4044 | 22→22/726 | 92→92/92 | 0→0 | 0/11/0 |
@@ -25,9 +23,9 @@
 | G→S→B | 0.96%→0.96% | 3.17%→3.17% | 39→39/4044 | 23→23/726 | 92→92/92 | 0→0 | 0/11/0 |
 | G→B→S | 0.96%→0.96% | 3.17%→3.17% | 39→39/4044 | 23→23/726 | 92→92/92 | 0→0 | 0/11/0 |
 
-### 扩展四页：14张真实照片
+## Extension: 14 real photographs from four pages
 
-| 分支 | CER V9→V10 | WER V9→V10 | 字符错误/分母 | 词错误/分母 | 行数/参考 | 失败数 | CER改善/相同/退化 |
+| Branch | CER V9→V10 | WER V9→V10 | Character edits / reference | Word edits / reference | Detected / reference rows | Failures | CER better / equal / worse |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Raw | 2.62%→2.62% | 7.06%→7.06% | 169→169/6449 | 81→81/1147 | 127→127/127 | 0→0 | 0/14/0 |
 | G | 2.62%→2.62% | 7.06%→7.06% | 169→169/6449 | 81→81/1147 | 127→127/127 | 0→0 | 0/14/0 |
@@ -36,9 +34,9 @@
 | G→S→B | 1.81%→1.81% | 5.93%→5.93% | 117→117/6449 | 68→68/1147 | 127→127/127 | 0→0 | 0/14/0 |
 | G→B→S | 5.66%→5.57% | 9.94%→9.85% | 365→359/6449 | 114→113/1147 | 132→131/127 | 0→0 | 1/13/0 |
 
-### 旧三页派生：3张半合成输入
+## Three semi-synthetic inputs derived from the original pages
 
-| 分支 | CER V9→V10 | WER V9→V10 | 字符错误/分母 | 词错误/分母 | 行数/参考 | 失败数 | CER改善/相同/退化 |
+| Branch | CER V9→V10 | WER V9→V10 | Character edits / reference | Word edits / reference | Detected / reference rows | Failures | CER better / equal / worse |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Raw | 66.82%→66.82% | 83.42%→83.42% | 737→737/1103 | 166→166/199 | 20→20/25 | 0→0 | 0/3/0 |
 | G | 61.74%→61.74% | 80.90%→80.90% | 681→681/1103 | 161→161/199 | 25→25/25 | 0→0 | 0/3/0 |
@@ -47,13 +45,9 @@
 | G→S→B | 13.33%→13.33% | 22.61%→22.61% | 147→147/1103 | 45→45/199 | 25→25/25 | 0→0 | 0/3/0 |
 | G→B→S | 13.60%→13.60% | 22.61%→22.61% | 150→150/1103 | 45→45/199 | 25→25/25 | 0→0 | 0/3/0 |
 
-## 预声明次要子集
+## Secondary subset: five complete pilot tilts
 
-以下四组另列，不作为额外独立页面。
-
-### legacy_five_tilts
-
-| 分支 | CER V9→V10 | WER V9→V10 | 字符错误/分母 | 词错误/分母 | 行数/参考 | 失败数 | CER改善/相同/退化 |
+| Branch | CER V9→V10 | WER V9→V10 | Character edits / reference | Word edits / reference | Detected / reference rows | Failures | CER better / equal / worse |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Raw | 6.15%→6.15% | 13.41%→13.41% | 113→113/1838 | 44→44/328 | 42→42/42 | 0→0 | 0/5/0 |
 | G | 1.20%→1.20% | 3.05%→3.05% | 22→22/1838 | 10→10/328 | 42→42/42 | 0→0 | 0/5/0 |
@@ -62,9 +56,9 @@
 | G→S→B | 1.31%→1.31% | 3.96%→3.96% | 24→24/1838 | 13→13/328 | 42→42/42 | 0→0 | 0/5/0 |
 | G→B→S | 1.14%→1.14% | 3.66%→3.66% | 21→21/1838 | 12→12/328 | 42→42/42 | 0→0 | 0/5/0 |
 
-### legacy_medium3
+## Secondary subset: three moderate pilot tilts
 
-| 分支 | CER V9→V10 | WER V9→V10 | 字符错误/分母 | 词错误/分母 | 行数/参考 | 失败数 | CER改善/相同/退化 |
+| Branch | CER V9→V10 | WER V9→V10 | Character edits / reference | Word edits / reference | Detected / reference rows | Failures | CER better / equal / worse |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Raw | 5.71%→5.71% | 12.56%→12.56% | 63→63/1103 | 25→25/199 | 25→25/25 | 0→0 | 0/3/0 |
 | G | 0.45%→0.45% | 2.01%→2.01% | 5→5/1103 | 4→4/199 | 25→25/25 | 0→0 | 0/3/0 |
@@ -73,9 +67,9 @@
 | G→S→B | 1.00%→1.00% | 3.52%→3.52% | 11→11/1103 | 7→7/199 | 25→25/25 | 0→0 | 0/3/0 |
 | G→B→S | 1.18%→1.18% | 4.02%→4.02% | 13→13/1103 | 8→8/199 | 25→25/25 | 0→0 | 0/3/0 |
 
-### extension_clear4
+## Secondary subset: four clear extension captures
 
-| 分支 | CER V9→V10 | WER V9→V10 | 字符错误/分母 | 词错误/分母 | 行数/参考 | 失败数 | CER改善/相同/退化 |
+| Branch | CER V9→V10 | WER V9→V10 | Character edits / reference | Word edits / reference | Detected / reference rows | Failures | CER better / equal / worse |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Raw | 1.14%→1.14% | 3.98%→3.98% | 21→21/1842 | 13→13/327 | 37→37/37 | 0→0 | 0/4/0 |
 | G | 1.14%→1.14% | 3.98%→3.98% | 21→21/1842 | 13→13/327 | 37→37/37 | 0→0 | 0/4/0 |
@@ -84,9 +78,9 @@
 | G→S→B | 1.52%→1.52% | 4.89%→4.89% | 28→28/1842 | 16→16/327 | 37→37/37 | 0→0 | 0/4/0 |
 | G→B→S | 2.71%→2.71% | 6.73%→6.73% | 50→50/1842 | 22→22/327 | 38→38/37 | 0→0 | 0/4/0 |
 
-### extension_shadow10
+## Secondary subset: ten shadowed extension captures
 
-| 分支 | CER V9→V10 | WER V9→V10 | 字符错误/分母 | 词错误/分母 | 行数/参考 | 失败数 | CER改善/相同/退化 |
+| Branch | CER V9→V10 | WER V9→V10 | Character edits / reference | Word edits / reference | Detected / reference rows | Failures | CER better / equal / worse |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Raw | 3.21%→3.21% | 8.29%→8.29% | 148→148/4607 | 68→68/820 | 90→90/90 | 0→0 | 0/10/0 |
 | G | 3.21%→3.21% | 8.29%→8.29% | 148→148/4607 | 68→68/820 | 90→90/90 | 0→0 | 0/10/0 |
@@ -95,72 +89,30 @@
 | G→S→B | 1.93%→1.93% | 6.34%→6.34% | 89→89/4607 | 52→52/820 | 90→90/90 | 0→0 | 0/10/0 |
 | G→B→S | 6.84%→6.71% | 11.22%→11.10% | 315→309/4607 | 92→91/820 | 94→93/90 | 0→0 | 1/9/0 |
 
-## 全部逐拍退化
+## What the row images show
 
-168个分支配对中，0条规范化CER或WER退化，另0条仅原始文本指标退化。主表改善/相同/退化按CER计数。不同分支不是独立照片；不能把raw-only变化全部解释为格式差异，也不能根据识别文本单独断言某个笔画被裁掉。
+On p09 in soft shadow, the two corrected branches went from nine detections to eight while retaining line starts including *The*, *Several* and *We*. On p08 in soft shadow, G→B→S changed 43 hole-rim pixels in the false row and 46 to the left of *Oliver*. The main handwriting was outside those pixels and OCR scores stayed the same. [Full before/after row images](results/v10-margin-artifacts/audit/writer1-p08-shadow-soft.png)
 
-168条配对的这四项指标均未检出退化；完整配对保存在JSON。
+Three failures remain particularly visible. In clear p08, G→B→S still outputs a blank ninth row and an oversized tail on row eight. In soft-shadow p08 it still returns a false top row. In deep-shadow p09, a paper corner, a C-shaped punch hole and desk-mat texture survive G→B→S processing. Visual checks and correct line counts cannot quantify ink preservation without independent pixel annotations. The seven known pages do not establish generalization to new writers or cameras.
 
-完整逐拍参考、旧/新预测和规范化/raw评分见[168条记录](results/v10-margin-artifacts/records.json)；全部退化的完整预测见[退化明细](results/v10-margin-artifacts/paired-regressions.json)。
+## Figures
 
-## 实际图像观察与限制
+![Pilot CER for the six pipelines](results/v10-margin-artifacts/figures/01-legacy_real11-cer.png)
 
-下列文字来自绑定本次results/freeze的实际结果解释审计，不从正确行数或OCR分数推断全部墨迹保全。
+![Extension CER for the six pipelines](results/v10-margin-artifacts/figures/02-extension_real14-cer.png)
 
-- p09 柔影的 G→S、G→B→S 都去掉第一条纸角假行，由 9 条变为 8 条；实际行图保留八行正文，以及 The、Several、We 等行首和句尾。
+![Semi-synthetic CER for the six pipelines](results/v10-margin-artifacts/figures/03-mixed3-cer.png)
 
-- 168 条完整记录与 42 组汇总独立复算通过，失败数为 0。两条记录的规范化 CER/WER 改善，166 条不变；相对 V9，没有任何一条记录的规范化或原始 CER/WER 上升。
+![p09 soft shadow: page context and first G→S and G→B→S row](results/v10-margin-artifacts/figures/04-p09-soft-paper-edge.png)
 
-- 扩展 14 张照片：G→S 的 CER 为 2.9307%→2.2484%，G→B→S 为 5.6598%→5.5668%；Raw 2.6206%、G 2.6206%、G→B 2.2639%、G→S→B 1.8142% 均不变。旧 11 张与半合成 3 张的六个分支全部不变。
+![Full proposals on p09 soft and p08 clear](results/v10-margin-artifacts/figures/05-S-full-proposals.png)
 
-- p08 柔影 G→B→S 的假行孔边改变 43 个像素，Oliver 行左侧孔边改变 46 个像素；正文位于变化区域之外，识别指标不变。见[完整前后行图](results/v10-margin-artifacts/audit/writer1-p08-shadow-soft.png)。
+![All current row crops on the selected examples](results/v10-margin-artifacts/figures/06-S-all-current-crops.png)
 
-- 28 份 H 和 168 份修复 RGB/float 保持固定，168 条切行全部重跑。本轮只新增识别 17 个不同裁图键，4308 个历史缓存值不变，最终识别只执行一次。
+![Leading-I, deep-shadow and p09 punch-hole checks](results/v10-margin-artifacts/figures/07-old-I-deep-guards-p09-holes.png)
 
-- 七张实体页面都已参与开发，同页多拍存在相关性；这不是新留出测试，也不证明对新作者或新设备泛化。
+## Verification
 
-- p08 清晰 G→B→S 仍有空白第九行和过大的第八行尾部；p08 柔影仍有顶部假行；p09 深阴影 G→B→S 的纸角、C 形孔洞和桌垫残留仍在。不能称为全部孔洞或背景已清除。
+The experiment verified all 1,464 current crops, 168 paired scores and 42 summaries. One final recognition run evaluated 17 previously unseen RGB crop keys and retained 4,308 historical cache entries. At the time of the run, 494 project tests, 14 evaluation-tool tests and 19 delivery-helper tests passed. The reported 34.26 seconds covers model construction, decoding and final checks after imports and preliminary verification. Restoration timings came from V9. End-to-end latency was not measured.
 
-- p09 柔影 G→B→S 的局部词有退化：旧预测 pocket 变为 packer。整页字符错误虽从 30 降为 24，不能据此称为每个词都更好。完整参考和旧、新预测均保留。
-
-- 没有独立的墨迹像素或角点真值。行数正确、RGB 身份一致、测试通过和局部目视检查，都不能证明完整墨迹保全。
-
-- 修复与几何时钟沿用旧记录；本轮不声称重新实测这些阶段、端到端延迟或各新增部件的独立因果效果。
-
-- 准备器先写入不可变字节清单，再完成正式人工复核；实际顺序在冻结前已另行说明，唯一 OCR 在冻结行图通过复核之后启动。
-
-不能将源采样带入的深影C形孔洞、保守跳过或正文区桌垫残留自动写成已修复。行数、原RGB身份和审计通过均不证明所有孔洞、背景或笔画已处理完好。原始V9历史与来源声明保持不变。
-
-[本次实际结果解释审计](results/v10-margin-artifacts/audit/interpretation-audit.json)
-
-## 七幅保存结果图
-
-![旧真实11张CER](results/v10-margin-artifacts/figures/01-legacy_real11-cer.png)
-
-![扩展真实14张CER](results/v10-margin-artifacts/figures/02-extension_real14-cer.png)
-
-![半合成3张CER](results/v10-margin-artifacts/figures/03-mixed3-cer.png)
-
-![p09柔影GS/GBS纸边首自动crop与输入顶部上下文](results/v10-margin-artifacts/figures/04-p09-soft-paper-edge.png)
-
-![p09柔影GS及p08清晰GBS完整proposal](results/v10-margin-artifacts/figures/05-S-full-proposals.png)
-
-![两个目标的全部当前自动行图](results/v10-margin-artifacts/figures/06-S-all-current-crops.png)
-
-![旧I/深影护栏及p09清晰GBS前两个自动crop孔洞](results/v10-margin-artifacts/figures/07-old-I-deep-guards-p09-holes.png)
-
-## 执行、核对与存储
-
-494项项目测试通过；另有14项评测工具测试与19项交付helper测试，三者单列。独立实现重算168条规范化/raw整页评分与42组汇总，核对冻结来源、配置、恢复、裁图键、缓存和实际模型路径。冻结数值源57份，裁图RGB键检查1464次；4308个历史缓存值保持不变，本轮新识别17个键，仅一次最终识别。审计一致不等于算法全部成功。
-
-完整持久冻结执行目录：/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v10-20261201/verified-execution；展示报告目录：/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-crosspage-v10-20261201。数值文件保留实际执行字节，报告图与紧凑交付文件均从核验来源逐字节复制；实际执行路径与后续持久交付路径分别记录，不重写历史receipt。
-
-识别receipt实际模型/库位置：/private/tmp/ece253-crosspage-v7-local-model；/private/tmp/ece253-crosspage-v7-torch/torch/__init__.py；/private/tmp/ece253-transformers-identical-y02hocnv/site-packages/transformers/__init__.py。
-
-计时原值：识别主体perf_counter 34.26秒；内部读图/解码/缓存/计分 12.95秒；UTC跨度 34.26秒。范围：After initial freeze/model-file checks and Torch import; includes combo model construction, OCR loop and final verification; excludes process startup/preflight。若UTC与perf不符，原因未确定，不推测。恢复阶段继承时钟不冒充本轮实测，不报告端到端延迟。
-
-七幅实际结果图的SHA与审图记录已核对；离线HTML链接/PNG CRC检查通过。浏览器渲染检查状态：False。没有独立角点/墨迹像素真值，没有新未见作者/设备泛化验证。
-
-完整 HTML 为本机归档（未上传） · [仓库内完整评分与预测](results/v10-margin-artifacts/records.json) · [冻结协议](results/v10-margin-artifacts/protocol.json) · [独立POST](results/v10-margin-artifacts/audit/postflight-review.json) · [全部42汇总](results/v10-margin-artifacts/report-summary.json)
-
-协作说明：本文件仅将本机归档入口改为仓库内链接，实验数据、预测、来源 JSON 和原有审计字节未改写。原交付校验描述的是本机归档版本；本次分享版的文档调整与校验见 [sharing-verification.json](results/v10-margin-artifacts/sharing-verification.json)。
+The original experiment records capture the source versions, output hashes and local paths used at execution time. The checksums refer to the original run. The archived replay programs and signed-off observations preserve their original wording. The tables and observations above present the same scored data in English. [Frozen protocol](results/v10-margin-artifacts/protocol.json) · [Independent verification](results/v10-margin-artifacts/audit/postflight-review.json) · [Original image-observation record](results/v10-margin-artifacts/audit/interpretation-audit.json)

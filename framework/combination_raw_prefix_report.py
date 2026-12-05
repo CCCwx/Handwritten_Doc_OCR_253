@@ -7,17 +7,17 @@ from .combination_curve_report import generate
 
 
 PRESENTATION = {
-    'title': 'raw行首漏识修复：六分支对比',
+    'title': 'Six-branch comparison of raw line prefixes',
     'previous_label': 'V6 hole-supported framing',
     'current_label': 'Paper-exterior prefix framing',
     'comparison': 'V6 vs paper-exterior prefix framing',
     'figure_name': '01-ocr-safe-vs-raw-prefix-cer.png',
-    'baseline_description': 'V6孔列边距切片；另列V4作为第二基线',
-    'policy_description': '在现有全部安全否决之上，允许拟丢弃前缀中的实际可信纸外杂物支持左边距切片；不要求一定有孔列',
-    'pixel_description': '原检测、隔离和白化不变；最终裁图是V6裁图的精确源像素子片。宽度变化会改变固定OCR处理器内部的文字相对缩放，不合成或改写文字。',
-    'overlay_description': '原白化覆盖图（红色）；实际OCR源坐标框和触发证据另见cleanup.json及下方裁图',
-    'development_description': '本轮明确采用OCR指导的已见数据开发，单候选与全部对照/失败原样保留。开发诊断一次解码2个新RGB输入，最终一次调用重复识别同2个输入；两阶段共解码4张次，不同新RGB输入仍只有2个。诊断和最终六分支的分母、调用及计时分开；没有盲测或新页面验证。',
-    'ocr_scope_label': '最终六分支计分相对V6缓存的新增唯一裁图',
+    'baseline_description': 'V6 punch-hole margin slicing, with V4 as a second baseline',
+    'policy_description': 'the left-margin rule to accept observed texture outside a reliable paper boundary in the proposed discard region. All existing ink and boundary safeguards still apply, including on pages without a hole column',
+    'pixel_description': 'The detector, line isolation and whitening policy are fixed. Outputs are exact slices of V6 pixels. The change in width alters relative text size inside the fixed OCR processor. No text is synthesized or rewritten.',
+    'overlay_description': 'Existing whitening mask in red. See cleanup.json and the crops below for the OCR source box and evidence used to slice the margin.',
+    'development_description': 'Development used OCR feedback on previously seen pages. All control arms and failures are recorded. One diagnostic call decoded two new RGB inputs. A separate final call decoded both again. Four decodes therefore cover two unique inputs. Diagnostic and final denominators, calls and timings are reported separately.',
+    'ocr_scope_label': 'Unique new crops relative to the V6 cache in final scoring: ',
 }
 
 

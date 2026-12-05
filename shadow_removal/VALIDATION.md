@@ -1,73 +1,39 @@
-# 代码构建与开发验证
+# Shadow removal validation
 
-代码之外已完成两轮独立汇总的真实/合成去阴影实验：三页相机先导见 [RESULTS.md](RESULTS.md)，2026-11-15 四页双作者手机扩展见 [EXTENSION_RESULTS.md](EXTENSION_RESULTS.md)。最新真实留出 CER 为原图 2.71%、固定窗口 2.05%、改进版 2.24%、DocRes 2.31%。数据规模有限且作者/手机/环境共变，下文首轮和 smoke 数字保留为历史验证记录。
+These are historical checks from the corresponding study runs. The [camera pilot](RESULTS.md) and [phone extension](EXTENSION_RESULTS.md) use different tuning protocols and test pages.
 
-## 四页手机扩展验证：2026-11-15
+| Check | Camera pilot | Phone extension |
+|---|---:|---:|
+| Real and synthetic inputs, including clear controls | 33 | 42 |
+| Formal tuning plus test method/input results | 198 + 44 = 242 | 200 + 220 = 420 |
+| OCR lines in formal evaluation | 1,936 | 3,860 |
+| Separate parameter-selection OCR lines | — | 168 |
+| Passing project checks at the time of the study | 78 | 81 |
+| Original input photographs checked | 12 | 20, plus 12 from the camera study |
 
-- 14 张主实拍、28 张合成图，共 420 个方法/输入结果、3860 行评测预测；选参另有 168 行 tuning 预测。两张来源待核实深阴影图排除主实验，新补拍版本按显式路径选用。
-- 四组参数只用 p06/p07 的真实 tuning CER 选择，测试前冻结；两个 split 均评测 10 种预声明方法，包括独立窗口消融。81 项代码检查通过，含 held-out 识别隔离保护。
-- 全部 CER/WER 与计数从保存的参考/预测复算一致；清单、方法配置、行框、输出尺寸和 PNG 完整性核对通过。真实未配准像素指标为空。
-- 本批 20 张原图、旧三页 12 张原图及旧报告哈希均未改变。新报告含 56 张内嵌图，无外部资源，展示全部主阴影照片、暗区行局部和诊断。
-- 真实留出 CER：原图 2.71%、固定窗口 2.05%、改进版 2.24%、DocRes 2.31%。各页面/条件收益不一致，负面结果保留，不据此回调参数。
-- 仅两张独立测试页；作者、手机、环境和纸张共变，无铅笔或完整系统整合验证；人工审核行框不是完全自动切行成绩。
-- 证据：`outputs/shadow-extension-study-20261115/audit/final-verification.json`、`tuning-final/frozen.json`、`eval-tuning/`、`eval-test/`、`report/REPORT.html`。结论见 [EXTENSION_RESULTS.md](EXTENSION_RESULTS.md)。
+Both studies recomputed every CER/WER from saved line references and predictions, checked the input manifest against the frozen configuration and verified output dimensions and PNG integrity. All methods shared the same reviewed line boxes. Real photographs had blank PSNR/SSIM values. The camera pilot's three clear references matched their original deblurring files byte for byte. The recorded final-verification files live in each original run's `audit/` directory.
 
-## 首轮相机真实试采验证：2026-11-14
+## Implementation checks
 
-- 3 张复用清晰参考、9 张新增阴影图均通过读取/完整性检查，用户确认仍是原纸与原文字。设备为 Sony α7C II + Tamron 28–200mm；本轮没有铅笔、彩纸和手机数据。
-- 前两页 tuning、第 3 页 test，所有同页变体保持同一 split。原图审核行框后冻结参数，只在合成 tuning 数据上按 PSNR 搜索。
-- 正式结果为 tuning 198 条、test 44 条，共 242 个方法/输入结果和 1936 行 OCR。已从保存的参考/预测重新计算全部 CER/WER 与编辑计数，逐项一致；所有输出尺寸与对应输入一致，PNG 校验通过。
-- 每个方法共用冻结行框，两个评测清单均与 `tuning-final/frozen.json` 哈希一致。真实未配准图的 PSNR/SSIM 均为空。
-- 12 张原始图片 SHA-256 未改变，三张参考仍与去模糊来源字节一致。完整报告的 42 张内嵌图片均能解码，无外部资源依赖。
-- 本轮现有 78 项测试通过。重跑脚本通过 PowerShell 语法检查；综合报告生成器已用实际两组结果完整运行。
-- 验证证据：`outputs/shadow-study-20261114/audit/final-verification.json`、`audit/capture-audit.json`、`audit/protocol-before-evaluation.json` 和 `report/REPORT.html`。
+The test suite covers numerical stability, background estimation, stroke contrast, the grayscale/RGB paths, capture and split validation, frozen metadata, the independent window ablation and the exclusion of test predictions from tuning. The classical API and CLI gave identical pixels under the same configuration. The grayscale DocRes CLI also ran with actual weights.
 
-本轮未完成真实硬边/铅笔压力测试、完全自动切行对照、真实照片配准、跨作者泛化或多模块整合。第 1 页阴影图尺寸较小且压缩历史未知，曝光/白平衡和残余倾斜也随采集变化；不将实拍强度标签当成严格控制变量。
+For a 257 × 389 crop from an official DocRes example, the generated background prompt matched exactly. The maximum discrepancy from upstream's FP16 writeback was one 8-bit level, and using FP32 writeback for both produced identical pixels. The memory-limited full-image path preserved output dimensions. Its global resizing differs from upstream.
 
-## 已实现
+```shell
+python -m pytest shadow_removal/tests -q
+python -m shadow_removal.verify_model
+python -m shadow_removal.smoke --ocr --docres
+```
 
-- 传统基础版：固定窗口闭运算、Gaussian 背景平滑、式 (2) 归一化。
-- 改进版：笔画宽度估计、自适应窗口、文字遮蔽和最近有效纸张插值、逐通道校正、gamma 与最大增益开关，含低证据回退和诊断。
-- 独立 API、CLI、PNG/JSON 输出、背景/mask/增益导出，与公共 Pipeline 对接。
-- 实际 DocRes 去阴影：使用全图背景 prompt，支持灰度/RGB，复用本地真实权重；大图按显存策略缩小推理并恢复照明场。
-- 五页采集模板、完整性检查、RGB 准备与行框预览、七条件合成阴影、tuning-only 参数搜索、冻结清单验证、批量图像/OCR 评测和离线图文报告。
-- 公共 OCR 与像素指标移到 `framework/`，旧去模糊导入兼容。
+## Development smoke test
 
-## 验证证据
+Two synthetic shadows from one previously seen, grayscale tuning image were converted to RGB for this early check. Including the clear control, the smoke test produced 12 method/input outputs and 96 OCR lines. The following values summarize the two synthetic variants.
 
-1. 全项目 **78 项测试通过**，包含原有去模糊测试，以及去阴影的数值稳定、阴影恢复、笔画对比、颜色、CLI/API、一致性、采集和 split/冻结保护等检查。
-2. DocRes 官方样例 257×389 RGB 小块：背景 prompt 最大像素差 0；与上游原始 FP16 写回结果最大差 1 灰度级，统一 FP32 写回后差 0。官方完整样例还运行了内存适配路径，输出尺寸保持一致；该路径未验证与上游大图推理等价。
-3. 单图公共 CLI 与同配置 API 输出逐像素一致，灰度 DocRes CLI 也已实际运行。
-4. 原始 21 张照片 SHA-256 全部保持不变；复制到阴影目录的三张参考与来源字节一致。
-5. 本地完整报告包含 3 张内嵌图片，离线 HTML 与对比图已检查；报告可以从保存的指标重新生成。
-6. 已实际安装更新后的 editable 包，`deshadow --help` 可运行，配置文件纳入打包。
-
-本地证据路径：
-
-- `outputs/shadow-model-verification/verification.json`
-- `outputs/shadow-development-smoke/evaluation/REPORT.html`
-- `outputs/shadow-development-smoke/evaluation/metrics.json`
-- `outputs/shadow-public-interface.png` 及同名 JSON、`_artifacts/`
-- `outputs/shadow-public-grayscale-model.png` 及同名 JSON
-- `outputs/shadow-capture-audit-initial.json`
-
-## 仅用于检查流程的开发结果
-
-使用旧去模糊第 1 页 tuning 图，生成一张软边和一张硬边阴影，再运行 4 条方法。加上清晰图，共 12 个方法/输入结果、96 个文本行识别。原图在旧准备步骤中已灰度化并复制成 RGB，因此不代表真实颜色验证。
-
-| 方法 | 两张合成阴影的汇总 CER | 平均 PSNR | 平均 SSIM |
+| Method | CER | Mean PSNR (dB) | Mean SSIM |
 |---|---:|---:|---:|
-| 无处理 | 9.10% | 13.13 dB | 0.7815 |
-| 固定窗口基础版 | 1.12% | 19.43 dB | 0.9613 |
-| 改进版 | 1.50% | 19.56 dB | 0.9620 |
-| DocRes，最长边 512 | 1.37% | 16.71 dB | 0.9396 |
+| Input | 9.10% | 13.13 | 0.7815 |
+| Fixed window | 1.12% | 19.43 | 0.9613 |
+| Stroke-aware | 1.50% | 19.56 | 0.9620 |
+| DocRes, 512-pixel maximum side | 1.37% | 16.71 | 0.9396 |
 
-这些数值说明流程可运行，也说明 PSNR 更高不保证 OCR 更好：当前改进版的 OCR 没有超过基础版。它们来自一个已见 tuning 页面，参数也只在这些合成条件上选过，不能据此宣布某个方法在真实阴影或未见字迹上更强。
-
-## 后续扩充
-
-- 补充独立页面、浅铅笔和真实硬边样本，继续核对实际转录与行框。
-- 当前已完成墨水笔调参页消融、真实 OCR 对照和一页留出测试；更大规模留出与跨作者验证仍待扩充。
-- 真实 RGB 色彩、格线/彩纸以及过暗失败案例按实际素材覆盖情况报告。
-- 未对齐真实照片的 PSNR/SSIM 当前留空；如需附加像素评测，再实现并验证共享配准/有效区协议。
-- 路由及与去模糊/几何模块的联合顺序实验属于后续系统整合。
+These measurements describe one development input. Real-camera and phone results, including worse cases after restoration, appear separately in the study reports.

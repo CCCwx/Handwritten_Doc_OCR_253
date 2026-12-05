@@ -10,9 +10,9 @@ from PIL import Image, ImageDraw, ImageFont
 
 GEOMETRIES = ("raw", "v1", "v2")
 PROTOCOLS = ("prepared_bbox", "prepared_isolated", "native_bbox", "native_isolated")
-LABELS = {"raw": "原始页", "v1": "V1 页变换", "v2": "V2 页变换",
-          "prepared_bbox": "1280 网格 · 行框", "prepared_isolated": "1280 网格 · 行隔离",
-          "native_bbox": "原始像素采样 · 行框", "native_isolated": "原始像素采样 · 行隔离"}
+LABELS = {"raw": "Raw page", "v1": "V1 page transform", "v2": "V2 page transform",
+          "prepared_bbox": "1280-pixel grid with boxes", "prepared_isolated": "1280-pixel grid with row isolation",
+          "native_bbox": "Native sampling with boxes", "native_isolated": "Native sampling with row isolation"}
 
 
 def esc(value):
@@ -144,15 +144,15 @@ def isolation_info(evaluation, record):
 
 def score_cell(record):
     available = len(record["reference"]) - len(record["missing_line_indices"])
-    error = f'<br><span class="bad">提取失败：{esc(record.get("error", "未知"))}</span>' if record["status"] == "error" else ""
+    error = f'<br><span class="bad">Extraction failed: {esc(record.get("error", "unknown"))}</span>' if record["status"] == "error" else ""
     return (f'<strong>{percent(record["cer"])}</strong> / {percent(record["wer"])}'
-            f'<small>可用行 {available}/{len(record["reference"])}；字符错误 '
+            f'<small>Available rows {available}/{len(record["reference"])}, character edits '
             f'{record["char_errors"]}/{record["char_count"]}</small>{error}')
 
 
 def summary_table(summary, subset):
     selected = {(r["protocol"], r["geometry"]): r for r in summary if r["subset"] == subset}
-    parts = ['<table class="scores"><thead><tr><th>相同行处理协议</th>']
+    parts = ['<table class="scores"><thead><tr><th>Matched row-processing protocol</th>']
     parts += [f'<th>{esc(LABELS[g])}<small>CER / WER</small></th>' for g in GEOMETRIES]
     parts.append('</tr></thead><tbody>')
     for protocol in PROTOCOLS:
@@ -160,38 +160,38 @@ def summary_table(summary, subset):
         for geometry in GEOMETRIES:
             r = selected[(protocol, geometry)]
             parts.append(f'<td><strong>{percent(r["cer"])}</strong> / {percent(r["wer"])}'
-                         f'<small>可用行 {r["available_lines"]}/{r["annotated_lines"]}；'
-                         f'字符错误 {r["char_errors"]}/{r["char_count"]}；提取失败 {r["extraction_errors"]}</small></td>')
+                         f'<small>Available rows {r["available_lines"]}/{r["annotated_lines"]}. '
+                         f'Character edits {r["char_errors"]}/{r["char_count"]}, extraction failures {r["extraction_errors"]}</small></td>')
         parts.append('</tr>')
     parts.append('</tbody></table>')
     return ''.join(parts)
 
 
 def line_comparison(study, records, audits, evaluation):
-    parts = ['<div class="scroll"><table class="lines"><thead><tr><th>固定物理行</th>']
+    parts = ['<div class="scroll"><table class="lines"><thead><tr><th>Fixed physical rows</th>']
     parts += [f'<th>{esc(LABELS[g])}</th>' for g in GEOMETRIES]
     parts.append('</tr></thead><tbody>')
     for i, reference in enumerate(records[0]["reference"]):
-        parts.append(f'<tr class="reference"><th>第 {i + 1} 行</th><td colspan="3"><b>固定参照：</b>{esc(reference)}</td></tr><tr><th>图像 / 预测</th>')
+        parts.append(f'<tr class="reference"><th>Row {i + 1}</th><td colspan="3"><b>Fixed reference: </b>{esc(reference)}</td></tr><tr><th>Image / prediction</th>')
         for record, audit in zip(records, audits):
             path = crop_path(study, record["crop_paths"][i], evaluation)
             if path is None:
-                image = '<p class="bad">缺失裁图；空预测仍计入分母</p>'
+                image = '<p class="bad">Missing crop, scored as an empty prediction</p>'
             else:
                 url = href(study, path)
-                image = f'<a href="{url}" target="_blank" rel="noopener"><img loading="lazy" src="{url}" alt="第 {i + 1} 行 {esc(record["geometry"])}；点击原尺寸"></a>'
+                image = f'<a href="{url}" target="_blank" rel="noopener"><img loading="lazy" src="{url}" alt="Row {i + 1} {esc(record["geometry"])} (open at original size)"></a>'
             prediction = record["prediction"][i]
             hints = []
             if i in record["missing_line_indices"]:
-                hints.append("缺失行")
+                hints.append("Missing row")
             if audit is not None:
                 info = next((r for r in audit.get("lines", []) if r["line_index"] == i), {})
-                hints.append("有对比度支持" if info.get("has_support") else "未检测到行对比度支持")
+                hints.append("Contrast support present" if info.get("has_support") else "No row contrast detected")
                 crossings = info.get("seam_intersection_components", [])
                 if crossings:
-                    hints.append(f"跨缝部件提示 {len(crossings)} 个")
-            parts.append(f'<td>{image}<p class="prediction"><b>预测：</b>{esc(prediction) if prediction else "（空）"}</p>'
-                         f'<small>{esc("；".join(hints))}</small></td>')
+                    hints.append(f"Cross-seam components: {len(crossings)}")
+            parts.append(f'<td>{image}<p class="prediction"><b>Prediction: </b>{esc(prediction) if prediction else "(empty)"}</p>'
+                         f'<small>{esc(". ".join(hints))}</small></td>')
         parts.append('</tr>')
     parts.append('</tbody></table></div>')
     return ''.join(parts)
@@ -225,31 +225,31 @@ def generate(study, contacts_only=False, evaluation=None):
         raise ValueError("Historical bbox prediction replay differs")
     line_count = sum(len(indexed[(sample, PROTOCOLS[0], GEOMETRIES[0])]["reference"]) for sample in samples)
     tilt_count = sum(indexed[(sample, PROTOCOLS[0], GEOMETRIES[0])]["capture_condition"] in {"tilt_medium", "tilt_strong"} for sample in samples)
-    parts = ['<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">',
-             '<title>行隔离与原始像素采样 · 匹配对照</title>', f'<style>{STYLE}</style><main>',
-             '<h1>行隔离与原始像素采样：匹配对照</h1>',
-             f'<p class="notice">{len(samples)} 张已有照片，{line_count} 个固定物理行；其中 {tilt_count} 张为完整倾斜页。'
-             '全部样本已在开发中见过；原 tuning/test 标记仅保留来源，不构成新的盲测或独立验证。每张照片、每种行处理协议都并列比较原始页、V1、V2。</p>',
-             '<p>页变换、原图、人工行数与顺序、四点引导框、参照转录和本地 TrOCR 保持固定；不重跑页面检测，不按预测修改文字或像素。'
-             '行隔离由图像中的局部行密度与空白缝决定，并审计跨缝连通部件；它依赖人工引导框，不能称为自动整页行检测。没有逐行单应变换或旋转。</p>',
-             '<p>1280 网格使用原有准备图和已保存页结果；原始像素分支把原图到页、统一密度与正文平移合成一次双三次采样。'
-             '<b>原始像素分支包含采样、分辨率，以及由图像派生的隔离掩码变化，不是纯插值算法对照。</b>同一协议内的原始页 / V1 / V2 才是页 Geometry 的匹配比较。</p>',
-             '<p>主指标将文字转为小写、去标点、合并空白；逐物理行累加编辑数，再除以固定参照总字符或总词数。缺失行保留完整参照并给空预测；'
-             '<b>CER 可以超过 100%，不截断，也不删除难行。</b>历史行框缓存仅以相同 RGB 尺寸和字节哈希复用，不按参照文本取缓存。'
-             f'本次可复核的历史 bbox 预测记录为 {len(replay)} 条，均逐行完全重放。</p>',
-             '<p class="muted">文件与协议：'
-             f'<a href="manifest.json">固定清单</a> · <a href="{href(study, evaluation / "run.json")}">运行、模型与源文件哈希</a> · '
-             f'<a href="{href(study, evaluation / "plan.json")}">裁图计划</a> · <a href="{href(study, evaluation / "results.json")}">完整结果与预测</a>。'
-             '<a href="verification.json">冻结与复核记录</a> · <a href="REPRODUCE.txt">复现说明</a>。'
-             f'识别器：{esc(run.get("ocr", {}).get("model", "以运行记录为准"))}；'
-             f'{esc(run.get("ocr", {}).get("device", ""))}；贪心生成，固定本地权重。</p>',
-             '<h2>汇总：全部已有照片</h2><p>粗体为 CER，其后为 WER；字符错误数与固定分母同时显示。可用行只表示裁图/对比度支持，不能证明所有笔画完整保留。</p>',
+    parts = ['<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">',
+             '<title>Matched row isolation and native sampling</title>', f'<style>{STYLE}</style><main>',
+             '<h1>Row isolation and native sampling under matched controls</h1>',
+             f'<p class="notice">{len(samples)} existing captures, {line_count} fixed physical-row instances, including {tilt_count} complete oblique views. '
+             'All pages were seen in development. Existing tuning/test labels describe provenance. Every photograph and row protocol has raw, V1 and V2 controls.</p>',
+             '<p>Page transforms, images, guide count and order, polygons, transcripts and TrOCR were fixed. Page detection was not repeated. '
+             'Row isolation uses local ink density and interline gaps and records components that cross the separating seam. It needs manual guides and applies no per-line homography or rotation.</p>',
+             '<p>The 1280-pixel grid uses stored prepared pages. Native sampling combines the page mapping, sampling density and body translation in one bicubic pass. '
+             '<b>Native sampling also changes resolution and the image-derived isolation mask.</b> Compare raw, V1 and V2 within one extraction protocol to assess page geometry.</p>',
+             '<p>Scoring lowercases, strips punctuation and normalizes spaces. Character and word edits accumulate across physical lines against fixed reference totals. Missing lines score as empty predictions. '
+             '<b>CER is uncapped and difficult lines remain in the totals.</b> Historical rectangular crops reuse predictions only when dimensions and RGB hashes match. '
+             f'Historical box predictions checked:  {len(replay)}  (all replayed exactly).</p>',
+             '<p class="muted">Files and protocol'
+             f'<a href="manifest.json">Frozen manifest</a> · <a href="{href(study, evaluation / "run.json")}">Run, model and source hashes</a> · '
+             f'<a href="{href(study, evaluation / "plan.json")}">Crop plan</a> · <a href="{href(study, evaluation / "results.json")}">Complete predictions and scores</a>. '
+             '<a href="verification.json">Freeze and verification</a> · <a href="REPRODUCE.txt">Reproduction notes</a>. '
+             f'Recognizer: {esc(run.get("ocr", {}).get("model", "see run record"))}. '
+             f'{esc(run.get("ocr", {}).get("device", ""))}, greedy decoding, fixed local weights.</p>',
+             '<h2>All captures</h2><p>Bold figures are CER, followed by WER. Available crops and contrast support alone do not establish that all strokes survived.</p>',
              summary_table(data["summary"], "all11"),
-             '<h2>汇总：五张完整倾斜页</h2>', summary_table(data["summary"], "five_tilts"),
-             '<h2>隔离支持与跨缝部件审计</h2>',
-             '<p class="warning">部件跨越隔离缝是审计提示。整体转移的小部件仍可能误归属；未整体转移的大部件或多行部件可能继续混行。'
-             '“有对比度支持”只表示图像中有响应，不是人工确认的识别正确率或笔画完整率。以下计数分别按每个协议与页变换统计，不代表独立样本数。</p>',
-             '<table class="audit"><thead><tr><th>协议 / 页变换</th><th>有对比度支持行 / 固定行</th><th>跨缝部件</th><th>整体转移部件</th><th>未整体转移的跨缝部件</th><th>缺失预测行</th></tr></thead><tbody>']
+             '<h2>Five complete oblique views</h2>', summary_table(data["summary"], "five_tilts"),
+             '<h2>Isolation support and cross-seam components</h2>',
+             '<p class="warning">Cross-seam components flag possible interference. A reassigned small component can enter the wrong line. A larger component left in place can straddle two lines. '
+             'Contrast support records an image response. Counts are reported per protocol and page transform. Repeated captures are correlated.</p>',
+             '<table class="audit"><thead><tr><th>Protocol / transform</th><th>Rows with contrast support / fixed rows</th><th>Cross-seam components</th><th>Components moved intact</th><th>Cross-seam components left in place</th><th>Missing prediction rows</th></tr></thead><tbody>']
     for protocol in ("prepared_isolated", "native_isolated"):
         for geometry in GEOMETRIES:
             records = [indexed[(sample, protocol, geometry)] for sample in samples]
@@ -262,13 +262,13 @@ def generate(study, contacts_only=False, evaluation=None):
             unresolved = sum(a.get("unreassigned_crossing_component_count", 0) for a in present)
             missing = sum(len(r["missing_line_indices"]) for r in records)
             parts.append(f'<tr><th>{esc(LABELS[protocol])} / {esc(LABELS[geometry])}</th><td>{supported}/{total}</td><td>{crossed}</td><td>{assigned}</td><td>{unresolved}</td><td>{missing}</td></tr>')
-    parts.append('</tbody></table><h2>每张照片：数值与逐行图像</h2><p>每种协议的联系表按同一物理行对齐三种页变换。联系表仅为显示而等比例缩放，较小裁图会放大；不改变 OCR 输入。点击联系表可看完整大图；展开逐行比较后，点击任一裁图可打开原尺寸文件。</p><nav class="nav">')
+    parts.append('</tbody></table><h2>Per-capture measurements and line images</h2><p>Each sheet aligns the three transforms by physical row. Images are scaled only for display. Open the sheet or individual crop to see the saved resolution.</p><nav class="nav">')
     parts += [f'<a href="#{esc(sample)}">{esc(sample)}</a>' for sample in samples]
     parts.append('</nav>')
     for sample in samples:
         base = indexed[(sample, PROTOCOLS[0], GEOMETRIES[0])]
-        parts.append(f'<details id="{esc(sample)}"><summary>{esc(sample)} · {esc(base["capture_condition"])} · {len(base["reference"])} 个固定行</summary>')
-        parts.append('<table class="scores"><thead><tr><th>协议</th>')
+        parts.append(f'<details id="{esc(sample)}"><summary>{esc(sample)} · {esc(base["capture_condition"])} · {len(base["reference"])}  fixed rows</summary>')
+        parts.append('<table class="scores"><thead><tr><th>Protocol</th>')
         parts += [f'<th>{esc(LABELS[g])}<small>CER / WER</small></th>' for g in GEOMETRIES]
         parts.append('</tr></thead><tbody>')
         for protocol in PROTOCOLS:
@@ -280,47 +280,47 @@ def generate(study, contacts_only=False, evaluation=None):
             records = [indexed[(sample, protocol, g)] for g in GEOMETRIES]
             group_audits = [audits[(sample, protocol, g)] for g in GEOMETRIES]
             sheet = href(study, sheets[(sample, protocol)])
-            parts.append(f'<h3>{esc(LABELS[protocol])}</h3><p><a href="{sheet}" target="_blank" rel="noopener">打开完整三列联系表</a></p>'
-                         f'<a href="{sheet}" target="_blank" rel="noopener"><img class="sheet" loading="lazy" src="{sheet}" alt="{esc(sample)} {esc(protocol)} 原始页 V1 V2 按物理行对齐"></a>')
+            parts.append(f'<h3>{esc(LABELS[protocol])}</h3><p><a href="{sheet}" target="_blank" rel="noopener">Open three-column contact sheet</a></p>'
+                         f'<a href="{sheet}" target="_blank" rel="noopener"><img class="sheet" loading="lazy" src="{sheet}" alt="{esc(sample)} {esc(protocol)} Raw, V1 and V2 aligned by physical row"></a>')
             if protocol.startswith("native"):
                 sampling = records[0].get("sampling", {})
                 if sampling:
-                    parts.append(f'<small>统一密度：{esc(sampling.get("density_used"))}×；采样密度上限截断：{esc(sampling.get("density_capped"))}。此分支包含采样与分辨率变化。</small>')
+                    parts.append(f'<small>Sampling density: {esc(sampling.get("density_used"))}×. Density capped: {esc(sampling.get("density_capped"))}. Sampling and resolution vary together.</small>')
             if protocol.endswith("isolated"):
                 notices = []
                 for record, audit in zip(records, group_audits):
                     if audit is None:
-                        notices.append(f'{LABELS[record["geometry"]]}：提取失败，诊断缺失')
+                        notices.append(f'{LABELS[record["geometry"]]}: extraction failed, diagnostics unavailable')
                     else:
-                        notices.append(f'{LABELS[record["geometry"]]}：支持 {audit.get("supported_line_count", 0)}/{len(record["reference"])} 行，跨缝 {len(audit.get("seam_intersection_components", []))} 个，未整体转移 {audit.get("unreassigned_crossing_component_count", 0)} 个')
-                parts.append(f'<p class="muted">{esc("；".join(notices))}</p>')
-            parts.append('<details class="protocol"><summary>展开逐行：固定参照、原尺寸裁图与完整预测</summary>')
+                        notices.append(f'{LABELS[record["geometry"]]}: contrast support in {audit.get("supported_line_count", 0)}/{len(record["reference"])} rows, cross-seam components {len(audit.get("seam_intersection_components", []))}, left in place {audit.get("unreassigned_crossing_component_count", 0)} components')
+                parts.append(f'<p class="muted">{esc(". ".join(notices))}</p>')
+            parts.append('<details class="protocol"><summary>Open fixed references, full-resolution crops and predictions</summary>')
             parts.append(line_comparison(study, records, group_audits, evaluation))
             parts.append('</details>')
         parts.append('</details>')
     initial_results = study / "evaluation" / "results.json"
     if evaluation != study / "evaluation" and initial_results.is_file():
         initial = json.loads(initial_results.read_text())
-        parts.append('<h2>保留的初始试验与视觉失败</h2><details><summary>展开初始全部结果、失败原因与原始裁图</summary>'
-                     '<p class="warning">初版图像隔离在 g01 短末行处产生不存在的行密度脊，导致相邻行的 “were” / “saved” 实际丢字，原始像素网格会放大此问题。'
-                     '<b>低 CER 不能证明笔画或单词完整保留。</b>随后增加固定的图像支持范围保护，并对全部协议与页变换重跑；'
-                     '没有按 OCR 参照文字修补像素。该修正仍是已见样本上的开发，不能当作新盲测。</p>'
-                     '<p>初始全部数字、冻结源文件和负例裁图均保留；主表只使用所选最终评估目录，不把初版与修正版的单项最好结果拼接。</p>'
-                     '<p><a href="evaluation/results.json">初始完整结果</a> · <a href="evaluation/plan.json">初始全部裁图路径</a> · '
-                     '<a href="evaluation/run.json">初始冻结源文件哈希与模型记录</a> · '
-                     '<a href="evaluation/frozen-source/geometry_correction/line_extraction.py">初始隔离源文件</a></p>'
-                     '<h3>初始：全部已有照片</h3>')
+        parts.append('<h2>Initial experiment and visual failures</h2><details><summary>Initial scores, failure descriptions and crops</summary>'
+                     '<p class="warning">The first isolator found a spurious ridge near the short final line on g01 and removed letters from “were” and “saved” in a neighboring line. Native sampling made the failure more pronounced. '
+                     '<b>A low CER can mask lost letters or words.</b> We bounded the support region and reran every protocol and transform. '
+                     'Reference text was never used to edit pixels. This adjustment used known development pages.</p>'
+                     '<p>The original scores, frozen source and negative examples remain available. The main table reports the final protocol for every case.</p>'
+                     '<p><a href="evaluation/results.json">Initial results</a> · <a href="evaluation/plan.json">Initial crop paths</a> · '
+                     '<a href="evaluation/run.json">Initial source hashes and model record</a> · '
+                     '<a href="evaluation/frozen-source/geometry_correction/line_extraction.py">Initial isolation source</a></p>'
+                     '<h3>Initial scores: all captures</h3>')
         parts.append(summary_table(initial["summary"], "all11"))
-        parts.append('<h3>初始：五张完整倾斜页</h3>')
+        parts.append('<h3>Initial scores: five oblique views</h3>')
         parts.append(summary_table(initial["summary"], "five_tilts"))
-        parts.append('<p>初始三列联系表（含失败裁图）：</p><nav class="nav">')
+        parts.append('<p>Initial three-column sheet including failed crops: </p><nav class="nav">')
         for sample in samples:
             for protocol in PROTOCOLS:
                 path = study / "contact-sheets-initial" / f"{sample}--{protocol}.png"
                 if path.is_file():
                     parts.append(f'<a href="{href(study, path)}">{esc(sample)} · {esc(LABELS[protocol])}</a>')
         parts.append('</nav></details>')
-    parts.append('<p class="muted">报告由已完成结果直接生成；所有裁图、联系表和审计记录均以相对路径引用，可离线查看。未重新执行识别或页面检测。</p></main></html>')
+    parts.append('<p class="muted">This offline report reads completed results and links crops, contact sheets and audit records by relative paths.</p></main></html>')
     target = study / "REPORT.html"
     target.write_text(''.join(parts), encoding="utf-8")
     return target

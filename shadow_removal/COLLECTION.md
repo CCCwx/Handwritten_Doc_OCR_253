@@ -1,59 +1,20 @@
-# 去阴影照片：拍什么、放哪里
+# Camera capture protocol
 
-当前实际试采采用 **3 页墨水笔、共 12 张照片**：3 张既有清晰参考与 9 张新增阴影照片已收到。用户确认仍是同样的三张纸、文字未改动；新增阴影照片使用 Sony α7C II 与 Tamron 28–200mm 拍摄。`collection.json` 已缩为前三页，p01/p02 为 tuning、p03 为 test，新增照片的旋转和审核行框已记录。后两页铅笔模板保留，但不参与本轮检查或评测；本轮不验证铅笔或手机设备泛化。
+The completed pilot used three ink pages, each with an earlier clear reference and three new shadow photographs. The participants confirmed the same physical pages and text were reused. A Sony α7C II and Tamron 28–200 mm lens were used for the new pictures. Pages p01 and p02 are tuning pages and p03 is held out. Only the first three pages enter the study. See [camera pilot results](RESULTS.md) and the [phone extension capture record](COLLECTION_NEXT.md).
 
-下列 5 页方案保留作后续扩充建议：前三页沿用已有墨水笔内容，后两页补充铅笔，每页 4 张共 20 张。若只使用本轮三页，无需补拍后两页。
+In `data/shadow_capture_pilot/writer1-pXX/`, the files have these roles.
 
-## 1. 放置位置
-
-```text
-data/shadow_capture_pilot/
-  collection.json             已生成；设备信息和转录审核状态由检查阶段补齐
-  writer1-p01/                原来第 1 页，墨水笔，tuning
-    clear.jpg                 已复用
-    shadow_s1.jpg             待拍
-    shadow_s2.jpg             待拍
-    shadow_s3.jpg             待拍
-    copy_text.txt             对应已有实际文字
-    transcript.txt
-  writer1-p02/                原来第 2 页，墨水笔，tuning，文件同上
-  writer1-p03/                原来第 3 页，墨水笔，test，文件同上
-  writer1-p04/                新增铅笔页，tuning，四张照片均待拍
-  writer1-p05/                新增铅笔页，test，四张照片均待拍
-```
-
-新铅笔页请分别照本目录 `writer1-p04/copy_text.txt` 和 `writer1-p05/copy_text.txt` 抄写，每个换行写成一行，共 6 行，保留行间空白。用普通铅笔正常书写，可带少量浅笔画，不必刻意写到肉眼都看不清。最好使用同一尺寸白纸，首批不必额外准备彩纸。
-
-如果旧纸已经不在或文字有改动，重新拍清晰参考并说明；不要拿另一页的清晰照片配对。如果暂时只能拍前三页也可以，届时将采集配置缩为 3 页，报告会注明缺少真实铅笔验证。不要为满足目录而复制照片填空。
-
-## 2. 每页四张照片
-
-| 文件 | 如何拍 |
+| Filename | Intended capture |
 |---|---|
-| `clear.jpg` | 正对平纸，照明均匀，无明显阴影，对焦清楚，文字完整 |
-| `shadow_s1.jpg` | 浅、偏软的阴影，覆盖部分文字，约四分之一到三分之一页面 |
-| `shadow_s2.jpg` | 较明显阴影，覆盖约半页，让阴影边界穿过几行文字 |
-| `shadow_s3.jpg` | 较深或较硬的阴影，覆盖约一半到三分之二，暗区文字肉眼仍可读 |
+| `clear.jpg` | Sharp photograph of the full page under even light |
+| `shadow_s1.jpg` | Light, soft shadow over about one-quarter to one-third of the page |
+| `shadow_s2.jpg` | More distinct shadow crossing lines, covering roughly half the page |
+| `shadow_s3.jpg` | Deeper or harder shadow over roughly one-half to two-thirds, with writing still legible |
 
-覆盖比例和等级只是拍摄提示，不需要精确控制，也不强求 s3 一定比 s2 更暗。保留原文件名，我们会检查实际照片并分别记录暗度、覆盖和边缘类型。整批请至少有几张清楚的硬边阴影，例如用台灯与一本书/纸板投影；手或手机也可以制造软边阴影。
+Keep the sheet flat, center the text, and hold framing and focus steady. Position the object casting the shadow outside the frame. Preserve the original JPEG without filters or electronic brightening. The names identify intended conditions. Actual darkness, edge profile and coverage vary. Preserve the transcript of the actual handwriting and assign all variants of a physical page to one split.
 
-## 3. 拍摄要点
-
-1. 把纸放平，相机正对纸，保持相近距离、方向和构图。正文占画面大部分，四周留一点空白，所有文字都在画面内。
-2. 先对焦，支稳相机；本模块需要清晰的阴影照片，不需要再制造抖动、失焦或倾斜。
-3. 用侧面的台灯照明，移动手、书本或纸板来投影。投影物应在镜头视野外，不能直接挡住文字。
-4. 关闭闪光灯，使用普通拍照模式，关闭扫描模式、滤镜和自动美化。若方便可锁定曝光/对焦，但不要求严格手动控制。
-5. 深阴影保留细节，不要拍成整块死黑；避免反光和过曝。相机自动调整亮度没关系，不必为了等级反复重拍。
-6. 保存原始 JPG，不经过聊天软件压缩、截图或后期提亮。已有三页尽量沿用原构图；方向有变化也可保留，检查阶段会调整配置。
-
-拍完把文件放入对应目录，再告诉我使用的设备型号、是否按建议使用墨水笔/铅笔，以及哪几张是硬边阴影。无需先手改 JSON；可以由我检查照片、核对实际转录并补齐元数据。抄错词也保留实际字迹，不用为了匹配模板重新写整页。
-
-## 4. 检查命令
-
-```powershell
-.\.venv\Scripts\python.exe -m shadow_removal inspect --root data/shadow_capture_pilot --output outputs/shadow-capture-audit.json
+```shell
+python -m shadow_removal inspect --root data/shadow_capture_pilot --output outputs/shadow-capture-audit.json
 ```
 
-输出必须是新文件。照片未齐时命令以状态码 1 退出，并列出缺少的文件；设备未知是警告。`ready` 仅表示文件和基础信息完整，仍需目视检查阴影、清晰度和行框；`ready_for_ocr` 还要求逐页实际转录已经审核。
-
-新机器可以运行 `python -m shadow_removal init-capture` 生成模板。已有 `collection.json` 时命令拒绝覆盖，不要重复初始化当前已准备的目录。
+The inspector checks required paths and readability. `ready_for_ocr` also requires verified transcripts. Review the raw photos, text area and line boxes visually before using a new collection.

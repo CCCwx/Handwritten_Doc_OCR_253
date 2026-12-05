@@ -1,6 +1,0 @@
-sample_id,page_id,split,psf_source,degradation,method,psnr_db,ssim,exact_match,elapsed_ms
-artificial-strokes-00-gaussian,artificial-strokes,tuning,oracle,"{""kind"": ""gaussian"", ""sigma"": 1.2}",none,21.58253730195461,0.9096286481806164,False,0.0
-artificial-strokes-00-gaussian,artificial-strokes,tuning,oracle,"{""kind"": ""gaussian"", ""sigma"": 1.2}",rl,25.50469420917732,0.932234678208448,False,19.821499998215586
-artificial-strokes-00-gaussian,artificial-strokes,tuning,oracle,"{""kind"": ""gaussian"", ""sigma"": 1.2}",wiener,23.95326694814541,0.942827165096944,False,8.051299999351613
-artificial-strokes-00-gaussian,artificial-strokes,tuning,oracle,"{""kind"": ""gaussian"", ""sigma"": 1.2}",rl_tv,26.902887356635894,0.9477050579867184,False,31.606399999873247
-artificial-strokes-00-gaussian,artificial-strokes,tuning,oracle,"{""kind"": ""gaussian"", ""sigma"": 1.2}",adaptive_rl,26.902887356635894,0.9477050579867184,False,31.807599996682256

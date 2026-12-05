@@ -1,36 +1,36 @@
-# 去模糊模块试验结果
+# Deblurring pilot results
 
-完整模块与本批先导实验已运行。3 个手写页面、21 张实拍图；前两页选择参数，第三页留出。另有 18 个已知退化合成样本。设备型号未核实，第 2 页用户确认是墨水笔。
+One writer contributed three ink pages and 21 photographs. Two pages were used for tuning and the third was held out. The study also included 18 synthetic variants. The capture device model was unverified during the pilot.
 
-参数选择页选出的传统方法为 **分块自适应**，整体候选为 **DocRes 分块**。
+The tuning pages selected **Tiled adaptive** among the classical methods and **Tiled DocRes** overall.
 
-| 方法 | 留出真实 CER | 留出真实 WER | 留出合成 CER | 留出合成 PSNR |
+| Method | Held-out real CER | Held-out real WER | Held-out synthetic CER | Held-out synthetic PSNR |
 |---|---:|---:|---:|---:|
-| 不去模糊 | 40.07% | 58.01% | 10.18% | 29.55 dB |
-| 固定 RL | 37.11% | 55.41% | 8.99% | 30.89 dB |
+| Input | 40.07% | 58.01% | 10.18% | 29.55 dB |
+| Fixed RL | 37.11% | 55.41% | 8.99% | 30.89 dB |
 | Wiener | 35.92% | 53.25% | 9.03% | 31.09 dB |
-| 固定 RL-TV | 39.61% | 56.93% | 9.20% | 30.87 dB |
-| 自适应 / 固定核 | 38.63% | 56.06% | 9.36% | 30.94 dB |
-| 自适应 / 无 TV | 31.36% | 47.19% | 3.37% | 33.23 dB |
-| 自适应 / 无停止 | 32.92% | 49.57% | 3.20% | 33.26 dB |
-| 自适应 RL-TV | 32.92% | 49.57% | 3.20% | 33.26 dB |
-| 分块自适应 | 32.18% | 48.27% | 3.49% | 33.15 dB |
-| DocRes 分块 | 21.72% | 35.50% | 3.28% | 32.46 dB |
+| Fixed RL-TV | 39.61% | 56.93% | 9.20% | 30.87 dB |
+| Adaptive, fixed PSF | 38.63% | 56.06% | 9.36% | 30.94 dB |
+| Adaptive, no TV | 31.36% | 47.19% | 3.37% | 33.23 dB |
+| Adaptive, no early stop | 32.92% | 49.57% | 3.20% | 33.26 dB |
+| Adaptive RL-TV | 32.92% | 49.57% | 3.20% | 33.26 dB |
+| Tiled adaptive | 32.18% | 48.27% | 3.49% | 33.15 dB |
+| Tiled DocRes | 21.72% | 35.50% | 3.28% | 32.46 dB |
 
-![主要留出结果](results/08_key_result.png)
+![Held-out CER](results/08_key_result.png)
 
-![完整留出识别结果](results/03_heldout_ocr.png)
+![Recognition errors by method](results/03_heldout_ocr.png)
 
-![合成图像指标](results/04_synthetic_image_metrics.png)
+![Synthetic image quality](results/04_synthetic_image_metrics.png)
 
-![拍摄标签与清晰度](results/02_nominal_severity.png)
+![Capture labels and focus scores](results/02_nominal_severity.png)
 
-S1/S2/S3 是拍摄意图，保留原文件名，不假设物理强度单调。主 CER/WER 小写、去标点、按逐行编辑计数加权；全部方法共用冻结输入行框。每组只有一个独立留出页面，不能把六种退化当成六个独立页面或证明跨作者泛化。
+S1/S2/S3 describe the intended severity at capture time. Normalized CER and WER combine per-line edit counts across the common frozen line crops. Six conditions share one independent test page.
 
-Gaussian 查表两个分箱均选中 35，不能宣称分箱本身已有强度自适应收益。真实配准仅用于探索性附加指标，图中 PSNR/SSIM 取严格配对的合成数据。DocRes 为 512/64 分块；社区镜像权重的 snapshot 与 SHA-256 已记录，未与原始 OneDrive 独立核对。
+Both Gaussian iteration bins selected 35 iterations. PSNR and SSIM in the figures use paired synthetic images. The real registration was exploratory. Tiled DocRes used 512-pixel tiles and 64-pixel overlap. The pinned mirror is identified by SHA-256.
 
-完整中文 HTML 报告位于仓库根目录 `outputs/deblur-study/report/REPORT.html`，包含原始字迹预览，现随私有研究归档分发。使用 Git LFS 下载相关图片后可离线查看；远端也可直接查看本页的汇总图表与下方 CSV。
+![Synthetic PSF estimates](results/07_psf_estimation.png)
 
-复现步骤见 [STUDY.md](STUDY.md)，方法与接口见 [README.md](README.md)。归档汇总表见 [pilot_summary.csv](results/pilot_summary.csv)。
+See [reproduction commands](STUDY.md), the [module interface](README.md) and the [complete numerical summary](results/pilot_summary.csv).
 
-后续项目级验证：更多作者/设备/页面、实际铅笔样本、HCCD/IAM 外部数据，以及三模块组合。
+The pilot did not evaluate pencil handwriting, other writers or external benchmarks.

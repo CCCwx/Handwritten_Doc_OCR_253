@@ -44,13 +44,13 @@ def plots(study, data, baseline, presentation):
 
 def generate(study, contacts_only=False, presentation=None):
     presentation = presentation or {
-        'title': '曲线行与首词修复：六分支对比',
+        'title': 'Six-branch comparison of curved lines and leading words',
         'previous_label': 'Previous region extraction',
         'current_label': 'Continuous curved extraction',
         'comparison': 'previous region vs curved extraction',
         'figure_name': '01-region-vs-curve-cer.png',
-        'baseline_description': '上一轮正文区域修复',
-        'policy_description': '曲线行的位置连续性、邻行归属、行首范围与曲线分隔',
+        'baseline_description': 'the previous text-region and line-box detector',
+        'policy_description': 'the line continuity test, assignment of strokes to neighboring lines, leading-word coverage and curved separators',
     }
     study = Path(study).resolve()
     data = json.loads((study/'evaluation'/('plan.json' if contacts_only else 'results.json')).read_text())
@@ -74,12 +74,12 @@ def generate(study, contacts_only=False, presentation=None):
             assert frozen[p] == sha(study/p), 'Frozen contact changed'
     else:
         sheets = contact_sheets(study, samples, indexed)
-    parts = ['<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">',
+    parts = ['<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">',
              '<title>'+esc(presentation['title'])+'</title><style>'+STYLE+'</style><main><h1>'+esc(presentation['title'])+'</h1>',
-             '<p>G＝冻结 V2 几何；S＝固定去阴影；B＝固定去模糊。六分支为 raw / G / G→S / G→B / G→S→B / G→B→S。</p>',
-             '<p class="notice">现有11张实拍与3张半合成变体，只有3张已见物理页面。与'+esc(presentation['baseline_description'])+'直接比较；不补拍、不调恢复模块或OCR。84份恢复浮点数组和PNG逐字节复用，154条阶段诊断内容相同。</p>',
-             '<p>本轮统一修订'+esc(presentation['policy_description'])+'。运行时输入仅为处理后的图像和自动检测行框，不接收页名、转录、预期行数、人工框或OCR。'+esc(presentation.get('pixel_description', '裁图保留最终处理图同一位置RGB或白色，不做第二次图像校正。'))+'</p>',
-             '<p class="warning">全页CER/WER保留全部参考、额外检测、空预测、回退与失败，CER不截到100%。实拍与半合成分开，倾斜子集重叠。三页均用于开发，没有新页面泛化验证。半合成沿用加退化前的G，不验证混合退化下找纸边；S/B整页迁移局限保留。</p>']
+             '<p>G applies frozen V2 geometry, S removes shadows and B reduces blur. The six branches are raw, G, G→S, G→B, G→S→B and G→B→S.</p>',
+             '<p class="notice">The 11 photographs and three semi-synthetic variants depict three pages used in development. The comparison uses '+esc(presentation['baseline_description'])+' as its baseline. Restoration and OCR settings were fixed. All 84 restored float arrays and PNGs are byte-identical to the baseline and all 154 stage records carry the same diagnostics.</p>',
+             '<p>This version revises '+esc(presentation['policy_description'])+'. At runtime the method uses only the processed image and automatic line boxes. It receives no page ID, transcript, reference line count, manual box or OCR output. '+esc(presentation.get('pixel_description', 'Each crop uses RGB values from the same coordinates in the final image or white padding. It requires no second geometric correction.'))+'</p>',
+             '<p class="warning">Full-page CER and WER include all references, extra detections, empty predictions, fallbacks and failures. CER can exceed 100%. Photographs and semi-synthetic variants are scored separately. The tilt subsets overlap. All three pages were used in development. Synthetic variants reuse geometry from before degradation. These tests do not establish performance on unseen pages, boundary detection under mixed degradation or transfer of S and B to new full pages.</p>']
     if presentation.get('development_description'):
         parts.append('<p class="warning">'+esc(presentation['development_description'])+'</p>')
     docs = ('protocol.json','manifest.json','evaluation/run.json','evaluation/plan.json','evaluation/results.json',
@@ -88,21 +88,21 @@ def generate(study, contacts_only=False, presentation=None):
             'io-mirror-completion.json','runtime-io-cache-before.json','RUNTIME_IO_RECOVERY.md','RESULTS.md','REPRODUCE.txt','test-results.txt')
     parts.append('<p>'+' · '.join(f'<a href="{p}">{p}</a>' for p in docs if (study/p).is_file())+'</p>')
     if contacts_only:
-        parts.append('<p>识别前图像复核：不显示预测或新CER，各列按自身检测顺序排列。</p>')
+        parts.append('<p>Pre-OCR review. Each column follows its own detection order. Predictions and new scores are hidden.</p>')
     else:
         baseline = json.loads((study/'baseline-results.json').read_text())
         old_cases = {(r['sample_id'], r['method']): r for r in baseline['records']}
         deltas = [r['char_errors'] - old_cases[(r['sample_id'], r['method'])]['char_errors'] for r in records]
         improved, tied, worse = sum(d < 0 for d in deltas), sum(d == 0 for d in deltas), sum(d > 0 for d in deltas)
-        parts.append(f'<p class="notice">相对直接基线，全部{len(records)}条结果按CER：{improved}改善、{tied}相同、{worse}退化。全部失败和退化均保留计分。</p>')
+        parts.append(f'<p class="notice">Across {len(records)} records, CER relative to the immediate baseline improved on {improved}, tied on {tied} and worsened on {worse}. All failures and regressions are included.</p>')
         if worse:
-            parts.append('<p class="warning">本轮存在OCR退化；视觉上更干净不能直接推出识别更准确，暂不能把本轮清理当作默认OCR升级。完整结论和逐项局限见RESULTS.md。</p>')
+            parts.append('<p class="warning">Some crops produced more OCR errors after cleanup. The full results and case-level limitations are in RESULTS.md.</p>')
         summaries = summaries_checked(data, records)
         old = {(r['subset'],r['method']):r for r in baseline['summary']}
         plots(study, data, baseline, presentation)
         for subset in SUBSETS:
             parts += [f'<h2>{SUBSET_LABELS[subset]}</h2>',summary_table(subset,summaries,records),
-                      '<table><tr><th>方法</th><th>上一轮CER</th><th>本轮CER</th><th>字符编辑变化</th></tr>']
+                      '<table><tr><th>Method</th><th>Previous CER</th><th>Current CER</th><th>Change in character edits</th></tr>']
             for m in METHODS:
                 a,b=old[(subset,m)],summaries[(subset,m)]
                 parts.append(f'<tr><th>{LABELS[m]}</th><td>{pct(a["cer"])}</td><td>{pct(b["cer"])}</td><td>{b["char_errors"]-a["char_errors"]:+d}</td></tr>')
@@ -111,13 +111,13 @@ def generate(study, contacts_only=False, presentation=None):
         if secondary.exists():
             prior = json.loads(secondary.read_text())
             prior_summaries = summaries_checked(prior, prior['records'])
-            parts.append('<h2>第二基线V4（保留在主实验之前的版本）</h2><table><tr><th>组</th><th>分支</th><th>V4 CER</th><th>本轮CER</th></tr>')
+            parts.append('<h2>Secondary baseline (V4)</h2><table><tr><th>Group</th><th>Branch</th><th>V4 CER</th><th>Current CER</th></tr>')
             for subset in SUBSETS:
                 for m in METHODS:
                     parts.append(f'<tr><td>{SUBSET_LABELS[subset]}</td><th>{LABELS[m]}</th><td>{pct(prior_summaries[(subset,m)]["cer"])}</td><td>{pct(summaries[(subset,m)]["cer"])}</td></tr>')
             parts.append('</table>')
             prior_cases = {(r['sample_id'], r['method']): r for r in prior['records']}
-            parts.append('<h3>相对V4仍保留的逐图退化</h3><table><tr><th>输入</th><th>分支</th><th>V4→本轮字符编辑</th></tr>')
+            parts.append('<h3>Remaining per-image regressions against V4</h3><table><tr><th>Input</th><th>Branch</th><th>Character edits, V4 → current</th></tr>')
             for r in records:
                 before = prior_cases[(r['sample_id'], r['method'])]
                 if r['char_errors'] > before['char_errors']:
@@ -126,20 +126,20 @@ def generate(study, contacts_only=False, presentation=None):
         ledger = study/'development-ledger.json'
         if ledger.exists():
             development = json.loads(ledger.read_text())
-            parts.append('<h2>开发性OCR诊断（不加入主表分母）</h2><p>'+esc(development['scope'])+'</p><p>'+esc(development.get('target_case_label', ''))+'</p><table><tr><th>阶段</th><th>变体</th><th>目标页字符编辑</th><th>词编辑</th></tr>')
+            parts.append('<h2>Development OCR diagnostics (scored separately)</h2><p>'+esc(development['scope'])+'</p><p>'+esc(development.get('target_case_label', ''))+'</p><table><tr><th>Stage</th><th>Variant</th><th>Character edits on target page</th><th>Word edits</th></tr>')
             for arm in development['target_case_arms']:
                 parts.append(f'<tr><td>{esc(arm["stage"])}</td><td>{esc(arm["variant"])}</td><td>{arm["char_errors"]}</td><td>{arm["word_errors"]}</td></tr>')
             parts.append('</table>')
-        parts.append('<h2>相对直接基线的全部逐图退化（保留计分）</h2><table><tr><th>输入</th><th>分支</th><th>旧→新字符编辑</th><th>旧→新CER</th></tr>')
+        parts.append('<h2>Per-image regressions against the immediate baseline</h2><table><tr><th>Input</th><th>Branch</th><th>Character edits, previous → current</th><th>CER, previous → current</th></tr>')
         for r in records:
             a = old_cases[(r['sample_id'], r['method'])]
             if r['char_errors'] > a['char_errors']:
                 parts.append(f'<tr><td>{esc(r["sample_id"])}</td><td>{LABELS[r["method"]]}</td><td>{a["char_errors"]} → {r["char_errors"]}</td><td>{pct(a["cer"])} → {pct(r["cer"])}</td></tr>')
-        parts.append('</table><p>实拍：'+'；'.join(
+        parts.append('</table><p>Photographs: '+', '.join(
             f'{LABELS[m]} {summaries[("real_all11",m)]["char_errors"]}/{summaries[("real_all11",m)]["char_count"]}={pct(summaries[("real_all11",m)]["cer"])}'
-            for m in ('g','gsb','gbs'))+'。不能由这批已见页面默认全开。</p>')
+            for m in ('g','gsb','gbs'))+'. These development pages do not establish that every stage should be enabled by default.</p>')
         mixed_a,mixed_b=summaries[('synthetic_mixed3','gsb')],summaries[('synthetic_mixed3','gbs')]
-        parts.append(f'<p>半合成GSB {mixed_a["char_errors"]}/{mixed_a["char_count"]}={pct(mixed_a["cer"])}；GBS {mixed_b["char_errors"]}/{mixed_b["char_count"]}={pct(mixed_b["cer"])}；差{abs(mixed_a["char_errors"]-mixed_b["char_errors"])}次字符编辑，没有通用顺序结论。</p>')
+        parts.append(f'<p>Semi-synthetic G→S→B: {mixed_a["char_errors"]}/{mixed_a["char_count"]}={pct(mixed_a["cer"])}, GBS {mixed_b["char_errors"]}/{mixed_b["char_count"]}={pct(mixed_b["cer"])}. The orders differ by {abs(mixed_a["char_errors"]-mixed_b["char_errors"])} character edits on this set.</p>')
         for p in sorted((study/'figures').glob('*.png')):
             parts.append(image(study,str(p.relative_to(study)),p.name))
         resumed = json.loads((study/'ocr-resume-freeze.json').read_text()) if (study/'ocr-resume-freeze.json').exists() else None
@@ -147,38 +147,38 @@ def generate(study, contacts_only=False, presentation=None):
         total = completed + data['unique_new_ocr_crops_this_invocation']
         if resumed:
             assert total == resumed['cumulative_expected_new_unique']
-        parts.append(f'<p>{esc(presentation.get("ocr_scope_label", "整轮新增唯一OCR裁图"))}{total}；最后一次调用新增{data["unique_new_ocr_crops_this_invocation"]}，其识别循环{data["ocr_elapsed_seconds_this_invocation"]:.2f}秒。'+
-                     (f'前次因临时PNG读取错误中断，已完成的{completed}个预测按原字节缓存继续；剩余输入移入逐文件SHA相同的本机临时副本运行。算法、图像和模型未改。' if resumed else '')+
-                     '上述时长不含前次调用、模型加载、缓存准备或切行，不是总耗时或速度收益。G/S/B处理阶段耗时沿用上轮值。</p>')
+        parts.append(f'<p>{esc(presentation.get("ocr_scope_label", "Unique new OCR crops in this round: "))}{total}. The final invocation added {data["unique_new_ocr_crops_this_invocation"]} and its recognition loop took {data["ocr_elapsed_seconds_this_invocation"]:.2f} seconds. '+
+                     (f'A temporary PNG read error interrupted the previous invocation. The cache retained {completed} completed predictions. The remaining inputs were read from a local mirror with matching file hashes, using the same algorithm, pixels and model. ' if resumed else '')+
+                     'This timing excludes previous attempts, model loading, cache preparation and line extraction. The restoration times are from the previous run.</p>')
     if (study/'image-qa.json').exists():
         qa=json.loads((study/'image-qa.json').read_text())
-        parts.append('<h2>评分前图像检查及残余失败</h2><p>'+esc(qa.get('decision','见冻结记录'))+'</p><details><summary>完整QA</summary><pre>'+esc(json.dumps(qa,ensure_ascii=False,indent=2))+'</pre></details>')
+        parts.append('<h2>Image review before scoring and remaining failures</h2><p>'+esc(qa.get('decision','See frozen record'))+'</p><details><summary>Full image review</summary><pre>'+esc(json.dumps(qa,ensure_ascii=False,indent=2))+'</pre></details>')
     for sample in samples:
         parts.append(f'<details id="{esc(sample)}"><summary>{esc(sample)}</summary>')
         if not contacts_only:
-            parts.append('<details><summary>完整参考</summary><ol>'+''.join('<li>'+esc(t)+'</li>' for t in indexed[(sample,'raw')]['reference'])+'</ol></details>')
-        parts.append(image(study,sheets[sample],'六分支实际裁图（检测编号不是物理行配准）','sheet'))
+            parts.append('<details><summary>Full reference</summary><ol>'+''.join('<li>'+esc(t)+'</li>' for t in indexed[(sample,'raw')]['reference'])+'</ol></details>')
+        parts.append(image(study,sheets[sample],'Six-branch crops in detection order. Indices need not identify the same physical line.','sheet'))
         for m in METHODS:
             r=indexed[(sample,m)]
-            parts.append(f'<details><summary>{LABELS[m]}：{r["detected_line_count"]}检测 / {r["usable_crop_count"]}可用 / {esc(r["status"])}'+(f' · CER {pct(r["cer"])}' if not contacts_only else '')+'</summary>')
+            parts.append(f'<details><summary>{LABELS[m]}: {r["detected_line_count"]} detected / {r["usable_crop_count"]} usable / {esc(r["status"])}'+(f' · CER {pct(r["cer"])}' if not contacts_only else '')+'</summary>')
             directory=Path(r['proposal_path']).parent if r.get('proposal_path') else None
-            parts.append(image(study,r.get('proposal_path'),'自动提议'))
+            parts.append(image(study,r.get('proposal_path'),'Automatic line proposals'))
             if directory and (study/directory/'seams.png').exists():
-                parts.append(image(study,str(directory/'seams.png'),'曲线行与隔离边界'))
+                parts.append(image(study,str(directory/'seams.png'),'Curved lines and isolation boundaries'))
             if directory and (study/directory/'cleanup.png').exists():
-                parts.append(image(study,str(directory/'cleanup.png'),presentation.get('overlay_description', '实际清理覆盖图：红色为转为白色的位置，行框与采样保持不变')))
+                parts.append(image(study,str(directory/'cleanup.png'),presentation.get('overlay_description', 'Red marks pixels set to white. Line boxes and sampling are unchanged.')))
             for name in ('isolation.json','proposals.json','cleanup.json'):
                 if directory and (study/directory/name).exists():
                     parts.append(f'<a href="{directory/name}">{name}</a> · ')
             if r.get('error') or r.get('isolation_failure'):
                 parts.append('<p class="warning">'+esc(r.get('error') or r.get('isolation_failure'))+'</p>')
             for i,p in enumerate(r['crop_paths']):
-                parts.append(image(study,p,f'检测{i+1}'))
+                parts.append(image(study,p,f'Detection {i+1}'))
                 if not contacts_only:
-                    parts.append('<p class="text">'+esc(r['prediction'][i] or '（空预测）')+'</p>')
+                    parts.append('<p class="text">'+esc(r['prediction'][i] or '(empty prediction)')+'</p>')
             parts.append('</details>')
         parts.append('</details>')
-    parts.append('<p>离线链接与图片完整性检查；未进行浏览器渲染验证。图像来源检查不等于完整墨迹真值。</p></main></html>')
+    parts.append('<p>Links and images were checked offline. Browser rendering was not tested. Pixel provenance checks cover only the inspected ink regions.</p></main></html>')
     target=study/('IMAGE_QA.html' if contacts_only else 'REPORT.html')
     target.write_text(''.join(parts),encoding='utf-8')
     check=verify_html(study,target,records,sheets)

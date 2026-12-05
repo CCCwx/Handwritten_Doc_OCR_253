@@ -11,31 +11,31 @@ from urllib.parse import quote, unquote, urlsplit
 from PIL import Image, ImageDraw, ImageFont
 
 METHODS = ('raw', 'g', 'gs', 'gb', 'gsb', 'gbs')
-LABELS = {'raw': '原始准备页', 'g': 'G', 'gs': 'G→S', 'gb': 'G→B',
+LABELS = {'raw': 'Raw', 'g': 'G', 'gs': 'G→S', 'gb': 'G→B',
           'gsb': 'G→S→B', 'gbs': 'G→B→S'}
 ASCII_LABELS = {'raw': 'RAW', 'g': 'G', 'gs': 'G > S', 'gb': 'G > B',
                 'gsb': 'G > S > B', 'gbs': 'G > B > S'}
 SUBSETS = ('real_all11', 'real_five_tilts', 'real_medium3', 'synthetic_mixed3')
-SUBSET_LABELS = {'real_all11': '真实照片：全部 11 张',
-                 'real_five_tilts': '真实照片：五张倾斜页',
-                 'real_medium3': '真实照片：三张中等透视页',
-                 'synthetic_mixed3': '半合成：三张额外混合退化页'}
+SUBSET_LABELS = {'real_all11': 'All 11 photographs',
+                 'real_five_tilts': 'Five photographs with perspective tilt',
+                 'real_medium3': 'Three photographs with moderate perspective',
+                 'synthetic_mixed3': 'Three semi-synthetic mixed-degradation variants'}
 COLORS = ('#929aa5', '#305f9e', '#45a090', '#ca9b36', '#7855a1', '#cc655b')
 ISSUES = {
-    'processing_changes_autoquad_terminal_word_truncation': ('S 后行框截掉词尾', 'g01 强透视第 6 行的完整页仍保留 the；G/GB 裁图保留全词，GS/GSB/GBS 的行框提前结束，裁图仅剩 t。九行计数一致仍会漏字。'),
-    'processing_changes_autoquad_leading_word_loss': ('B 后行框遗漏行首单词', 'g02 中等透视第 4 行的完整页保留 The，B 分支裁图遗漏它；G/GS 保留。第 2/3 行原有 A/Three 遗漏也未修补。'),
-    'enhanced_nontext_texture_false_rows_and_uniform_fallback': ('背景增强产生假行并触发整组回退', 'g03 清晰页的 G 已跳过并保留背景。S 增强垫子、纸边等纹理：GS 检测 12 行，GSB/GBS 检测 11 行且整组回退行框；G/GB 为 8 行。假行、打孔与混行全部保留。'),
-    'enhanced_mat_hole_ruling_false_rows': ('垫子、打孔和横线被误当文字行', 'g03 正面页 G 跳过后保留背景；GS/GSB 检测 9 行，GBS 检测 12 行，多出的上/下方提议对应非文字纹理。G/GB 为 8 行。'),
-    'dotted_ruling_false_rows_and_inherited_leading_word_loss': ('点状横线误检与既有行首遗漏', 'g03 中等透视的 G/GS 为 8 行，GB 为 9、GSB 为 16、GBS 为 10；额外提议主要来自下方点状横线。部分分支回退行框并混入邻行；原有行首遗漏保留。'),
-    'known_curved_row_guide_failure_plus_dotted_ruling_false_rows': ('强透视既有裁词与新增非文字行', 'g03 强透视保留原有直行框对弯曲文字的裁词/混行失败；B 分支还提议点线和打孔碎片。此处沿用同一冻结几何，不是历史 DocRes 折叠场案例。'),
-    'added_mixed_partial_rows_and_one_unsupported_detection': ('半合成漏行与一个不可用裁图', 'g01 混合退化页 raw/G/GB 仍有阴影并漏检或多检；S 分支检测 9 行。GB 第 12 个提议没有隔离分配笔画支持，裁图不可用，空预测槽仍保留。'),
-    'added_mixed_zero_text_detections_and_residual_quad_loss': ('半合成零行与残留裁词', 'g02 混合退化页 raw 只检测一段布料，G/GB 为零行；S 分支检测 8 行，但第 2/3 行仍遗漏 A/Three。零行分支的完整参照分母保留。'),
-    'added_mixed_zero_detections_and_inherited_leading_word_loss': ('半合成零行与既有行首丢字', 'g03 混合退化页 raw/G/GB 为零行；S 分支检测 8 行，仍有行首遗漏。划改笔迹与点线可见不等于逐像素证明保字完整。'),
+    'processing_changes_autoquad_terminal_word_truncation': ('Line box truncates the last word after S', 'In line 6 of g01 under strong perspective, the full page retains “the”. G and G→B capture the word, while the other three restored branches retain only “t”. Matching the expected nine lines does not guarantee a complete word.'),
+    'processing_changes_autoquad_leading_word_loss': ('Line box misses the first word after B', 'Line 4 of moderate-perspective g02 starts with “The” on the full page. G and G→S retain it, but branches using B miss it. The earlier omissions of “A” and “Three” in lines 2 and 3 remain.'),
+    'enhanced_nontext_texture_false_rows_and_uniform_fallback': ('Enhanced background generates false lines and triggers a box fallback', 'On clear g03, G skips correction, leaving the mat and paper edge visible. G→S detects 12 lines, G→S→B and G→B→S detect 11 and fall back to all boxes, and G and G→B detect eight. Scores include false lines, punch holes and mixed lines.'),
+    'enhanced_mat_hole_ruling_false_rows': ('Mat texture, punch holes and ruling detected as text', 'G skips the front view of g03. G→S and G→S→B detect nine lines, G→B→S detects 12 and G and G→B detect eight. Extra upper and lower proposals cover non-text texture.'),
+    'dotted_ruling_false_rows_and_inherited_leading_word_loss': ('Dotted ruling and missing leading words', 'On moderate-perspective g03, G and G→S detect eight lines, G→B nine, G→S→B 16 and G→B→S ten. Most extra lines follow lower dotted ruling. Box fallback mixes neighboring lines in some branches. Previously missing first words remain.'),
+    'known_curved_row_guide_failure_plus_dotted_ruling_false_rows': ('Cropped words and false lines under strong perspective', 'Straight guides clip curved writing and mix lines on strong-perspective g03. Branches using B also detect ruling and punch-hole fragments. This case uses the frozen page geometry and is separate from the historical folded DocRes field.'),
+    'added_mixed_partial_rows_and_one_unsupported_detection': ('Missing lines and an unusable proposal on mixed g01', 'Raw, G and G→B retain shadows and miss lines or add false lines. Branches using S detect nine lines. The twelfth G→B proposal has no assigned strokes and its prediction slot stays empty.'),
+    'added_mixed_zero_text_detections_and_residual_quad_loss': ('No detected text and clipped leading words on mixed g02', 'Raw detects a patch of fabric, G and G→B detect zero lines, and branches using S detect eight but miss “A” and “Three” in lines 2 and 3. All branches use the full reference denominator.'),
+    'added_mixed_zero_detections_and_inherited_leading_word_loss': ('Zero detections and missing leading words on mixed g03', 'Raw, G and G→B detect no lines. Branches using S detect eight with missing leading words. Visible corrections and ruling do not establish that every ink pixel was preserved.'),
 }
-FIGURE_CAPTIONS = {'01-group-cer.png': '四个预定子集分别比较；真实页与半合成页不合并',
-                   '02-paired-order-per-case.png': '每个输入的 G 控制与两种顺序，完整保留退化案例',
-                   '03-real-vs-added-mixed.png': '现有中等透视照片与额外混合退化；后者不是新拍照片',
-                   '04-pre-ocr-negative-cases.png': '识别前选定的负例：G 各分支使用同一坐标提议窗口，raw 使用自身行框；下方为实际裁图末端显示放大，输出未修补'}
+FIGURE_CAPTIONS = {'01-group-cer.png': 'Results for the four specified cohorts. Photographs and semi-synthetic variants are scored separately.',
+                   '02-paired-order-per-case.png': 'G and both complete orders for each input, including regressions',
+                   '03-real-vs-added-mixed.png': 'Moderate-perspective photographs and their derived mixed-degradation inputs',
+                   '04-pre-ocr-negative-cases.png': 'Negative cases chosen before OCR. G branches share a proposal window, and raw uses its own. The lower panels enlarge the original crop ends.'}
 STYLE = "body{margin:0;background:#f2f5f8;color:#203047;font:16px/1.6 -apple-system,sans-serif}main{max-width:1600px;margin:auto;padding:28px}a{color:#15549c}table{border-collapse:collapse;background:white;width:100%;margin:14px 0}td,th{border:1px solid #cbd5df;padding:9px;text-align:left;vertical-align:top}th{background:#eaf0f6}small{display:block;color:#596579}details{background:white;border:1px solid #cbd5df;margin:14px 0;padding:14px}summary{font-weight:650;cursor:pointer}.notice{background:#e3edfb;padding:16px}.warning{background:#fff0cf;padding:14px}.bad{color:#9d2828}.images{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.images img{width:100%;height:350px;object-fit:contain;background:#e9edf2}.crop,.sheet{max-width:100%;height:auto}.text{white-space:pre-wrap;overflow-wrap:anywhere}.scroll{overflow-x:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}@media(max-width:750px){main{padding:12px}.images{grid-template-columns:1fr}td,th{padding:5px}table{font-size:12px}}"
 
 
@@ -60,10 +60,10 @@ def url(study, relative):
 
 def image(study, relative, label, css='crop'):
     if relative is None or not (study / relative).is_file():
-        return f'<p class="bad">{esc(label)}：未生成或本分支失败</p>'
+        return f'<p class="bad">{esc(label)} was not generated or this branch failed</p>'
     target = url(study, relative)
     return (f'<a href="{target}" target="_blank" rel="noopener"><img class="{css}" '
-            f'loading="lazy" src="{target}" alt="{esc(label)}；点击原尺寸"></a>'
+            f'loading="lazy" src="{target}" alt="{esc(label)} (open at full size)"></a>'
             f'<small>{esc(label)}</small>')
 
 
@@ -127,10 +127,10 @@ def in_subset(record, subset):
 
 def score(record):
     if 'cer' not in record:
-        return 'OCR 尚未完成'
+        return 'OCR pending'
     return (f'<b>{pct(record["cer"])}</b> / {pct(record["wer"])}'
-            f'<small>字符错误 {record["char_errors"]}/{record["char_count"]}；'
-            f'词错误 {record["word_errors"]}/{record["word_count"]}</small>')
+            f'<small>Character errors {record["char_errors"]}/{record["char_count"]}, '
+            f'Word errors {record["word_errors"]}/{record["word_count"]}</small>')
 
 
 def summaries_checked(data, records):
@@ -151,8 +151,8 @@ def summaries_checked(data, records):
 
 
 def summary_table(subset, summaries, records):
-    parts = ['<div class="scroll"><table><tr><th>方法</th><th>页 CER / WER</th><th>检测 / 参照行</th>'
-             '<th>计数一致照片</th><th>绝对计数误差和</th><th>可用裁图</th><th>执行失败或无行 / 整组行框回退</th></tr>']
+    parts = ['<div class="scroll"><table><tr><th>Method</th><th>Page CER / WER</th><th>Detected / reference lines</th>'
+             '<th>Photographs with matching counts</th><th>Sum of absolute line-count errors</th><th>Usable crops</th><th>Execution failures or zero lines / all-box fallbacks</th></tr>']
     for method in METHODS:
         row = summaries[(subset, method)]
         group = [r for r in records if r['method'] == method and in_subset(r, subset)]
@@ -401,43 +401,43 @@ def generate(study, contacts_only=False):
         figures(study, records, indexed, summaries, qa)
     else:
         image_figures(study, records, indexed, qa)
-    parts = ['<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">',
-             f'<title>G/S/B 顺序：匹配实验</title><style>{STYLE}</style><main><h1>传统阴影去除与去模糊：顺序实验</h1>',
-             '<p class="notice">G 为冻结的 V2 几何模块，包含不可靠边界时保留输入的跳过策略；G 标签不代表每页都成功矫正。S 为已冻结的改进传统阴影去除，B 为已冻结的改进传统去模糊。六个固定分支为原始准备页、G、G→S、G→B、G→S→B、G→B→S。全部真实输入仍为已见的三页 11 张现有照片；另加三张由中等透视照片生成的半合成混合退化输入，单独汇总，不将 14 张混合为主指标。</p>',
-             '<p><b>本轮像素协议：</b>准备页的长边为 1280；在该网格执行冻结 V2 G，随后把实际浮点 RGB 输出依次送入 S/B；阶段之间不写回 8 位图。半合成变体复用添加阴影/模糊之前已算好的父照片 V2 H，不重跑纸张边界检测：固定 G 只比较 S/B 与最终自动行提议，不验证新增混合退化下 V2 找纸边的鲁棒性。最终图统一量化保存为 PNG8，再在同一处理后图像上执行自动行提议与隔离、直接取裁图。OCR 确实看到增强后的像素，未从原始高分辨率图重新采样。新的 G 控制必须与本轮比较，不能把 V5 原图一次采样的历史 2.00% CER 拼入本表。</p>',
-             '<p><b>冻结参数，不按本轮 OCR 调参：</b>S 使用 extension-frozen.json 中的 stroke_aware，笔宽乘数 6、平滑 σ=3；B 使用 pilot_selected.json 的 adaptive_rl、自动 PSF、384 像素分块/64 重叠、最多 35 轮和冻结 TV/早停表。S 的旧研究中固定基线并非被全面击败；这里选用改进方法是测试已定方案。B 原先按灰度正文校准，本轮用于 RGB 是明确的校准迁移。两者都依据当前输入估计掩码、笔宽或 PSF，因此交换顺序也会改变这些图像派生量，不是两个固定线性滤波器的交换实验。增强后的图像还会改变自动行提议与隔离；本轮测量完整流水线顺序效果，不能将全部 OCR 差异归因于笔画恢复。</p>',
-             '<p>S/B 是现有传统 CPU 实现，不调用学习型恢复模型。OCR 使用同一冻结的本地 TrOCR 权重、处理器与解码设置；仅在裁图 RGB 的形状和字节、模型文件和识别器源码/设置均一致时复用缓存。完整来源哈希、版本与参数见下方运行记录。</p>',
-             '<p class="warning">页 CER/WER 按阅读顺序连接全部参照行与全部预测行计算；额外行、缺失行、空预测和失败分支均保留，CER 可大于 100%。自动提议不使用参照文字、人工行框或预期行数；计数一致不能证明保字。三张半合成样本是在已有中等透视页上加固定阴影与 Gaussian σ=1.2 模糊，不能代替真实联合退化或新盲测。没有真实干净配对图，不报告“干净 GT”PSNR，也不由本轮推出通用顺序优势。</p>']
-    documents = [('manifest.json', '输入清单'), ('evaluation/plan.json', '全部裁图计划'),
-                 ('evaluation/run.json', '配置、来源与运行记录'), ('evaluation/results.json', '完整结果与全部预测'),
-                 ('configs/shadow.json', '冻结 S 参数'), ('configs/deblur.json', '冻结 B 参数'),
-                 ('configs/iteration-table.json', '冻结 B 迭代表'),
-                 ('config-provenance.json', '参数选择来源'), ('protocol.json', '本轮匹配协议'),
-                 ('input-review.json', '输入及派生样本复核'),
-                 ('historical-run.json', '历史模型与缓存来源；非本轮数值控制'),
-                 ('config.json', '固定配置'), ('configs.json', '固定配置'), ('configuration.json', '固定配置'),
-                 ('pre-ocr-verification.json', '识别前冻结复核'), ('verification.json', '最终独立复核'),
-                 ('REPRODUCE.txt', '复现命令'), ('RESULTS.md', '结果说明'), ('summary.json', '独立汇总'),
-                 ('OPTIONAL_REAL_MIXED_CAPTURE.md', '可选真实混合退化补拍；本轮不依赖补拍'),
-                 ('image-qa.json', '识别前图像复核'), ('IMAGE_QA_NOTES.md', '图像复核说明'),
-                 ('image-review/README.md', '图像复核证据说明'), ('image-review/proof-index.json', '复核证据索引'),
-                 ('image-review/actual-pixel-review.json', '实际像素来源复核'),
-                 ('stage-diagnostics-summary.json', '实际阶段诊断汇总'),
-                 ('ocr-start-freeze.json', 'OCR 开始时的冻结记录'),
-                 ('html-verification.json', '离线 HTML 完整性检查')]
+    parts = ['<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">',
+             f'<title>Matched G/S/B order study</title><style>{STYLE}</style><main><h1>Order of classical shadow removal and deblurring</h1>',
+             '<p class="notice">G applies frozen V2 geometry and retains the input when page boundaries are unreliable. S and B are the fixed classical shadow-removal and deblurring methods. The six branches are raw, G, G→S, G→B, G→S→B and G→B→S. The study reports 11 photographs of three development pages separately from three semi-synthetic variants of their moderate-perspective views.</p>',
+             '<p><b>Pixel protocol. </b>The prepared page has a 1280-pixel long edge. G runs on that grid and passes float RGB arrays to the subsequent stages without intermediate 8-bit quantization. Semi-synthetic variants reuse the homography computed before degradation. This controls G while testing the order and downstream line detection. The final image is quantized once to PNG8 for detection, isolation and OCR. V5 used native-resolution sampling for its 2.00% CER and requires a separate baseline.</p>',
+             '<p><b>Frozen restoration settings. </b>S uses stroke_aware from extension-frozen.json, with stroke-width multiplier 6 and smoothing σ=3. B uses adaptive_rl from pilot_selected.json with automatic PSF selection, 384-pixel tiles, 64-pixel overlap, at most 35 iterations and frozen TV and stopping rules. S did not beat its fixed baseline on every earlier case. B was calibrated on grayscale text and applied here to RGB. Changing the order changes the inputs to mask, stroke-width and PSF estimation and to line detection. The measured differences cover the full pipeline.</p>',
+             '<p>S and B run on the CPU. OCR uses the same local TrOCR model, processor and decoding settings. Cache reuse requires identical crop shape and RGB bytes, model files, recognition source and settings. The run record lists versions, hashes and parameters.</p>',
+             '<p class="warning">Full-page CER and WER concatenate all reference and predicted lines in reading order. Extra lines, missing lines, empty predictions and failed branches contribute to the scores. CER can exceed 100%. Detection receives no transcript, manual boxes or expected line count. The three derived pages add a fixed shadow and Gaussian blur (σ=1.2) to existing views. They provide no independent pages, real joint degradations or clean reference for real-image PSNR.</p>']
+    documents = [('manifest.json', 'Input manifest'), ('evaluation/plan.json', 'All planned crops'),
+                 ('evaluation/run.json', 'Configuration, provenance and run record'), ('evaluation/results.json', 'Results and predictions'),
+                 ('configs/shadow.json', 'Frozen shadow settings'), ('configs/deblur.json', 'Frozen deblur settings'),
+                 ('configs/iteration-table.json', 'Frozen deblur iteration table'),
+                 ('config-provenance.json', 'Parameter selection'), ('protocol.json', 'Matched protocol'),
+                 ('input-review.json', 'Inputs and derived variants'),
+                 ('historical-run.json', 'Historical model and cache provenance'),
+                 ('config.json', 'Fixed configuration'), ('configs.json', 'Fixed configuration'), ('configuration.json', 'Fixed configuration'),
+                 ('pre-ocr-verification.json', 'Pre-OCR verification'), ('verification.json', 'Independent final verification'),
+                 ('REPRODUCE.txt', 'Reproduction commands'), ('RESULTS.md', 'Results'), ('summary.json', 'Independent summaries'),
+                 ('OPTIONAL_REAL_MIXED_CAPTURE.md', 'Optional capture protocol for real mixed degradation'),
+                 ('image-qa.json', 'Pre-OCR image review'), ('IMAGE_QA_NOTES.md', 'Image review notes'),
+                 ('image-review/README.md', 'Image evidence'), ('image-review/proof-index.json', 'Review evidence index'),
+                 ('image-review/actual-pixel-review.json', 'Pixel provenance'),
+                 ('stage-diagnostics-summary.json', 'Stage diagnostics'),
+                 ('ocr-start-freeze.json', 'Frozen OCR input record'),
+                 ('html-verification.json', 'Offline HTML integrity check')]
     parts.append('<p>' + ' · '.join(f'<a href="{url(study, p)}">{esc(label)}</a>' for p, label in documents if (study / p).is_file()) + '</p>')
     run_path = study / 'evaluation/run.json'
     if run_path.is_file():
         run = json.loads(run_path.read_text())
         metadata = {k: run[k] for k in ('shadow_config', 'deblur_config', 'config_sha256', 'python', 'dependencies', 'ocr', 'model_files_sha256', 'peak_rss', 'peak_rss_units', 'timing_scope', 'cache_policy') if k in run}
         if 'peak_rss' in metadata:
-            metadata['peak_rss_scope'] = '仅准备进程峰值；OCR 使用独立进程，其峰值内存未测量。'
-        parts.append('<details><summary>冻结参数、识别模型与执行环境</summary><pre>' + esc(json.dumps(metadata, ensure_ascii=False, indent=2)) + '</pre></details>')
+            metadata['peak_rss_scope'] = 'Peak RSS covers the preparation process only. OCR ran separately and its peak memory was not measured.'
+        parts.append('<details><summary>Frozen parameters, recognition model and environment</summary><pre>' + esc(json.dumps(metadata, ensure_ascii=False, indent=2)) + '</pre></details>')
     stage_path = study / 'stage-diagnostics-summary.json'
     if stage_path.is_file():
         stages = json.loads(stage_path.read_text())['records']
-        parts.append('<h2>本机实际阶段时间与自适应选择</h2><table><tr><th>组别 / 顺序</th><th>引用阶段时间中位数</th><th>B 分块 Gaussian / motion 数</th><th>S 实际自适应窗口范围</th></tr>')
-        for group, label in (('real_existing', '真实 11 张'), ('synthetic_added_mixed', '半合成 3 张')):
+        parts.append('<h2>Recorded restoration times and adaptive settings</h2><table><tr><th>Cohort / order</th><th>Median recorded stage time</th><th>Gaussian / motion PSF tiles in B</th><th>Window range for S</th></tr>')
+        for group, label in (('real_existing', '11 photographs'), ('synthetic_added_mixed', 'Three semi-synthetic variants')):
             for method in ('gsb', 'gbs'):
                 rows = [r for r in stages if r['group'] == group and r['method'] == method]
                 if not rows:
@@ -446,94 +446,94 @@ def generate(study, contacts_only=False):
                 kinds = [r.get('selected_psf_kinds', {}) for r in rows]
                 windows = [r['shadow_window'] for r in rows if 'shadow_window' in r]
                 parts.append(f'<tr><th>{label} · {LABELS[method]}</th><td>{seconds:.2f} s</td><td>{sum(k.get("gaussian", 0) for k in kinds)} / {sum(k.get("motion", 0) for k in kinds)}</td><td>{min(windows) if windows else "—"}–{max(windows) if windows else "—"} px</td></tr>')
-        parts.append('</table><small>时间仅为本机已记录的恢复阶段和，不含自动行检测/隔离、IO 和 OCR；G 仅含冻结 H 的场构造/渲染，不含边界重检，不能称为完整流水线耗时。DAG 复用阶段不能再次相加。窗口与 PSF 的差别是固定算法对不同输入的自适应结果，不是重新调参；这些差别本身不能单独解释全部 CER 变化。</small>')
+        parts.append('</table><small>Times sum recorded restoration stages on this machine. They exclude line detection, isolation, I/O and OCR. G includes field construction and rendering with a fixed H but excludes boundary detection. Shared stages must be counted only once. The fixed algorithms choose windows and PSFs from their inputs. These choices alone cannot explain the difference in CER.</small>')
     if contacts_only:
-        parts.append('<p class="notice">识别前图像 QA：当前不显示 OCR 预测或数字。全部分支和自动检测序号完整保留。</p>')
+        parts.append('<p class="notice">Pre-OCR image review. All branches and automatic detections are shown. OCR predictions and scores are hidden.</p>')
     else:
         for subset in SUBSETS:
             parts += [f'<h2>{SUBSET_LABELS[subset]}</h2>', summary_table(subset, summaries, records)]
         real_a, real_b = (summaries[('real_all11', m)] for m in ('gsb', 'gbs'))
         mixed_a, mixed_b = (summaries[('synthetic_mixed3', m)] for m in ('gsb', 'gbs'))
         real_g, mixed_g, mixed_s = (summaries[(s, m)] for s, m in [('real_all11', 'g'), ('synthetic_mixed3', 'g'), ('synthetic_mixed3', 'gs')])
-        parts.append(f'<p class="notice">现有真实 11 张：同协议 G 控制为 {pct(real_g["cer"])}；G→S→B 为 {pct(real_a["cer"])}（{real_a["char_errors"]}/{real_a["char_count"]}），G→B→S 为 {pct(real_b["cer"])}（{real_b["char_errors"]}/{real_b["char_count"]}）。三张额外混合退化页：G 为 {pct(mixed_g["cer"])}，G→S 为 {pct(mixed_s["cer"])}，两种完整顺序分别为 {pct(mixed_a["cer"])} 与 {pct(mixed_b["cer"])}。聚合排序不代表各页一致；以下逐图保留改善、退化与失败，不按每张最佳结果拼接方法。</p>')
+        parts.append(f'<p class="notice">Across the 11 photographs, CER for G alone was {pct(real_g["cer"])}, G→S→B {pct(real_a["cer"])} ({real_a["char_errors"]}/{real_a["char_count"]}), and G→B→S {pct(real_b["cer"])} ({real_b["char_errors"]}/{real_b["char_count"]}). Across the three mixed variants, G was {pct(mixed_g["cer"])}, G→S {pct(mixed_s["cer"])}, and the two complete orders {pct(mixed_a["cer"])} and {pct(mixed_b["cer"])}. The case table includes improvements, regressions and failures for each fixed branch.</p>')
         if real_a['cer'] > real_g['cer'] and real_b['cer'] > real_g['cer']:
-            parts.append('<p class="warning">本轮两种完整增强顺序在真实 11 张上均劣于 G 控制，不能作为默认串联策略。个别倾斜或额外混合退化页上的收益与完整真实集合上的退化须同时保留。</p>')
+            parts.append('<p class="warning">Both complete orders produced more character errors than G alone across the 11 photographs. Some individual tilted or mixed-degradation inputs benefited from additional stages.</p>')
         if 'ocr_elapsed_seconds_this_invocation' in data:
-            parts.append(f'<p>本次新增识别 {data["unique_new_ocr_crops_this_invocation"]} 张唯一裁图；识别循环（含裁图读取、缓存写入和页计分）记录为 {data["ocr_elapsed_seconds_this_invocation"]:.2f} s，不含模型初始化与图像准备。准备进程峰值内存与此独立 OCR 进程的内存不可混为一项。</p>')
-        parts.append('<h2>顺序比较：全部逐图结果</h2><div class="scroll"><table><tr><th>输入 / 组别</th><th>G CER</th><th>G→S→B CER</th><th>G→B→S CER</th><th>两顺序字符错误差（GSB−GBS）</th></tr>')
+            parts.append(f'<p>This invocation recognized {data["unique_new_ocr_crops_this_invocation"]} unique new crops. Its recognition loop took {data["ocr_elapsed_seconds_this_invocation"]:.2f} seconds including crop reads, cache writes and page scoring, excluding model initialization and image preparation. Memory figures cover the separate preparation process.</p>')
+        parts.append('<h2>Module order by input</h2><div class="scroll"><table><tr><th>Input / cohort</th><th>G CER</th><th>G→S→B CER</th><th>G→B→S CER</th><th>Character error difference (GSB − GBS)</th></tr>')
         for sample in samples:
             base, a, b = (indexed[(sample, m)] for m in ('g', 'gsb', 'gbs'))
             parts.append(f'<tr><th><a href="#{esc(sample)}">{esc(sample)}</a><small>{esc(base["group"])}</small></th><td>{score(base)}</td><td>{score(a)}</td><td>{score(b)}</td><td>{a["char_errors"] - b["char_errors"]:+d}</td></tr>')
         parts.append('</table></div>')
-        parts.append('<h2>图表与实际图像</h2><p><a href="figures/figure-data.json">图表数值与来源</a></p>')
+        parts.append('<h2>Figures and source images</h2><p><a href="figures/figure-data.json">Figure data and provenance</a></p>')
     if contacts_only:
-        parts.append('<h2>识别前图像对照</h2>')
+        parts.append('<h2>Images before OCR</h2>')
     for name, caption in FIGURE_CAPTIONS.items():
         if (not contacts_only or name.startswith(('03-', '04-'))) and (study / 'figures' / name).is_file():
             parts.append(image(study, f'figures/{name}', caption))
     if qa.get('cases'):
-        parts.append('<h2>识别前图像复核的负例</h2><p class="warning">下列问题在本轮 OCR 前记录；允许继续计分并不表示输出保字合格，所有失败仍保留。</p><ul>')
+        parts.append('<h2>Failure cases recorded before OCR</h2><p class="warning">Image review recorded these problems before recognition. All cases remain in the scores.</p><ul>')
         for case in qa['cases']:
             sample = case.get('sample_id', '')
             anchor = f'<a href="#{esc(sample)}">{esc(sample)}</a>' if sample in samples else esc(sample)
             title, description = ISSUES.get(case.get('issue'), (case.get('issue', ''), case.get('details', '')))
             methods = case.get('methods', [case.get('method', '')])
-            parts.append(f'<li>{anchor} · {esc(" / ".join(LABELS.get(m, m) for m in methods))} · <b>{esc(title)}</b>：{esc(description)}</li>')
+            parts.append(f'<li>{anchor} · {esc(" / ".join(LABELS.get(m, m) for m in methods))} · <b>{esc(title)}</b>: {esc(description)}</li>')
         parts.append('</ul>')
-    parts.append('<p>六列联系表按各自检测顺序排版，同一序号不代表同一物理行。所有图像等比例显示；点击缩略图可打开完整原文件。状态只表示程序执行状态。恢复阶段耗时不含自动行检测/隔离、IO 或 OCR；DAG 复用阶段会重复出现，不能将全部分支耗时相加当作实测总墙钟时间。运行记录的峰值内存只测了准备进程，独立 OCR 进程的峰值未测量。</p>')
+    parts.append('<p>Each contact-sheet column follows its own detection order. The same index may represent a different physical line. Select a thumbnail to open its original file. Status reflects execution only. Restoration timings exclude extraction, I/O and OCR. Branches share stages, so summing branch times double-counts work. Only the preparation process has a peak memory measurement.</p>')
     for sample in samples:
         base = indexed[(sample, 'raw')]
         parts.append(f'<details id="{esc(sample)}"><summary>{esc(sample)} · {esc(base["group"])} · {esc(base["capture_condition"])}</summary>')
         geometry = next((s.get('diagnostics', {}).get('frozen_v2_geometry', {}) for s in indexed[(sample, 'g')].get('stages', []) if s['name'] == 'g'), {})
         if geometry.get('status') == 'skipped':
-            parts.append(f'<p class="warning">本页冻结 G 已跳过矫正并保留完整输入与背景，原因：{esc(geometry.get("reason", ""))}。增强可能同时提高布料、纸边、打孔和横线等非文字的对比度；额外自动提议不表示新增或恢复了文字。后续整组行框回退也会完整保留这些误检。</p>')
+            parts.append(f'<p class="warning">G retained the full input and background for this page. Recorded reason: {esc(geometry.get("reason", ""))}. Enhancement can increase contrast in fabric, paper edges, punch holes and ruling. Extra proposals can reflect that texture and are retained during all-box fallback.</p>')
         if base['group'] == 'synthetic_added_mixed' and base.get('parent_sample_id'):
-            parts.append(f'<p>已有照片父输入：{esc(base["parent_sample_id"])}；派生样本另组计分。</p>')
+            parts.append(f'<p>Parent photograph: {esc(base["parent_sample_id"])}. This derived input is scored separately.</p>')
         for case in qa.get('cases', []):
             if case.get('sample_id') == sample:
                 title, description = ISSUES.get(case.get('issue'), (case.get('issue', ''), case.get('details', '')))
-                parts.append(f'<p class="warning"><b>{esc(title)}</b>：{esc(description)}</p><details><summary>原始图像复核记录与具体数值</summary><p>{esc(case.get("details", ""))}</p></details>')
+                parts.append(f'<p class="warning"><b>{esc(title)}</b>: {esc(description)}</p><details><summary>Original image review and measurements</summary><p>{esc(case.get("details", ""))}</p></details>')
                 parts.append('<p>' + ' · '.join(f'<a href="{url(study, p)}">{esc(Path(p).name)}</a>' for p in case.get('artifacts', []) if (study / p).is_file()) + '</p>')
-        parts.append('<h3>固定参照全文</h3><ol>' + ''.join(f'<li class="text">{esc(t)}</li>' for t in base['reference']) + '</ol>')
-        parts.append('<div class="scroll"><table><tr><th>分支</th><th>页 CER / WER</th><th>检测 / 参照 / 可用裁图</th><th>状态 / 提取政策</th><th>恢复阶段和（不含检测/隔离、IO、OCR）</th></tr>')
+        parts.append('<h3>Fixed full reference</h3><ol>' + ''.join(f'<li class="text">{esc(t)}</li>' for t in base['reference']) + '</ol>')
+        parts.append('<div class="scroll"><table><tr><th>Branch</th><th>Page CER / WER</th><th>Detected / reference / usable</th><th>Status / extraction policy</th><th>Restoration time (excludes extraction, I/O and OCR)</th></tr>')
         for method in METHODS:
             r = indexed[(sample, method)]
             elapsed = float(r.get('stage_elapsed_ms', sum(float(s.get('elapsed_ms', 0)) for s in r.get('stages', []))))
-            parts.append(f'<tr><th>{LABELS[method]}</th><td>{score(r) if not contacts_only else "OCR 尚未完成"}</td><td>{r["detected_line_count"]}/{r["reference_line_count"]}/{r["usable_crop_count"]}</td><td>{esc(r["status"])} / {esc(r.get("extraction_mode", ""))}</td><td>{elapsed:.2f} ms</td></tr>')
-        parts.append('</table></div>' + image(study, sheets[sample], '六分支检测序号联系表', 'sheet'))
+            parts.append(f'<tr><th>{LABELS[method]}</th><td>{score(r) if not contacts_only else "OCR pending"}</td><td>{r["detected_line_count"]}/{r["reference_line_count"]}/{r["usable_crop_count"]}</td><td>{esc(r["status"])} / {esc(r.get("extraction_mode", ""))}</td><td>{elapsed:.2f} ms</td></tr>')
+        parts.append('</table></div>' + image(study, sheets[sample], 'Six-branch contact sheet in detection order', 'sheet'))
         full_sheet = f'image-review/full-frames/{sample}--six-full-frames.png'
         if (study / full_sheet).is_file():
-            parts.append(f'<p><a href="{url(study, full_sheet)}">图像复核所用六分支完整页联系表</a></p>')
+            parts.append(f'<p><a href="{url(study, full_sheet)}">Six full pages used for image review</a></p>')
         parts.append('<div class="images">')
         for method in METHODS:
-            parts.append('<div>' + image(study, indexed[(sample, method)].get('final_image_path'), LABELS[method] + '：实际进入检测与 OCR 裁图的完整页') + '</div>')
+            parts.append('<div>' + image(study, indexed[(sample, method)].get('final_image_path'), LABELS[method] + ' full page used for detection and OCR cropping') + '</div>')
         parts.append('</div>')
         for method in METHODS:
             r = indexed[(sample, method)]
-            parts.append(f'<details><summary>{LABELS[method]}：全部裁图、预测、阶段参数与失败</summary>')
+            parts.append(f'<details><summary>{LABELS[method]} crops, predictions, stage settings and failures</summary>')
             if r.get('error'):
-                parts.append(f'<p class="bad">失败：{esc(r["error"])}；完整参照分母仍保留，未用恒等结果替换。</p>')
+                parts.append(f'<p class="bad">Failure: {esc(r["error"])}. The full reference remains in the denominator. The failed result was not replaced with an identity output.</p>')
             if r.get('isolation_failure'):
-                parts.append(f'<p class="warning">联合隔离失败，所有提议统一回退为行框，额外提议仍保留。{esc(r["isolation_failure"])}</p>')
-            parts.append(image(study, r.get('proposal_path'), '最终处理图像上的自动行提议'))
+                parts.append(f'<p class="warning">Joint isolation failed. All proposals use the box fallback and the extra proposals are retained.{esc(r["isolation_failure"])}</p>')
+            parts.append(image(study, r.get('proposal_path'), 'Automatic line proposals on the final restored image'))
             if r.get('final_image_path'):
                 seams = str(Path(r['final_image_path']).parent / 'seams.png')
                 if (study / seams).is_file():
-                    parts.append(image(study, seams, '同一最终像素网格上的联合隔离缝'))
-            for key, label in (('body_path', '最终网格正文'), ('seams_path', '联合隔离缝叠图')):
+                    parts.append(image(study, seams, 'Joint isolation seams on the final pixel grid'))
+            for key, label in (('body_path', 'Text region on the final grid'), ('seams_path', 'Joint isolation overlay')):
                 if r.get(key):
                     parts.append(image(study, r[key], label))
-            parts.append('<details><summary>全部冻结阶段诊断、时间与输入/输出数组哈希</summary><pre>' + esc(json.dumps(r.get('stages', []), ensure_ascii=False, indent=2)) + '</pre></details>')
+            parts.append('<details><summary>Frozen stage diagnostics, timing and input/output array hashes</summary><pre>' + esc(json.dumps(r.get('stages', []), ensure_ascii=False, indent=2)) + '</pre></details>')
             if r.get('float_image_path'):
-                parts.append(f'<p><a href="{url(study, r["float_image_path"])}">最终未量化 float32 数组</a><small>数组 SHA-256：{esc(r.get("float_array_sha256", ""))}；最终 RGB 键：{esc(r.get("final_rgb_key", ""))}</small></p>')
-            predictions = ['OCR 尚未完成'] * len(r['crop_paths']) if contacts_only else r['prediction']
+                parts.append(f'<p><a href="{url(study, r["float_image_path"])}">Final unquantized float32 array</a><small>Array SHA-256: {esc(r.get("float_array_sha256", ""))}. Final RGB key: {esc(r.get("final_rgb_key", ""))}</small></p>')
+            predictions = ['OCR pending'] * len(r['crop_paths']) if contacts_only else r['prediction']
             for slot, (path, prediction) in enumerate(zip(r['crop_paths'], predictions), 1):
-                parts.append(f'<p><b>检测 {slot}</b></p>' + image(study, path, f'检测 {slot} 原尺寸裁图') + f'<p class="text">{esc(prediction) if prediction else "（空预测，分母保留）"}</p>')
+                parts.append(f'<p><b>Detection {slot}</b></p>' + image(study, path, f'Detection {slot} full-resolution crop') + f'<p class="text">{esc(prediction) if prediction else "(empty prediction, full denominator retained)"}</p>')
             if not r['crop_paths']:
-                parts.append('<p class="bad">零裁图：空页预测，完整参照分母保留。</p>')
+                parts.append('<p class="bad">Zero crops. The page prediction is empty and the full reference remains in the denominator.</p>')
             parts.append('</details>')
         parts.append('</details>')
-    parts.append('<p>报告只读取既有图像与冻结结果，不运行恢复模型、行检测或 OCR。本轮可验证现有数据上的顺序与集成行为；是否需要补拍取决于下一步是否要检验真实联合退化和独立新页面，不能用额外合成图代替该证据。</p></main></html>')
+    parts.append('<p>This report reads stored images and frozen results. Real captures with joint degradation and independent pages would be needed to test whether the order transfers beyond these inputs.</p></main></html>')
     target = study / ('IMAGE_QA.html' if contacts_only else 'REPORT.html')
     target.write_text(''.join(parts), encoding='utf-8')
     verification = verify_html(study, target, records, sheets)

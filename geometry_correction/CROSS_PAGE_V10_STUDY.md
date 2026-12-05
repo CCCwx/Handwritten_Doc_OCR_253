@@ -1,6 +1,6 @@
 # V10 paper-corner, hole and background regression protocol
 
-The user requested another repair of p09 soft-shadow paper-corner false rows and G→B→S hole/background interference using existing data, followed by all six branches. There are no retakes. The immutable parent is the complete V9 `verified-execution`: results SHA `fe6e1369a3afe2dfb290bd72ce3c062b5399f5a0e801a4e8ef6275fe4a2ff0e9`, freeze SHA `6662bcacb7d4088ec7aa7bc7daac9911185916333e9f611e3547291c1346aac9`, independent POST SHA `f1e362f5680520e9db81fd948922073db6f5dd18c84c802d464b17fa26053cdf`. Preserve V9 artifacts and results.
+This experiment measures how rejecting p09 soft-shadow paper corners and G→B→S hole/background interference changes all six branches on the same inputs. The immutable parent is the complete V9 `verified-execution`: results SHA `fe6e1369a3afe2dfb290bd72ce3c062b5399f5a0e801a4e8ef6275fe4a2ff0e9`, freeze SHA `6662bcacb7d4088ec7aa7bc7daac9911185916333e9f611e3547291c1346aac9`, independent POST SHA `f1e362f5680520e9db81fd948922073db6f5dd18c84c802d464b17fa26053cdf`. Preserve V9 artifacts and results.
 
 ## Fixed data and controls
 
@@ -30,4 +30,4 @@ Join complete reference lines and all predictions in actual order. Retain missin
 
 Independently recompute all168 normalized/raw page scores and42 summaries using a separate edit-distance implementation, without project scoring or model imports. Check the pinned parent, source/configuration/input/H/restoration identities, actual RGB/float pairs, crop keys, historical cache values, model settings and completed recognition receipt. Record real extraction and recognition scopes separately from inherited restoration timings and storage-copy/verification time; do not infer causes of timer discrepancies or claim end-to-end latency from partial clocks.
 
-Generate before/after tables and actual saved-image figures, preserve all regressions and residual failures, visually inspect every delivered figure and validate offline links. Save a complete persistent verified execution and a compact repository result package with hashes. Report the actual completion date while keeping the study identifier stable. No clone/pull, model download, commit/push or new data collection is required.
+Generate before/after tables and actual saved-image figures, preserve all regressions and residual failures, visually inspect every delivered figure and validate offline links. Save a complete persistent verified execution and a compact repository result package with hashes. Report the actual completion date while keeping the study identifier stable. The run used the existing photographs and model assets.

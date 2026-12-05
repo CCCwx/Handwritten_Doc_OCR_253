@@ -102,27 +102,27 @@ def generate(study, contacts_only=False):
     run = json.loads((study/'evaluation/run.json').read_text())
     baseline = json.loads((study/'baseline-results.json').read_text())
     qa = json.loads((study/'image-qa.json').read_text()) if (study/'image-qa.json').exists() else {}
-    parts = ['<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">',
-             '<title>正文区域与行框修复：六分支复测</title><style>'+STYLE+'</style><main><h1>正文区域与行框修复：六分支复测</h1>',
-             '<p>G＝冻结的 V2 几何；S＝已选传统去阴影；B＝已选传统去模糊。raw＝原始准备图，GSB/GBS 分别表示 G→S→B、G→B→S。</p>',
-             '<p class="notice">同一批 11 张实拍和 3 张半合成混合变体，只有 3 张已见物理页面。六个分支统一使用修订的图像自动切行；不补拍、不调 G/S/B 或 OCR。实拍与半合成分别报告。</p>',
-             '<p>本轮逐字节复用上轮全部 84 份最终处理浮点数组与 PNG、阶段记录；重新运行正文/纸张支持、非文字行判断、首尾笔画范围、隔离和 OCR。旧版检测器保留。判断不接收页名、转录、人工框、预期行数或 OCR。隔离裁图仍只取最终处理图像的原位置 RGB 或白色，未回到未增强原图取像素。</p>',
-             '<p>G 是冻结的 V2 页变换，部分边界歧义页保守跳过。S/B 参数沿用原选定配置；半合成变体沿用添加阴影/模糊前的父图 H。当前实验针对已见失败做开发，不能称为独立泛化验证，也不验证新增混合退化下的找纸边能力。</p>',
-             '<p class="warning">全部额外行、缺失行、空预测、失败和退化均计入完整页 CER/WER，CER 不截到 100%。行数正确不等于没有裁词。原生高分辨率采样的 V5 2.00% CER 属于历史协议，不能拼入本表。</p>']
+    parts = ['<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">',
+             '<title>Text regions and line boxes in the six-branch evaluation</title><style>'+STYLE+'</style><main><h1>Text regions and line boxes in the six-branch evaluation</h1>',
+             '<p>Raw uses the prepared input. G applies frozen V2 geometry, S removes shadows and B reduces blur. GSB and GBS denote G→S→B and G→B→S.</p>',
+             '<p class="notice">All six branches use the same revised line extractor on 11 photographs and three semi-synthetic variants of three development pages. Restoration and OCR settings were fixed. The two cohorts are reported separately.</p>',
+             '<p>The 84 final restoration arrays and PNGs and the stage records are reused byte for byte. Paper and text support, non-text rejection, word extents, line isolation and OCR were reevaluated. The detector uses no page ID, reference, manual box, expected line count or OCR. Each output pixel comes from the corresponding final restored RGB position or the white fill.</p>',
+             '<p>V2 geometry skips ambiguous boundaries. S and B retain their selected settings. Synthetic inputs reuse the parent photograph transform computed before adding shadow and blur. These are known failure cases. The experiment does not test unseen pages or boundary detection under new mixed degradation.</p>',
+             '<p class="warning">Full-page CER and WER include extra and missing lines, empty predictions and failures. CER is uncapped. A correct line count can conceal truncated words. The earlier 2.00% V5 CER used native-resolution sampling and a different protocol.</p>']
     documents = ('protocol.json', 'manifest.json', 'evaluation/run.json', 'evaluation/plan.json',
                  'evaluation/results.json', 'baseline-results.json', 'image-qa.json',
                  'pre-ocr-verification.json', 'verification.json', 'ocr-start-freeze.json',
                  'RESULTS.md', 'REPRODUCE.txt', 'test-results.txt')
     parts.append('<p>'+' · '.join(f'<a href="{p}">{p}</a>' for p in documents if (study/p).is_file())+'</p>')
     if contacts_only:
-        parts.append('<p class="notice">识别前检查：所有新 OCR 预测和数值隐藏；各分支按自身检测顺序排版。</p>')
+        parts.append('<p class="notice">Pre-OCR image review. Each branch follows its own detection order. New predictions and scores are hidden.</p>')
     else:
         summaries = summaries_checked(data, records)
         old = {(r['subset'], r['method']): r for r in baseline['summary']}
         plots(study, records, summaries, baseline)
         for subset in SUBSETS:
             parts += [f'<h2>{SUBSET_LABELS[subset]}</h2>', summary_table(subset, summaries, records),
-                      '<table><tr><th>分支</th><th>旧切行 CER</th><th>新切行 CER</th><th>字符错误变化</th><th>旧→新检测行数</th></tr>']
+                      '<table><tr><th>Branch</th><th>Previous extraction CER</th><th>Revised extraction CER</th><th>Change in character errors</th><th>Detected lines, previous → current</th></tr>']
             for m in METHODS:
                 a, b = old[(subset, m)], summaries[(subset, m)]
                 parts.append(f'<tr><th>{LABELS[m]}</th><td>{pct(a["cer"])}</td><td>{pct(b["cer"])}</td><td>{b["char_errors"]-a["char_errors"]:+d}</td><td>{a["detected_lines"]} → {b["detected_lines"]}</td></tr>')
@@ -131,37 +131,37 @@ def generate(study, contacts_only=False):
             if not (study/'figures'/p).is_file():
                 continue
             parts.append(image(study, 'figures/'+p, p))
-        parts.append(f'<p>新增 OCR：{data["unique_new_ocr_crops_this_invocation"]} 个唯一裁图，记录识别循环 {data["ocr_elapsed_seconds_this_invocation"]:.2f} 秒；不含模型加载和切行。兼容缓存只按完全相同 RGB、模型及识别设置命中。</p>')
+        parts.append(f'<p>OCR decoded {data["unique_new_ocr_crops_this_invocation"]} unique new crops in {data["ocr_elapsed_seconds_this_invocation"]:.2f} seconds, excluding model loading and extraction. Cache hits require identical RGB pixels, model and recognition settings.</p>')
     if qa:
-        parts.append('<h2>新 OCR 之前冻结的图像检查</h2><p>'+esc(qa.get('decision','见冻结记录'))+
-                     '。允许完整计分不等于输出完美：仍保留纸边/垫子假行、弯曲行首干扰和重阴影漏行。10 个小窗口保留全部被测前景；11 个较宽窗口中 7 个全部保留，其余原图区域存在明确记录的差异；这些区域前景不是全部墨迹真值。</p>'+
-                     '<details><summary>完整冻结图像复核、残余失败及来源哈希</summary><pre>'+esc(json.dumps(qa, ensure_ascii=False, indent=2))+'</pre></details>')
+        parts.append('<h2>Image review frozen before OCR</h2><p>'+esc(qa.get('decision','See frozen record'))+
+                     '. Paper and mat false positives, curved line starts and missed lines under heavy shadows remain. All 10 small windows and seven of 11 larger windows retained all measured foreground. Differences in the other four windows are documented. These windows provide partial foreground evidence.</p>'+
+                     '<details><summary>Frozen image review, failures and source hashes</summary><pre>'+esc(json.dumps(qa, ensure_ascii=False, indent=2))+'</pre></details>')
     if contacts_only and (study/'figures/03-known-word-crops.png').is_file():
-        parts.append(image(study,'figures/03-known-word-crops.png','预先选定的已知首尾词：实际旧/新裁图，显示缩放一致'))
-    parts.append('<p>图像修复阶段时间均继承上轮，并非本次运行。新提取时间只含检测与隔离，均不代表完整系统延迟。各列检测编号不保证物理行对齐。</p>')
+        parts.append(image(study,'figures/03-known-word-crops.png','Prespecified first and last words in previous and revised crops, shown at equal scale'))
+    parts.append('<p>Restoration timings come from the preceding run. New extraction times cover detection and isolation only. Neither measures end-to-end latency. The same detection index can refer to different physical lines across columns.</p>')
     for group in ('real_existing', 'synthetic_added_mixed'):
         values = [r['extraction_elapsed_ms']/1000 for r in records if r['group']==group and 'extraction_elapsed_ms' in r]
         if values:
-            parts.append(f'<p>{group}：每分支检测与隔离时间中位数 {median(values):.3f} 秒。</p>')
+            parts.append(f'<p>{group} median detection and isolation time per branch: {median(values):.3f} seconds.</p>')
     for sample in samples:
         parts.append(f'<details id="{esc(sample)}"><summary>{esc(sample)}</summary>')
         if not contacts_only:
-            parts.append('<details><summary>固定参考全文</summary><ol>'+''.join('<li class="text">'+esc(t)+'</li>' for t in indexed[(sample,'raw')]['reference'])+'</ol></details>')
-        parts.append(image(study, sheets[sample], '六分支实际裁图联系表', 'sheet'))
+            parts.append('<details><summary>Fixed full-page reference</summary><ol>'+''.join('<li class="text">'+esc(t)+'</li>' for t in indexed[(sample,'raw')]['reference'])+'</ol></details>')
+        parts.append(image(study, sheets[sample], 'Line crops from all six branches', 'sheet'))
         for m in METHODS:
             r = indexed[(sample,m)]
-            parts.append(f'<details><summary>{LABELS[m]}：{r["detected_line_count"]} 检测 / {r["usable_crop_count"]} 可用 / {esc(r["status"])}'+
+            parts.append(f'<details><summary>{LABELS[m]}: {r["detected_line_count"]} detected / {r["usable_crop_count"]} usable / {esc(r["status"])}'+
                          (f' · CER {pct(r["cer"])}' if not contacts_only else '')+'</summary>')
-            parts.append(image(study, r.get('proposal_path'), '最终处理页与自动行框'))
+            parts.append(image(study, r.get('proposal_path'), 'Final restored page and automatic line boxes'))
             if r.get('error') or r.get('isolation_failure'):
                 parts.append('<p class="warning">'+esc(r.get('error', r.get('isolation_failure')))+'</p>')
-            parts.append('<details><summary>图像判断与范围诊断</summary><pre>'+esc(json.dumps(r.get('detector_diagnostics',{}), ensure_ascii=False, indent=2))+'</pre></details>')
-            predictions = ['识别尚未进行']*len(r['crop_paths']) if contacts_only else r['prediction']
+            parts.append('<details><summary>Image evidence and extent diagnostics</summary><pre>'+esc(json.dumps(r.get('detector_diagnostics',{}), ensure_ascii=False, indent=2))+'</pre></details>')
+            predictions = ['OCR pending']*len(r['crop_paths']) if contacts_only else r['prediction']
             for i, (p,t) in enumerate(zip(r['crop_paths'],predictions),1):
-                parts.append(image(study,p,f'检测 {i}')+'<p class="text">'+esc(t or '（空预测）')+'</p>')
+                parts.append(image(study,p,f'Detection {i}')+'<p class="text">'+esc(t or '(empty prediction)')+'</p>')
             parts.append('</details>')
         parts.append('</details>')
-    parts.append('<p>报告离线读取结果，不运行数值算法或 OCR；没有浏览器渲染验证。</p></main></html>')
+    parts.append('<p>This offline report reads existing results. Generating it does not run restoration or OCR. Browser rendering was not tested.</p></main></html>')
     target = study/('IMAGE_QA.html' if contacts_only else 'REPORT.html')
     target.write_text(''.join(parts), encoding='utf-8')
     verification = verify_html(study,target,records,sheets)

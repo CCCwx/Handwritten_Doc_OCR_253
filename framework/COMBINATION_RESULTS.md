@@ -1,118 +1,60 @@
-# V2 三模块组合：G→S→B 与 G→B→S
+# Six-branch restoration and line-extraction experiments
 
-2026-11-28。本机CPU已完成现有11张照片与3张单列半合成混合样例的六分支对照，84条结果、700个检测位置（699张可用裁图）全部保留。205项测试及独立最终复算通过；没有补拍、模型下载、训练或本轮调参。
+Eleven photographs of three handwritten pages were processed with six fixed branches. The first experiment tested whether the order of geometry (G), shadow removal (S) and deblurring (B) affects OCR. Later rounds reused the same restored images to test whether line extraction accounted for some of the errors. Three additional mixed-degradation images were generated from the same pages and scored separately.
 
-**当前全11张实拍，G→B→S的CER14.39%，低于G→S→B的18.00%，但两者都明显差于G-only的2.97%。** 三张新增混合样例中，G→B→S为16.95%、G→S→B为21.12%，仅G为89.30%。不能由此固定所有照片全开三个模块，或者称某种顺序普遍最优。
+## Character error rate on all 11 photographs
 
-顺序汇总高度依赖个别照片：实拍GBS相对GSB为3次改善、5次相同、3次退化；g03medium少336次字符编辑，g03strong却多162次。保留全部11张的主表；仅作敏感性诊断，去掉g03medium后其余10张GSB为296次编辑、GBS为486次，排名反转。此诊断不替换主结果，也不用于逐图选择赢家。混合三例也是1改善/1相同/1退化，总体差46次主要来自g02。
+Each cell uses 4,044 reference characters. Each row links to its 84 per-input scores and 24 cohort summaries, including the overlapping tilt subsets. The six branches in each row use the same recognition settings.
 
-## 同一新像素协议的六分支
+| Extraction version | Raw | G | G→S | G→B | G→S→B | G→B→S |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| [V1 · Initial order study](results/v1-combination/summary.json) | 24.80% | 2.97% | 5.14% | 3.54% | 18.00% | 14.39% |
+| [V2 · Text region and line boxes](results/v2-region/summary.json) | 12.27% | 2.10% | 1.88% | 2.47% | 2.18% | 1.56% |
+| [V3 · Curved line tracking](results/v3-curve/summary.json) | 9.08% | 0.91% | 1.58% | 1.01% | 1.36% | 1.16% |
+| [V4 · Background rows and connected strokes](results/v4-ownership/summary.json) | 3.26% | 0.91% | 1.09% | 0.94% | 0.96% | 0.96% |
+| [V5 · Whitening inside line boxes](results/v5-cleanrows/summary.json) | 3.19% | 0.91% | 1.36% | 0.94% | 0.96% | 0.96% |
+| [V6 · Punch-hole margin slicing](results/v6-ocr-safe/summary.json) | 3.19% | 0.91% | 0.84% | 0.94% | 0.96% | 0.96% |
+| [V7 · Off-paper margin slicing](results/v7-raw-prefix/summary.json) | 3.09% | 0.91% | 0.84% | 0.94% | 0.96% | 0.96% |
 
-G使用此前冻结的V2页H和画布；S固定为去阴影手机扩展选定的笔画保护配置（窗口倍数6、sigma3、gamma1、maxgain8）；B固定为去模糊先导选定的分块自适应传统配置（384/64、autoPSF、35上限、TV.002、原TV查表）。不按本轮结果改成留出上碰巧更低的其他方法，不向B传合成真PSF。
+## V7 results by cohort
 
-完整准备图RGB最长边1280，经G的共同三次B样条/白色采样后，S/B接收前一步实际float32输出。缓存共享前缀G/GS/GB，中间PNG只用于显示。最终8bitPNG直接交给固定自动找行和V3隔离，再送固定TrOCR；**S/B之后不再回未处理的原相机RGB取裁图**。
+Rates are calculated from total edit distances divided by total reference length. The five tilted photographs and the three moderate-perspective photographs are subsets of the 11 real captures. The derived images have the same reference text as their source pages. A zero-line prediction contributes the entire reference to the error count.
 
-这是新的1280尺度完整处理对照，G控制重新识别为120/4044=2.97%。V5的native采样G=2.00%只作历史；不能与本轮组合结果拼表。B旧标定是灰度正文宽1280，S旧标定是RGB正文宽1280，当前RGB整页是明确的标定迁移。结果反映该接入条件下的模块与自动切行交互，不证明S/B方法本身在所有输入上失效。
+| Cohort | Branch | Character edits / reference characters | CER | Word edits / reference words | WER | Detected / reference lines |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| 11 photographs | Raw | 125/4044 | 3.09% | 50/726 | 6.89% | 92/92 |
+| 11 photographs | G | 37/4044 | 0.91% | 22/726 | 3.03% | 92/92 |
+| 11 photographs | G→S | 34/4044 | 0.84% | 23/726 | 3.17% | 92/92 |
+| 11 photographs | G→B | 38/4044 | 0.94% | 24/726 | 3.31% | 92/92 |
+| 11 photographs | G→S→B | 39/4044 | 0.96% | 23/726 | 3.17% | 92/92 |
+| 11 photographs | G→B→S | 39/4044 | 0.96% | 23/726 | 3.17% | 92/92 |
+| Five tilted views | Raw | 114/1838 | 6.20% | 41/328 | 12.50% | 42/42 |
+| Five tilted views | G | 22/1838 | 1.20% | 10/328 | 3.05% | 42/42 |
+| Five tilted views | G→S | 17/1838 | 0.92% | 11/328 | 3.35% | 42/42 |
+| Five tilted views | G→B | 21/1838 | 1.14% | 11/328 | 3.35% | 42/42 |
+| Five tilted views | G→S→B | 24/1838 | 1.31% | 13/328 | 3.96% | 42/42 |
+| Five tilted views | G→B→S | 21/1838 | 1.14% | 12/328 | 3.66% | 42/42 |
+| Three moderate views | Raw | 56/1103 | 5.08% | 21/199 | 10.55% | 25/25 |
+| Three moderate views | G | 5/1103 | 0.45% | 4/199 | 2.01% | 25/25 |
+| Three moderate views | G→S | 8/1103 | 0.73% | 6/199 | 3.02% | 25/25 |
+| Three moderate views | G→B | 5/1103 | 0.45% | 4/199 | 2.01% | 25/25 |
+| Three moderate views | G→S→B | 11/1103 | 1.00% | 7/199 | 3.52% | 25/25 |
+| Three moderate views | G→B→S | 13/1103 | 1.18% | 8/199 | 4.02% | 25/25 |
+| Three derived images | Raw | 967/1103 | 87.67% | 190/199 | 95.48% | 5/25 |
+| Three derived images | G | 979/1103 | 88.76% | 180/199 | 90.45% | 8/25 |
+| Three derived images | G→S | 176/1103 | 15.96% | 51/199 | 25.63% | 25/25 |
+| Three derived images | G→B | 976/1103 | 88.49% | 180/199 | 90.45% | 8/25 |
+| Three derived images | G→S→B | 147/1103 | 13.33% | 45/199 | 22.61% | 25/25 |
+| Three derived images | G→B→S | 150/1103 | 13.60% | 45/199 | 22.61% | 25/25 |
 
-同配置的自适应窗口/PSF/停止可因顺序而变化，最终自动行框也会变化；这不是固定滤波器的纯交换律消融。普通G接口的保守skip也原样保留：g03clear/front的旧V2因边界歧义返回完整画面，后续增强会同时处理背景。
+## What changed across versions
 
-## 实拍主组：11张 / 3页
+- **V1, module order.** On real photographs, both complete orders performed worse than G alone. Changing from G→S→B to G→B→S helped three inputs, tied five and hurt three. One moderate-perspective page accounted for 336 fewer edits, while the strong-perspective view of the same page had 162 more. On the three derived inputs G→S→B reached 21.12% CER and G→B→S reached 16.95%, compared with 89.30% for G alone. Neither ranking generalized across inputs. [Order comparison](results/v1-combination/figures/02-paired-order-per-case.png)
+- **V2, text region and line boxes.** Page support and text evidence rejected ruled lines and holes and extended candidate boxes to nearby writing. On the 11 photographs this reduced G→S→B from 18.00% to 2.18% CER and G→B→S from 14.39% to 1.56%. On derived inputs the ordering reversed by two character edits (184 versus 186). Some paper edges and curved word starts remained problematic. [First and last words](results/v2-region/figures/03-known-word-crops.png)
+- **V3, curved lines.** Tracking handwriting from a supported body region toward both ends reduced G-only CER on strong-perspective g03 from 12.60% to 3.84%, but raw worsened from 11.23% to 13.15% on the same input. Detection counts and original boxes stayed fixed. Of 57 leading-word windows, 56 retained all measured foreground on the intended line. Seven of 490 pixels in the remaining window went to the neighboring line. [Leading-word crops](results/v3-curve/figures/03-leading-word-crops.png)
+- **V4, background and connected strokes.** The detector removed nine paper-edge or mat proposals from 657 candidates. Of 67 components crossing a line boundary, only one had enough evidence for reassignment. Its 1,066 foreground pixels were divided between two lines (649 and 417). Measured across 84 page–branch pairs, eight improved in CER, 76 tied and none regressed. [Rejected background rows](results/v4-ownership/figures/03-background-candidates.png) · [Connected strokes](results/v4-ownership/figures/04-connected-word-crops.png)
+- **V5, within-box whitening.** A fixed-box mask removed supported mat and punch-hole pixels in 12 crops. Raw CER improved slightly while its WER rose from 7.02% to 7.16%. G→S also regressed, from 1.09% to 1.36% CER. Across the 84 pairs one improved, 81 tied and two regressed. A development candidate that erased faint writing under a shadow was rejected before scoring. [Cleanup comparison](results/v5-cleanrows/figures/03-cleanup-before-after.png)
+- **V6, punch-hole margins.** A left-margin slice was allowed only where reliable paper support, a repeated hole column and separation from writing agreed. Seven new crops reduced real G→S CER from 1.36% to 0.84%. One page–branch pair improved relative to V5. OCR diagnostics on these known pages informed the choice. Cropping the margin also changes text size at the fixed OCR input. [Diagnostic variants](results/v6-ocr-safe/development-ledger.json) · [Margin crops](results/v6-ocr-safe/figures/03-margin-before-after.png)
+- **V7, margins without punch holes.** Existing protection rules also permitted a slice supported by observed off-paper texture. On raw g02-front, line 5 recovered the initial “I” in “I drew a simple map”, while line 2 lost a spurious “I” before “A narrow path”. The target page moved from eight character edits to four and from six word edits to four. Two of 648 crops were narrowed, by 29 and 40 columns. One of 84 scores improved against V6 and the rest tied. Development and final scoring each decoded the same two previously unseen RGB crops. [Diagnostic variants](results/v7-raw-prefix/development-ledger.json) · [Prefix crops](results/v7-raw-prefix/figures/03-raw-prefix-before-after.png)
 
-| 分支 | CER（字符编辑数） | WER（词编辑数） | 检测/参考行 | 行数相同照片 |
-|---|---:|---:|---:|---:|
-| 原图 | **24.80%**（1003/4044） | 25.07%（182/726） | 101/92 | 7/11 |
-| G | **2.97%**（120/4044） | 7.02%（51/726） | 92/92 | 11/11 |
-| G→S | **5.14%**（208/4044） | 9.64%（70/726） | 97/92 | 9/11 |
-| G→B | **3.54%**（143/4044） | 8.26%（60/726） | 96/92 | 9/11 |
-| G→S→B | **18.00%**（728/4044） | 21.90%（159/726） | 108/92 | 7/11 |
-| G→B→S | **14.39%**（582/4044） | 19.28%（140/726） | 106/92 | 7/11 |
-
-此组都为已见开发数据，25个不同书写行，重复拍摄形成92个逐图行实例。参考字符4044、词726；不是11张独立页面。
-
-五张完整中/强透视：
-
-| 分支 | CER（字符编辑数） | WER（词编辑数） | 检测/参考行 | 行数相同照片 |
-|---|---:|---:|---:|---:|
-| 原图 | **36.94%**（679/1838） | 30.79%（101/328） | 44/42 | 4/5 |
-| G | **5.60%**（103/1838） | 11.28%（37/328） | 42/42 | 5/5 |
-| G→S | **4.30%**（79/1838） | 8.84%（29/328） | 42/42 | 5/5 |
-| G→B | **7.07%**（130/1838） | 14.63%（48/328） | 46/42 | 3/5 |
-| G→S→B | **32.43%**（596/1838） | 38.41%（126/328） | 54/42 | 3/5 |
-| G→B→S | **22.96%**（422/1838） | 32.62%（107/328） | 49/42 | 3/5 |
-
-实拍三张配对中等透视的G/GS/GB/GSB/GBS分别为3.35%/2.72%/6.07%/40.89%/10.43%（分母1103字符）；用于与下面相同底图的新增退化比较，不能与全11张当作两个独立集合相加。
-
-## 半合成混合组：3张，单独报告
-
-对g01/g02/g03各一张已有中等透视准备图，固定使用现有ShadowSpec默认乘性阴影（coverage.5、darkness.5、softness.025、angle25、gradient.05、无噪声），然后施加已有反射边界Gaussian sigma1.2模糊，浮点组合后只做一次RGB8量化。原透视、纸纹、原有相机缺陷和转录均保留；三张不是新页面或真实三退化实拍，没有洁净像素真值，不报告PSNR/SSIM。只有一个预声明生成顺序，不能推广到所有物理退化顺序。混合变体沿用新增阴影/模糊前的父图V2页H，不重新找纸边；它检验固定G后的S/B与自动切行，不验证新混合退化下V2纸边检测的鲁棒性。
-
-| 分支 | CER（字符编辑数） | WER（词编辑数） | 检测/参考行 | 行数相同照片 |
-|---|---:|---:|---:|---:|
-| 原图 | **88.21%**（973/1103） | 95.98%（191/199） | 5/25 | 0/3 |
-| G | **89.30%**（985/1103） | 90.95%（181/199） | 8/25 | 0/3 |
-| G→S | **19.31%**（213/1103） | 31.16%（62/199） | 25/25 | 3/3 |
-| G→B | **88.21%**（973/1103） | 90.45%（180/199） | 12/25 | 0/3 |
-| G→S→B | **21.12%**（233/1103） | 29.15%（58/199） | 25/25 | 3/3 |
-| G→B→S | **16.95%**（187/1103） | 27.14%（54/199） | 25/25 | 3/3 |
-
-S-bearing三分支都恢复到25/25检测行；仅G有2/3照片未检出行，原图1/3、GB2/3。它们按空预测保留完整文字分母。行数恢复仍不足以保证正确识别：g02混合样例GBS45.65%、GSB58.97%，残余模糊、范围/隔离等问题仍明显。g01混合GSB为0%，GBS0.81%；g03混合两者均4.38%，不逐图取最优。
-
-## 每张图的顺序差异
-
-| 已有照片/新增变体 | G CER | G→S→B CER | G→B→S CER |
-|---|---:|---:|---:|
-| g01-clear | 1.08% | 1.35% | 0.54% |
-| g01-front | 0.27% | 0.54% | 0.00% |
-| g01-tilt-medium | 0.54% | 0.54% | 0.54% |
-| g01-tilt-strong | 0.00% | 0.81% | 0.81% |
-| g02-clear | 1.09% | 0.82% | 0.82% |
-| g02-front | 1.63% | 0.82% | 1.09% |
-| g02-tilt-medium | 5.71% | 4.62% | 4.62% |
-| g03-clear | 0.55% | 25.75% | 25.75% |
-| g03-front | 0.00% | 6.85% | 15.62% |
-| g03-tilt-medium | 3.84% | 118.36% | 26.30% |
-| g03-tilt-strong | 18.08% | 38.90% | 83.29% |
-| g01-tilt-medium-added-mixed | 68.11% | 0.00% | 0.81% |
-| g02-tilt-medium-added-mixed | 100.00% | 58.97% | 45.65% |
-| g03-tilt-medium-added-mixed | 100.00% | 4.38% | 4.38% |
-
-## 识别前已经记录的失败
-
-- **g01strong句尾：** 加S的GS/GSB/GBS完整图仍保留第6行the，但自动四边形止得太早，裁图只剩t；G/GB保留整词。当前GSB/GBS均3/370，G为0；行数均9，计数正确没有揭示裁词。
-- **g02medium行首：** GB/GSB/GBS第4个提议丢The，处理整页仍可见；G/GS此处保留。这是增强与自动范围交互，未人为扩框。
-- **g03clear/front背景：** 原V2保守skip保留桌面、纸边、打孔。S-bearing分支增强六角垫纹理/孔洞等非文字，clear检测从8变为11/12，front某分支变为12；GSB/GBSclear联合隔离失败后全部提议统一bbox回退。两组合clear均94/365=25.75%，G为2/365。
-- **g03medium/strong横线：** B-bearing分支把较淡的点状横线/下方空白区域提议成额外行；medium GSB16行、GBS10行，G为8行。GSB432/365=118.36%原样保留；没有截到100%或按参考8行清理。strong的GBS13行、CER83.29%，明显劣于GSB12行、38.90%。
-- **混合漏检/不可用槽：** 5个no_lines均是预声明混合变体，运行错误为0；g01混合GB第12个提议在固定隔离中没有墨迹支持，保留为空预测，检测12、可用11。全部预测位置700个，没有删除额外行或不可用槽。
-
-上述情况在首次本轮OCR前已检查、写入冻结`image-qa.json`。数值来源核对通过不代表墨迹完整；S/B的改像素行为与后续提议/隔离错误需要分开解释。三种作者/手机/纸张/环境共变，g03失败不能单独归因作者或设备。
-
-## 验证、耗时与复现
-
-12项新组合检查覆盖非交换的真实浮点顺序、输入不可变性/分支污染防护、尺寸/非有限值/运行失败传播、最终处理像素进入检测和隔离、0/1/统一bbox回退，以及完整参考/额外行/不截断的分组评分。全仓205项测试20.98秒通过，数值源码在真实准备阶段前冻结。
-
-独立OCR前重放14个G完整RGB（18307840像素）、154条已存阶段链记录、84份float→PNG、699裁图的30885366个最终源RGB或白色像素；47份数值源码、3份配置/原选参来源及8个TrOCR文件核对。最终复算84条页指标与24条微平均汇总、700个预测槽、699个RGB裁图key；1321个OCR前产物逐字节不变后明确复用全像素/链重放证明。7675份旧实验文件和22张原照片均未变。
-
-固定TrOCR仍为原八文件、CPU4线程、greedy、batch8、max_new_tokens96，小写/去标点/合并空白。新增识别673个唯一裁图，只有1个完全相同RGB候选沿用兼容历史缓存；本轮识别与缓存写入435.19秒，不含模型加载/校验。
-
-两完整顺序在实拍上的已观测修复阶段之和中位为GSB11.85秒、GBS11.81秒；混合三张15.92/16.94秒。G只计冻结H场构造/渲染，不包含重新找页边。以上均不含IO、自动检测/隔离或OCR，**不是整套系统延迟**。准备进程峰值RSS约1.024GiB，独立OCR进程峰值未测。
-
-完整报告、所有处理浮点/PNG/行图/预测、配置、源码与模型哈希、输入生成依据、识别前图像审阅、自包含独立验证和复现命令：
-`/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/pipeline-study-20261128/REPORT.html`
-
-[协议与运行入口](COMBINATION_STUDY.md) · [紧凑84条结果与24汇总](results/v1-combination/summary.json)。完整目录的`REPRODUCE.txt`要求新输出目录，旧结果保持不变。HTML完成离线链接/图像/结构核对，不声称实际浏览器渲染验证。代码和结果保存在本地，未提交/推送。
-
-## 图表
-
-![分组六分支CER](results/v1-combination/figures/01-group-cer.png)
-
-![逐图顺序差异](results/v1-combination/figures/02-paired-order-per-case.png)
-
-![真实底图与预声明新增混合](results/v1-combination/figures/03-real-vs-added-mixed.png)
-
-![识别前自动范围裁词失败](results/v1-combination/figures/04-pre-ocr-negative-cases.png)
-
-## 现在是否补拍
-
-**这轮不需要马上补拍。** 现有输入足以稳定复现背景/横线误检和自动范围问题，下一步先处理页面/正文区域约束、首尾词范围与弱退化时的保守跳过，再对全部六分支统一复测；本轮数据不适合直接标定并宣称一个新路由已泛化。
-
-如最终报告需要独立的真实透视+阴影+模糊证据，可先向组员取已有混合原图；若没有，再补两张新页面，每页清晰、仅倾斜、真实混合各1张，共6张。已有单退化照片或本轮3个半合成变体不能替代这项真实证据。已准备`OPTIONAL_REAL_MIXED_CAPTURE.md`的命名、位置和清单；该补充与当前已完成实验独立，不是本轮运行前提。
+The real V7 cohort had 92 detections for 92 reference lines in every branch. Severe blur, residual background texture and line omissions in the derived images remained. All three physical pages informed development. The later cross-page study added more pages and used a revised extractor, so its scores have their own table. [Experiment protocol](COMBINATION_STUDY.md) · [Geometry V10 results](../geometry_correction/CROSS_PAGE_V10_RESULTS.md)

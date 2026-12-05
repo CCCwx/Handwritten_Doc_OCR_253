@@ -1,36 +1,7 @@
-# p08/p09 补拍检查：实验仍未启动
+# Shadow extension retake selection
 
-检查日期：2026-11-15。本次仅读取照片、EXIF 与 SHA-256，并生成原图/正文区域预览，进行人工核对；未运行去阴影、合成退化、调参、DocRes、OCR 或性能评测。原图与正式采集配置未修改。
+The November 15 inspection confirmed four new photographs of the existing p08 and p09 pages. The new hard and deep-hard shadow files omit the earlier `_p3` or `_p4` suffix. Each is 4032 × 3024 before EXIF orientation correction, with all eight lines visible. Their hashes differ from those of the original 16 images. The retakes include orientation metadata but do not independently identify a phone model.
 
-## 新照片与旧照片
+The new diagonal shadow boundaries cross the handwriting. The deep-hard captures retain legible text in the shadow. The ordinary hard conditions have weaker contrast and a finite transition width. The p08 deep-hard image is slightly soft. Both hard conditions use the new captures. Clear references and soft-shadow inputs use the original files. The older versions remain in the archive. This review did not change the split or resolve the uncertain provenance of the p06/p07 deep-hard files.
 
-已辨认 4 张不带 `_p3`/`_p4` 后缀的新图：p08/p09 各有 `shadow_hard.jpg` 和 `shadow_hard_dark.jpg`。四张均能正常读取，原始尺寸 4032×3024，按 EXIF 方向转正为 3024×4032；文件哈希与旧图不同。先前 16 张原图均仍存在，且 SHA-256 未变。
-
-新图保留了旋转方向信息，但本次读取的 EXIF 未提供制造商/型号；不单凭这些文件再次断言设备型号。作者仍按用户已确认的 Qile Zhang 记录，页面内容与旧参考一致。
-
-## 目视结论
-
-- 四张新图内容完整，均为原有的 8 行文字，未见实体遮挡正文。
-- 相比上一批，新图的斜向阴影交界进入了文字区域，补上了此前边界主要位于空白处的问题。
-- 两张 `shadow_hard_dark.jpg` 的穿字阴影更明显，暗区文字仍能辨认，没有整块死黑；可以作为下一轮真实阴影穿字样本。
-- 两张普通 `shadow_hard.jpg` 的明暗对比相对弱，边缘存在有限宽度的过渡，不能描述为理想的锐利阶跃。应按实际软硬程度和覆盖记录，不凭文件名认定所有图同等硬边或强度严格递增。
-- p08 深阴影图的字迹观感略软，但仍可读；后续结果需保留清晰度/边缘软化的质量说明。
-
-本轮建议接收这 4 张新图作为 p08/p09 对应条件的优先版本，不要求再重写纸张。旧图保留作追溯或辅助照明样本，不与新图混用同一 sample_id，也不当作新增独立页面。
-
-## 后续选图及仍需处理的事项
-
-1. p08/p09 的参考与软阴影继续使用带 `_p3`/`_p4` 后缀的旧文件；硬阴影、深硬阴影优先使用本次无后缀新文件。对应路径已列在 `preferred-photos.json`，仅为选图建议，未改正式配置。
-2. p06/p07 的实际换行为 10 行、11 行，后续按实际笔迹审核转录；作者分别正确记录为 Qianli Ma 与 Qile Zhang，不能全部沿用模板 writer1 标签解释作者。
-3. p06/p07 原先两张深硬阴影图的实拍/后期来源仍待确认。新补拍只解决 p08/p09，不改变这两张的来源状态；主真实实验暂排除这两张，或在确认后再纳入。
-4. 保持 p06/p07 tuning、p08/p09 test。作者、手机、环境与纸张随 split 一起变化，结果应说明这是一组跨场景留出，而不能单独归因于某个设备或作者。
-5. 开始实验前仍需适配配置文件名、审核转录与正文区域/行框。用户此前明确要求先检查并告知，本次未启动任何实验，待用户明确指示后才运行。
-
-## 查看证据
-
-- [p08 新旧图对照](writer1-p08-old-new.jpg)
-- [p09 新旧图对照](writer1-p09-old-new.jpg)
-- [p08 新图文字区域](writer1-p08-new-text.jpg)
-- [p09 新图文字区域](writer1-p09-new-text.jpg)
-- [新文件与哈希检查](file-audit.json)
-- [后续选图建议](preferred-photos.json)
+[p08 comparison](writer1-p08-old-new.jpg) · [p09 comparison](writer1-p09-old-new.jpg) · [File hashes](file-audit.json) · [Preferred paths](preferred-photos.json) · [Final results](../../shadow_removal/EXTENSION_RESULTS.md)

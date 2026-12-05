@@ -1,45 +1,27 @@
-# Geometry V4：自动行数与范围的整页识别对照
+# V4 · Automatic row proposals and page-level OCR
 
-2026-11-28。已完成不提供真实行数/人工范围的自动切行初版，并用现有11张完整照片跑完固定TrOCR。自动流程的整页CER为原图 **27.97%**、V1 **27.62%**、V2 **1.81%**；行数与参考一致的照片从原图7/11升至V2的11/11。172项测试通过。
+The V2 page transform combined with automatic row proposals achieved 1.81% CER on 11 photographs, compared with 27.97% on unrectified pages. Native sampling, the fixed decoder and the row-isolation policy were shared. Two desk-background failures on g02 accounted for 969 of the 1,058 edits saved (91.59%). A crop-only control would be needed to isolate the contribution of rectifying perspective.
 
-这一轮支持的结论是：**在当前自动找行策略与已有照片上，V2页面处理减少了背景误检并降低整页识别错误。** 收益包含纸面检测、裁取背景及透视处理，尚未用crop-only对照分离透视拉正的独立贡献。前一轮人工引导中原图略优的结果仍成立，两组条件回答不同问题。
+## All 11 photographs
 
-自动切行仍不能替代经过核对的人工引导：V2人工引导整页CER0.49%，自动1.81%；g03strong虽找到8行，首字母/首词仍会被截断并混入邻行片段。原图g02front和medium两次拍摄贡献了原图→V2减少的1058次字符编辑中的969次（91.59%），总体收益受这两个桌布背景失败显著影响。11次拍摄并非11个独立页面，不能据此声称普遍提升。
+| Page transform | Manual page CER / WER | Automatic page CER / WER | Detected / reference rows | Exact count (captures) |
+| --- | --- | --- | --- | --- |
+| raw | 0.42% / 2.34% | **27.97%** (1131/4044) / 27.41% | 101/92 | 7/11 |
+| v1 | 0.30% / 1.93% | **27.62%** (1117/4044) / 26.45% | 100/92 | 8/11 |
+| v2 | 0.49% / 2.62% | **1.81%** (73/4044) / 5.65% | 92/92 | 11/11 |
 
-## 这轮固定了什么
+## Five complete oblique photographs
 
-同一3页/3位作者，25个不同书写行，重复拍摄形成92个逐图行实例。原照片、准备像素、原图单位矩阵/V1/V2页面矩阵、转录、V3隔离和原图一次采样、TrOCR八个文件/识别源码/解码设置均固定；没有补拍、重新检测页面、下载模型、训练OCR或按OCR结果修改提议。全部页面此前已用于开发，本轮不是新盲测。
+| Page transform | Manual page CER / WER | Automatic page CER / WER | Detected / reference rows | Exact count (captures) |
+| --- | --- | --- | --- | --- |
+| raw | 0.27% / 1.22% | **34.98%** (643/1838) / 33.54% | 44/42 | 4/5 |
+| v1 | 0.27% / 1.22% | **34.98%** (643/1838) / 33.54% | 44/42 | 4/5 |
+| v2 | 0.49% / 2.13% | **3.05%** (56/1838) / 8.23% | 42/42 | 5/5 |
 
-`propose_guides(image)`只接收完整页面图像，不接收参考行数、四角、人工ROI/行框、文字或OCR结果。图像特征中的长横线去除、连通域过滤和有界方向分析只用于找行，方向分析不旋转实际OCR图像；输出有序四边形作为固定V3采样与隔离的输入。自动提议逆映射到原图采样坐标使用对应方法自己的固定页面H，不独立拉正每一行。
+## Per-capture results
 
-保留所有自动提议。隔离不支持时对该照片的**全部提议**统一使用源网格矩形框，保留误检并记录原因；本批5/33组使用此回退、28/33组使用V3隔离。0行保留空整页预测和完整参考，1行用自己的框，不伪造第二行。当前33组全部完成采样，293/293自动提议都有裁图；另有276个固定人工控制行，共569个预测位置。
-
-## 主指标与旧表不同
-
-主CER/WER把全部参考行、全部检测行分别按阅读顺序连接为整页后评分，不需要人工几何配对。多检、漏检、错误顺序及其识别文本都进入评分；CER允许超过100%。人工控制使用V3相同像素/预测，但重新计算相同整页指标。
-
-整页字符分母为全11张 **4044**、五倾斜 **1838**，包含物理行之间的空格；V3逐行分母3963/1801只用于本轮补充的`matched_line_ocr`，不能直接跨表比较。由此V3人工V2的0.50%在整页口径是0.49%，不代表再次优化了人工方法。
-
-## 全11张
-
-| 页面处理 | 人工引导整页 CER / WER | 自动切行整页 CER / WER | 自动检测总行数 / 参考行数 | 行数相同照片 |
-|---|---:|---:|---:|---:|
-| raw | 0.42% / 2.34% | **27.97%**（1131/4044） / 27.41% | 101/92 | 7/11 |
-| v1 | 0.30% / 1.93% | **27.62%**（1117/4044） / 26.45% | 100/92 | 8/11 |
-| v2 | 0.49% / 2.62% | **1.81%**（73/4044） / 5.65% | 92/92 | 11/11 |
-
-## 五张完整中/强透视
-
-| 页面处理 | 人工引导整页 CER / WER | 自动切行整页 CER / WER | 自动检测总行数 / 参考行数 | 行数相同照片 |
-|---|---:|---:|---:|---:|
-| raw | 0.27% / 1.22% | **34.98%**（643/1838） / 33.54% | 44/42 | 4/5 |
-| v1 | 0.27% / 1.22% | **34.98%**（643/1838） / 33.54% | 44/42 | 4/5 |
-| v2 | 0.49% / 2.13% | **3.05%**（56/1838） / 8.23% | 42/42 | 5/5 |
-
-## 每张已有照片
-
-| 已有照片 | 原图自动行数 | V2自动行数 | 原图自动 CER | V2自动 CER |
-|---|---:|---:|---:|---:|
+| Capture | Raw rows | V2 rows | Raw page CER | V2 page CER |
+| --- | --- | --- | --- | --- |
 | charles-g01-clear | 10 | 9 | 0.81% | 1.35% |
 | charles-g01-front | 9 | 9 | 0.00% | 0.00% |
 | charles-g01-tilt-medium | 9 | 9 | 1.89% | 0.54% |
@@ -52,43 +34,12 @@
 | charles-g03-tilt-medium | 8 | 8 | 4.66% | 4.93% |
 | charles-g03-tilt-strong | 8 | 8 | 9.04% | 5.75% |
 
-V2相对原图的自动CER在6次拍摄下降、3次不变、2次上升。特别保留g01clear和g03medium的退化，没有逐图选择最优方法。V2的11/11正确行数并非100%定位/笔画保留；按宽松人工引导框的有序配对仍为TP91/FP1/FN1，P/R均98.91%。人工框本身松散、重叠并有标注不确定性，该指标应称“人工引导框一致性”，不能当精确像素行检测准确率。
+An image-only detector estimated ordered quadrilaterals. It used no reference count, corners, manual text region or transcripts. Five of 33 automatic groups fell back to rectangular crops for the entire group, retaining false detections. Every one of the 293 automatic proposals and 276 manual controls was scored. Rows and reference lines were joined separately in reading order. Page denominators of 4,044 and 1,838 characters include spaces between physical lines. V3 used line-wise denominators.
 
-## 成功与失败机制
+Both the g03 strong view and its V2 counterpart had eight detected rows. Inspection still showed missing leading words and fragments of neighboring lines. Correct counts alone do not establish stroke preservation. All three sheets were development pages. [66 method/capture records](results/v4-automatic/summary.json) · [Verification](VALIDATION.md)
 
-- **g02front：** 原图自动找出13行，其中桌布误检触发无关长文本，CER465/368=126.36%；V2输出8行，CER4/368=1.09%。g02medium原图自动CER523/368=142.12%也原样保留，未截断分数或删掉多检文字。
-- **g01clear：** 原图/V1多出底部横线片段，导致联合隔离失败，按统一策略给所有10行用矩形框，邻行碎片可见。V2只提出9行，但其CER仍从原图0.81%升至1.35%，正确行数不能保证净识别收益。
-- **g01strong：** 原图自动宽框带入背景；V2已有页面处理使自动行图更干净。之前g01行8的were/saved白洞没有复发。
-- **g03strong：** 三种页面分支均提出8行，但有明显首词丢失和邻行首字母交换。V2自动21/365=5.75%，人工控制3/365=0.82%。这些是冻结自动范围/定位的失败，不是OCR分母漏行或坐标方向错。两处涂改仍在图像中，转录规则未改。
+![Page CER for manual and automatic guides](results/v4-automatic/figures/01-paired-page-cer.png)
 
-## 代码、验证与局限
+![False background proposals in g02 frontal capture](results/v4-automatic/figures/02-g02-front-full-frame.png)
 
-新增`automatic_lines.py`（只看图像的行提议）、`line_matching.py`（评分阶段的有序几何一致性与整页/逐行指标）、`automatic_study.py`（固定数据、采样、缓存与实际OCR）、`automatic_report.py`（离线报告）。已有V3模块和其他模块的默认行为保持不变，调用入口是`python -m geometry_correction.automatic_study`。自动算法目前针对大致正向、单列、浅色纸上的英文手写，不保证复杂版式或任意背景。
-
-172项测试在20.57秒通过，其中19项新增检查覆盖未知行数、空白/单行、顺序、输入不变性、宽松/斜行几何配对、合并/拆分提示、多检插入、缺失参考，以及3提议/2参考且隔离失败时全部保留的准备阶段回归。测试不加载模型；本轮固定TrOCR另外实际识别184个唯一新裁图，完全相同像素的重复分支复用预测。
-
-检测器及33组/293个实际行图在首次本轮OCR前冻结、检查。所有实际裁图仅含对应源RGB或白色；这不是笔画完整证明，图像检查已经明确记录g03等失败。自动正文框有部分白边不在原相机支持内，检查未发现源支持外的非白色像素；不把裁图可用解释为完整支持或正确隔离。
-
-独立复算全部66条记录、12条汇总、569个预测位置、整页/补充逐行分母、几何配对、33个人工控制与14个数值源码/8个模型文件；5362个旧实验文件和22张原照片未变。详见离线目录`verification.json`与`pre-ocr-verification.json`。HTML与本地链接/图片离线检查，未声称实际浏览器渲染验证。
-
-## 可直接用于报告的图
-
-![人工与自动整页CER及独立行数表](results/v4-automatic/figures/01-paired-page-cer.png)
-
-![g02front原图与V2自动流程](results/v4-automatic/figures/02-g02-front-full-frame.png)
-
-![g03strong首词裁切失败](results/v4-automatic/figures/03-g03-strong-leading-word-failure.png)
-
-三图均带已有数据范围与精确计数，不把行数正确等同分割成功。
-
-## 接下来
-
-1. 自动提议的首词范围与局部曲线跟踪仍需改进，先用图像证据处理g03失败，再统一重跑全部分支；不按OCR逐图选框。
-2. 增加自动页面区域裁取但不透视拉正的crop-only对照，区分背景排除与拉正的贡献。
-3. DocRes几何对照仍未运行。已核实本机缺源码，主权重是134字节LFS占位文件，另缺MBD；准备了固定版本/大小/哈希的选择性获取清单、最小包依赖、CPU适配与稠密反向坐标规范。主模型和MBD合计896242296字节；未下载、安装或运行。CPU内存看起来可行但没有延迟实测；不用把GPU当成理论上的硬性要求。
-4. 团队后续做固定`G→S→B`与`G→B→S`组合，当前自动切行失败必须保留；新独立泛化证据需要额外页面，本轮没有提出补拍要求。
-
-离线报告：
-`/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-auto-study-20261128/REPORT.html`
-
-同目录有完整输入/固定H、人工控制、全部自动提议/裁图/预测、源码与模型哈希、实际QA冻结、独立校验、3张PNG图、`REPRODUCE.txt`以及`docres-readiness/README.md`和具体获取脚本。代码修改在本地，未提交或推送。
+![Leading-word clipping in the strong g03 view](results/v4-automatic/figures/03-g03-strong-leading-word-failure.png)

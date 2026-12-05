@@ -1,23 +1,6 @@
-页面：charles-g02
-划分：tuning（预先固定，不因照片效果更换）
-实际作者：
-手机型号：
-实际纸张尺寸（毫米）：
-笔的颜色和类型：
-拍摄日期和时间：
-抄写是否与copy_text逐行一致：未审核
-是否重拍及原因：
-其他异常（光照、对焦、卷曲等）：
-本页斜拍方向：纸张下方（靠近最后一行的一侧）
-本页困难条件：仍用深色桌面，把左上角稍微移出画面；所有文字必须仍完整入镜，其他纸边尽量可见。
-纸张信息补充（2026-11-22）：用户表示应该是A4，尚未确认或测量；实际宽高留空，不按已知A4比例处理。
+g02 · writer02 · original split: tuning
+Oblique views were taken from the bottom, near the last line. The planned challenge placed the upper-left corner outside the frame. The sheet was reported as possibly A4. Its dimensions, writing instrument and camera model are unknown.
 
-补拍复核（2026-11-23）：
-charles-g02/retakes/clear_v2.jpg：四角完整，可作为近正面控制；实际名为clear_v2，不因名称重拍。图像1279×1706，原画质版本待补传。
-charles-g02/retakes/tilt_medium_v2.jpg：四角可见，右下余量很小，作为边缘余量较小的先导样本保留；1279×1706，原画质版本待补传。
-charles-g02/retakes/tilte_strong__v2.jpg：左下纸角触及画面左边，右下纸角已出框；仍不能作为四角完整的强透视主样本。用户决定不再补拍，保留作出框挑战，不进入四角完整的强透视主对比。1279×1706。
+The 1279 × 1706 retakes have no camera-model EXIF. retakes/clear_v2.jpg provides a near-frontal control. The medium-tilt retake has a narrow lower-right margin. In retakes/tilte_strong__v2.jpg the lower-left corner touches the frame and the lower-right corner is out of view. It is retained only for the out-of-frame challenge.
 
-用户决定（2026-11-23）：不再补拍g02强透视，保留为出框挑战，采集阶段关闭；可继续标注和开发集实验。
-
-人工标注审核（2026-11-23）：已按实际物理行核对8行；真值见transcript.verified.txt。模板及旧draft保留为来源，不能代替已核实笔迹。
-第4行漏写was，按实际笔迹保留；第1/6/8行未写句末句号。
+Eight physical lines were verified on November 23. Line 4 omits “was”. Lines 1, 6 and 8 omit the prompt’s final period. Use transcript.verified.txt.

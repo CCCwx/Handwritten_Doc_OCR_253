@@ -7,13 +7,13 @@ from .combination_curve_report import generate
 
 
 PRESENTATION = {
-    'title': '背景假行与跨行笔画修复：六分支对比',
+    'title': 'Six-branch comparison of background detections and cross-line strokes',
     'previous_label': 'Previous curved extraction',
     'current_label': 'Candidate review + connected ink',
     'comparison': 'previous curve vs background / connected-ink revision',
     'figure_name': '01-curve-vs-ownership-cer.png',
-    'baseline_description': '上一轮曲线行与首词修复',
-    'policy_description': '图像支持的候选行复核与跨行连通笔画归属',
+    'baseline_description': 'the previous version for curved lines and leading words',
+    'policy_description': 'image-based review of candidate lines and assignment of connected strokes shared by neighboring lines',
 }
 
 

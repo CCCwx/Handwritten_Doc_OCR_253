@@ -1,6 +1,6 @@
 [
   {
-    "title": "中等退化改善示例",
+    "title": "Moderate blur",
     "sample_id": "writer1-p03-phone1-defocus-s2",
     "line": 1,
     "reference": "This page is reserved for the final test of the system.",
@@ -9,7 +9,7 @@
     "comparison_prediction": "\" This page is revered for the final test of the system . It"
   },
   {
-    "title": "DocRes 改善示例（重度限制）",
+    "title": "DocRes gain (severe blur)",
     "sample_id": "writer1-p03-phone1-defocus-s3",
     "line": 5,
     "reference": "Read the words minimum, running, clear, and close",
@@ -18,7 +18,7 @@
     "comparison_prediction": "\" Rhode then would announce , running clear , and close ..."
   },
   {
-    "title": "分块方法损伤示例",
+    "title": "Loss after tiled restoration",
     "sample_id": "writer1-p03-phone1-motion-s3",
     "line": 2,
     "reference": "Its photograph will not be used to choose parameters.",

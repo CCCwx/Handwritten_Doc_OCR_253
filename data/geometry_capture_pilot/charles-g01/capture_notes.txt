@@ -1,21 +1,6 @@
-页面：charles-g01
-划分：tuning（预先固定，不因照片效果更换）
-实际作者：
-手机型号：
-实际纸张尺寸（毫米）：
-笔的颜色和类型：
-拍摄日期和时间：
-抄写是否与copy_text逐行一致：未审核
-是否重拍及原因：
-其他异常（光照、对焦、卷曲等）：
-本页斜拍方向：右侧
-本页困难条件：换成与白纸颜色接近的浅色桌面，整页放平、四角完整。不要加入阴影或遮挡。
-纸张信息补充（2026-11-22）：用户确认不是A4，实际宽高未知；不使用A4固定比例。
+g01 · writer01 · original split: tuning
+Oblique views were taken from the right. The challenge called for a light background. The actual sheet is ruled and curves near the binding. Its physical size is unknown and it is not A4. EXIF identifies a Huawei LIO-AN00. The writing instrument was not recorded.
 
-补拍复核（2026-11-23）：
-charles-g01/retakes/clear_v2.jpg：四角和整页文字完整，可作清晰参考；装订边弯曲、横线与轻微光照不均仍保留。
-charles-g01/retakes/tilt_medium_v2.jpg：四角完整、透视可见，文字可读；装订和纸边弯曲须记录，不是严格平面。
-charles-g01/retakes/tilt_strong_v2.jpg：整页已入镜，较强透视可见；纸张存在弯曲，角度未实测。
+The November 23 review accepted retakes/clear_v2.jpg as the clear reference despite some uneven lighting. The medium- and strong-tilt retakes show the entire page, with readable text and visible curvature. The tilt angles were not measured.
 
-人工标注审核（2026-11-23）：已按实际物理行核对9行；真值见transcript.verified.txt。模板及旧draft保留为来源，不能代替已核实笔迹。
-实际错拼保留angel，不改成模板angle。
+Nine physical lines were verified against the photograph. The handwriting reads “angel” where the prompt reads “angle”. Use transcript.verified.txt.

@@ -8,7 +8,6 @@ data/** -text
 outputs/** -text
 weights/** -text
 external/** -text
-reports/** -text
 shadow_removal/results/data/** -text
 framework/results/** -text
 geometry_correction/results/** -text

@@ -1,10 +1,10 @@
 {
-  "title": "去阴影：四页双作者手机扩展实验",
-  "scope": "4 张清晰参考、10 张真实阴影照片、28 张合成阴影图；p06/p07 调参，p08/p09 留出。两张来源未明的深阴影图不纳入主结果，p08/p09 硬阴影采用新补拍版本。",
-  "limitations": "Qianli Ma 的华为 LIO-AN00 页面用于调参，Qile Zhang 的 iPhone 16 Pro 页面组用于留出测试；作者、手机、纸张和环境同时改变，不能单独分离其影响。四张新补拍的 EXIF 只有方向信息，机型依据此前页面组与用户确认。真实边缘有有限宽度的过渡，部分深阴影图略软；无铅笔验证。",
+  "title": "Shadow removal on four pages from two writers using two phones",
+  "scope": "Four clear references, ten photographs with real shadows and 28 synthetic shadow images. Pages p06 and p07 were used for tuning, and p08 and p09 were held out. Two deep-shadow images of uncertain origin were excluded from the main results. The hard-shadow inputs for p08 and p09 are the replacement photographs.",
+  "limitations": "The tuning pages were written by Qianli Ma and photographed with a Huawei LIO-AN00. The held-out pages were written by Qile Zhang and photographed with an iPhone 16 Pro. Writer, phone, paper and environment changed together, so their effects cannot be separated. The four replacement images retained only orientation in their EXIF metadata. Device identification comes from the earlier page groups and participant confirmation. Real shadow edges have transitions of finite width and some deep-shadow photographs appear slightly soft. Pencil writing was not evaluated.",
   "split_titles": {
-    "test": "留出测试：p08/p09，Qile Zhang",
-    "tuning": "调参集：p06/p07，Qianli Ma"
+    "test": "Held-out pages p08 and p09 (Qile Zhang)",
+    "tuning": "Tuning pages p06 and p07 (Qianli Ma)"
   },
   "manifest_path": "synthetic-final/records.json"
 }

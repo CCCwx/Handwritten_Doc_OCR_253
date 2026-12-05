@@ -7,13 +7,13 @@ from .combination_curve_report import generate
 
 
 PRESENTATION = {
-    'title': '行内桌垫与孔洞清理：六分支对比',
+    'title': 'Six-branch comparison of desk-mat and punch-hole removal inside line crops',
     'previous_label': 'Previous ownership extraction',
     'current_label': 'Conservative fixed-crop cleanup',
     'comparison': 'previous ownership vs conservative fixed-crop cleanup',
     'figure_name': '01-ownership-vs-cleanrows-cer.png',
-    'baseline_description': '上一轮背景假行与跨行笔画修复',
-    'policy_description': '固定行框内、由图像支持的桌垫与重复孔洞掩码，行框、尺寸和采样保持不变',
+    'baseline_description': 'the previous version with background rejection and cross-line stroke assignment',
+    'policy_description': 'the masks for desk-mat texture and repeated punch holes inside fixed line boxes. The boxes, crop dimensions and sampling remain fixed',
 }
 
 

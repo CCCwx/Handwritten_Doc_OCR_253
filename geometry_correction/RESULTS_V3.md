@@ -1,71 +1,37 @@
-# Geometry V3：行隔离与原图采样
+# V3 · Line isolation and native-pixel sampling
 
-2026-11-23。已用现有11张完整照片完成匹配比较，未补拍。V2流程的全主图CER由旧行框的13.22%降到新隔离与原图采样的 **0.50%**；五张中/强透视从28.71%降到 **0.50%**；g03 strong从109.78%降到 **0.84%**。这是行处理协议的修复效果，不能把跨协议下降全部归因于页面Geometry。
+Holding the V2 page homographies fixed, native-image sampling and row isolation reduced line-level CER from 13.22% to 0.50% on the 11 photographs. With the same extraction protocol the raw branch achieved 0.43%. Most of the observed gain accompanied row isolation and sampling.
 
-同一原图直接采样与行隔离协议下，原图 CER 为 0.43%，V2 为 0.50%。主要收益来自正确隔离及采样，当前仍不能把它解释为 Geometry 相对原图的识别收益。
+## All 11 photographs
 
-## 固定条件与范围
+| Line protocol | Raw CER / WER | V1 CER / WER | V2 CER / WER |
+| --- | --- | --- | --- |
+| Prepared (1280 px), rectangular crop | 5.17% (205/3963) / 8.54% | 5.20% (206/3963) / 8.68% | 13.22% (524/3963) / 18.60% |
+| Prepared (1280 px), row isolation | 0.73% (29/3963) / 2.34% | 0.66% (26/3963) / 2.07% | 1.11% (44/3963) / 3.31% |
+| Native sampling, rectangular crop | 2.83% (112/3963) / 5.65% | 2.90% (115/3963) / 5.92% | 8.20% (325/3963) / 14.19% |
+| Native sampling, row isolation | 0.43% (17/3963) / 2.34% | 0.30% (12/3963) / 1.93% | 0.50% (20/3963) / 2.62% |
 
-同一批3页/3位作者、11次完整拍摄、92个逐图行实例（3页实际共25个不同书写行，重复拍摄不增加独立样本数）；每张照片比较原图单位矩阵、V1置信度Geometry、V2置信度Geometry。固定页矩阵、原照片、准备像素、人工四点引导框、行数/顺序、转录和TrOCR权重。没有重新检测页面或逐行Homography；没有用预测/参考文本修改像素。22张原照片及V1/V2历史归档全部保留。
+## Five complete oblique photographs
 
-全部照片已经被开发过程查看；旧tuning/test标签只留作来源，**不是新盲测**。这是人工引导范围诊断，尚不是自动整页切行。此前四张挑战图不混入本轮完整页OCR分母，也没有在本轮重新声称检测收益。
+| Line protocol | Raw CER / WER | V1 CER / WER | V2 CER / WER |
+| --- | --- | --- | --- |
+| Prepared (1280 px), rectangular crop | 10.77% (194/1801) / 16.46% | 10.77% (194/1801) / 16.46% | 28.71% (517/1801) / 39.02% |
+| Prepared (1280 px), row isolation | 1.28% (23/1801) / 3.05% | 1.28% (23/1801) / 3.05% | 1.89% (34/1801) / 4.57% |
+| Native sampling, rectangular crop | 5.66% (102/1801) / 10.06% | 5.66% (102/1801) / 10.06% | 17.66% (318/1801) / 28.66% |
+| Native sampling, row isolation | 0.28% (5/1801) / 1.22% | 0.28% (5/1801) / 1.22% | 0.50% (9/1801) / 2.13% |
 
-## 全11张主图
+## Per-capture CER on the oblique subset
 
-单元格依次为CER（字符编辑数/固定字符数）与WER。每个协议/页变换均保留92/92行；132条结果、1104个行预测位置，缺行时仍保留参考分母。CER允许超过100%。
-
-| 同一行处理协议 | 原图 CER / WER | V1 CER / WER | V2 CER / WER |
-|---|---:|---:|---:|
-| 准备图1280 · 旧矩形行框 | 5.17%（205/3963） / 8.54% | 5.20%（206/3963） / 8.68% | 13.22%（524/3963） / 18.60% |
-| 准备图1280 · 新行隔离 | 0.73%（29/3963） / 2.34% | 0.66%（26/3963） / 2.07% | 1.11%（44/3963） / 3.31% |
-| 原图直接采样 · 矩形行框 | 2.83%（112/3963） / 5.65% | 2.90%（115/3963） / 5.92% | 8.20%（325/3963） / 14.19% |
-| 原图直接采样 · 新行隔离 | 0.43%（17/3963） / 2.34% | 0.30%（12/3963） / 1.93% | 0.50%（20/3963） / 2.62% |
-
-## 五张完整中/强透视
-
-该子集42个逐图行实例、1801个标准化字符、328个词；每个协议/页变换均保留全部行。
-
-| 同一行处理协议 | 原图 CER / WER | V1 CER / WER | V2 CER / WER |
-|---|---:|---:|---:|
-| 准备图1280 · 旧矩形行框 | 10.77%（194/1801） / 16.46% | 10.77%（194/1801） / 16.46% | 28.71%（517/1801） / 39.02% |
-| 准备图1280 · 新行隔离 | 1.28%（23/1801） / 3.05% | 1.28%（23/1801） / 3.05% | 1.89%（34/1801） / 4.57% |
-| 原图直接采样 · 矩形行框 | 5.66%（102/1801） / 10.06% | 5.66%（102/1801） / 10.06% | 17.66%（318/1801） / 28.66% |
-| 原图直接采样 · 新行隔离 | 0.28%（5/1801） / 1.22% | 0.28%（5/1801） / 1.22% | 0.50%（9/1801） / 2.13% |
-
-| 已有倾斜照片 | 原图旧行框 | V2旧行框 | 原图新隔离+原图采样 | V2新隔离+原图采样 |
-|---|---:|---:|---:|---:|
+| Capture | Raw rectangle | V2 rectangle | Raw isolated/native | V2 isolated/native |
+| --- | --- | --- | --- | --- |
 | charles-g01-tilt-medium | 0.00% | 9.67% | 0.00% | 0.00% |
 | charles-g01-tilt-strong | 4.97% | 18.78% | 0.00% | 0.00% |
 | charles-g02-tilt-medium | 2.49% | 3.32% | 1.11% | 1.39% |
 | charles-g03-tilt-medium | 1.68% | 2.51% | 0.00% | 0.28% |
 | charles-g03-tilt-strong | 44.97% | 109.78% | 0.28% | 0.84% |
 
-## 实现与接入
+The experiment compared three fixed page transforms and four extraction protocols on identical 3-page inputs and manual guides. The 92 reference-row instances across captures came from 25 distinct written lines. All 132 method/capture records and 1,104 prediction positions were retained. The row-level character denominators are 3,963 (all) and 1,801 (tilts).
 
-- `line_extraction.py`：原坐标网格上跟踪有序墨迹脊线和行间空白缝，再为小连通墨迹整体分配归属。每行局部证据受自己的横向引导范围限制，范围外保持该行全局图像脊线，避免短末行误吞上一行末尾。输出是对应源像素或白色；不逐行旋转、插值或重建笔画。空行/不支持情况保留位置，大连通域跨缝单列诊断。
-- `line_sampling.py`：按像素中心把原始照片→准备图→固定整页H→统一密度→正文平移组合为一次RGB/灰度采样。只采样有界正文与边距，检查源支持、投影地平线、坐标往返和分配上限。保留原图密度最高4倍；本数据未触发密度上限。默认并未假设纸张是A4。
-- `line_study.py`：四种协议×三种页变换×11张照片；模型与评分不变。相同RGB尺寸/字节的行图可以复用预测，条件是模型文件、识别源码和设置完全一致。变化后的行重新识别，缓存来源与哈希写入运行记录。
-- `line_report.py`：生成离线数值、逐行参考/预测、三列行图、分割缝与部件审计。框架的图像/矩阵接口保持兼容，接入代码见README的行处理段；辅助函数需要已有人工引导，不自动替代默认整页切行。
+Ordered ridges and interline seams separate handwriting on the source grid. Native sampling maps from the original image through the page transform and the text tile in one interpolation. Sampling density also changes the resolution and therefore the image-derived separation mask. The short final line was restricted to its own horizontal guide so it could not absorb the previous line’s tail.
 
-原图密度分支同时改变**采样次数、分辨率与图像派生的隔离掩码**，不是纯插值消融。只有在同一个协议内，原图/V1/V2才是页面Geometry的匹配对比。准备图隔离单独显示了不改变页面采样像素时的收益。
-
-## 图像检查纠正过的真实错误
-
-初始四协议矩阵完整保留在 `evaluation/`。虽然其V2原图密度隔离CER已为0.73%，联系表仍暴露了g01行8的were/saved被白色掩码擦除；准备图V2也有较轻损失。初次视觉检查漏掉了这一点，后续完整联系表检查识别并纠正了评估。
-
-原因是较短末行以外的局部窗口仍强制寻找末行，把上一行墨迹提升为假脊线。仅检查窗口是否有少量重叠仍未解决边界窗口问题；最终按窗口中心列是否在该行横向范围内决定能否更新脊线。这是统一的图像支持规则，没有针对单图改引导框或根据OCR错词补笔画。
-
-最终策略在新一轮OCR前冻结：11张照片×两种采样×三种页变换，66组/552个隔离行图及22张整行联系表全部检查。之前的词尾空洞已恢复，g03的首字母、点/下伸笔画和两处涂改墨迹仍在；所有输出像素逐项核对为对应源像素或白色。合成短末行回归在初始代码失败、最终代码通过。精确源像素检查并不等于能证明所有极淡笔画均完整，人工检查也保留这个限制。
-
-最终 `evaluation-refined/` 用同一策略重跑原图/V1/V2，初始数据未覆盖。模型固定，本轮新推理 161 个唯一裁图；相同字节的旧预测按校验规则复用。不能把重复拍摄或缓存次数当作独立样本数。
-
-## 验证与剩余事项
-
-153项测试通过，包括邻行污染、点/下伸笔画、重叠/偏移引导、空行位置、输入不变性、原图像素中心、一次采样、地平线/支持/分配上限、短末行丢字回归及固定评分分母。独立复算、图片/缓存/模型/源码/历史文件校验详见离线目录的 `verification.json`；图像策略冻结在 `image-qa/freeze-before-refined-ocr.json`。HTML结构与本地图片/链接离线验证，未声称浏览器实际渲染验证。
-
-本轮没有DocRes几何、自动行数检测、G/S/B组合、真实物理比例恢复或新的独立泛化证据；本轮发现并修正的是严重混行/采样退化。后续优先用这套固定行处理协议做Geometry/DocRes与组合比较；如需泛化结论，另设独立页面留出。原图与V2是否需要路由仍须在固定评测上决定，不能逐图挑最低OCR结果。
-
-离线报告：
-`/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-study-v3-20261123/REPORT.html`
-
-同目录有最终/初始完整结果、原始/准备像素、固定H、逐行图片与预测、源码/模型哈希、图像QA冻结、检查记录与 `REPRODUCE.txt`。V1/V2原结果文档保持历史原貌。代码已修改在本地，没有提交或推送。
+The manual guides supply line count, order and approximate extents. These measurements cannot establish fully automatic segmentation performance. All three physical pages had already been used for development. [Automatic page-level comparison](RESULTS_V4.md) · [Verification details](VALIDATION.md)

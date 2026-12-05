@@ -14,10 +14,10 @@ from PIL import Image, ImageOps
 
 
 METHODS = ("none", "contour", "confidence_guided", "no_fallback")
-LABELS = {"none": "原图 / 不处理", "contour": "轮廓基础版", "confidence_guided": "置信度改进版", "no_fallback": "关闭回退消融"}
-V2_LABELS = {**LABELS, "confidence_guided": "置信度法（v2 含区域候选）",
-             "no_fallback": "仅关闭 Hough 回退（区域候选保留）"}
-STATUS = {"identity": "原样保留", "rectified": "执行变换", "skipped": "可靠性不足，跳过", "error": "处理失败"}
+LABELS = {"none": "Raw input", "contour": "Contour baseline", "confidence_guided": "Confidence-guided", "no_fallback": "Hough fallback disabled"}
+V2_LABELS = {**LABELS, "confidence_guided": "Confidence-guided (including V2 region candidates)",
+             "no_fallback": "Hough fallback disabled, region candidates enabled"}
+STATUS = {"identity": "Unchanged", "rectified": "Rectified", "skipped": "Skipped: low reliability", "error": "Processing failure"}
 SAFE_ID = re.compile(r"[A-Za-z0-9][A-Za-z0-9_.-]*\Z")
 
 
@@ -33,7 +33,7 @@ def _escape(value):
 
 def _number(value, digits=2, percent=False):
     if value is None:
-        return "不可用"
+        return "Unavailable"
     if isinstance(value, bool) or not isinstance(value, (int, float)) or not math.isfinite(value):
         raise ValueError(f"Expected a finite metric, received {value!r}")
     return f"{value * 100 if percent else value:.{digits}f}" + ("%" if percent else "")
@@ -41,7 +41,7 @@ def _number(value, digits=2, percent=False):
 
 def _fraction(numerator, denominator):
     if numerator is None or denominator is None:
-        return "不可用"
+        return "Unavailable"
     return f"{_number(numerator, 0)}/{_number(denominator, 0)}"
 
 
@@ -106,19 +106,19 @@ def _paired_comparison(root, groups, manifests):
     if all(name in pairs for name in ("tuning", "test")):
         old = pairs["tuning"][0] + pairs["test"][0]
         new = pairs["tuning"][1] + pairs["test"][1]
-        populations.append(("全部完整页主输入", old, new))
+        populations.append(("All complete pages", old, new))
         main = {**manifests["tuning"], **manifests["test"]}
         tilted = {sid for sid, row in main.items() if row.get("capture_condition") in {"tilt_medium", "tilt_strong"}}
-        populations.append((f"中/强透视主子集（{len(tilted)} 张）",
+        populations.append((f"Moderate/strong perspective subset ({len(tilted)} captures)",
                             [row for row in old if row["sample_id"] in tilted],
                             [row for row in new if row["sample_id"] in tilted]))
-    labels = {"tuning": "原 g01/g02 组", "test": "原 g03 组",
-              "challenges-tuning": "原 g01/g02 困难挑战（单列）", "challenges-test": "原 g03 困难挑战（单列）"}
+    labels = {"tuning": "Original g01/g02 group", "test": "Original g03 group",
+              "challenges-tuning": "Original g01/g02 challenges", "challenges-test": "Original g03 challenges"}
     populations.extend((labels[name], *pair) for name, pair in pairs.items())
-    body = ['<section class="group"><h2>v1 → v2 配对开发比较</h2><p>以下数字由两版已保存的逐图记录重新汇总；箭头表示 v1 → v2。主结果与困难挑战分别计算，CER/WER 按编辑错误总数和固定参考总数加权。执行变换增加本身不代表 OCR 改善。</p>']
+    body = ['<section class="group"><h2>V1 and V2 paired development comparison</h2><p>The paired records supply the V1→V2 changes. Main photographs and challenges are scored separately. CER/WER use total edits and full reference denominators. A higher warp count alone does not establish an OCR gain.</p>']
     if not populations:
-        return "".join(body) + '<p class="muted">配对结果尚未完整保存，不推断前后收益。</p></section>'
-    body.append('<div class="scroll"><table><thead><tr><th>范围</th><th>方法</th><th>输入数</th><th>执行变换/输入</th><th>跳过</th><th>失败</th><th>CER</th><th>WER</th><th>字符错误/总数</th><th>词错误/总数</th><th>可用行框/总数</th></tr></thead><tbody>')
+        return "".join(body) + '<p class="muted">Paired results incomplete.</p></section>'
+    body.append('<div class="scroll"><table><thead><tr><th>Subset</th><th>Method</th><th>Inputs</th><th>Rectified / inputs</th><th>Skipped</th><th>Failed</th><th>CER</th><th>WER</th><th>Character edits / reference</th><th>Word edits / reference</th><th>Available rows / reference rows</th></tr></thead><tbody>')
     for label, old_rows, new_rows in populations:
         for method in METHODS:
             old, new = _aggregate(old_rows, method), _aggregate(new_rows, method)
@@ -170,7 +170,7 @@ def _group(directory, title, manifest):
 
 def _picture(path, alt):
     if not path.is_file():
-        return '<p class="muted">图像不可用</p>'
+        return '<p class="muted">Image unavailable</p>'
     with Image.open(path) as source:
         image = ImageOps.exif_transpose(source).convert("RGB")
         image.thumbnail((420, 560), Image.Resampling.BICUBIC)
@@ -187,29 +187,29 @@ def _summary(group):
     for method in METHODS:
         item = summaries.get(method)
         if item is None:
-            rows.append(f'<tr><th>{labels[method]}</th><td colspan="11">未保存该方法结果</td></tr>')
+            rows.append(f'<tr><th>{labels[method]}</th><td colspan="11">No result recorded for this method</td></tr>')
             continue
         timings = [row["elapsed_ms"] for row in group["records"] if row["method"] == method and row.get("elapsed_ms") is not None]
         average = statistics.mean(timings) if timings else None
         corner = _number(item.get("mean_corner_error_successes_only"), percent=True)
         if item.get("corner_error_sample_count"):
-            corner += f"（{item['corner_error_sample_count']}张）"
+            corner += f" ({item['corner_error_sample_count']} captures)"
         available = _fraction(item.get("retained_line_count"), item.get("annotated_line_count"))
         if item.get("line_crop_availability") is not None:
             available += " · " + _number(item["line_crop_availability"], percent=True)
-        cells = [labels[method], item.get("inputs", "不可用"), _number(item.get("cer"), percent=True),
+        cells = [labels[method], item.get("inputs", "Unavailable"), _number(item.get("cer"), percent=True),
                  _number(item.get("wer"), percent=True), _fraction(item.get("char_errors"), item.get("char_count")),
-                 _fraction(item.get("word_errors"), item.get("word_count")), item.get("rectified", "不可用"),
-                 item.get("skipped", "不可用"), item.get("errors", "不可用"), corner, available, _number(average)]
+                 _fraction(item.get("word_errors"), item.get("word_count")), item.get("rectified", "Unavailable"),
+                 item.get("skipped", "Unavailable"), item.get("errors", "Unavailable"), corner, available, _number(average)]
         rows.append("<tr>" + "".join(f"<td>{_escape(cell)}</td>" for cell in cells) + "</tr>")
-    headings = ["方法", "输入数", "CER", "WER", "字符错误/总数", "词错误/总数", "执行变换", "跳过", "失败", "角点误差/对角线", "行框裁剪可用", "平均模块耗时 ms"]
+    headings = ["Method", "Inputs", "CER", "WER", "Character edits / reference", "Word edits / reference", "Rectified", "Skipped", "Failed", "Corner error / diagonal", "Row-crop availability", "Mean module time (ms)"]
     return '<div class="scroll"><table><thead><tr>' + "".join(f"<th>{x}</th>" for x in headings) + "</tr></thead><tbody>" + "".join(rows) + "</tbody></table></div>"
 
 
 def _ocr_table(directory, row):
     path = directory / "ocr.json"
     if not path.exists():
-        return '<p class="muted">未保存逐行 OCR；本项不可用。</p>'
+        return '<p class="muted">Line-level predictions unavailable.</p>'
     value = _read_json(path)
     if not isinstance(value, dict):
         raise ValueError(f"OCR record must be an object: {path}")
@@ -217,10 +217,10 @@ def _ocr_table(directory, row):
     if not isinstance(refs, list) or not isinstance(preds, list) or len(refs) != len(preds) or not all(isinstance(x, str) for x in refs + preds):
         raise ValueError(f"Invalid line OCR schema: {path}")
     missing = set(row.get("missing_line_indices", []))
-    result = ['<details><summary>逐行原始真值与预测（保留大小写、标点）</summary><div class="scroll"><table><tr><th>行</th><th>真值</th><th>预测</th></tr>']
+    result = ['<details><summary>References and predictions with original case and punctuation</summary><div class="scroll"><table><tr><th>Row</th><th>Reference</th><th>Prediction</th></tr>']
     for index, (ref, pred) in enumerate(zip(refs, preds)):
-        prediction = _escape(pred) if pred else '<span class="bad">空预测</span>'
-        note = " · 行框不可用" if index in missing else ""
+        prediction = _escape(pred) if pred else '<span class="bad">Empty prediction</span>'
+        note = " · crop unavailable" if index in missing else ""
         result.append(f"<tr><td>{index + 1}{note}</td><td>{_escape(ref)}</td><td>{prediction}</td></tr>")
     result.append("</table></div></details>")
     return "".join(result)
@@ -230,30 +230,30 @@ def _sample(group, sample_id):
     labels = group.get("labels", LABELS)
     lookup = {row["method"]: row for row in group["records"] if row["sample_id"] == sample_id}
     annotation = group["manifest"].get(sample_id, {})
-    condition = annotation.get("capture_condition") or annotation.get("planned_condition") or "未标注条件"
+    condition = annotation.get("capture_condition") or annotation.get("planned_condition") or "Condition unspecified"
     body = [f'<article><h3>{_escape(sample_id)}</h3><p class="muted">{_escape(condition)}</p>']
     if annotation.get("qc_note"):
         body.append(f'<p>{_escape(annotation["qc_note"])}</p>')
     refs = annotation.get("lines")
     if isinstance(refs, list) and all(isinstance(x, str) for x in refs):
-        body.append('<details><summary>已审核的实际逐行转录</summary><ol class="transcript">' + "".join(f"<li>{_escape(line)}</li>" for line in refs) + "</ol></details>")
+        body.append('<details><summary>Verified physical-line transcription</summary><ol class="transcript">' + "".join(f"<li>{_escape(line)}</li>" for line in refs) + "</ol></details>")
     body.append('<div class="methods">')
     for method in METHODS:
         row = lookup.get(method)
         body.append(f'<section class="method"><h4>{labels[method]}</h4>')
         if row is None:
-            body.append('<p class="muted">未保存该方法结果</p></section>')
+            body.append('<p class="muted">No result recorded for this method</p></section>')
             continue
         directory = group["directory"] / sample_id / method
         status = STATUS[row["status"]]
         available = _fraction(row.get("retained_line_count"), row.get("annotated_line_count"))
-        body.append(f'<p><strong>{status}</strong> · CER {_number(row.get("cer"), percent=True)} · WER {_number(row.get("wer"), percent=True)}<br>行框可用 {available} · 模块 {_number(row.get("elapsed_ms"))} ms</p>')
+        body.append(f'<p><strong>{status}</strong> · CER {_number(row.get("cer"), percent=True)} · WER {_number(row.get("wer"), percent=True)}<br>Crop available {available} · module {_number(row.get("elapsed_ms"))} ms</p>')
         if row.get("error"):
             body.append(f'<p class="bad">{_escape(row["error"])}</p>')
-        body.append(_picture(directory / "restored.png", sample_id + " " + labels[method] + " 输出"))
+        body.append(_picture(directory / "restored.png", sample_id + " " + labels[method] + " Output"))
         if method != "none":
-            body.append('<details><summary>候选边界叠加与置信度诊断</summary>')
-            body.append(_picture(directory / "overlay.png", sample_id + " " + labels[method] + " 边界"))
+            body.append('<details><summary>Candidate boundary and confidence</summary>')
+            body.append(_picture(directory / "overlay.png", sample_id + " " + labels[method] + " Boundary"))
             diagnostic = directory / "diagnostics.json"
             if diagnostic.exists():
                 value = _read_json(diagnostic)
@@ -274,10 +274,10 @@ def _sample(group, sample_id):
 def _render_group(group):
     samples = list(dict.fromkeys(row["sample_id"] for row in group["records"]))
     pages = sorted({row["page_id"] for row in group["records"]})
-    population = (f'{len(pages)} 个图案来源/控制标识（不等于独立手写页面）' if group["directory"].parent.name == "numerical"
-                  else f'{len(pages)} 张独立页面')
-    result = [f'<section class="group"><h2>{_escape(group["title"])}</h2><p>{population}，{len(samples)} 张输入照片/图案，{len(group["records"])} 条方法结果。页面：{_escape(", ".join(pages))}。</p>', _summary(group)]
-    result.append('<details><summary>本组运行配置与模型记录</summary><pre>' + _escape(json.dumps(group["run"], ensure_ascii=False, indent=2)) + '</pre></details>')
+    population = (f'{len(pages)}  synthetic source/control IDs' if group["directory"].parent.name == "numerical"
+                  else f'{len(pages)}  distinct pages')
+    result = [f'<section class="group"><h2>{_escape(group["title"])}</h2><p>{population}, {len(samples)}  input images, {len(group["records"])}  method results. Pages: {_escape(", ".join(pages))}.</p>', _summary(group)]
+    result.append('<details><summary>Run configuration and model record</summary><pre>' + _escape(json.dumps(group["run"], ensure_ascii=False, indent=2)) + '</pre></details>')
     result.extend(_sample(group, sample_id) for sample_id in samples)
     return "".join(result) + "</section>"
 
@@ -294,18 +294,18 @@ def generate_report(root):
     challenges = _manifest(root / "manifest.challenges.json")
     exploratory = _is_exploratory(root)
     groups = []
-    specifications = [("tuning", "开发集：冻结前检查与调参依据", tuning), ("test", "留出测试：g03 四种拍摄变体", test),
-                      ("challenges-tuning", "开发页困难挑战（单列，不混入主结果）", challenges),
-                      ("challenges-test", "测试页困难挑战（单列，不混入主结果）", challenges),
-                      ("numerical/evaluation", "人工图案数值检查（非真实手写效果）", {})]
+    specifications = [("tuning", "Development captures used before freezing", tuning), ("test", "Held-out g03: four views of one page", test),
+                      ("challenges-tuning", "Development-page challenges (separate)", challenges),
+                      ("challenges-test", "Test-page challenges (separate)", challenges),
+                      ("numerical/evaluation", "Numerical tests with synthetic patterns", {})]
     if exploratory:
-        specifications = [("tuning", "原 g01/g02 组：已见数据开发结果", tuning),
-                          ("test", "原 g03 组：已见数据开发结果", test),
-                          ("challenges-tuning", "原 g01/g02 困难挑战（单列）", challenges),
-                          ("challenges-test", "原 g03 困难挑战（单列）", challenges),
-                          ("numerical/evaluation", "人工图案开发检查（非独立手写验证）", {})]
+        specifications = [("tuning", "Original g01/g02 development results", tuning),
+                          ("test", "Original g03 development results", test),
+                          ("challenges-tuning", "Original g01/g02 challenges", challenges),
+                          ("challenges-test", "Original g03 challenges", challenges),
+                          ("numerical/evaluation", "Synthetic development controls", {})]
     if not (root / "tuning/results.json").exists():
-        specifications.insert(0, ("tuning-geometry", "开发集几何试跑：尚非正式 OCR 结果", tuning))
+        specifications.insert(0, ("tuning-geometry", "Development geometry run, OCR pending", tuning))
     for directory, title, manifest in specifications:
         value = _group(root / directory, title, manifest)
         if value is not None:
@@ -315,51 +315,51 @@ def generate_report(root):
     if not groups:
         raise FileNotFoundError("No supported saved results.json found under the study directory")
     heldout = next((group for group in groups if group["directory"].name == "test"), None) if not exploratory else None
-    lead = "留出测试尚未保存，本报告只展示当前已有记录。"
+    lead = "Held-out results are pending."
     if heldout:
         values = {row["method"]: row for row in heldout["summary"]}
         raw, improved = values.get("none", {}), values.get("confidence_guided", {})
         if raw.get("cer") is not None and improved.get("cer") is not None:
-            lead = f'本次留出原图 CER 为 {_number(raw["cer"], percent=True)}，置信度改进版为 {_number(improved["cer"], percent=True)}。差异仅描述本次单页、固定人工行框协议，不能推广为稳定收益。'
-            lead += f' 改进版执行变换 {improved.get("rectified", 0)}/{improved.get("inputs", 0)} 张；强透视仍未解决。'
+            lead = f'Held-out raw CER was {_number(raw["cer"], percent=True)} and confidence-guided CER was {_number(improved["cer"], percent=True)}. This comparison covers one physical page under fixed manual guides.'
+            lead += f' The confidence-guided method rectified {improved.get("rectified", 0)}/{improved.get("inputs", 0)} captures. Strong perspective remains difficult.'
         else:
-            lead = "已保存留出几何结果，但未保存可用 OCR 指标；本报告不宣称识别收益。"
-    title = "Geometry 三页先导实验"
-    introduction = "报告由保存的逐图结果生成，不重新推理或根据测试结果选参。图片为内嵌 JPEG 缩略预览，可离线阅读；定量指标来自原始保存记录。"
-    population_note = "g01/g02为开发页，g03为留出页；留出主结果只有1张独立页面、1位作者的4种拍摄变体，不能当成4张独立测试页。作者、设备、纸张与环境同时变化。"
-    method_note = "原图、轮廓基础版、置信度改进版与关闭回退消融在同一输入和标注上比较。原图/跳过结果是原样保留。模块耗时来自单次算法计时，不含OCR或读写；并非严格硬件速度基准。"
+            lead = "Held-out geometry is available, but OCR metrics were not recorded."
+    title = "Three-page Geometry pilot"
+    introduction = "This offline report reads saved per-capture results and embeds JPEG previews. The quantitative metrics come from the original records."
+    population_note = "g01/g02 supplied development data. The four g03 holdout captures represent one sheet and one writer. Paper, device, writer and environment vary together."
+    method_note = "All four methods use the same inputs and guides. Raw and skipped inputs retain their pixels. Single-run module times exclude I/O and OCR."
     if exploratory:
-        title = "Geometry v2：已有三页数据的探索性开发"
-        lead = "本轮使用此前已检查的页面与结果继续开发；全部输入均为已见数据，不构成新的留出测试，也不支持独立泛化结论。"
+        title = "Geometry V2 on the original three pages"
+        lead = "All inputs had previously been inspected and are development data."
         main_rows = [row for group in groups if group["directory"].name in {"tuning", "test"} for row in group["records"]]
         raw, improved = _aggregate(main_rows, "none"), _aggregate(main_rows, "confidence_guided")
         if raw is not None and improved is not None:
-            lead += (f' 当前已保存主输入原图 CER {_number(raw["cer"], percent=True)}，'
-                     f'v2 置信度法 CER {_number(improved["cer"], percent=True)}；'
-                     f'执行变换 {improved["rectified"]}/{improved["inputs"]} 张。具体前后变化与个别退化见配对表及逐图记录。')
+            lead += (f' Recorded raw CER on the main inputs:  {_number(raw["cer"], percent=True)}, '
+                     f'V2 confidence-guided CER:  {_number(improved["cer"], percent=True)}. '
+                     f'Rectified {improved["rectified"]}/{improved["inputs"]} captures. See the paired table and individual regressions.')
             if raw.get("cer") is not None and improved.get("cer") is not None and improved["cer"] > raw["cer"]:
-                lead += " 本轮OCR退化：v2应作为几何检测实验，不能当作识别改进或默认启用的OCR预处理。"
-        introduction = "报告直接读取当前与 previous/ 下保存的逐图结果，不重新推理。图片为内嵌 JPEG 缩略预览，可离线阅读；未保存的指标标为不可用，不从探索性标签推断收益。"
-        population_note = "g01、g02、g03全部是已检查过的开发页面；原 tuning/test 标签只保留为配对来源分组。共3张来源页面，多次拍摄与物理行不是独立页面；作者、设备、纸张与环境同时变化。"
-        method_note = "四种方法使用相同输入和固定行标注。v1 的 no_fallback 关闭原 Hough 回退；v2 的 no_fallback 仅关闭 Hough 回退，区域候选仍与置信度核心一起启用，因此该消融不等于关闭区域候选。轮廓基础版保持原基线。候选角度、边界分数与置信度未作概率或真实相机角度标定。原图/跳过结果原样保留；单次模块耗时不含 OCR 和读写，不是严格速度基准。"
-    parts = [f'<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title}</title>',
+                lead += " OCR worsened in V2. The result supports a page-detection comparison rather than an improvement in recognition."
+        introduction = "This report reads the current and previous saved results and embeds offline JPEG previews. Missing metrics are marked unavailable."
+        population_note = "The g01/g02/g03 sheets are all development data. The original split labels identify their source groups. Multiple views and lines from the same physical page are correlated, and writer, device, paper and environment vary together."
+        method_note = "All methods share inputs and fixed guides. The V2 no_fallback ablation disables Hough while retaining region proposals. The contour baseline is unchanged. Scores and angles are heuristic. Module times exclude I/O and OCR."
+    parts = [f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title}</title>',
              '<style>body{font:16px/1.65 system-ui,-apple-system,sans-serif;color:#182838;max-width:1250px;margin:30px auto;padding:0 20px}h1{font-size:30px}h2{margin-top:36px}h3{font-size:21px}h4{margin:0 0 8px}.note{padding:16px;background:#fff1d7;border-radius:8px}.muted{color:#526373}.bad{color:#a32922}.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:9px;border:1px solid #d0d8df;vertical-align:top;text-align:left}thead{background:#edf2f6}pre{font:12px/1.5 ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere;background:#f1f5f8;padding:12px}.group{border-top:2px solid #bac8d4;margin-top:30px}article{padding:22px 0;border-top:1px solid #ccd7df}.methods{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.method{background:#f7f9fb;border:1px solid #d4dfe7;padding:12px;border-radius:8px}.method img{width:100%;height:auto;max-height:430px;object-fit:contain}details{margin:12px 0}summary{cursor:pointer;font-weight:600;min-height:30px}.transcript{font-size:14px}.method td{overflow-wrap:anywhere}.method table{table-layout:fixed}.method td:first-child,.method th:first-child{width:35px}@media(max-width:1000px){.methods{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){body{padding:0 12px}.methods{grid-template-columns:1fr}h1{font-size:25px}}@media print{details{display:block}.methods{grid-template-columns:repeat(2,minmax(0,1fr))}article{break-inside:avoid}}</style></head><body>',
              '<h1>' + title + '</h1><p>' + lead + '</p><p>' + introduction + '</p>',
-             '<div class="note"><strong>执行变换次数不是检测准确率。</strong> 请同时检查错误边界、跳过、失败、角点误差与逐行 OCR。角点误差仅统计已执行变换且有人工角点的输入，跳过和失败不在均值内；这里的“successes_only”是程序字段名，不等于人工确认成功。</div>',
-             '<h2>数据与评测口径</h2><ul><li>' + population_note + '</li>',
-             '<li>所有照片按EXIF方向读取，整幅统一缩到最长边1280，不预先裁纸或拉正。纸张实际尺寸与物理比例未知；输出比例采用投影边长近似，没有默认A4。平面Homography不恢复纸张卷曲。</li>',
-             '<li>主CER/WER转为小写、去标点、归一空白，按逐行字符/词编辑错误数加权；逐行表保留原始大小写与标点。不可用或失败行保留参考文本并计空预测，不能从分母删除。</li>',
-             '<li>行框为人工四边形，随几何映射后取轴对齐包围框；斜行、曲行会混入邻行文字。这是固定人工标注诊断，不能当成自动切行或完美单行识别。</li>',
-             '<li><strong>line_crop_availability</strong> 是完整映射行框的轴对齐包围框落在输出内的比例，包含尺寸/取整约束；它不是直接测量笔画保留率。角点为人工可见纸角近似，约有8–12像素标注不确定性。</li>',
-             '<li>g01保留实际错拼 <code>angel</code>，g02保留漏写 <code>was</code> 及实际标点；g03第5、6行采用最终可读文本，忽略已取消的不可读墨迹，不猜原词，原墨迹仍保留在图像与行框内。</li>',
+             '<div class="note"><strong>Warp counts alone cannot establish detection accuracy.</strong> Inspect rejected and wrong boundaries alongside corner error and row OCR. Mean corner error covers accepted transforms with manual annotations. The successes_only field refers to this subset.</div>',
+             '<h2>Data and evaluation</h2><ul><li>' + population_note + '</li>',
+             '<li>Full EXIF-oriented frames use a 1280-pixel long side. Physical dimensions are unknown, so projected side lengths supply the output ratio. A homography cannot flatten a curled page.</li>',
+             '<li>Page transcripts are lowercased, stripped of punctuation and space-normalized for scoring. Edits accumulate by line. Failed lines retain an empty prediction and full reference.</li>',
+             '<li>Mapped manual polygons are cropped as axis-aligned boxes. Oblique or curved handwriting can bring neighboring text into these supervised crops.</li>',
+             '<li><strong>line_crop_availability</strong>  measures the proportion of mapped boxes that fit inside the output after size and rounding constraints. Visible corner labels have about 8–12 pixels of uncertainty.</li>',
+             '<li>g01 retains the handwritten spelling  <code>angel</code>, and g02 omits  <code>was</code>  and keeps its original punctuation. For g03 lines 5–6, the transcription follows the final legible writing. The canceled strokes remain in the photo.</li>',
              '<li>' + method_note + '</li>',
-             '<li>真实照片未建立严格像素配准，真实PSNR/SSIM不计算；人工图案仅验证数值和安全行为，不能替代真实手写/OCR证据。</li></ul>']
+             '<li>Real captures lack strict pixel alignment, so PSNR and SSIM are unavailable. Synthetic patterns test numerical behavior.</li></ul>']
     if exploratory:
         parts.append(_paired_comparison(root, groups, {"tuning": tuning, "test": test, "challenges": challenges}))
-    figures = ([("comparison-figure.png", "已见数据上的 v1/v2 开发比较；CER因插入错误可以超过100%，本报告保留失败结果，不截断分数。"),
-                ("line-crop-problem.jpg", "同一人工行四边形映射后，轴对齐包围框可能混入相邻行。此图展示原图单行较纯、校正后混行的开发案例；行框仍可裁取不代表单行已隔离。")]
-               if exploratory else [("heldout-cer.png", "留出页逐条件OCR：强透视贡献了主要错误，而算法保留了该输入。"),
-                                    ("safety-before-after.jpg", "开发页安全修正：旧版把内部文字行当成上边界；冻结版明确跳过，保留原图。安全性修正伴随较低的校正覆盖率。")])
+    figures = ([("comparison-figure.png", "Development V1/V2 comparison. CER may exceed 100% due to insertion errors."),
+                ("line-crop-problem.jpg", "Mapped rectangular crops can mix lines. This example shows additional neighboring text entering the corrected crop.")]
+               if exploratory else [("heldout-cer.png", "Held-out OCR by condition. The unchanged strong-perspective input accounts for most errors."),
+                                    ("safety-before-after.jpg", "The earlier detector used an internal line as a page edge. The final guard skipped that warp and kept the raw image, reducing coverage.")])
     for filename, caption in figures:
         path = root / filename
         if path.is_file():
@@ -369,16 +369,16 @@ def generate_report(root):
     parts.extend(_render_group(group) for group in groups)
     if exploratory and (root / "diagnostics/polygon-isolation/results.json").is_file():
         diagnostic = _read_json(root / "diagnostics/polygon-isolation/results.json")
-        parts.append('<details><summary>单张强透视图的行多边形遮罩诊断（不混入主结果）</summary><p>额外遮除每个行多边形外像素，没有逐行透视拉正；这改变了裁剪协议，仅用于排查。该单张诊断仍未解决OCR退化，不作为主实验收益。</p><pre>' + _escape(json.dumps(diagnostic, ensure_ascii=False, indent=2)) + '</pre></details>')
-    parts.append('<h2>范围与尚未完成的对照</h2><p>g02强透视两个下角触边或出框，用户决定不再补拍；该图只列入困难挑战，不纳入四角完整的强透视主对比。完整强透视主对比只覆盖g01和g03。困难图保留原页面split并分别展示，不与主照片混算。</p><p>DocRes dewarp尚未完成本轮对照：额外MBD checkpoint缺失，CPU适配与稠密坐标映射整合未完成。去模糊/去阴影权重不等于已具备几何推理。当前报告不包含DocRes几何收益，也不宣称完成三模块组合或自动路由。</p>')
-    metadata = [("frozen.json", "配置与代码冻结记录"), ("verification.json", "结果核验记录（保存的原始值）")]
+        parts.append('<details><summary>Polygon-mask diagnostic on one strong-perspective capture</summary><p>This diagnostic blanks pixels outside each row polygon and leaves row orientation unchanged. The changed cropping protocol still shows an OCR regression.</p><pre>' + _escape(json.dumps(diagnostic, ensure_ascii=False, indent=2)) + '</pre></details>')
+    parts.append('<h2>Scope and remaining comparisons</h2><p>Both lower corners in strong g02 touched or crossed the image border. This capture belongs to the separate challenge set. Only g01 and g03 contributed complete strong-perspective views. Challenge inputs retain their original splits.</p><p>This pilot predates the DocRes geometry comparison, dense-coordinate integration and combined G/S/B experiments.</p>')
+    metadata = [("frozen.json", "Configuration and source freeze"), ("verification.json", "Verification record with original values")]
     if exploratory:
-        metadata += [("previous-frozen.json", "v1 原始冻结记录（历史协议，不代表 v2 留出）"),
-                     ("previous-result-hashes.json", "v1 配对结果文件校验记录")]
+        metadata += [("previous-frozen.json", "V1 historical freeze"),
+                     ("previous-result-hashes.json", "Paired V1 result checksums")]
     for filename, title in metadata:
         path = root / filename
         parts.append(f'<details><summary>{title}</summary>')
-        parts.append('<pre>' + _escape(json.dumps(_read_json(path), ensure_ascii=False, indent=2)) + '</pre>' if path.exists() else '<p class="muted">记录尚未保存。</p>')
+        parts.append('<pre>' + _escape(json.dumps(_read_json(path), ensure_ascii=False, indent=2)) + '</pre>' if path.exists() else '<p class="muted">Record unavailable.</p>')
         parts.append('</details>')
     parts.append('</body></html>')
     target.write_text("\n".join(parts), encoding="utf-8")

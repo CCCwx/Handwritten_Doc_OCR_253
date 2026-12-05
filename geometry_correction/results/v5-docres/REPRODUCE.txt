@@ -1,10 +1,13 @@
 DocRes Geometry V5 — local CPU replay (2026-11-28)
 
-Run commands from /Users/charleszhng/Documents/Codex/Handwritten_Doc_OCR_253.
+Run commands from the repository root. Scores, figures and checksums are in this
+folder. An exact replay additionally requires the full V5 execution archive
+(geometry-docres-study-20261128), which was retained locally outside the
+compact results. The archive paths below are relative to that directory.
 Historical V1–V4 outputs must remain unchanged. Always choose a NEW study path.
 No clone, pull, full LFS fetch, new photo, training, or remote image upload is needed.
 
-CURRENT ASSETS (already installed and SHA-verified)
+ASSETS USED FOR THE ORIGINAL EXPERIMENT
 external/DocRes:20 selected upstream files at d3e3a18c7c7ad10e4615ca2eb6a10f83128d8560
 weights/docres/docres.pkl:183260711B, SHA2561d6a89d754fe1e58ffd1865eab0ef3f03344798d39197b2d9a77ce4fbc8c02fd
 weights/mbd/mbd.pkl:712981585B, SHA2567c2dc15a6b0e613adf7c3a794891f44caef544b92c5898ac610ae689e9cd9085
@@ -16,14 +19,15 @@ upstream OneDrive payload bytes was not independently established.
 
 OPTIONAL SELECTIVE RETRIEVAL ON A MACHINE MISSING ASSETS
 Run assets-replay/retrieve_pinned_assets.py --stage /absolute/NEW-staging-folder
-using this report's script location. It reads assets-replay/assets.json, retrieves
+using the script in the full V5 archive. For a fresh checkout, the repository
+provides python -m deblurring.setup_models --sources weights/model_sources.json
+to retrieve the pinned missing model files after installing dependencies. It reads assets-replay/assets.json, retrieves
 only20 selected source files plus2 checkpoints, checks checkpoint sizes/hashes,
 and refuses to overwrite existing staging targets. It never downloads TrOCR.
 Install the verified external/DocRes source subtree and weights/docres,weights/mbd
 into the corresponding repo paths after preserving any existing files. Keep the
 combined weights/model_sources.json; do not overwrite it with a two-model list.
-The original script's readiness-review docstring describes the historical review;
-this V5 experiment actually executed it after user authorization.
+The V5 study used both checkpoints on CPU.
 
 ENVIRONMENT
 Python3.13.5; Torch2.9.1; NumPy2.1.3; SciPy1.15.3; scikit-image0.25.0;
@@ -38,7 +42,7 @@ Use this shell-independent Python snippet, with existing-study and NEW absolute 
 
 from pathlib import Path
 import shutil
-existing = Path('/Users/charleszhng/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/geometry-docres-study-20261128')
+existing = Path('/path/to/geometry-docres-study-20261128')
 new = Path('/absolute/path/geometry-docres-REPLAY-NEW')
 new.mkdir(parents=True, exist_ok=False)
 for directory in ('prepared', 'sources'):
